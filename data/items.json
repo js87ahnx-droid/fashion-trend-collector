@@ -2,159 +2,6 @@
  "schema": 2,
  "items": [
   {
-   "id": "fashionunited_it-77177c50d2",
-   "title": "Pelletteria italiana, primo semestre 2026 ancora in flessione: ricavi a -2,5% ed export a -2,1%",
-   "url": "https://fashionunited.it/news/business/pelletteria-italiana-primo-semestre-2026-ancora-in-flessione-ricavi-a-2-5-ed-export-a-2-1/2026112032294",
-   "source": "feed",
-   "region": "global",
-   "outlet": "FashionUnited (IT)",
-   "cat": "material",
-   "headline": "이탈리아 가죽잡화 상반기 매출 2.5%↓, 수출 2.1%↓",
-   "tag": "생산",
-   "detail": {
-    "points": [
-     "2026년 상반기 이탈리아 가죽잡화 협회 회원사 매출이 2.5% 줄고, 산업생산지수는 4.6% 내렸어요.",
-     "수출은 47억 5,000만 유로로 2.1% 줄었어요. 물량은 8.8% 줄었지만 kg당 단가는 7.3% 올랐어요.",
-     "중동 수출이 45.4% 급감했고, 고용은 4% 줄었으며 기업 58%가 올해 매출 감소를 예상해요."
-    ],
-    "so_what": [
-     "이탈리아는 물량이 줄어도 단가를 올려 버티는 모습이라, 이탈리아산 가죽잡화를 들여오는 곳은 원가 인상 압박을 받을 수 있어요.",
-     "대체소재 제품은 수출 금액이 4.1% 늘고 가죽 제품은 4.7% 줄어, 소재 전환 수요를 가늠하는 참고가 될 수 있어요.",
-     "이탈리아 가죽 공급망의 기업 폐업과 숙련 인력 감소가 이어지면, 협력 공방의 납기나 생산 여력에 영향이 갈 수 있어요."
-    ],
-    "extra": "이탈리아 가죽잡화 업계는 2023년 중반부터 침체가 이어지고 있어요. 2023년 대비 2026년 매출은 약 15.5% 줄고 일자리는 약 5,000개 사라질 것으로 추정돼요. 협회는 브랜드와 공급망 기업이 함께하는 협약을 제안했어요.",
-    "figure": {
-     "type": "bars",
-     "title": "이탈리아 가죽잡화 수출 지역별 증감률(상반기)",
-     "unit": "%",
-     "bars": [
-      {
-       "label": "스페인",
-       "value": 7.4
-      },
-      {
-       "label": "미국",
-       "value": 2
-      }
-     ]
-    },
-    "terms": [
-     {
-      "term": "산업생산지수",
-      "meaning": "이탈리아 통계청(Istat)이 내는 제조업 생산량 지표예요."
-     }
-    ]
-   },
-   "collected_at": "2026-11-21T10:58:55Z",
-   "why": "생산지수도 4.6% 떨어졌어요. 이탈리아 가죽 제조 기반이 약해지는 걸 소싱 때 따져 봐야 합니다.",
-   "pick": 5
-  },
-  {
-   "id": "fashionunited_it-8d30efd8b9",
-   "title": "Piquadro spa: fatturato consolidato pari a 86 milioni nel semestre (-3%)",
-   "url": "https://fashionunited.it/news/business/piquadro-spa-fatturato-consolidato-pari-a-86-milioni-nel-semestre-3/2026112032295",
-   "source": "feed",
-   "region": "global",
-   "outlet": "FashionUnited (IT)",
-   "cat": "brand",
-   "headline": "伊 피콰드로, 상반기 매출 8,560만유로로 3.1% 감소",
-   "tag": "실적",
-   "detail": {
-    "points": [
-     "피콰드로의 9월 30일 마감 반기 연결 매출은 8,560만유로로 3.1% 줄었어요.",
-     "EBITDA는 1,370만유로로, 1년 전 1,600만유로보다 줄었어요.",
-     "순이익은 220만유로로, 전년 510만유로에서 크게 줄었어요."
-    ],
-    "so_what": [
-     "홀세일 유통망을 정리하면 단기 매출은 눌릴 수 있어요. 피콰드로는 Piquadro와 The Bridge에서 그 영향을 받았어요.",
-     "이탈리아 매출은 7.8% 줄었고 유럽은 0.2% 감소에 그쳤어요. 시장별로 수요 차이가 있을 수 있어요."
-    ],
-    "extra": "회장 겸 CEO 마르코 팔메리는 홀세일 정리의 부담이 최근 분기에 컸다고 봤어요. 2분기엔 감소폭이 뚜렷이 줄었고, 현 분기는 소폭 성장 회복을 가리킨다고 밝혔어요.",
-    "figure": {
-     "type": "bars",
-     "title": "피콰드로 반기 실적 (전년 동기 대비)",
-     "unit": "백만유로",
-     "bars": [
-      {
-       "label": "EBITDA 전년",
-       "value": 16
-      },
-      {
-       "label": "EBITDA 올해",
-       "value": 13.7
-      },
-      {
-       "label": "순이익 전년",
-       "value": 5.1
-      },
-      {
-       "label": "순이익 올해",
-       "value": 2.2
-      }
-     ]
-    },
-    "terms": [
-     {
-      "term": "EBITDA",
-      "meaning": "이자·세금·감가상각 전 영업이익으로, 본업의 벌이를 보여주는 지표예요."
-     },
-     {
-      "term": "홀세일",
-      "meaning": "브랜드가 매장·유통업체에 상품을 도매로 공급하는 방식이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-11-21T10:58:55Z",
-   "why": "EBITDA도 1,600만에서 1,370만유로로 줄었어요. 중가 가죽잡화 시장이 얼마나 약한지 보여 줍니다.",
-   "pick": 4
-  },
-  {
-   "id": "gnews-d917f7e9c5",
-   "title": "Fashion’s ‘Grand Theft Auto VI’ Opportunity",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPU1k4QjR4SHJXNjVzYWhzMm9JR1FtbkRxd1pWeGMyMnY0Qk01OEZOR3BfV2ljYWxEa2JwRXc3X2l6MWN0Yk9jRUdNVFZvNnI3SE5rTVEyT2ppaXp3d2ZUVWVxRGctcHpzYXgyQzFtdVhJNkJRdEU3QmNPNVkxOUFIN0dlWHdvRzZYbk5SZ3J3LUo?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "The Business of Fashion",
-   "cat": "market",
-   "headline": "패션 업계에 'GTA 6'가 주는 기회",
-   "tag": "게임",
-   "detail": {
-    "points": [
-     "The Business of Fashion은 'Grand Theft Auto VI'가 패션에 기회가 된다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-11-21T10:58:55Z",
-   "why": "대형 게임 출시를 패션 마케팅 기회로 보는 시각이에요. 게임 협업 흐름을 볼 수 있습니다.",
-   "brief": true
-  },
-  {
-   "id": "gnews-0aab710a42",
-   "title": "Zara rouvre son flagship de Fifth Avenue, à New York",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQc3NQZFdSRFVpanlrRG03VEdGLThjckU5Tk05XzRwaEQ4NkVURzJTNi1FdmM4NkZtTVVaV243QnlaWXpyVmFMTmdPdFhhN1Zzd0FiVElDMzZtS2xnTk8tbVE5bldnTGVabU1CWjN3b21waW1aZGN2THQxdm9IZG05ay1leS1sUkdkT01JYWZfSmF1WFZ6RWpxcjlQMHBNZ0sz?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (FR)",
-   "cat": "retail",
-   "headline": "자라, 뉴욕 5번가 플래그십 다시 열어",
-   "tag": "매장",
-   "detail": {
-    "points": [
-     "FashionNetwork(프랑스어판)는 자라가 뉴욕 5번가 플래그십 매장을 다시 열었다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-11-21T10:58:55Z",
-   "why": "인디텍스가 핵심 상권의 플래그십을 어떻게 운영하는지 볼 수 있는 사례예요.",
-   "brief": true
-  },
-  {
    "id": "fashionunited_it-b00d9ff0f5",
    "title": "Inès de la Fressange Paris in amministrazione straordinaria",
    "url": "https://fashionunited.it/news/business/ines-de-la-fressange-paris-in-amministrazione-straordinaria/2026112032291",
@@ -2109,7 +1956,9 @@
    },
    "collected_at": "2026-11-27T21:21:17Z",
    "why": "사모펀드가 니치 향수 브랜드를 대형 뷰티 기업에 판 사례라 향수 시장 흐름을 볼 수 있어요.",
-   "brief": true
+   "brief": true,
+   "superseded_by": "fashionunited_it-f054c492db",
+   "superseded_at": "2026-11-28T17:31:23Z"
   },
   {
    "id": "gnews-6abf03543c",
@@ -2273,6 +2122,172 @@
    },
    "collected_at": "2026-11-28T07:45:37Z",
    "why": "아트 주얼리를 차별화 포인트로 삼는 방식을 엿볼 수 있어요",
+   "brief": true
+  },
+  {
+   "id": "fashionunited_it-f054c492db",
+   "title": "Puig acquista per 1,2 miliardi di euro il 75% di Parfums de Marly e Initio",
+   "url": "https://fashionunited.it/news/business/puig-acquista-per-1-2-miliardi-di-euro-il-75-di-parfums-de-marly-e-initio/2026112832366",
+   "source": "feed",
+   "region": "global",
+   "outlet": "FashionUnited (IT)",
+   "cat": "brand",
+   "headline": "푸이그, 약 12억유로에 퍼퓸 드 말리·이니시오 모회사 75% 인수",
+   "tag": "인수",
+   "detail": {
+    "points": [
+     "푸이그가 두 브랜드의 모회사 아르테상스 지분 75%를 약 12억유로 현금으로 사요.",
+     "창업자 쥘리앵 스프레셰는 25%를 계속 갖고, 푸이그는 4년 안에 100%까지 늘릴 수 있어요.",
+     "마감은 2027년 2분기 예정이고, 규제 승인과 푸이그 주주총회 승인이 필요해요."
+    ],
+    "so_what": [
+     "푸이그가 니치 향수를 핵심 성장 축으로 보고 있어요. 니치 향수 경쟁이 더 세질 수 있어요.",
+     "두 브랜드는 미국·유럽·중동에서 강해요. 푸이그 유통망을 만나 해외 확장이 빨라질 수 있어요."
+    ],
+    "extra": "이번 인수는 푸이그가 2026년 10월 28일 발표한 전략 계획 'Vision 2032'의 일부예요. 이 계획은 2032년 연매출 80억유로가 목표예요. 푸이그는 바이레도, 페넘브라스 등 니치 향수 브랜드도 갖고 있어요.",
+    "figure": {
+     "type": "flow",
+     "title": "거래 진행 순서",
+     "steps": [
+      "75% 인수 합의",
+      "승인 절차",
+      "2027년 2분기 마감",
+      "최대 4년 내 100%"
+     ]
+    },
+    "terms": [
+     {
+      "term": "풋옵션",
+      "meaning": "정해진 조건에 지분을 상대에게 팔 수 있는 권리예요."
+     },
+     {
+      "term": "콜옵션",
+      "meaning": "정해진 조건에 지분을 상대에게서 살 수 있는 권리예요."
+     }
+    ]
+   },
+   "collected_at": "2026-11-28T17:31:23Z",
+   "why": "니치 향수에 큰돈이 몰리고 있어서, 뷰티·향수 사업을 넓히려는 국내 회사가 참고할 만해요",
+   "pick": 6,
+   "buzz": true,
+   "replaces": "vogue-41f027cffe"
+  },
+  {
+   "id": "ktnews-fafb006bf3",
+   "title": "[현장] 전통 넘어 일상으로…모던한복 연합 팝업",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=150519",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "retail",
+   "headline": "모던한복 29개 브랜드, 인사동서 두 번째 연합 팝업",
+   "tag": "팝업",
+   "detail": {
+    "points": [
+     "한복패션산업협회가 11월 27~29일 인사동 아라아트센터에서 겨울 한복살롱을 열어요.",
+     "모던한복과 한복 장신구 브랜드 29곳이 겨울 시즌 상품을 전시·판매해요.",
+     "지난 4월 DDP 이간수문 전시장의 첫 행사(25개 브랜드)보다 규모가 커졌어요."
+    ],
+    "so_what": [
+     "작은 한복 브랜드가 협회 주도의 공동 팝업으로 오프라인 접점을 늘리는 흐름이에요. 비슷한 공동 판매 방식을 검토해 볼 수 있어요.",
+     "행사 장소를 DDP에서 인사동으로 옮긴 만큼, 고객층별 입지 선택의 참고 사례가 될 수 있어요."
+    ],
+    "extra": "한복패션산업협회는 모던한복 브랜드의 공동 오프라인 유통 접점을 넓히려 해요. 첫 행사에서 공동 판매 모델을 선보인 뒤, 참여 브랜드와 운영 기간을 늘려 두 번째 행사를 열었어요.",
+    "figure": {
+     "type": "compare",
+     "title": "한복살롱 1차 vs 2차",
+     "before": "4월, 서울 DDP 이간수문 전시장, 25개 브랜드 참여",
+     "after": "11월 27~29일, 인사동 아라아트센터, 29개 브랜드 참여",
+     "before_label": "1차(4월)",
+     "after_label": "2차(11월)"
+    },
+    "terms": []
+   },
+   "collected_at": "2026-11-28T17:31:23Z",
+   "why": "작은 브랜드들이 함께 오프라인 판매처를 만드는 방식이라, 신진 브랜드 유통 전략에 참고가 돼요",
+   "pick": 4
+  },
+  {
+   "id": "kr-eyesmag-165718",
+   "title": "자라 × 컬러, 세계의 유니폼을 담은 컬렉션",
+   "url": "https://www.eyesmag.com/posts/165718/zara-kolor-uniform-collection",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "아이즈매거진",
+   "cat": "market",
+   "headline": "자라, 일본 컬러와 협업…12월 3일 출시, 첫 아동복 포함",
+   "tag": "협업",
+   "detail": {
+    "points": [
+     "자라가 도쿄 기반 브랜드 컬러(kolor)와 '월드 유니폼'을 주제로 협업 컬렉션을 내놓아요.",
+     "워크웨어·스쿨웨어·스포츠 유니폼·테일러링을 섞은 아우터, 셔츠, 치노 팬츠, 니트가 중심이에요.",
+     "컬러 최초의 아동복 라인이 함께 나오고, 12월 3일 자라 온라인 스토어에서 먼저 출시돼요."
+    ],
+    "so_what": [
+     "글로벌 SPA가 일본 디자이너 브랜드와 협업을 이어가고 있어요. 유니폼을 재해석한 스타일이 시즌 소재가 될 수 있어요.",
+     "여성·남성·아동을 한 번에 선보이는 구성이라, 협업 상품을 가족 단위로 넓히는 방식을 참고할 수 있어요."
+    ],
+    "extra": "컬러는 크리에이티브 디렉터 호리우치 타로가 이끄는 도쿄 기반 브랜드예요. 이번 협업은 서로 다른 요소를 결합하고 재구성하는 컬러의 방식을 자라 제품에 적용했어요. 가격은 기사에 나오지 않아요.",
+    "figure": {
+     "type": "flow",
+     "title": "출시 일정과 판매처",
+     "steps": [
+      "12/3 온라인 출시",
+      "여성·남성 4개 매장",
+      "아동 5개 매장"
+     ]
+    },
+    "terms": []
+   },
+   "collected_at": "2026-11-28T17:31:23Z",
+   "why": "SPA 브랜드가 디자이너 브랜드와 손잡고 아동복까지 넓히는 협업 방식을 볼 수 있어요",
+   "pick": 3
+  },
+  {
+   "id": "vogue-67735fb718",
+   "title": "David Koma Steps Down at Blumarine",
+   "url": "https://www.vogue.com/article/david-koma-steps-down-at-blumarine",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Vogue Business",
+   "cat": "brand",
+   "headline": "데이비드 코마, 2년 만에 블루마린 떠난다",
+   "tag": "디자이너",
+   "detail": {
+    "points": [
+     "Vogue Business는 디자이너 데이비드 코마가 2년 만에 블루마린을 떠난다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-11-28T17:31:23Z",
+   "why": "이탈리아 브랜드의 크리에이티브 수장이 바뀌어 디자인 방향이 달라질 수 있어 지켜볼 만해요",
+   "buzz": true,
+   "brief": true
+  },
+  {
+   "id": "gnews-350a994dfb",
+   "title": "한세실업, 글로벌 ESG 경영 박차",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZNThLQ2VsazVYMWFNdGZsSmtyeHhHdGlGakpoT0w2R3B6c0FFdjI3Smg2LTNnUFJadnFtVzFWdnpwdi1rcVFyQTV1VU1GX1NlSWxsUHNKN0w3R2dmTTllS3ZfQXZXSFRmQ2tRb3c4QVZVYVVUTWp3?oc=5",
+   "source": "gnews",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "material",
+   "headline": "한세실업, 글로벌 ESG 경영 강화",
+   "tag": "ESG",
+   "detail": {
+    "points": [
+     "어패럴뉴스는 한세실업이 글로벌 ESG 경영에 박차를 가하고 있다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-11-28T17:31:23Z",
+   "why": "국내 대형 의류 수출 제조사의 ESG 대응은 공급망 기준이 어디로 가는지 보여줘요",
    "brief": true
   }
  ]
