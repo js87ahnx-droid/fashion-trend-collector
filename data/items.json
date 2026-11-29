@@ -2,131 +2,6 @@
  "schema": 2,
  "items": [
   {
-   "id": "hypebeast-84b7e4abd4",
-   "title": "Nike and Jun Takahashi Announce the Official Return of GYAKUSOU",
-   "url": "https://hypebeast.com/2026/11/nike-jun-takahashi-gyakusou-official-return-announcement",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Hypebeast",
-   "cat": "market",
-   "headline": "나이키·준 타카하시 '기어쿠소우' 5년 만에 공식 복귀",
-   "tag": "협업",
-   "detail": {
-    "points": [
-     "나이키와 언더커버 준 타카하시가 협업 러닝 라벨 GYAKUSOU의 복귀를 공식 발표했어요.",
-     "2021년 활동을 멈춘 지 5년 만이고, 7년 만의 새 영상에 GIRA 원년 멤버 3명이 나와요.",
-     "새 컬렉션은 2026년 홀리데이 시즌에 나올 예정이며, 알파플라이 4 협업 모델이 포착됐어요."
-    ],
-    "so_what": [
-     "패션과 러닝의 결합이 활동 중단 기간에 큰 카테고리로 커졌다고 해요. 러닝 관련 기획과 협업 방향을 점검해 볼 수 있어요.",
-     "도시와 야외 모두에 어울리는 러닝웨어를 내세워요. 일상복과 운동복 경계를 다루는 MD에 참고가 될 수 있어요."
-    ],
-    "extra": "GYAKUSOU는 '거꾸로 달린다'는 뜻으로, 2010년 나이키의 퍼포먼스 기술과 타카하시의 디자인을 합쳐 시작한 서브 브랜드예요. 타카하시는 휴지기에도 러닝을 이어 갔다고 밝혔어요.",
-    "figure": {
-     "type": "flow",
-     "title": "GYAKUSOU 흐름",
-     "steps": [
-      "2010 론칭",
-      "2021 활동 중단",
-      "2026 복귀 발표",
-      "2026 홀리데이 출시"
-     ]
-    },
-    "terms": [
-     {
-      "term": "GIRA",
-      "meaning": "GYAKUSOU와 함께해 온 러닝 팀으로, 원년 멤버 3명이 새 영상에 나와요."
-     },
-     {
-      "term": "홀리데이 시즌",
-      "meaning": "연말 시즌에 맞춰 내는 상품 출시 시기예요."
-     }
-    ]
-   },
-   "collected_at": "2026-11-22T11:21:27Z",
-   "why": "러닝 열풍 속 나이키가 디자이너 협업 라인을 되살린 배경을 볼 만해요",
-   "pick": 4
-  },
-  {
-   "id": "hypebeast-313382894d",
-   "title": "Fear of God Introduces Collection TEN and Debut In-House Trainer",
-   "url": "https://hypebeast.com/2026/11/fear-of-god-collection-ten-debut-in-house-trainer-fall-2027-lookbook-release-info",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Hypebeast",
-   "cat": "brand",
-   "headline": "피어 오브 갓, 컬렉션 TEN에 애슬레틱스와 첫 자체 트레이너 공개",
-   "tag": "카테고리",
-   "detail": {
-    "points": [
-     "피어 오브 갓이 13년의 기본 감각을 담은 '컬렉션 TEN'을 공개했어요.",
-     "새 카테고리 '애슬레틱스'가 생겼고, 빈티지 미국 스포츠웨어를 참고한 워시드 트레이닝웨어를 선보여요.",
-     "첫 자체 제작 운동화 '트레이너'는 초임계 폼 쿠션을 쓰고, 2027년 가을 LA 플래그십에 먼저 나와요."
-    ],
-    "so_what": [
-     "럭셔리 브랜드가 트레이닝웨어와 운동화로 영역을 넓히고 있어요. 국내 브랜드도 애슬레틱 라인을 기획할 때 참고할 수 있어요.",
-     "시그니처 바 로고에 브러시드 샴페인·매트 블랙 금속을 새로 쓴 점은, 디테일로 브랜드 정체성을 이어 가는 사례로 볼 수 있어요."
-    ],
-    "extra": "컬렉션 TEN은 2027년 가을 시즌 제품이에요. 로스앤젤레스 플래그십 스토어에 처음 들어오는 컬렉션이라고 해요. 가격과 판매처 등 세부 정보는 확인하지 못했어요. 참고로 우리 헤드라인의 '러닝화'는 원문에 없는 표현이라 '트레이너'로 고쳤어요.",
-    "figure": null,
-    "terms": [
-     {
-      "term": "초임계 폼",
-      "meaning": "가볍고 탄성이 좋은 쿠션 소재예요. 러닝화 중창에 많이 써요."
-     }
-    ]
-   },
-   "collected_at": "2026-11-22T11:21:27Z",
-   "why": "럭셔리 캐주얼 브랜드가 스포츠 카테고리로 넓히는 흐름을 보여줘요",
-   "pick": 3
-  },
-  {
-   "id": "gnews-a5d0e8c33e",
-   "title": "Cantabria Labs vise un chiffre d'affaires de 800 millions d'euros d'ici 2030",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQclhEQ0g1Ty1wV1BqVDhzZFZPQ0IzVThfSW5NdXV3MzVNNEFvTnpfR0hOZXJZckViZXF1amJiaThHZFZORmdBYTBaVDhPNmJydkdwRVFxVUdSV3NJV3liQ1ducUxGY2YwOV8yYWdwNEpZTy1iXzFBLXZ6ZjNEb212NHk0bkpfYVdOSlJIXzlfQ1dJRVI4RG9xemEyTW1sWjlFSU1wV1pFYXdYVThLLWQxXzQ3MlNVQlg1bmJReFRiOWZ3dw?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (FR)",
-   "cat": "brand",
-   "headline": "칸타브리아 랩스, 2030년 매출 8억유로 목표",
-   "tag": "목표",
-   "detail": {
-    "points": [
-     "FashionNetwork(FR)는 칸타브리아 랩스가 2030년까지 매출 8억 유로를 목표로 한다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-11-22T11:21:27Z",
-   "why": "더마 뷰티 기업의 중장기 성장 목표로 뷰티 시장 흐름을 가늠할 수 있어요",
-   "brief": true
-  },
-  {
-   "id": "gnews-7da90c0f9d",
-   "title": "Moon Boot : les secrets de fabrication d'une botte en mouton retourné confectionnée à la main",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT2xzRWhNX3ZQVHlNZDJpZ1UzaHl6d2M5YTRZa0paYWNWeVNULU1hdGt3NWFmNDFzeGN6OWpwZFJQYm50bnJNR0t1eTJJTjM2dUI2MHVYd3pqU1pTMWxIUkN1bzZRdWRpZjZkT2VhZWtJa3FTbXh4SDYwVlRvTGJpUVY3MzJHbVNwT1RZaG1zS0c5dHJiSFRLS05YVlRPaHRqSzlQYzN0ODBKRDBxd3M1V3FVLVRndHJvVFY5Q2JWUHR6ZU5YeWpXNGJjcm41TGF6THZJdGN1Mms5UQ?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "Les Echos (FR)",
-   "cat": "material",
-   "headline": "문부트, 수작업 무톤 부츠는 어떻게 만들어지나",
-   "tag": "생산",
-   "detail": {
-    "points": [
-     "Les Echos는 문부트의 수작업 무톤(양가죽) 부츠 제작 비밀을 다뤘다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-11-22T11:21:27Z",
-   "why": "겨울 부츠 대표 브랜드의 무톤 수작업 생산 방식을 엿볼 수 있어요",
-   "brief": true
-  },
-  {
    "id": "kr-fashionbiz-231251",
    "title": "[월요기획] 패션 대기업, 3분기 매출 훈풍 속 수익성 개선 얼마나?",
    "url": "https://fashionbiz.co.kr/article/231251",
@@ -2252,6 +2127,177 @@
    },
    "collected_at": "2026-11-29T07:24:44Z",
    "why": "해외 리테일러의 바잉 기조가 보수적으로 바뀌고 있어요. 수주·홀세일 전략에 참고하세요.",
+   "brief": true
+  },
+  {
+   "id": "kr-fashionbiz-231432",
+   "title": "\"K-패션 뉴 성장 공식 세웠다\" R2W · 토니웩, 국내서 만들고 세계로",
+   "url": "https://fashionbiz.co.kr/article/231432",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션비즈",
+   "cat": "brand",
+   "headline": "R2W·토니웩, 국내 소재·제조사와 손잡고 해외 확대",
+   "tag": "해외진출",
+   "detail": {
+    "points": [
+     "한국패션협회 '올인코리아'로 브랜드가 국내 소재·제조 기업과 기획 단계부터 협업해요.",
+     "R2W는 소담텍스타일 등과 프리미엄 원단을 개발했고, 한남 플래그십 매출의 약 절반이 해외 고객이에요.",
+     "토니웩은 HS-Knit와 메리노 울 니트를 만들었고, 2026년 3월 도쿄 파르코에서 팝업을 열었어요."
+    ],
+    "so_what": [
+     "국내 소재·제조사와 기획 단계부터 협업하면 소량 생산과 리오더 대응에 유리할 수 있어요.",
+     "소재 차별화에 해외 DTC·팝업을 함께 쓰는 해외 진출 방식을 참고할 수 있어요.",
+     "협회 지원사업을 소재 개발과 사업화에 활용하는 방안을 살펴볼 수 있어요."
+    ],
+    "extra": "올인코리아는 산업통상부의 K-섬유·패션 협력 강화 및 글로벌 브랜드 육성 사업의 일환이에요. 2024~2026년 총 23개 브랜드가 참여했어요. R2W는 더라스트, 토니웩은 이티씨컴퍼니 브랜드예요.",
+    "figure": {
+     "type": "compare",
+     "title": "두 브랜드의 협업 방식",
+     "before": "여성 컨템퍼러리. 소담텍스타일 등과 프리미엄 원단 개발. 해외 DTC·팝업 계획.",
+     "after": "모던 클래식. HS-Knit와 메리노 울 100% 젠더리스 니트 개발. 도쿄 팝업 운영.",
+     "before_label": "R2W",
+     "after_label": "토니웩"
+    },
+    "terms": [
+     {
+      "term": "DTC",
+      "meaning": "브랜드가 자사몰 등에서 고객에게 직접 파는 방식이에요."
+     },
+     {
+      "term": "리오더",
+      "meaning": "잘 팔리는 상품을 추가로 주문해 다시 생산하는 거예요."
+     }
+    ]
+   },
+   "collected_at": "2026-11-29T17:49:23Z",
+   "why": "국내에서 만들어 해외로 파는 K패션 브랜드의 성장 방식을 참고할 수 있어요.",
+   "pick": 5
+  },
+  {
+   "id": "hypebeast-2bdda77c7a",
+   "title": "Timberland x Aimé Leon Dore Remaster the 6-Inch Boot in Twill-Embossed C.F. Stead Leather",
+   "url": "https://hypebeast.com/2026/11/timberland-aime-leon-dore-fall-winter-fw-2026-collaboration-collection-release-info",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Hypebeast",
+   "cat": "market",
+   "headline": "팀버랜드×에메 레온 도르, 5번째 협업으로 6인치 부츠 재해석",
+   "tag": "협업",
+   "detail": {
+    "points": [
+     "팀버랜드와 에메 레온 도르가 협업 다섯 번째로 6인치 방수 부츠를 새로 내놨어요.",
+     "갑피에 C.F. Stead 방수 가죽을 쓰고, 능직(트윌) 무늬 엠보싱과 ALD 로고를 넣었어요.",
+     "컬러는 휘트와 블랙이고 가격은 260달러예요. 스웨이드 반안 재킷도 함께 나왔어요."
+    ],
+    "so_what": [
+     "익숙한 아이콘 제품은 소재 질감 같은 작은 변화만으로도 협업 상품이 될 수 있어요. 기획할 때 참고할 만해요.",
+     "재킷은 에메 레온 도르에서만 팔아요. 채널을 나눠 협업 상품을 차별화하는 방식으로 볼 수 있어요."
+    ],
+    "extra": "6인치 부츠는 1973년에 처음 나온 팀버랜드의 대표 워크부츠예요. 에메 레온 도르는 뉴욕 기반 브랜드로, 팀버랜드와의 협업이 이번이 다섯 번째예요.",
+    "figure": {
+     "type": "compare",
+     "title": "이번 협업에서 바뀐 점과 그대로인 점",
+     "before": "방수막, 단열재 400g, 쿠션 깔창, 러그 밑창 등 기존 성능은 유지",
+     "after": "C.F. Stead 방수 가죽에 트윌 느낌 엠보싱, ALD 로고 추가",
+     "before_label": "그대로",
+     "after_label": "바뀐 부분"
+    },
+    "terms": [
+     {
+      "term": "트윌",
+      "meaning": "사선 방향의 결이 보이는 직물 짜임이에요. 청바지 원단이 대표적이에요."
+     },
+     {
+      "term": "엠보싱",
+      "meaning": "표면에 무늬를 눌러 입체감을 내는 가공이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-11-29T17:49:23Z",
+   "why": "장수 협업이 어떻게 소재·디테일로 신선함을 유지하는지 참고할 만해요.",
+   "pick": 3
+  },
+  {
+   "id": "hypebeast-623d2a0a89",
+   "title": "Aesop Refills Keep the Amber Bottle Going With 66% Less Plastic",
+   "url": "https://hypebeast.com/2026/11/aesop-refills-announcement-info",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Hypebeast",
+   "cat": "material",
+   "headline": "이솝, 500mL 병보다 플라스틱 66% 적은 리필 파우치 출시",
+   "tag": "친환경",
+   "detail": {
+    "points": [
+     "이솝이 단일 소재 리필 파우치를 내놓았고, 500mL 병보다 플라스틱을 66% 적게 써요.",
+     "첫 라인업은 바디 클렌저 3종이고, 핸드워시 2종이 연내 추가돼요.",
+     "앰버 보틀은 계속 쓰고, 파우치를 빈 병에 부어 채우는 방식이며 정기배송도 생겼어요."
+    ],
+    "so_what": [
+     "브랜드 상징인 용기를 바꾸지 않고 리필로 플라스틱을 줄인 사례라, 리필 기획 때 참고할 수 있어요.",
+     "리필을 정기배송과 묶어 재구매를 이끄는 방식은 자사 리필·구독 상품을 구상할 때 참고가 될 수 있어요."
+    ],
+    "extra": "이솝은 1987년 멜버른에서 시작했고, 앰버 보틀이 대표 이미지예요. 500mL 병은 이미 안료와 펌프를 뺀 전부를 100% 재활용 플라스틱으로 만들어요. 전 세계 300개 넘는 매장에서는 빈 용기를 회수하는 프로그램도 운영해요.",
+    "figure": {
+     "type": "flow",
+     "title": "리필 사용 방법",
+     "steps": [
+      "파우치 구매",
+      "빈 앰버병에 붓기",
+      "정기배송 수령"
+     ]
+    },
+    "terms": []
+   },
+   "collected_at": "2026-11-29T17:49:23Z",
+   "why": "단일 소재 리필 포장은 뷰티·라이프스타일 브랜드의 포장 전략에 참고가 돼요.",
+   "pick": 3
+  },
+  {
+   "id": "gnews-afa3008a03",
+   "title": "주아드, '취향' 중심 하이엔드 웨딩 시장 공략",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5lWGxMVTF0T3psWjVsYzJsV05OZk1oYzdNeklodGJGQkdfTTZtYXNCQ0RHMFk3LVlHWU9IeUVFUV9RRzMzak4yQjZmek01ekszMzV3aDE5UXhxem5kWnZoOUFWREdZN3BaLVJTeXBXTDN5ZkE?oc=5",
+   "source": "gnews",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "brand",
+   "headline": "주아드, '취향' 앞세워 하이엔드 웨딩 시장 공략",
+   "tag": "전략",
+   "detail": {
+    "points": [
+     "어패럴뉴스는 주아드가 '취향'을 중심에 두고 하이엔드 웨딩 시장을 공략한다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-11-29T17:49:23Z",
+   "why": "웨딩 수요를 취향 중심으로 공략하는 주얼리 전략을 볼 수 있어요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-1d50a24d7a",
+   "title": "Jonak déménage de quelques mètres, mais voit plus grand dans le Marais",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZG1VS3BnaHQ1VktpTmRVSEdiV0FrTnZNV01VdERORHhzcHZNckZQSU5TdDVWZkFId3k4UUZYUjNCMlB1cUxzeWVHQV9jNVlnazJ3bDJfWTI0dV9fNmI4STA3SkRvQXIySmROWDUyRDV0MEJVcldhRThJalRPcTltY0FCVVlaN0pRbTJyU2lmZjZtbW0zekxMZlo3amJ3YnpEMldWRUJWLV83UEhXTnBRTV82bW1ZbVYy?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (FR)",
+   "cat": "retail",
+   "headline": "조나크, 파리 마레 지구서 매장 옮기며 규모 키워",
+   "tag": "매장",
+   "detail": {
+    "points": [
+     "FashionNetwork(FR)는 조나크가 마레 지구에서 몇 미터만 옮기지만 더 큰 매장을 노린다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-11-29T17:49:23Z",
+   "why": "파리 핵심 상권에서 매장을 키우는 사례로 현지 리테일 흐름을 볼 수 있어요.",
    "brief": true
   }
  ]
