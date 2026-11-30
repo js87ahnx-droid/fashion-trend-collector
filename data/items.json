@@ -2,124 +2,6 @@
  "schema": 2,
  "items": [
   {
-   "id": "ktnews-cb733be2d1",
-   "title": "2027년 글로벌 패션산업 “성장보다 생존”…수익성이 승부 가른다",
-   "url": "https://www.ktnews.com/news/articleView.html?idxno=150400",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "한국섬유신문",
-   "cat": "market",
-   "headline": "2027 글로벌 패션산업 전망, 성장보다 수익성이 관건",
-   "tag": "전망",
-   "detail": {
-    "points": [
-     "2027년 글로벌 패션산업은 경기가 완만히 회복돼도 수익성 확보가 최대 과제가 될 전망이에요.",
-     "경제와 교역이 나아져도 패션 수요는 같은 속도로 늘기 어렵고, 관세·물류비·에너지·환경규제 비용 부담이 이어질 것으로 봐요.",
-     "소비자는 가격 대비 가치를 중시하고, AI가 기획·생산·유통·소비 전반의 운영 방식을 바꾸고 있어요."
-    ],
-    "so_what": [
-     "매출 확대보다 재고와 운영비용을 관리해 이익을 지키는 쪽으로 목표를 잡아야 할 수 있어요.",
-     "가격 대비 가치가 구매 기준이 되는 만큼, 상품 가격 설정과 가치 전달 방식을 점검해 볼 수 있어요.",
-     "기획부터 유통까지 AI를 쓰는 업무 방식 변화에 대비할 필요가 있을 수 있어요."
-    ],
-    "extra": "수집된 본문이 중간에 끝나 있어 원문 전체는 확인하지 못했어요. 구체적인 수치나 전망 기관은 확인되지 않아 적지 않았어요.",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-11-23T12:35:02Z",
-   "why": "내년 사업계획을 짤 때 재고·비용 통제와 AI 활용 방향을 점검할 수 있어요.",
-   "pick": 7
-  },
-  {
-   "id": "glossy-2cf7eedc77",
-   "title": "Why On gave running shops first dibs on the Cloudsurfer 3",
-   "url": "https://www.glossy.co/fashion/on-cloudsurfer-3-specialty-running-retail/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Glossy",
-   "cat": "retail",
-   "headline": "온, 클라우드서퍼3를 러닝 전문점에 3개월 먼저 풀어 첫 주 25% 판매",
-   "tag": "선출시",
-   "detail": {
-    "points": [
-     "온이 10월 1일부터 3개월간 클라우드서퍼3를 러닝 전문점에만 먼저 팔고, 자사몰과 직영점은 뺐어요.",
-     "출시 전 현장 마케팅팀이 매장 직원을 교육하고 무료 착용 신발을 주며, 지역 러닝 모임에서 시착도 열었어요.",
-     "네이퍼빌 러닝 컴퍼니는 첫 주에 초도 물량의 약 4분의 1을 팔았고, 이후 매주 재주문하고 있어요."
-    ],
-    "so_what": [
-     "신제품을 전문 채널에 먼저 풀고 직원 교육·직접 착용 체험을 붙이면, 추천 판매로 초기 수요를 만들 수 있어요.",
-     "색상 한정판 수준이 아니라 주력급 신제품을 선공개하면 매장이 제품·판매 전략에 의견을 내는 파트너가 될 수 있어요.",
-     "전문점 선공개 기간이 끝나면 자사몰 판매가 시작돼요. 매장의 경쟁 우위는 시간이 지나며 줄 수 있다는 점을 고려해야 해요."
-    ],
-    "extra": "온은 11월 10일 실적 발표에서 첫 주 소진율이 전작의 4배 이상이었고, 대형 리테일러들이 2027년 봄 주문을 늘렸다고 밝혔어요. 나이키도 11월 17일 투자자 행사에서 러닝을 우선 종목으로 두고 전문 러닝 매장 전담팀을 두겠다고 했어요. 미국 온라인 스토어 판매는 2027년 초 예정이에요.",
-    "figure": {
-     "type": "flow",
-     "title": "클라우드서퍼3 출시 일정",
-     "steps": [
-      "직원 교육·체험",
-      "10/1 전문점 선공개",
-      "첫 주 25% 소진",
-      "2027 초 온라인 판매"
-     ]
-    },
-    "terms": [
-     {
-      "term": "소진율(sell-through)",
-      "meaning": "입고한 물량 중 실제로 팔린 비율이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-11-23T12:35:02Z",
-   "why": "전문점 피팅·직원 추천으로 출시 전 수요를 만드는 채널 전략을 참고할 만해요.",
-   "pick": 5
-  },
-  {
-   "id": "vogue-9d15887cba",
-   "title": "Western Brands Need a New China Playbook",
-   "url": "https://www.vogue.com/article/western-brands-need-a-new-china-playbook",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Vogue Business",
-   "cat": "market",
-   "headline": "中 럭셔리 시장 회복 조짐…서구 브랜드에 새 전략 필요",
-   "tag": "중국",
-   "detail": {
-    "points": [
-     "Vogue Business는 서구 브랜드에 새로운 중국 전략이 필요하다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-11-23T12:35:02Z",
-   "why": "중국 진출 브랜드라면 유통 정리·현지화 방향을 점검할 시점이에요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-ac1604366a",
-   "title": "La croissance d'Alibaba portée par l'IA au troisième trimestre",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUHlHWXlQTGV2ZmxKWkNKNEphRWZMeV9WQktIdVZJX3BUV3JuMEhkOVo1VTY1MnRfTndpbldWal9WWE1DbFVPVVFpZEVBLVRQNzQ0V0hhRnBLd01hZDVrOE1DNnNVSmc0T3p1V3F4VS1zTERTd0NYX19RWjA4bXFJMkJoN0pNUzlqTWt4ZHBQMGltazhTVm9ESGRGVDc4VkM1Nmd4VkhYSmJ5cDFhd2xF?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (FR)",
-   "cat": "retail",
-   "headline": "알리바바, AI 덕에 3분기 성장",
-   "tag": "실적",
-   "detail": {
-    "points": [
-     "FashionNetwork(프랑스어판)는 알리바바의 3분기 성장이 AI에 힘입었다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-11-23T12:35:02Z",
-   "why": "중국 최대 커머스의 AI 활용 성과로 온라인 유통 흐름을 가늠할 수 있어요.",
-   "brief": true
-  },
-  {
    "id": "ktnews-4709626826",
    "title": "뉴발란스, 겨울 시즌화 브리즈 시리즈 호조세",
    "url": "https://www.ktnews.com/news/articleView.html?idxno=150405",
@@ -2271,6 +2153,186 @@
    },
    "collected_at": "2026-11-30T08:17:34Z",
    "why": "휠라 모회사의 본사 이전 소식으로, 국내 주요 패션 그룹의 움직임을 확인할 수 있어요.",
+   "brief": true
+  },
+  {
+   "id": "pambianco-e5b52c1883",
+   "title": "Bernard Arnault affida a Damien Bertrand il timone di Louis Vuitton",
+   "url": "https://www.pambianconews.com/2026/11/30/bernard-arnault-affida-a-damien-bertrand-il-timone-di-louis-vuitton-502468/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Pambianco (IT)",
+   "cat": "brand",
+   "headline": "루이비통 새 CEO에 다미앵 베르트랑…2027년 1월 취임",
+   "tag": "CEO교체",
+   "detail": {
+    "points": [
+     "다미앵 베르트랑이 2027년 1월 1일부터 루이비통 CEO를 맡아요.",
+     "2025년 6월부터 부CEO로 일했고, 18개월간 피에트로 베카리와 함께 일했어요.",
+     "2023년부터 CEO였던 베카리는 루이비통 회장직을 유지해요."
+    ],
+    "so_what": [
+     "루이비통이 외부 영입 대신 내부 승계를 택했어요. 브랜드 방향이 크게 흔들리지 않고 이어질 수 있어요."
+    ],
+    "extra": "원문 접근이 막혀 일부만 확인했어요. 베카리가 회장으로서 맡을 구체적인 역할은 확인하지 못해 적지 않았어요. 루이비통은 LVMH 그룹의 대표 브랜드예요.",
+    "figure": {
+     "type": "flow",
+     "title": "루이비통 리더십 이어달리기",
+     "steps": [
+      "2023 베카리 CEO",
+      "2025.6 베르트랑 부CEO",
+      "2027.1 베르트랑 CEO"
+     ]
+    },
+    "terms": [
+     {
+      "term": "부CEO",
+      "meaning": "CEO를 도와 경영 전반을 함께 맡는 2인자 자리예요."
+     }
+    ]
+   },
+   "collected_at": "2026-11-30T22:31:08Z",
+   "why": "LVMH 핵심 브랜드의 대표가 바뀌는 일이라 럭셔리 시장 전략 변화를 지켜봐야 해요",
+   "pick": 9,
+   "buzz": true
+  },
+  {
+   "id": "fashionunited_it-90adf5f26c",
+   "title": "State of fashion 2027: crescita lenta, competizione guidata dall'Ai e il lusso Usa in testa",
+   "url": "https://fashionunited.it/news/business/state-of-fashion-2027-crescita-lenta-competizione-guidata-dallai-e-il-lusso-usa-in-testa/2026113032375",
+   "source": "feed",
+   "region": "global",
+   "outlet": "FashionUnited (IT)",
+   "cat": "market",
+   "headline": "2027 패션 전망: 저성장 속 AI 경쟁, 미국 럭셔리가 주도",
+   "tag": "업계전망",
+   "detail": {
+    "points": [
+     "BoF·맥킨지 보고서는 2027년에도 미국·중국·유럽 성장률이 한 자릿수 저점에 머문다고 봤어요.",
+     "미국 럭셔리는 3~5% 성장으로 가장 강하고, 서유럽은 비관이 낙관보다 많은 유일한 지역이에요.",
+     "경영진 90%가 원가 상승을 예상해, 재고·구색 관리와 AI 투자로 마진을 지키려 해요."
+    ],
+    "so_what": [
+     "원가가 오르는데 가격 인상 여력은 지역마다 달라요. 재고와 상품 구색을 정교하게 조정하는 일이 더 중요해질 수 있어요.",
+     "AI 경로로 유입된 방문의 전환율이 높게 나타났어요. 검색·추천에 AI가 쓰이는 흐름에 맞춰 온라인 노출 전략을 점검해 볼 수 있어요.",
+     "중국 브랜드가 해외로 나가고 있어요. 해외 시장에서 중국 브랜드와 경쟁하거나 협업할 가능성을 살펴볼 수 있어요."
+    ],
+    "extra": "보고서는 해마다 나오는 업계 전망서예요. 이번에는 지정학적 불안정을 최대 위험으로 꼽은 응답이 79%였어요. 투자 쪽에서는 소수 지분 인수와 라이선스 거래 비중이 커지고 있어요.",
+    "figure": {
+     "type": "bars",
+     "title": "지역별 경영진 순 센티먼트",
+     "unit": "점",
+     "bars": [
+      {
+       "label": "인도",
+       "value": 65
+      },
+      {
+       "label": "중국",
+       "value": 35
+      },
+      {
+       "label": "중동",
+       "value": 27
+      }
+     ]
+    },
+    "terms": [
+     {
+      "term": "순 센티먼트",
+      "meaning": "낙관적으로 본 응답 비율에서 비관적으로 본 비율을 뺀 심리 지표예요."
+     },
+     {
+      "term": "GLP-1",
+      "meaning": "체중 감량에 쓰이는 약물 계열이에요. 복용자의 소비 변화가 주목받고 있어요."
+     },
+     {
+      "term": "소수 지분",
+      "meaning": "회사 전체가 아니라 일부 지분만 사는 투자 방식이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-11-30T22:31:08Z",
+   "why": "내년 사업계획을 짤 때 글로벌 성장 둔화, AI 경쟁, 유망 시장(미국·인도) 흐름을 참고할 수 있어요",
+   "pick": 8
+  },
+  {
+   "id": "ktnews-1d253c5eba",
+   "title": "美 블랙프라이데이, 온라인 매출 사상 최대 찍었다",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=150544",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "market",
+   "headline": "미국 블프 온라인 매출 131억달러로 사상 최대…매장 방문은 줄어",
+   "tag": "소비동향",
+   "detail": {
+    "points": [
+     "어도비 애널리틱스 집계로 11월 27일 미국 블랙프라이데이 온라인 매출이 131억 달러로 사상 최고를 기록했어요.",
+     "의류와 주얼리 소비도 함께 늘어, 연말 유통시장이 예상보다 강하게 출발했어요.",
+     "고물가와 에너지 가격 부담에도 할인에 소비가 몰렸지만, 오프라인 매장 방문객은 줄었어요."
+    ],
+    "so_what": [
+     "미국 소비가 할인 행사와 온라인에 몰리는 흐름이라, 해외 직구나 수출 채널의 연말 프로모션 계획을 점검해 볼 수 있어요.",
+     "매출은 늘었는데 매장 방문은 줄었어요. 오프라인 매장은 방문 수보다 온라인과 연계한 역할을 따져 볼 수 있어요."
+    ],
+    "extra": "원문 전체는 열리지 않아 수집된 본문 일부만 바탕으로 정리했어요. 증가율 등 세부 수치는 확인하지 못해 쓰지 않았어요. 기사는 매출이 늘었어도 소비 회복이 이어질지는 신중히 봐야 한다고 분석해요.",
+    "figure": null,
+    "terms": [
+     {
+      "term": "어도비 애널리틱스",
+      "meaning": "어도비의 온라인 소비 데이터 분석 서비스로, 미국 쇼핑 시즌 온라인 매출 집계에 자주 인용돼요."
+     }
+    ]
+   },
+   "collected_at": "2026-11-30T22:31:08Z",
+   "why": "의류·주얼리 소비는 늘었지만 오프라인 방문이 줄어, 연말 채널 전략을 점검할 때 참고하기 좋아요",
+   "pick": 6
+  },
+  {
+   "id": "sole24ore-6ccbc7da90",
+   "title": "Il gruppo Zegna investe in calzature e pelletteria",
+   "url": "https://www.ilsole24ore.com/art/il-gruppo-zegna-investe-calzature-e-pelletteria-AJGNW8WC",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Il Sole 24 Ore (IT)",
+   "cat": "material",
+   "headline": "제냐 그룹, 파르마에 신발·가죽잡화 생산거점 투자",
+   "tag": "생산투자",
+   "detail": {
+    "points": [
+     "Il Sole 24 Ore는 제냐 그룹이 신발·가죽잡화에 투자한다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-11-30T22:31:08Z",
+   "why": "럭셔리 그룹이 신발·가죽 생산을 직접 챙기는 흐름을 볼 수 있어요",
+   "brief": true
+  },
+  {
+   "id": "gnews-db9ebd2db7",
+   "title": "모이에토이, 론칭 10주년 기념 행사…AK플라자 분당점서 진행",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5NUFJnQU5jSHE5NGlBeGRFcTdFYkl3cXpoT3g1OG9sNUk0LVZFSWFnUDdMVFBOeVRRaGJOTjl3SlhzS0xFblNmM2pJUm5PU3R3MXdFUTNEUGlkOUdSVG4zNVJaM0ItTU95MTd1aGEyczY2eEk?oc=5",
+   "source": "gnews",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "market",
+   "headline": "모이에토이, 론칭 10주년 행사를 AK플라자 분당점에서 열어",
+   "tag": "10주년",
+   "detail": {
+    "points": [
+     "어패럴뉴스는 모이에토이가 론칭 10주년 기념 행사를 AK플라자 분당점에서 진행한다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-11-30T22:31:08Z",
+   "why": "국내 브랜드가 백화점과 손잡고 기념 행사를 여는 사례로 참고할 수 있어요",
    "brief": true
   }
  ]
