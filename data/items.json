@@ -2,234 +2,6 @@
  "schema": 2,
  "items": [
   {
-   "id": "vogue-403b8ec222",
-   "title": "Inside Fashion’s $276 Billion Succession Shakeup",
-   "url": "https://www.vogue.com/article/inside-fashions-dollar276-billion-succession-shakeup",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Vogue Business",
-   "cat": "brand",
-   "headline": "세계 100대 패션기업 중 46곳 가족기업, 30곳 승계 과제",
-   "tag": "승계",
-   "detail": {
-    "points": [
-     "Vogue Business는 세계 100대 패션기업 중 46곳이 가족기업이고 이 가운데 30곳이 승계 과제에 직면했다는 Achim Berg의 FashionSights 보고서를 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-11-24T23:53:59Z",
-   "why": "가족 경영이 많은 국내 패션업계에도 경영 승계 문제를 돌아볼 계기가 돼요",
-   "brief": true
-  },
-  {
-   "id": "gnews-00e7c5ed64",
-   "title": "프리터, 서촌에 세 번째 플래그십 스토어 오픈",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE53aWFvN0pBTkx5bXppb1FmdzVUakF2VklxemZDaWVGb0VkdmowVlIzQjZfZG1yUjF2NXJNRi1zWEdGa1pxRGgtZkJjaXFhR3pLNDM0ejdtd2ZxNlpxdWdhTUNHT2otc2JYVURPQkVJZmVNaXM?oc=5",
-   "source": "gnews",
-   "region": "kr",
-   "outlet": "어패럴뉴스",
-   "cat": "retail",
-   "headline": "프리터, 서촌에 세 번째 플래그십 스토어 열어",
-   "tag": "매장",
-   "detail": {
-    "points": [
-     "어패럴뉴스는 프리터가 서촌에 세 번째 플래그십 스토어를 열었다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-11-24T23:53:59Z",
-   "why": "신진 브랜드의 플래그십 상권 선택 흐름을 참고할 수 있어요",
-   "brief": true
-  },
-  {
-   "id": "ktnews-aec4a7c6c2",
-   "title": "K-뷰티, 日 성장 공식 바꿔야…앳코스메가 제시한 해법",
-   "url": "https://www.ktnews.com/news/articleView.html?idxno=150453",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "한국섬유신문",
-   "cat": "market",
-   "headline": "앳코스메 \"K뷰티, 日서 단기 마케팅 넘어 충성고객 잡아야\"",
-   "tag": "일본시장",
-   "detail": {
-    "points": [
-     "일본에서 K-뷰티 인지도는 올랐지만, 한 번 사고 마는 구매가 많아 충성 고객 확보엔 한계가 있어요.",
-     "SNS·큐텐 중심의 단기 마케팅에서 벗어나 브랜드 신뢰를 쌓아야 한다는 분석이에요.",
-     "중장년층 등 일반 소비자층으로 고객 기반을 넓혀야 한다는 제안이 나왔어요."
-    ],
-    "so_what": [
-     "일본 진출 브랜드는 큐텐·SNS 판매 성과만 보지 말고, 재구매와 신뢰 지표도 함께 점검해 볼 수 있어요.",
-     "일본 타깃을 젊은 층에서 중장년층까지 넓히는 방안을 검토할 수 있어요."
-    ],
-    "extra": "일본 뷰티 플랫폼 앳코스메를 운영하는 아이스타일과 한국 자회사 글로우데이즈가 25일 서울 강남구에서 국내 뷰티 브랜드 관계자 대상 일본 마케팅 전략 세미나를 열었어요. 원문 접속이 막혀 수집된 본문 앞부분만 참고했어요.",
-    "figure": {
-     "type": "compare",
-     "title": "일본 시장 접근법",
-     "before": "큐텐·SNS 중심 단기 마케팅, 일회성 구매",
-     "after": "브랜드 신뢰 구축, 중장년 등 일반층 확대",
-     "before_label": "지금",
-     "after_label": "제안"
-    },
-    "terms": [
-     {
-      "term": "큐텐(Qoo10)",
-      "meaning": "일본에서 K-뷰티가 많이 팔리는 온라인 쇼핑 플랫폼이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-11-25T08:31:05Z",
-   "why": "일본에 진출한 K브랜드가 일회성 구매를 넘어 고객층을 넓힐 방법을 짚어줘요.",
-   "pick": 5
-  },
-  {
-   "id": "kr-fashionbiz-231346",
-   "title": "[현장] 서울의 산 담은 '온 스토어 도산', 신발 넘어 어패럴로 승부수",
-   "url": "https://fashionbiz.co.kr/article/231346",
-   "source": "krsite",
-   "region": "kr",
-   "outlet": "패션비즈",
-   "cat": "retail",
-   "headline": "온, 도산에 4번째 직영점…의류 비중 키운 매장 26일 오픈",
-   "tag": "매장",
-   "detail": {
-    "points": [
-     "스위스 브랜드 온이 26일 도산공원 인근에 '온 스토어 도산'을 열어요.",
-     "429m², 지하 1층~지상 3층 규모로 국내 네 번째 직영점이에요.",
-     "다른 매장보다 의류가 약 3배 많고 여성 프리미엄 라인을 크게 늘렸어요."
-    ],
-    "so_what": [
-     "러닝 브랜드가 신발을 넘어 의류·여성 라인까지 넓히고 있어요. 러닝·아웃도어 의류 기획에서 경쟁 구도를 살펴볼 수 있어요.",
-     "매장에 커뮤니티 공간과 러닝 프로그램을 두는 흐름은 고객 접점 전략의 참고가 될 수 있어요."
-    ],
-    "extra": "온은 지난 5월 미국 LA의 유기농 마켓 겸 카페 에레혼과 다년간 파트너십을 맺었어요. 이번 매장에서 협업 라인이 포함된 2026 F/W 컬렉션을 처음 공개했어요. 도산점은 한남점에 이은 두 번째 단독 매장이에요.",
-    "figure": {
-     "type": "flow",
-     "title": "온 스토어 도산 층별 구성",
-     "steps": [
-      "지하1층 커뮤니티",
-      "1층 남녀 의류·잡화",
-      "2층 여성·스니커즈월",
-      "3층 남성·키즈"
-     ]
-    },
-    "terms": []
-   },
-   "collected_at": "2026-11-25T08:31:05Z",
-   "why": "러닝화 브랜드가 국내 매장에서 어패럴을 키우는 전략이라 스포츠 MD에게 참고가 돼요.",
-   "pick": 5
-  },
-  {
-   "id": "fashionunited_it-4dd39b3da0",
-   "title": "Dopo il fatturato record del terzo trimestre, Abercrombie & Fitch alza le stime per l'anno",
-   "url": "https://fashionunited.it/news/business/dopo-il-fatturato-record-del-terzo-trimestre-abercrombie-fitch-alza-le-stime-per-lanno/2026112432320",
-   "source": "feed",
-   "region": "global",
-   "outlet": "FashionUnited (IT)",
-   "cat": "brand",
-   "headline": "아베크롬비, 3분기 매출 사상 최대…연간 전망 올려",
-   "tag": "실적",
-   "detail": {
-    "points": [
-     "10월 31일 마감 13주 매출이 약 14.4억 달러로 11% 늘어 역대 최대예요.",
-     "아베크롬비는 12%, 홀리스터는 11% 성장했고 아시아태평양은 24% 늘었어요.",
-     "연간 매출 성장률 전망을 약 5%에서 약 6%로, 주당순이익 전망도 13.70~13.90달러로 올렸어요."
-    ],
-    "so_what": [
-     "16분기 연속 매출이 늘고 두 브랜드가 함께 크고 있어요. 미국 중심 캐주얼 브랜드의 수요가 탄탄하다는 신호로 볼 수 있어요.",
-     "유럽·중동·아프리카가 12%, 아시아태평양이 24% 성장했어요. 해외 확장 속도를 가늠할 참고 사례가 될 수 있어요."
-    ],
-    "extra": "영업이익률은 12.0%에서 15.5%로 올랐어요. 다만 미국 관세 환급금 약 2,000만 달러가 일부 반영돼 있어요. 이 수치는 FashionUnited 이탈리아판이 회사 발표를 바탕으로 쓴 내용이에요.",
-    "figure": {
-     "type": "bars",
-     "title": "3분기 지역별 매출(백만 달러)",
-     "unit": "백만 달러",
-     "bars": [
-      {
-       "label": "미주",
-       "value": 1170
-      },
-      {
-       "label": "EMEA",
-       "value": 217.7
-      },
-      {
-       "label": "아시아태평양",
-       "value": 47.9
-      }
-     ]
-    },
-    "terms": [
-     {
-      "term": "EMEA",
-      "meaning": "유럽, 중동, 아프리카를 묶어 부르는 지역 구분이에요."
-     },
-     {
-      "term": "영업이익률",
-      "meaning": "매출에서 본업으로 남긴 이익이 차지하는 비율이에요."
-     },
-     {
-      "term": "희석 주당순이익",
-      "meaning": "발행 가능한 주식을 모두 반영해 계산한 주식 1주당 순이익이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-11-25T08:31:05Z",
-   "why": "미국 캐주얼 시장에서 리브랜딩 성공 브랜드의 성장이 이어지는지 볼 수 있어요.",
-   "pick": 5
-  },
-  {
-   "id": "vogue-61092cd2d9",
-   "title": "Who Topped the 2026 Vogue Business Watch Index?",
-   "url": "https://www.vogue.com/article/who-topped-the-2026-vogue-business-watch-index",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Vogue Business",
-   "cat": "market",
-   "headline": "보그 비즈니스 2026 워치 인덱스, 1위는 누구",
-   "tag": "순위",
-   "detail": {
-    "points": [
-     "Vogue Business는 2026 Vogue Business Watch Index에서 누가 1위에 올랐는지 다뤘다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-11-25T08:31:05Z",
-   "why": "K팝 활용 등 시계 브랜드가 붐비는 시장에서 눈에 띄는 방식을 엿볼 수 있어요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-b73c8ee348",
-   "title": "코넥스솔루션, 편집숍 '센트럴포스트' 두 번째 직영점 오픈",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CcURPMHQwM2o1UDNXczljWVhzdUFvRmtPUnR2MGRoNWwtX3RDNEQta3dqU1JFZG05dml6UDZuTEhDMnpEYUl6cWxMei1nSWxsMEwxZ0diSVVzYVFFd2FtdmpxOC1fUjNoSmxLZEFCX0U1Wjg?oc=5",
-   "source": "gnews",
-   "region": "kr",
-   "outlet": "어패럴뉴스",
-   "cat": "retail",
-   "headline": "코넥스솔루션, 편집숍 '센트럴포스트' 두 번째 직영점 열어",
-   "tag": "매장",
-   "detail": {
-    "points": [
-     "어패럴뉴스는 코넥스솔루션이 편집숍 '센트럴포스트'의 두 번째 직영점을 열었다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-11-25T08:31:05Z",
-   "why": "국내 편집숍의 오프라인 확장 흐름을 볼 수 있어요.",
-   "brief": true
-  },
-  {
    "id": "ktnews-2110ef424f",
    "title": "K패션 수출, 13년 만에 최대 찍었다…K뷰티는 34.6% 증가",
    "url": "https://www.ktnews.com/news/articleView.html?idxno=150458",
@@ -809,31 +581,6 @@
    "pick": 4
   },
   {
-   "id": "vogue-41f027cffe",
-   "title": "Puig To Acquire Parfums de Marly and Initio",
-   "url": "https://www.vogue.com/article/puig-to-acquire-parfums-de-marly-and-initio",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Vogue Business",
-   "cat": "brand",
-   "headline": "푸이그, 니치 향수 퍼퓸 드 말리·이니시오 인수",
-   "tag": "인수",
-   "detail": {
-    "points": [
-     "Vogue Business는 스페인 뷰티 기업 푸이그가 프랑스 니치 향수 브랜드 퍼퓸 드 말리와 이니시오를 인수한다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-11-27T21:21:17Z",
-   "why": "사모펀드가 니치 향수 브랜드를 대형 뷰티 기업에 판 사례라 향수 시장 흐름을 볼 수 있어요.",
-   "brief": true,
-   "superseded_by": "fashionunited_it-f054c492db",
-   "superseded_at": "2026-11-28T17:31:23Z"
-  },
-  {
    "id": "gnews-6abf03543c",
    "title": "최병찬 위비스 사장 퇴임",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yd1ZaNzVSS0p0WXZnMUxhWE9qcGY0WWdReUNlQ3FTMjN1VldoNnVMOXVnYjg1SXFyMVIwNmdmajE2S0xHUkF1bGtKckZIYmJiNHhYaFBWOE9aZEFlUk0tQThOeXVSZ0VxbTNUN29CMmtWeWRhaEE?oc=5",
@@ -1042,8 +789,7 @@
    "collected_at": "2026-11-28T17:31:23Z",
    "why": "니치 향수에 큰돈이 몰리고 있어서, 뷰티·향수 사업을 넓히려는 국내 회사가 참고할 만해요",
    "pick": 6,
-   "buzz": true,
-   "replaces": "vogue-41f027cffe"
+   "buzz": true
   },
   {
    "id": "ktnews-fafb006bf3",
@@ -1117,32 +863,6 @@
    "pick": 3
   },
   {
-   "id": "vogue-67735fb718",
-   "title": "David Koma Steps Down at Blumarine",
-   "url": "https://www.vogue.com/article/david-koma-steps-down-at-blumarine",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Vogue Business",
-   "cat": "brand",
-   "headline": "데이비드 코마, 2년 만에 블루마린 떠난다",
-   "tag": "디자이너",
-   "detail": {
-    "points": [
-     "Vogue Business는 디자이너 데이비드 코마가 2년 만에 블루마린을 떠난다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-11-28T17:31:23Z",
-   "why": "이탈리아 브랜드의 크리에이티브 수장이 바뀌어 디자인 방향이 달라질 수 있어 지켜볼 만해요",
-   "buzz": true,
-   "brief": true,
-   "superseded_by": "pambianco-b810d8abf7",
-   "superseded_at": "2026-11-28T23:40:15Z"
-  },
-  {
    "id": "gnews-350a994dfb",
    "title": "한세실업, 글로벌 ESG 경영 박차",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZNThLQ2VsazVYMWFNdGZsSmtyeHhHdGlGakpoT0w2R3B6c0FFdjI3Smg2LTNnUFJadnFtVzFWdnpwdi1rcVFyQTV1VU1GX1NlSWxsUHNKN0w3R2dmTTllS3ZfQXZXSFRmQ2tRb3c4QVZVYVVUTWp3?oc=5",
@@ -1191,8 +911,7 @@
    "collected_at": "2026-11-28T23:40:15Z",
    "why": "럭셔리 크리에이티브 디렉터 교체가 계속돼요. 브랜드 방향이 어떻게 바뀌는지 볼 만합니다",
    "pick": 5,
-   "buzz": true,
-   "replaces": "vogue-67735fb718"
+   "buzz": true
   },
   {
    "id": "fashionunited_it-5d4ac0fe60",
@@ -2312,6 +2031,140 @@
    },
    "collected_at": "2026-12-01T16:02:41Z",
    "why": "어려운 업황에서도 실적을 늘린 대형 패션 그룹이라 흐름을 볼 만해요",
+   "brief": true
+  },
+  {
+   "id": "pambianco-dc141d3fa0",
+   "title": "Per Kering i gioielli valgono oro: l’obiettivo è raddoppiare il business al 2030. E margini a doppia cifra",
+   "url": "https://www.pambianconews.com/2026/12/02/per-kering-i-gioielli-valgono-oro-lobiettivo-e-raddoppiare-il-business-al-2030-e-margini-a-doppia-cifra-502731/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Pambianco (IT)",
+   "cat": "brand",
+   "headline": "케링, 2030년까지 주얼리 사업 두 배로 키운다",
+   "tag": "전략",
+   "detail": {
+    "points": [
+     "케링이 첫 '주얼리 데이'를 파리에서 열고 주얼리를 전략의 중심에 놓았어요.",
+     "2030년까지 주얼리 사업 규모를 두 배로 키우겠다는 목표를 확인했어요.",
+     "2025년 주얼리 매출은 약 12억 유로로, 그룹 전체 매출의 8%였어요."
+    ],
+    "so_what": [
+     "명품 그룹이 주얼리를 성장 축으로 삼고 있어요. 국내 패션 회사도 주얼리·액세서리 비중을 점검해 볼 수 있어요."
+    ],
+    "extra": "원문 전체를 열지 못해 수집된 앞부분과 제목만 반영했어요. 제목에는 두 자릿수 이익률도 언급되지만, 세부 수치와 브랜드별 계획은 확인하지 못했어요.",
+    "figure": {
+     "type": "compare",
+     "title": "케링 주얼리 사업 목표",
+     "before": "2025년 약 12억 유로, 그룹 매출의 8%",
+     "after": "2030년까지 사업 규모 두 배",
+     "before_label": "2025년",
+     "after_label": "2030년 목표"
+    },
+    "terms": []
+   },
+   "collected_at": "2026-12-02T15:07:24Z",
+   "why": "케링이 부진 속 주얼리를 성장축으로 삼아 럭셔리 카테고리 전략 변화를 읽을 수 있어요.",
+   "pick": 6,
+   "buzz": true
+  },
+  {
+   "id": "glossy-56d8165b08",
+   "title": "Aerie bets on lower-priced activewear at its new Fifth Avenue flagship",
+   "url": "https://www.glossy.co/fashion/aerie-offline-flatiron-nyc-flagship/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Glossy",
+   "cat": "retail",
+   "headline": "에어리, 뉴욕 플랫아이언 플래그십에 저가 액티브웨어 Offline 한 층 배치",
+   "tag": "플래그십",
+   "detail": {
+    "points": [
+     "에어리가 맨해튼 플랫아이언에 플래그십을 열고 1층은 속옷·의류, 위층은 액티브웨어 Offline으로 채웠어요.",
+     "Offline 레깅스는 매장가 54.95달러로, 인근 룰루레몬 98달러·애슬레타 109달러보다 크게 낮아요.",
+     "에어리·Offline 합산 매출은 8월 1일 마감 분기에 5억 3,580만 달러로 25% 늘었고, 동일매장 매출은 19% 올랐어요."
+    ],
+    "so_what": [
+     "속옷 고객을 액티브웨어로 넓히는 교차 판매 구조가 통하는지 볼 만해요. 가격대를 절반 안팎으로 잡은 점이 핵심이에요.",
+     "룰루레몬과 애슬레타가 부진한 지금, 합리적인 가격대 액티브웨어에 빈틈이 생겼다고 볼 수 있어요.",
+     "퍼팅 공간, 카페, 이벤트 공간처럼 오래 머물게 하는 매장 장치는 국내 매장 기획에도 참고할 수 있어요."
+    ],
+    "extra": "에어리는 아메리칸 이글 아웃피터스의 속옷 브랜드이고, Offline은 2020년에 시작한 액티브웨어 라인이에요. 아메리칸 이글 본 브랜드의 동일매장 매출은 같은 분기에 1% 줄었어요. 애슬레타는 15%, 룰루레몬 미주는 12% 감소했어요.",
+    "figure": {
+     "type": "bars",
+     "title": "레깅스 가격 비교",
+     "unit": "달러",
+     "bars": [
+      {
+       "label": "Offline Real Me Xtra",
+       "value": 54.95
+      },
+      {
+       "label": "룰루레몬 Align",
+       "value": 98
+      },
+      {
+       "label": "애슬레타 Salutation Stash",
+       "value": 109
+      }
+     ]
+    },
+    "terms": [
+     {
+      "term": "동일매장 매출",
+      "meaning": "1년 이상 운영한 매장만 놓고 전년과 비교한 매출 증감이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-02T15:07:24Z",
+   "why": "애슬레저 가격 경쟁과 체험형 매장 구성이 국내 애슬레저 전략에도 참고돼요.",
+   "pick": 4
+  },
+  {
+   "id": "sole24ore-fea24c0c8a",
+   "title": "Alexander McQueen, la nuova direttrice creativa è l’italiana Virginia Burlina",
+   "url": "https://www.ilsole24ore.com/art/alexander-mcqueen-nuova-direttrice-creativa-e-l-italiana-virginia-burlina-AJMUYrYC",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Il Sole 24 Ore (IT)",
+   "cat": "brand",
+   "headline": "케링 소속 알렉산더 맥퀸, 새 디렉터에 버지니아 부를리나",
+   "tag": "인사",
+   "detail": {
+    "points": [
+     "Il Sole 24 Ore는 알렉산더 맥퀸의 새 크리에이티브 디렉터가 이탈리아 출신 버지니아 부를리나라고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-02T15:07:24Z",
+   "why": "케링이 맥퀸 재건을 위해 디렉터를 바꿔 럭셔리 브랜드 판도 변화를 볼 수 있어요.",
+   "buzz": true,
+   "brief": true
+  },
+  {
+   "id": "gnews-9a0b23cbbe",
+   "title": "웰메이드 리에이블, 매장 11개 점 확보",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02THR3OEdVdG1pbWxKV29hQ2IzVS1xUUc0Tzh4M1BsSEloWW05bG5OS2lNMGNXcFhBeV8yOUFyeWtlZUZmWU5WSDRCOEYyVVE5bmtRRzYwMTNKREJvRTdDVGhQWXVJdmhTSFgxZ3VKNml6QmFN?oc=5",
+   "source": "gnews",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "retail",
+   "headline": "웰메이드 리에이블, 매장 11개 점 확보",
+   "tag": "출점",
+   "detail": {
+    "points": [
+     "어패럴뉴스는 웰메이드 리에이블이 매장 11개 점을 확보했다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-02T15:07:24Z",
+   "why": "신규 브랜드의 유통망 확보 속도를 보여 줘 국내 출점 경쟁을 가늠할 수 있어요.",
    "brief": true
   }
  ]
