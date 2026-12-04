@@ -2,132 +2,6 @@
  "schema": 2,
  "items": [
   {
-   "id": "pambianco-10d73cd21e",
-   "title": "Continua il “record” di Urban Outfitters: nel Q3 vendite a 1,67 mld $ (+8,9%)",
-   "url": "https://www.pambianconews.com/2026/11/27/continua-il-record-di-urban-outfitters-nel-q3-vendite-a-167-mld-89-502196/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Pambianco (IT)",
-   "cat": "brand",
-   "headline": "어반아웃피터스, 3분기 순매출 16.7억달러로 8.9% 증가",
-   "tag": "실적",
-   "detail": {
-    "points": [
-     "어반아웃피터스의 2027 회계연도 3분기(10월 31일 마감) 순매출이 16.7억달러로 최대 기록이에요.",
-     "매출은 1년 전보다 8.9% 늘었어요.",
-     "순이익은 1억 3,410만달러로, 지난해 같은 분기 1억 1,640만달러보다 늘었어요."
-    ],
-    "so_what": [],
-    "extra": "확인된 내용은 수집된 본문 일부(매출과 순이익)뿐이에요. 원문을 읽지 못해 브랜드별 실적과 향후 전망은 정리하지 않았어요. 기사에는 매출이 약 15억 유로라고 나와요.",
-    "figure": {
-     "type": "bars",
-     "title": "어반아웃피터스 3분기 순이익",
-     "unit": "백만달러",
-     "bars": [
-      {
-       "label": "전년 3분기",
-       "value": 116.4
-      },
-      {
-       "label": "올해 3분기",
-       "value": 134.1
-      }
-     ]
-    },
-    "terms": []
-   },
-   "collected_at": "2026-11-27T12:15:16Z",
-   "why": "미국 캐주얼 리테일러의 최대 실적은 현지 소비 체력을 가늠할 지표예요.",
-   "pick": 5
-  },
-  {
-   "id": "glossy-f9a8d3b2bd",
-   "title": "Luxury Briefing: Why luxury retailers keep going back on sale",
-   "url": "https://www.glossy.co/fashion/luxury/luxury-briefing-black-friday-luxury-sales/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Glossy",
-   "cat": "retail",
-   "headline": "블프가 11월 내내 이어지고, 럭셔리도 할인에 기대요",
-   "tag": "할인",
-   "detail": {
-    "points": [
-     "Mytheresa, 넷아포르테 등 럭셔리 유통이 블프 전부터 할인과 프라이빗 세일을 열었어요.",
-     "온라인 의류 중 할인 상품 비중이 10월에 영국 53.2%, 미국 47.8%로 1년 전보다 올랐어요.",
-     "베인·알타가마는 2025년 럭셔리 상품의 35~40%가 할인 판매된 것으로 봤어요."
-    ],
-    "so_what": [
-     "세일이 길어지면 고객이 할인을 기다리는 습관이 생길 수 있어요. 정상가 판매 비중을 따로 챙겨볼 필요가 있어요.",
-     "할인 주말 실적이 좋아도 원래 정상가로 팔렸을 수요를 앞당긴 것일 수 있어요. 기간 전체의 소진율과 마진을 같이 보는 편이 좋아요.",
-     "올해 할인 성과가 내년 목표의 기준이 되면 부담이 커질 수 있어요. 목표를 세울 때 할인 효과를 나눠서 볼 수 있어요."
-    ],
-    "extra": "원문은 Glossy의 럭셔리 뉴스레터예요. 미국 프리미엄 소매의 블프 주간 할인 비중은 29%로 작년과 같았고, 평균 할인율은 10%에서 11%로 올랐어요. 공개 할인이 새로 급증한 신호는 크지 않다고 해요. 뉴스레터에는 Frasers가 인수한 Harvey Nichols의 주 5일 출근 방침 내용도 있어요.",
-    "figure": {
-     "type": "compare",
-     "title": "10월 온라인 의류 할인 상품 비중",
-     "before": "영국 50.7%, 미국 44.7%",
-     "after": "영국 53.2%, 미국 47.8%",
-     "before_label": "작년 10월",
-     "after_label": "올해 10월"
-    },
-    "terms": [
-     {
-      "term": "소진율",
-      "meaning": "들여온 물량 중 실제로 팔린 비율이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-11-27T12:15:16Z",
-   "why": "길어진 할인 시즌이 정가 판매를 깎아 먹는 문제는 국내 가격 정책에도 시사점이 있어요.",
-   "pick": 5
-  },
-  {
-   "id": "vogue-203c78c514",
-   "title": "The Rise, Fall, and Future of Makeup Artist-Led Brands",
-   "url": "https://www.vogue.com/article/the-rise-fall-and-future-of-makeup-artist-led-brands",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Vogue Business",
-   "cat": "brand",
-   "headline": "메이크업 아티스트 브랜드, 한정판 대신 핵심 제품에 집중",
-   "tag": "뷰티전략",
-   "detail": {
-    "points": [
-     "Vogue Business는 메이크업 아티스트 브랜드의 흥망과 앞날을 다루며, Violette와 Katie Jane Hughes 같은 브랜드가 소수의 핵심 제품에 집중한다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-11-27T12:15:16Z",
-   "why": "몸값 키우기보다 잘 팔리는 핵심 제품에 집중하는 뷰티 브랜드 전략 흐름을 볼 수 있어요.",
-   "brief": true
-  },
-  {
-   "id": "wkorea-a1de48c861",
-   "title": "발렌시아가 르 시티, 25년의 기록",
-   "url": "https://www.wkorea.com/2026/11/27/%eb%b0%9c%eb%a0%8c%ec%8b%9c%ec%95%84%ea%b0%80-%eb%a5%b4-%ec%8b%9c%ed%8b%b0-25%eb%85%84%ec%9d%98-%ea%b8%b0%eb%a1%9d/",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "W코리아",
-   "cat": "market",
-   "headline": "발렌시아가 '르 시티' 25주년, 전시·캠페인·데이미언 허스트 협업",
-   "tag": "아이콘백",
-   "detail": {
-    "points": [
-     "W코리아는 발렌시아가 '르 시티'의 25년 기록을 다룬 소식을 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-11-27T12:15:16Z",
-   "why": "오래된 아이콘 상품을 전시와 예술가 협업으로 다시 띄우는 방식을 참고할 수 있어요.",
-   "brief": true
-  },
-  {
    "id": "kr-fashionbiz-231433",
    "title": "[현장] 레이어 새 아웃도어 '카리모어' 첫선… 내년 1월 론칭",
    "url": "https://fashionbiz.co.kr/article/231433",
@@ -2121,6 +1995,145 @@
    },
    "collected_at": "2026-12-04T09:40:23Z",
    "why": "아동복 브랜드가 캐릭터 IP로 백화점 팝업을 여는 사례예요.",
+   "brief": true
+  },
+  {
+   "id": "kr-fashionn-63382",
+   "title": "자라의 인디텍스, 2026년 9개월 누적 매출 8.4% 증가한 43조6천500억원 기록",
+   "url": "https://www.fashionn.com/board/read_new.php?table=1025&number=63382",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션엔",
+   "cat": "brand",
+   "headline": "인디텍스, 9개월 누적 매출 305억 유로로 8.4% 증가",
+   "tag": "실적",
+   "detail": {
+    "points": [
+     "2026 회계연도 9개월(2~10월) 누적 매출은 305억 유로로 전년보다 8.4% 늘었어요.",
+     "누적 영업이익은 64억 유로(8.2%↑), 순이익은 50억 유로(7.8%↑)예요.",
+     "3분기(8~10월) 매출은 108억 유로로 9.7% 늘었고, 11월 1~28일 매출도 고정환율로 8% 늘었어요."
+    ],
+    "so_what": [
+     "자라를 가진 글로벌 SPA가 가을·겨울 시즌에도 두 자릿수에 가까운 성장을 이어가고 있어요. 경쟁 환경이 쉽지 않을 수 있어요.",
+     "매장 수가 5,463개로 늘고 온라인과 물류에도 계속 투자하고 있어요. 국내 브랜드도 채널 운영 방식을 비교해 볼 수 있어요."
+    ],
+    "extra": "인디텍스는 자라를 비롯한 여러 브랜드를 운영하는 스페인 기업이에요. 회계연도가 2월에 시작해 이듬해 1월에 끝나요. 이번 기사에는 지역별·브랜드별 실적과 연간 전망은 나오지 않아요.",
+    "figure": {
+     "type": "bars",
+     "title": "인디텍스 9개월 누적 실적",
+     "unit": "억 유로",
+     "bars": [
+      {
+       "label": "매출",
+       "value": 305
+      },
+      {
+       "label": "매출총이익",
+       "value": 183
+      },
+      {
+       "label": "영업이익",
+       "value": 64
+      },
+      {
+       "label": "순이익",
+       "value": 50
+      }
+     ]
+    },
+    "terms": [
+     {
+      "term": "고정환율",
+      "meaning": "환율 변동 영향을 빼고 같은 환율로 비교한 성장률이에요."
+     },
+     {
+      "term": "매출총이익",
+      "meaning": "매출에서 상품 원가를 뺀 이익이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-04T20:48:34Z",
+   "why": "자라 모회사가 꾸준히 성장하고 있어 SPA 경쟁 구도와 가격 전략을 점검할 때 기준이 돼요",
+   "pick": 8,
+   "buzz": true
+  },
+  {
+   "id": "pambianco-58b278aa77",
+   "title": "Vinted, rumors su nuovi finanziamenti: verso una valutazione da 16 mld",
+   "url": "https://www.pambianconews.com/2026/12/04/vinted-rumors-su-nuovi-finanziamenti-verso-una-valutazione-da-16-mld-502880/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Pambianco (IT)",
+   "cat": "brand",
+   "headline": "빈티드, 기업가치 160억유로 투자 유치 협상설",
+   "tag": "투자",
+   "detail": {
+    "points": [
+     "블룸버그 보도에 따르면 빈티드가 새 투자 라운드를 협의 중이에요.",
+     "이번 라운드로 기업가치가 최대 160억유로까지 오를 수 있다고 해요.",
+     "투자 금액은 아직 분명하지 않아요."
+    ],
+    "so_what": [
+     "중고 거래 플랫폼에 대한 투자자 관심이 여전히 크다는 신호일 수 있어요. 국내 중고·리세일 전략을 점검해 볼 수 있어요."
+    ],
+    "extra": "원문 전체는 접근하지 못했고, 수집된 도입부만 바탕으로 정리했어요. 확정된 계약이 아니라 협상 중이라는 보도예요.",
+    "figure": null,
+    "terms": [
+     {
+      "term": "투자 라운드",
+      "meaning": "회사가 투자자에게 지분을 주고 자금을 모으는 한 차례의 투자 유치예요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-04T20:48:34Z",
+   "why": "중고 패션 플랫폼 몸값이 계속 오르고 있어 리세일 사업 가치를 다시 볼 만해요",
+   "pick": 6,
+   "buzz": true
+  },
+  {
+   "id": "vogue-4fcd0da700",
+   "title": "From Trend-Chasing to Culture-Making: Beauty and Wellness’s New Era",
+   "url": "https://www.vogue.com/article/from-trend-chasing-to-culture-making-beauty-and-wellnesss-new-era",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Vogue Business",
+   "cat": "people",
+   "headline": "보그 비즈니스 서밋, 뷰티·웰니스 '문화 만들기' 시대 논의",
+   "tag": "서밋",
+   "detail": {
+    "points": [
+     "Vogue Business는 뉴욕 글로벌 서밋에서 뷰티·웰니스의 현재와 미래를 논의했다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-04T20:48:34Z",
+   "why": "뷰티·웰니스가 유행 추종에서 문화 창출로 옮겨 가는 흐름을 업계 인사들이 짚었어요",
+   "brief": true
+  },
+  {
+   "id": "gnews-ec7a975f02",
+   "title": "Cet automne, les revendications sociales concernent aussi les commerces",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTlAtY20ybEZTaV9RdnR3Zi1zNFo4Z1VpOHhtYVhHVlNzNnZSaFNKX2F0TVdBVlhxU1JvVHU2UmFFcDFDM2s3dUlubk91QWRmWkpyMzYybmVtSjRVUDQ0TEdCWjFGQmlrM3BpUnh3MGhXZXZvOGE2XzVIa20tYXBEdGo3ei12dmpyYWNFNDFMRUVZUUIxZDE3STUxRFFjQlAxbmZfN3l6S2tUTEZ3b2s1TTZGQ0dCek5pZ0E?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (FR)",
+   "cat": "retail",
+   "headline": "올가을 사회적 요구, 상점·소매업에도 해당",
+   "tag": "노동",
+   "detail": {
+    "points": [
+     "FashionNetwork(FR)는 올가을 사회적 요구가 상점·소매업에도 해당된다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-04T20:48:34Z",
+   "why": "매장 인력을 둘러싼 노동 이슈가 커지는 흐름이라 리테일 운영 측면에서 지켜볼 만해요",
    "brief": true
   }
  ]
