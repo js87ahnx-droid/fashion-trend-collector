@@ -2,147 +2,6 @@
  "schema": 2,
  "items": [
   {
-   "id": "kr-fashionbiz-231433",
-   "title": "[현장] 레이어 새 아웃도어 '카리모어' 첫선… 내년 1월 론칭",
-   "url": "https://fashionbiz.co.kr/article/231433",
-   "source": "krsite",
-   "region": "kr",
-   "outlet": "패션비즈",
-   "cat": "brand",
-   "headline": "레이어, 영국 아웃도어 '카리모어' 내년 1월 11일 국내 론칭",
-   "tag": "론칭",
-   "detail": {
-    "points": [
-     "1946년 영국에서 시작한 카리모어를 레이어가 들여와 내년 1월 11일 론칭해요.",
-     "27일 명동 8DIVISION 매장에서 2027 S/S 프리뷰 쇼케이스를 열었어요.",
-     "도심과 자연을 모두 겨냥한 의류가 중심이고, 윈드브레이커·플리스 같은 가벼운 아우터가 핵심이에요."
-    ],
-    "so_what": [
-     "고급 기능성 아웃도어와 대중 브랜드 사이 중간 가격대를 노려, 이 구간 경쟁이 더 세질 수 있어요.",
-     "백화점 등 프리미엄 채널과 플래그십 출점을 검토 중이라, 유통 입점 경쟁에 영향을 줄 수 있어요.",
-     "도시와 캠핑을 겸하는 일상형 아웃도어 수요를 겨냥해, 비슷한 콘셉트 브랜드는 상품·가격을 점검해 볼 수 있어요."
-    ],
-    "extra": "카리모어는 수제 자전거 가방으로 시작해 1950년대 등산 배낭으로 넓힌 브랜드예요. 레이어는 마리떼 프랑소와 저버 등 캐주얼에서 성과를 냈고, 이번에 아웃도어로 영역을 넓혀요. 배낭 등 일부 용품은 일본 카리모어에서 들여온다고 해요.",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-11-27T21:21:17Z",
-   "why": "헤리티지 아웃도어 브랜드가 새로 들어와 국내 아웃도어 시장 경쟁 구도가 바뀔 수 있어요.",
-   "pick": 6
-  },
-  {
-   "id": "glossy-31a411c7a2",
-   "title": "Unpacking Spate’s 2026 Culture Report: Maximalism is here to stay",
-   "url": "https://www.glossy.co/pop/unpacking-spates-2026-culture-report-maximalism-is-here-to-stay/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Glossy",
-   "cat": "market",
-   "headline": "스페이트 2026 리포트 \"맥시멀리즘, 일시 유행 아닌 흐름\"",
-   "tag": "트렌드",
-   "detail": {
-    "points": [
-     "트렌드 분석 업체 스페이트가 맥시멀리즘을 한철 유행이 아닌 오래갈 흐름으로 봤어요.",
-     "가을엔 틱톡에서 화려한 코트가 인기고, 지브라 프린트 검색량이 467% 늘었어요.",
-     "스페이트는 소비자가 2027년까지 프린트·시대·레퍼런스를 섞어 개성을 드러낼 것으로 봐요."
-    ],
-    "so_what": [
-     "아우터와 액세서리에서 장식, 프린트, 질감, 선명한 색을 살린 기획 수요가 커질 수 있어요.",
-     "중고로 지브라 프린트 같은 아이템을 싸게 구할 수 있어요. 부담 적은 소품이나 리세일 협업을 고민해 볼 수 있어요.",
-     "틱톡 크리에이터 콘텐츠가 화려한 스타일 확산에 한몫해요. 마케팅 채널 배분을 점검해 볼 수 있어요."
-    ],
-    "extra": "스페이트는 검색·틱톡·레딧·인스타그램 데이터를 분석해 트렌드를 내놓는 곳이에요. 이번 리포트는 검색 신호 1조 건 이상과 틱톡 게시물 5억 1,500만 건 등을 바탕으로 했어요. 미국 시장 중심 분석이라 국내엔 참고용으로 보는 게 좋아요.",
-    "figure": {
-     "type": "bars",
-     "title": "스페이트 검색량 증가율",
-     "unit": "%",
-     "bars": [
-      {
-       "label": "지브라 프린트",
-       "value": 467
-      },
-      {
-       "label": "비즈 장식",
-       "value": 210
-      },
-      {
-       "label": "물방울 네일",
-       "value": 195
-      },
-      {
-       "label": "위트 있는 미감",
-       "value": 77
-      },
-      {
-       "label": "핑크 헤어",
-       "value": 56
-      }
-     ]
-    },
-    "terms": []
-   },
-   "collected_at": "2026-11-27T21:21:17Z",
-   "why": "검색 데이터로 본 소비 트렌드라 내년 상품 기획 방향을 잡는 데 참고가 돼요.",
-   "pick": 4
-  },
-  {
-   "id": "glossy-d7db1a62aa",
-   "title": "Inside the trends driving holiday marketing and discovery with Glossy & Modern Retail reporters",
-   "url": "https://www.glossy.co/podcasts/unpacking-the-trends-driving-holiday-marketing-and-discovery-with-glossy-modern-retail-reporters/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Glossy",
-   "cat": "market",
-   "headline": "올 연말 마케팅은 틱톡샵·셀럽 광고·AI 검색이 화두",
-   "tag": "연말마케팅",
-   "detail": {
-    "points": [
-     "Glossy와 Modern Retail 기자들이 블랙프라이데이 특집 팟캐스트에서 연말 마케팅 흐름을 짚었어요.",
-     "틱톡샵에 올해 처음으로 베스트바이, 울타, 세포라가 모두 입점해 판매하는 연말 시즌이에요.",
-     "울타는 셀레나 고메즈, 세포라는 세스 로건을 내세웠고, AI 챗봇이 상품 발견에 미치는 영향도 다뤘어요."
-    ],
-    "so_what": [
-     "대형 리테일러가 틱톡샵에 몰리고 있어서, 국내 브랜드도 소셜 커머스 채널 비중을 점검해 볼 수 있어요.",
-     "셀럽 광고 모델 선택이 화제성에 큰 역할을 하는 만큼, 협업 대상을 고를 때 의외성도 고려해 볼 수 있어요.",
-     "ChatGPT·Claude 같은 AI 챗봇이 상품 발견 경로가 될 수 있어, 검색 노출 방식을 살펴볼 필요가 있어요."
-    ],
-    "extra": "미국 매체의 팟캐스트 소개글 기준이라 구체적인 수치나 결론은 나오지 않아요. 이번 에피소드는 올해 마지막 방송이고, 팟캐스트는 12월 1일부터 쉬어요.",
-    "figure": null,
-    "terms": [
-     {
-      "term": "소셜 커머스",
-      "meaning": "SNS 앱 안에서 상품을 보고 바로 구매까지 이어지는 판매 방식이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-11-27T21:21:17Z",
-   "why": "연말 성수기에 상품이 발견되는 경로가 바뀌고 있어 디지털 마케팅 예산을 짤 때 참고가 돼요.",
-   "pick": 4
-  },
-  {
-   "id": "gnews-6abf03543c",
-   "title": "최병찬 위비스 사장 퇴임",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yd1ZaNzVSS0p0WXZnMUxhWE9qcGY0WWdReUNlQ3FTMjN1VldoNnVMOXVnYjg1SXFyMVIwNmdmajE2S0xHUkF1bGtKckZIYmJiNHhYaFBWOE9aZEFlUk0tQThOeXVSZ0VxbTNUN29CMmtWeWRhaEE?oc=5",
-   "source": "gnews",
-   "region": "kr",
-   "outlet": "어패럴뉴스",
-   "cat": "brand",
-   "headline": "최병찬 위비스 사장 퇴임",
-   "tag": "인사",
-   "detail": {
-    "points": [
-     "어패럴뉴스는 최병찬 위비스 사장이 퇴임한다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-11-27T21:21:17Z",
-   "why": "국내 여성복 기업의 경영진 변화라 거래처·경쟁사 동향으로 챙겨볼 만해요.",
-   "brief": true
-  },
-  {
    "id": "pambianco-98f45f2433",
    "title": "Denim Première Vision cambia format: dal 2027 un evento annuale dedicato all’intera filiera",
    "url": "https://www.pambianconews.com/2026/11/26/denim-premiere-vision-cambia-format-dal-2027-un-evento-annuale-dedicato-allintera-filiera-502261/",
@@ -1681,7 +1540,9 @@
    "collected_at": "2026-12-02T15:07:24Z",
    "why": "케링이 맥퀸 재건을 위해 디렉터를 바꿔 럭셔리 브랜드 판도 변화를 볼 수 있어요.",
    "buzz": true,
-   "brief": true
+   "brief": true,
+   "superseded_by": "hypebeast-a00660e3a8",
+   "superseded_at": "2026-12-05T02:54:17Z"
   },
   {
    "id": "gnews-9a0b23cbbe",
@@ -2134,6 +1995,172 @@
    },
    "collected_at": "2026-12-04T20:48:34Z",
    "why": "매장 인력을 둘러싼 노동 이슈가 커지는 흐름이라 리테일 운영 측면에서 지켜볼 만해요",
+   "brief": true
+  },
+  {
+   "id": "hypebeast-a00660e3a8",
+   "title": "McQueen Reveals New Creative Director & Prada Group Rebrands to 1913 Group in This Week's Top Fashion News",
+   "url": "https://hypebeast.com/2026/12/mcqueen-chanel-saint-lauren-levis-prada-ishowspeed-virgil-ablog-surpreme",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Hypebeast",
+   "cat": "brand",
+   "headline": "맥퀸 새 디렉터에 Virginia Burlina, 프라다 그룹은 1913 그룹으로",
+   "tag": "인사",
+   "detail": {
+    "points": [
+     "케링이 알렉산더 맥퀸 새 디렉터로 마르지엘라 출신 Virginia Burlina를 발표했어요.",
+     "프라다 그룹이 사명을 1913 그룹으로 바꿔 모회사와 프라다 브랜드를 분리했어요.",
+     "리바이스는 생로랑 501 협업을 확정했고, 샤넬 Matthieu Blazy는 올해의 디자이너상을 받았어요."
+    ],
+    "so_what": [
+     "케링이 디렉터를 잇따라 바꾸고 있어요. 브랜드 방향이 달라질 수 있어, 협업·벤치마킹 대상의 변화를 지켜볼 만해요.",
+     "프라다 브랜드 비중은 줄고 미우미우와 베르사체가 커졌어요. 한 브랜드에 기대지 않는 포트폴리오 구성의 참고 사례가 될 수 있어요.",
+     "리바이스×생로랑 캡슐은 생로랑 매장 약 50곳에서만 팔아요. 한정 유통으로 희소성을 만드는 사례로 볼 수 있어요."
+    ],
+    "extra": "Burlina는 2025년 10월부터 메종 마르지엘라에서 남녀 디자인을 이끌었고, 맥퀸에서는 사라 버튼 이후 두 번째 여성 수장이에요. 케링은 CEO Luca de Meo 아래에서 발렌시아가에 Martine Rose를 앉히는 등 크리에이티브 개편을 하고 있어요.",
+    "figure": {
+     "type": "bars",
+     "title": "프라다 그룹 매출 비중 변화",
+     "unit": "%",
+     "bars": [
+      {
+       "label": "프라다 이전",
+       "value": 83
+      },
+      {
+       "label": "프라다 최근",
+       "value": 61
+      },
+      {
+       "label": "미우미우 3분기",
+       "value": 29
+      }
+     ]
+    },
+    "terms": []
+   },
+   "collected_at": "2026-12-05T02:54:17Z",
+   "why": "케링과 프라다의 디렉터 교체·사명 변경이 겹쳐 럭셔리 업계 재편 흐름을 볼 수 있어요",
+   "pick": 6,
+   "buzz": true,
+   "replaces": "sole24ore-fea24c0c8a"
+  },
+  {
+   "id": "fashionunited_it-58d257f335",
+   "title": "Mango amplia la linea teen e lancia il brand Rilly by Mango",
+   "url": "https://fashionunited.it/news/business/mango-amplia-la-linea-teen-e-lancia-il-brand-rilly-by-mango/2026120432434",
+   "source": "feed",
+   "region": "global",
+   "outlet": "FashionUnited (IT)",
+   "cat": "brand",
+   "headline": "망고, 틴 라인을 새 브랜드 '릴리 바이 망고'로 확장",
+   "tag": "론칭",
+   "detail": {
+    "points": [
+     "망고가 청소년 라인 망고 틴을 발전시킨 새 사업부 릴리 바이 망고를 선보였어요.",
+     "대상은 10대 후반부터 25세까지의 젊은 층으로, 기존 틴보다 연령대가 넓어졌어요.",
+     "2026년 연 매출 약 1억 2천만 유로, 85개국 이상 진출을 바탕으로 해외 확장을 노려요."
+    ],
+    "so_what": [
+     "글로벌 SPA가 10대~20대 초반을 별도 브랜드로 키우고 있어요. 국내 영캐주얼·주니어 브랜드도 이 연령대 전략을 점검해 볼 수 있어요.",
+     "남녀 모두를 겨냥한 캐주얼 구성이라, 젠더 구분 없는 라인 기획의 참고가 될 수 있어요."
+    ],
+    "extra": "망고 틴은 2021년에 아동복과 성인복 사이의 빈틈을 메우려고 시작했어요. 이번 발표는 금요일 보도자료로 나왔고, 판매 채널이나 매장 계획은 확인되지 않았어요. 캠페인 슬로건은 'Try of life'예요.",
+    "figure": {
+     "type": "compare",
+     "title": "망고 틴 → 릴리 바이 망고",
+     "before": "망고 틴: 2021년 시작, 아동복과 성인복 사이를 메운 청소년 라인",
+     "after": "릴리 바이 망고: 10대 후반~25세까지 겨냥, 독자 정체성의 브랜드",
+     "before_label": "망고 틴",
+     "after_label": "릴리"
+    },
+    "terms": []
+   },
+   "collected_at": "2026-12-05T02:54:17Z",
+   "why": "글로벌 SPA가 10대 타깃을 별도 브랜드로 키우는 흐름이라 신규 브랜드 기획에 참고가 돼요",
+   "pick": 5
+  },
+  {
+   "id": "glossy-145684b262",
+   "title": "Glossy Pop Newsletter: Grand Theft Auto VI’s in-game fashion is sparking real-life influence. Plus, Glamzilla’s 2027 beauty picks",
+   "url": "https://www.glossy.co/fashion/glossy-pop-newsletter-grand-theft-auto-vis-in-game-fashion-is-becoming-a-real-life-influence-tool/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Glossy",
+   "cat": "market",
+   "headline": "GTA6 게임 속 패션이 실제 스타일·브랜드 관심으로 번져",
+   "tag": "게임패션",
+   "detail": {
+    "points": [
+     "GTA6는 11월 19일 출시됐고, 주인공 제이슨과 루시아가 입는 의상이 수백 가지예요.",
+     "이용자들이 게임 속 코디를 SNS에 올리고, 틱톡에서는 실제 제품을 찾아 제휴 링크와 함께 재현해요.",
+     "게임 속 가상 브랜드는 나이키·카시오·에르메스 등을 빗댄 것이라 소비자가 알아봐요."
+    ],
+    "so_what": [
+     "게임 속 코디가 SNS 콘텐츠가 되는 만큼, 크리에이터 협업이나 룩 재현 콘텐츠를 기획해 볼 수 있어요.",
+     "록스타는 게임 안 협찬을 팔지 않아요. 브랜드가 직접 들어가기 어려워 패러디 브랜드와 닮은 제품이 간접 노출 효과를 낼 수 있어요.",
+     "RRL, 구찌, MISBHV처럼 영감을 준 브랜드가 언급되니, 비슷한 무드의 상품을 점검해 볼 만해요."
+    ],
+    "extra": "GTA6는 미국 플로리다 마이애미를 본뜬 가상 도시 바이스시티가 배경이에요. 시계 업체 베젤은 아직 판매 영향을 측정하지 않았지만, 고객들이 게임 속 시계를 보고 실물을 원한다고 전했어요.",
+    "figure": {
+     "type": "compare",
+     "title": "게임 속 가상 브랜드와 실제 브랜드",
+     "before": "Eris(스포츠웨어), Takio(시계), Perseus(가방), B&G Ark Royal(시계)",
+     "after": "Nike, Casio, Hermès Birkin, Audemars Piguet Royal Oak",
+     "before_label": "게임 속",
+     "after_label": "실제 브랜드"
+    },
+    "terms": []
+   },
+   "collected_at": "2026-12-05T02:54:17Z",
+   "why": "게임 속 의상이 SNS에서 실제 착장 트렌드로 퍼지고 있어 신규 마케팅 채널로 볼 만해요",
+   "pick": 4
+  },
+  {
+   "id": "gnews-4da22a07ef",
+   "title": "Can Virality Create a Sportswear Empire?",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeUpRVXM5eXBvendjaEFqejVoSTFyZWxEaEttN052R2ZXVzd6NE9OTjI2UENnSEJOb1pJWml0Z3hfREhhb3Vzal8xNEZ3WkJGZkJ2QkZnZjJPOUtCazdlUTZhMjEwbnh5NFgwaENKZXlzVlZVMlpkX1ZsZEVYdnpFM3RzZGF5Rmp3QlJYZ2IxY19aZlp5ckE?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "The Business of Fashion",
+   "cat": "market",
+   "headline": "바이럴만으로 스포츠웨어 제국을 만들 수 있을까",
+   "tag": "바이럴",
+   "detail": {
+    "points": [
+     "The Business of Fashion은 바이럴만으로 스포츠웨어 제국을 만들 수 있을지 묻는 기사를 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-05T02:54:17Z",
+   "why": "SNS 화제성을 브랜드 성장으로 이을 수 있는지에 관한 분석이라 마케팅 전략에 참고가 돼요",
+   "brief": true
+  },
+  {
+   "id": "gnews-ec4f72520c",
+   "title": "Le Black Friday \"n'a pas inversé la tendance\" après une rentrée difficile",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdGtvbHFSSU9BSXpqUUs0SWRVNWlfRERZclk0MW16UkFuZ0haa3dhZGQtaFBMd0hLMXFGUTc4c2pOZkVDclg5Tlo1WUM3OGhIaU9yeHdBQmYyUVB1QVlSWjJ5ZXR5ZVBkT01CcHoyR3p4akNDY2lYOTN6SlBoQ0hadWdDLWpTWGlEV1JCYWd0NUFZRkNFWGMyRmZUR3pLMFo1RHlhMmRJS2tvcExwdDhoMEpQYllxeE5FZmVJ?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (FR)",
+   "cat": "market",
+   "headline": "프랑스 블프, 부진한 가을 시장 흐름 못 바꿔",
+   "tag": "소비동향",
+   "detail": {
+    "points": [
+     "FashionNetwork는 블랙프라이데이가 어려웠던 가을 시즌 이후의 흐름을 바꾸지 못했다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-05T02:54:17Z",
+   "why": "유럽 소비 부진이 블랙프라이데이에도 이어진다는 신호라 해외 시장 판단에 참고가 돼요",
    "brief": true
   }
  ]
