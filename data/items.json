@@ -2,147 +2,6 @@
  "schema": 2,
  "items": [
   {
-   "id": "pambianco-98f45f2433",
-   "title": "Denim Première Vision cambia format: dal 2027 un evento annuale dedicato all’intera filiera",
-   "url": "https://www.pambianconews.com/2026/11/26/denim-premiere-vision-cambia-format-dal-2027-un-evento-annuale-dedicato-allintera-filiera-502261/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Pambianco (IT)",
-   "cat": "material",
-   "headline": "데님 프리미에르 비전, 2027년부터 연 1회로 바꿔",
-   "tag": "전시회",
-   "detail": {
-    "points": [
-     "데님 원단·공급망 전시회 데님 프리미에르 비전이 2027년부터 연 2회에서 연 1회로 바뀌어요.",
-     "제38회 행사는 11월 26일 밀라노 Superstudio Più에서 막을 내렸어요.",
-     "다음 행사는 2027년 5월 26~27일, 같은 밀라노에서 열려요."
-    ],
-    "so_what": [
-     "데님 소싱 출장과 원단 확정 일정을 연 1회 전시 기준으로 다시 짤 필요가 있을 수 있어요.",
-     "연 2회 전시를 기준으로 짠 시즌 기획 일정은 5월 행사에 맞춰 조정해야 할 수 있어요."
-    ],
-    "extra": "원문 본문을 열지 못해 수집된 앞부분만 정리했어요. 개편 이유와 새 행사의 구체적인 구성은 확인하지 못했어요.",
-    "figure": {
-     "type": "compare",
-     "title": "개최 방식 변화",
-     "before": "연 2회 개최",
-     "after": "2027년부터 연 1회 개최 (5월 26~27일, 밀라노)",
-     "before_label": "현재",
-     "after_label": "2027년부터"
-    },
-    "terms": []
-   },
-   "collected_at": "2026-11-28T07:45:37Z",
-   "why": "데님 소싱 일정과 해외 전시회 출장 계획을 다시 짜야 할 수 있어요",
-   "pick": 4
-  },
-  {
-   "id": "fashionunited_it-61f8b0faa4",
-   "title": "Black friday 2026: il giro d’affari tocca i 6,6 miliardi di euro (+3,1%), l’abbigliamento guida le scelte",
-   "url": "https://fashionunited.it/news/retail/black-friday-2026-il-giro-daffari-tocca-i-6-6-miliardi-di-euro-3-1-labbigliamento-guida-le-scelte/2026112732360",
-   "source": "feed",
-   "region": "global",
-   "outlet": "FashionUnited (IT)",
-   "cat": "market",
-   "headline": "이탈리아 블프 주간 매출 66억유로 3.1%↑, 의류가 1위",
-   "tag": "소비동향",
-   "detail": {
-    "points": [
-     "이탈리아 블랙프라이데이 주간 매출은 온·오프라인 합쳐 66억 유로로, 전년보다 3.1% 늘었어요.",
-     "1인당 지출은 262유로로 전년(268유로)과 비슷하고, 구매자 비율은 70.2%에서 65.2%로 줄었어요.",
-     "구매 의향 1위는 의류·섬유로 56.2%였고, 가전 53.5%, 개인 케어 47%가 뒤를 이었어요."
-    ],
-    "so_what": [
-     "구매자는 줄었는데 매출은 늘었어요. 새 고객 확대보다 구매 의향이 있는 고객을 얼마나 사로잡느냐가 관건일 수 있어요.",
-     "구매자의 77.4%가 매장에서 한 번 이상 샀고 오프라인 매출은 온라인의 약 두 배예요. 착용 경험과 매장 프로모션이 여전히 중요할 수 있어요.",
-     "구매자 70%가 크리스마스 선물을 미리 사요. 연말 프로모션과 재고 계획을 11월 행사와 묶어서 볼 필요가 있을 수 있어요."
-    ],
-    "extra": "이탈리아 상업연합 Confcommercio 연구소와 조사기관 Format Research의 구매 의향 조사를 바탕으로 한 수치예요. 의류 56.2%는 실제 매출 비중이 아니라 응답자의 구매 계획 비율이에요. 오프라인을 고르는 가장 큰 이유는 제품을 직접 확인하고 입어 보는 것(55.3%)이었어요.",
-    "figure": {
-     "type": "bars",
-     "title": "블프 카테고리별 구매 의향",
-     "unit": "%",
-     "bars": [
-      {
-       "label": "의류·섬유",
-       "value": 56.2
-      },
-      {
-       "label": "가전·전자",
-       "value": 53.5
-      },
-      {
-       "label": "개인 케어",
-       "value": 47
-      },
-      {
-       "label": "신발",
-       "value": 37.2
-      },
-      {
-       "label": "가정·가구",
-       "value": 34.2
-      },
-      {
-       "label": "스포츠용품",
-       "value": 25.2
-      }
-     ]
-    },
-    "terms": []
-   },
-   "collected_at": "2026-11-28T07:45:37Z",
-   "why": "해외 블프에서도 의류가 소비를 이끈 점을 보고 연말 전략을 짤 수 있어요",
-   "pick": 4
-  },
-  {
-   "id": "vogue-80ff148ca4",
-   "title": "The Scoop with Kolor’s Taro Horiuchi: On His Zara Collab",
-   "url": "https://www.vogue.com/article/the-scoop-with-kolors-taro-horiuchi-on-his-zara-collab",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Vogue Business",
-   "cat": "people",
-   "headline": "컬러 디렉터 호리우치 타로, 자라 협업을 말하다",
-   "tag": "인터뷰",
-   "detail": {
-    "points": [
-     "Vogue Business는 Kolor의 호리우치 타로가 자라 협업에 대해 이야기했다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-11-28T07:45:37Z",
-   "why": "일본 디자이너 브랜드가 SPA와 협업한 배경을 들어볼 수 있어요",
-   "buzz": true,
-   "brief": true
-  },
-  {
-   "id": "sole24ore-45ca671b95",
-   "title": "Babs Gallery, i gioielli come arte da indossare: «Così esprimiamo la nostra nostra unicità»",
-   "url": "https://www.ilsole24ore.com/art/babs-gallery-gioielli-come-arte-indossare-cosi-esprimiamo-nostra-nostra-unicita-AJvxzfUC",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Il Sole 24 Ore (IT)",
-   "cat": "people",
-   "headline": "밀라노 '밥스 갤러리' 창업자, 입는 예술로서의 주얼리",
-   "tag": "인터뷰",
-   "detail": {
-    "points": [
-     "Il Sole 24 Ore는 밀라노 갤러리 창업자 Barbara Lo Bianco를 만나 주얼리를 입는 예술로 소개했다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-11-28T07:45:37Z",
-   "why": "아트 주얼리를 차별화 포인트로 삼는 방식을 엿볼 수 있어요",
-   "brief": true
-  },
-  {
    "id": "fashionunited_it-f054c492db",
    "title": "Puig acquista per 1,2 miliardi di euro il 75% di Parfums de Marly e Initio",
    "url": "https://fashionunited.it/news/business/puig-acquista-per-1-2-miliardi-di-euro-il-75-di-parfums-de-marly-e-initio/2026112832366",
@@ -2161,6 +2020,179 @@
    },
    "collected_at": "2026-12-05T02:54:17Z",
    "why": "유럽 소비 부진이 블랙프라이데이에도 이어진다는 신호라 해외 시장 판단에 참고가 돼요",
+   "brief": true
+  },
+  {
+   "id": "kr-fashionn-63379",
+   "title": "LF 던스트, 중국 광저우 이어 항저우까지 세력 확장! 전세계 30여개국 진출 광폭 행보",
+   "url": "https://www.fashionn.com/board/read_new.php?table=1006&number=63379",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션엔",
+   "cat": "brand",
+   "headline": "LF 던스트, 광저우 이어 항저우 팝업…유럽·아시아 투트랙",
+   "tag": "해외진출",
+   "detail": {
+    "points": [
+     "LF 자회사 씨티닷츠의 던스트가 11월경 항저우 헝롱광장에 약 104㎡ 팝업을 열었어요.",
+     "광저우 팝업은 올해 9월에 열었고, 항저우는 내년 4월까지 운영해요.",
+     "유럽은 홀세일, 중국·일본 등 아시아는 오프라인 확대로 가는 투트랙 전략이에요."
+    ],
+    "so_what": [
+     "티몰 온라인 → 단기 팝업 → 장기 팝업 순서로 중국에 들어가는 방식은 해외 진출을 준비하는 브랜드에 참고가 될 수 있어요.",
+     "파리 쇼룸과 협업해 PS27 홀세일 수주가 40%대 늘었어요. 쇼룸을 통한 해외 바이어 접점이 효과가 있을 수 있어요."
+    ],
+    "extra": "던스트는 2019년에 출범했어요. 약 30개국, 100여 개 리테일 파트너와 일하고 있어요. 중국에서는 장기 팝업으로 지역별 소비 특성을 살핀 뒤 오프라인 사업을 넓히려 해요.",
+    "figure": {
+     "type": "flow",
+     "title": "던스트 중국 진출 단계",
+     "steps": [
+      "티몰 온라인",
+      "상하이 단기 팝업",
+      "광저우 장기 팝업",
+      "항저우 장기 팝업"
+     ]
+    },
+    "terms": [
+     {
+      "term": "홀세일",
+      "meaning": "브랜드가 매장·유통사에 상품을 도매로 파는 방식이에요."
+     },
+     {
+      "term": "PS27",
+      "meaning": "2027년 프리 스프링 시즌을 뜻해요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-05T11:54:45Z",
+   "why": "유럽은 도매, 아시아는 오프라인 매장으로 나눈 전략이에요. 국내 브랜드의 해외 진출 모델로 볼 만합니다.",
+   "pick": 6,
+   "buzz": true
+  },
+  {
+   "id": "kr-fashionn-63380",
+   "title": "어그, 부츠에 재킷과 키링까지 인기만점! 의류•액세서리 매출 전년동기대비 70% 증가",
+   "url": "https://www.fashionn.com/board/read_new.php?table=1006&number=63380",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션엔",
+   "cat": "brand",
+   "headline": "어그, 가을겨울 의류·액세서리 매출 70%↑…남성 180%↑",
+   "tag": "실적",
+   "detail": {
+    "points": [
+     "신세계인터내셔날이 들여오는 어그의 26 가을겨울 의류·액세서리 매출이 전년 동기보다 70% 넘게 늘었어요.",
+     "여성은 60%, 남성은 180% 이상 늘었고, 플리스 재킷·셋업·레그워머·미니어처 키링이 잘 팔렸어요.",
+     "12월부터 장원영 화보를 앞세운 홀리데이 컬렉션으로 부츠 신제품을 내놓고 연말 수요를 노려요."
+    ],
+    "so_what": [
+     "신발 중심 브랜드도 의류·소품으로 영역을 넓힐 수 있어요. 대표 신발 디자인을 옷에 옮기는 방식이 참고가 될 수 있어요.",
+     "부츠 미니어처 키링이 2030에서 반응을 얻었어요. 작은 소품이 입문 상품이자 화제 상품이 될 수 있어요.",
+     "남성 셋업 매출이 크게 늘었어요. 남성 고객 확대를 노리는 브랜드는 시그니처 아이템의 남성 라인 확장을 검토할 수 있어요."
+    ],
+    "extra": "어그는 2027 봄여름 신제품 '타즈먼 시그니처'를 글로벌 공식 출시보다 한 달 먼저 한국에서 공개했어요. 한국 시장이 어그에게 중요한 시험대임을 보여줘요.",
+    "figure": {
+     "type": "bars",
+     "title": "어그 26FW 의류·액세서리 매출 증가율(전년 동기 대비)",
+     "unit": "%",
+     "bars": [
+      {
+       "label": "전체",
+       "value": 70
+      },
+      {
+       "label": "여성",
+       "value": 60
+      },
+      {
+       "label": "남성",
+       "value": 180
+      }
+     ]
+    },
+    "terms": [
+     {
+      "term": "셋업",
+      "meaning": "상의와 하의를 같은 디자인으로 맞춰 함께 입는 한 벌 구성이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-05T11:54:45Z",
+   "why": "부츠 하나로 알려진 브랜드가 의류와 소품으로 매출을 넓혔어요. 제품군 확장 전략에 참고가 됩니다.",
+   "pick": 5
+  },
+  {
+   "id": "glossy-2b43432838",
+   "title": "Glossy Podcast: Is holiday 2026 the tipping point for smart glasses?",
+   "url": "https://www.glossy.co/podcasts/glossy-podcast-is-holiday-2026-the-tipping-point-for-smart-glasses/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Glossy",
+   "cat": "market",
+   "headline": "스마트 안경 시장, 메타 독주에 구글·오픈AI 도전장",
+   "tag": "웨어러블",
+   "detail": {
+    "points": [
+     "메타 레이밴 스마트 안경이 2021년 출시 후 1위이고, 일부 보고서는 점유율 80% 이상으로 봐요.",
+     "구글은 워비 파커·젠틀몬스터 협업 안경을 예약 판매하고, 오픈AI는 오센틱 브랜즈와 손잡았어요.",
+     "베스트바이는 올 연말 인기 품목으로 꼽았고, 에실로룩소티카 판매는 전년 대비 20% 늘었어요."
+    ],
+    "so_what": [
+     "안경·패션 브랜드와 테크 기업의 협업이 늘고 있어요. 우리도 제휴나 라이선스 기회를 살펴볼 수 있어요.",
+     "카메라 없이 음성·오디오를 앞세운 모델이 나와요. 사생활 우려를 줄인 상품 기획의 힌트가 될 수 있어요."
+    ],
+    "extra": "팟캐스트 소개글과 요약을 바탕으로 정리했어요. 스마트 안경이 다른 웨어러블과 달리 자리 잡은 이유는 판매 증가와 카메라 없는 모델 외에는 자세히 나오지 않아요. 애플도 출시를 준비 중이라고 보도됐어요.",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-05T11:54:45Z",
+   "why": "아이웨어와 기술을 합친 제품군이 커지고 있어요. 액세서리 사업 확장에 참고할 만합니다.",
+   "pick": 4
+  },
+  {
+   "id": "gnews-ec26f1a63f",
+   "title": "« Ils cherchent moins la reconnaissance sociale et davantage la qualité » : quand les géants du luxe doivent réapprendre à parler aux consommateurs chinois",
+   "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQUmFFS29sWkV0MmNHdkJqNTlhLW1mYmV6eF9FdU1wZGZLaDNDS0lIM1Nzd2ItNnQ4Zm5hbmtEeTNIMFM2clUtOUNVSko2UTdXallCYnVHaThtRFlNV0dCNG5ZSm8zNXlCUDR2N2xZbktSeVpMNnE3aHRwa0w1blRzVHZ2cDkybGVNc1A1VUs1eTF4eXdnU0Z2UzBqZnFjQ2VkcG80WTJYV1hHR2piZnVjRVJ6TVdOQXV0em9FX1NqWl9yN1NuYi1ValVoRW5aOUxxb3l3VUotLXNDZU1xdWUtaERVUXo2ZXU4TkRRVEF5U3V5UG5NTWFzXzBIRzF3Z0MtTFUzOEVHRjMxYTdqTV90OGJKckoxdjdmaXF4dDJNMlBZZk9IcklUYjZRZi04NThUaFB0bQ?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "Les Echos (FR)",
+   "cat": "market",
+   "headline": "럭셔리 대기업, 중국 소비자와 소통법 다시 배워야",
+   "tag": "중국소비",
+   "detail": {
+    "points": [
+     "Les Echos는 중국 소비자가 사회적 인정보다 품질을 더 찾고 있어 럭셔리 대기업이 소통법을 다시 배워야 한다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-05T11:54:45Z",
+   "why": "중국 소비자가 남에게 보이는 과시보다 품질을 찾는다는 분석이에요. 중국 진출 전략에 참고할 만합니다.",
+   "brief": true
+  },
+  {
+   "id": "gnews-b52fe99f73",
+   "title": "Sessùn : arrivée d’Antoine Rigaud au poste de directeur supply chain & opérations",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbFRTUzQ4R2NuRk1nMXU2Z241THNkMXladzRBenk0OW9pUHpNbVpsRTZjUXRVRnlIcGhZX3RxREs3aVUtb2VqVGZheHdsRFM3SHZSbHZpa0xPQURpVC1rTDFHRmVQQUtkaGJtcmc1RGtyQjBLV0pLZ1lhdlNPLVlsSmpMZExvRVVmakp0bVBlODN5YWhvMmYyNTAzTWtkcUJSZHdoMHhnR2JPQ183YllLWDlnUlNCTGZZaVc1c0luYVJQa0k?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (FR)",
+   "cat": "brand",
+   "headline": "세쑨, 공급망·운영 총괄에 앙투안 리고 선임",
+   "tag": "인사",
+   "detail": {
+    "points": [
+     "FashionNetwork(FR)는 세쑨(Sessùn)이 앙투안 리고를 공급망·운영 총괄 디렉터로 맞았다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-05T11:54:45Z",
+   "why": "프랑스 컨템포러리 브랜드가 공급망 조직을 강화하는 움직임이에요.",
    "brief": true
   }
  ]
