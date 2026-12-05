@@ -2,147 +2,6 @@
  "schema": 2,
  "items": [
   {
-   "id": "fashionunited_it-f054c492db",
-   "title": "Puig acquista per 1,2 miliardi di euro il 75% di Parfums de Marly e Initio",
-   "url": "https://fashionunited.it/news/business/puig-acquista-per-1-2-miliardi-di-euro-il-75-di-parfums-de-marly-e-initio/2026112832366",
-   "source": "feed",
-   "region": "global",
-   "outlet": "FashionUnited (IT)",
-   "cat": "brand",
-   "headline": "푸이그, 약 12억유로에 퍼퓸 드 말리·이니시오 모회사 75% 인수",
-   "tag": "인수",
-   "detail": {
-    "points": [
-     "푸이그가 두 브랜드의 모회사 아르테상스 지분 75%를 약 12억유로 현금으로 사요.",
-     "창업자 쥘리앵 스프레셰는 25%를 계속 갖고, 푸이그는 4년 안에 100%까지 늘릴 수 있어요.",
-     "마감은 2027년 2분기 예정이고, 규제 승인과 푸이그 주주총회 승인이 필요해요."
-    ],
-    "so_what": [
-     "푸이그가 니치 향수를 핵심 성장 축으로 보고 있어요. 니치 향수 경쟁이 더 세질 수 있어요.",
-     "두 브랜드는 미국·유럽·중동에서 강해요. 푸이그 유통망을 만나 해외 확장이 빨라질 수 있어요."
-    ],
-    "extra": "이번 인수는 푸이그가 2026년 10월 28일 발표한 전략 계획 'Vision 2032'의 일부예요. 이 계획은 2032년 연매출 80억유로가 목표예요. 푸이그는 바이레도, 페넘브라스 등 니치 향수 브랜드도 갖고 있어요.",
-    "figure": {
-     "type": "flow",
-     "title": "거래 진행 순서",
-     "steps": [
-      "75% 인수 합의",
-      "승인 절차",
-      "2027년 2분기 마감",
-      "최대 4년 내 100%"
-     ]
-    },
-    "terms": [
-     {
-      "term": "풋옵션",
-      "meaning": "정해진 조건에 지분을 상대에게 팔 수 있는 권리예요."
-     },
-     {
-      "term": "콜옵션",
-      "meaning": "정해진 조건에 지분을 상대에게서 살 수 있는 권리예요."
-     }
-    ]
-   },
-   "collected_at": "2026-11-28T17:31:23Z",
-   "why": "니치 향수에 큰돈이 몰리고 있어서, 뷰티·향수 사업을 넓히려는 국내 회사가 참고할 만해요",
-   "pick": 6,
-   "buzz": true
-  },
-  {
-   "id": "ktnews-fafb006bf3",
-   "title": "[현장] 전통 넘어 일상으로…모던한복 연합 팝업",
-   "url": "https://www.ktnews.com/news/articleView.html?idxno=150519",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "한국섬유신문",
-   "cat": "retail",
-   "headline": "모던한복 29개 브랜드, 인사동서 두 번째 연합 팝업",
-   "tag": "팝업",
-   "detail": {
-    "points": [
-     "한복패션산업협회가 11월 27~29일 인사동 아라아트센터에서 겨울 한복살롱을 열어요.",
-     "모던한복과 한복 장신구 브랜드 29곳이 겨울 시즌 상품을 전시·판매해요.",
-     "지난 4월 DDP 이간수문 전시장의 첫 행사(25개 브랜드)보다 규모가 커졌어요."
-    ],
-    "so_what": [
-     "작은 한복 브랜드가 협회 주도의 공동 팝업으로 오프라인 접점을 늘리는 흐름이에요. 비슷한 공동 판매 방식을 검토해 볼 수 있어요.",
-     "행사 장소를 DDP에서 인사동으로 옮긴 만큼, 고객층별 입지 선택의 참고 사례가 될 수 있어요."
-    ],
-    "extra": "한복패션산업협회는 모던한복 브랜드의 공동 오프라인 유통 접점을 넓히려 해요. 첫 행사에서 공동 판매 모델을 선보인 뒤, 참여 브랜드와 운영 기간을 늘려 두 번째 행사를 열었어요.",
-    "figure": {
-     "type": "compare",
-     "title": "한복살롱 1차 vs 2차",
-     "before": "4월, 서울 DDP 이간수문 전시장, 25개 브랜드 참여",
-     "after": "11월 27~29일, 인사동 아라아트센터, 29개 브랜드 참여",
-     "before_label": "1차(4월)",
-     "after_label": "2차(11월)"
-    },
-    "terms": []
-   },
-   "collected_at": "2026-11-28T17:31:23Z",
-   "why": "작은 브랜드들이 함께 오프라인 판매처를 만드는 방식이라, 신진 브랜드 유통 전략에 참고가 돼요",
-   "pick": 4
-  },
-  {
-   "id": "kr-eyesmag-165718",
-   "title": "자라 × 컬러, 세계의 유니폼을 담은 컬렉션",
-   "url": "https://www.eyesmag.com/posts/165718/zara-kolor-uniform-collection",
-   "source": "krsite",
-   "region": "kr",
-   "outlet": "아이즈매거진",
-   "cat": "market",
-   "headline": "자라, 일본 컬러와 협업…12월 3일 출시, 첫 아동복 포함",
-   "tag": "협업",
-   "detail": {
-    "points": [
-     "자라가 도쿄 기반 브랜드 컬러(kolor)와 '월드 유니폼'을 주제로 협업 컬렉션을 내놓아요.",
-     "워크웨어·스쿨웨어·스포츠 유니폼·테일러링을 섞은 아우터, 셔츠, 치노 팬츠, 니트가 중심이에요.",
-     "컬러 최초의 아동복 라인이 함께 나오고, 12월 3일 자라 온라인 스토어에서 먼저 출시돼요."
-    ],
-    "so_what": [
-     "글로벌 SPA가 일본 디자이너 브랜드와 협업을 이어가고 있어요. 유니폼을 재해석한 스타일이 시즌 소재가 될 수 있어요.",
-     "여성·남성·아동을 한 번에 선보이는 구성이라, 협업 상품을 가족 단위로 넓히는 방식을 참고할 수 있어요."
-    ],
-    "extra": "컬러는 크리에이티브 디렉터 호리우치 타로가 이끄는 도쿄 기반 브랜드예요. 이번 협업은 서로 다른 요소를 결합하고 재구성하는 컬러의 방식을 자라 제품에 적용했어요. 가격은 기사에 나오지 않아요.",
-    "figure": {
-     "type": "flow",
-     "title": "출시 일정과 판매처",
-     "steps": [
-      "12/3 온라인 출시",
-      "여성·남성 4개 매장",
-      "아동 5개 매장"
-     ]
-    },
-    "terms": []
-   },
-   "collected_at": "2026-11-28T17:31:23Z",
-   "why": "SPA 브랜드가 디자이너 브랜드와 손잡고 아동복까지 넓히는 협업 방식을 볼 수 있어요",
-   "pick": 3
-  },
-  {
-   "id": "gnews-350a994dfb",
-   "title": "한세실업, 글로벌 ESG 경영 박차",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZNThLQ2VsazVYMWFNdGZsSmtyeHhHdGlGakpoT0w2R3B6c0FFdjI3Smg2LTNnUFJadnFtVzFWdnpwdi1rcVFyQTV1VU1GX1NlSWxsUHNKN0w3R2dmTTllS3ZfQXZXSFRmQ2tRb3c4QVZVYVVUTWp3?oc=5",
-   "source": "gnews",
-   "region": "kr",
-   "outlet": "어패럴뉴스",
-   "cat": "material",
-   "headline": "한세실업, 글로벌 ESG 경영 강화",
-   "tag": "ESG",
-   "detail": {
-    "points": [
-     "어패럴뉴스는 한세실업이 글로벌 ESG 경영에 박차를 가하고 있다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-11-28T17:31:23Z",
-   "why": "국내 대형 의류 수출 제조사의 ESG 대응은 공급망 기준이 어디로 가는지 보여줘요",
-   "brief": true
-  },
-  {
    "id": "pambianco-b810d8abf7",
    "title": "Blumarine e David Kona si salutano di comune accordo dopo due anni",
    "url": "https://www.pambianconews.com/2026/11/28/blumarine-e-david-kona-si-salutano-di-comune-accordo-dopo-due-anni-502339/",
@@ -2193,6 +2052,137 @@
    },
    "collected_at": "2026-12-05T11:54:45Z",
    "why": "프랑스 컨템포러리 브랜드가 공급망 조직을 강화하는 움직임이에요.",
+   "brief": true
+  },
+  {
+   "id": "glossy-ce59ffc5c0",
+   "title": "Ulta Beauty signs on as the NFL’s first exclusive beauty retail partner",
+   "url": "https://www.glossy.co/beauty/ulta-beauty-signs-on-as-the-nfls-first-exclusive-beauty-retail-partner/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Glossy",
+   "cat": "market",
+   "headline": "얼타 뷰티, NFL 첫 독점 뷰티 유통 파트너 됐다",
+   "tag": "제휴",
+   "detail": {
+    "points": [
+     "얼타 뷰티가 NFL의 첫 독점 공식 뷰티 유통 파트너가 됐어요.",
+     "케시아 스틸먼 CEO가 2026년 3분기 실적 발표 때 직접 알렸어요.",
+     "얼타의 첫 리그 스폰서십이자 지금까지 가장 큰 스포츠 투자예요."
+    ],
+    "so_what": [
+     "뷰티 유통사가 스포츠 리그와 손잡고 팬 접점을 넓히는 흐름이에요. 국내에서도 스포츠 연계 마케팅을 검토할 수 있어요.",
+     "스포츠 팬층을 뷰티 고객으로 끌어오는 시도라, 브랜드는 협업 제안 소재로 참고할 수 있어요."
+    ],
+    "extra": "이번 계약은 스틸먼 CEO의 'Ulta Beauty Unleashed' 전략의 일부예요. 2026년 2월에는 여성 프로 선수 지원 프로그램 'Roster for Change'도 시작했어요. 계약 금액과 기간은 공개되지 않았어요.",
+    "figure": {
+     "type": "bars",
+     "title": "얼타 2026년 3분기 실적 변화",
+     "unit": "%",
+     "bars": [
+      {
+       "label": "순매출 증가율",
+       "value": 7.8
+      },
+      {
+       "label": "로열티 회원 증가율",
+       "value": 3
+      }
+     ]
+    },
+    "terms": [
+     {
+      "term": "스폰서십",
+      "meaning": "기업이 돈을 내고 리그·팀·행사의 공식 후원사가 되는 계약이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-05T20:27:45Z",
+   "why": "스포츠 리그와 뷰티 유통의 독점 제휴로 새 소비층을 공략하는 사례예요.",
+   "pick": 4
+  },
+  {
+   "id": "kr-fashionbiz-231620",
+   "title": "남성크로커다일, 11월 1억 이상 매장 24개... 빠른 대응·판촉 효과",
+   "url": "https://fashionbiz.co.kr/article/231620",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션비즈",
+   "cat": "brand",
+   "headline": "남성크로커다일, 11월 월매출 1억 넘은 매장 24곳",
+   "tag": "실적",
+   "detail": {
+    "points": [
+     "던필드그룹의 남성크로커다일이 11월 전국 24개 매장에서 월매출 1억원 이상을 올렸어요.",
+     "이른 추위에 맞춘 겨울 상품 적기 공급과 상권별 경품·판촉이 성과 요인으로 꼽혀요.",
+     "2026년 6월 이후 신규 매장을 열었고, 2027년 상반기까지 약 30개를 더 낼 계획이에요."
+    ],
+    "so_what": [
+     "중장년 중심 남성복도 날씨에 맞춘 빠른 상품 공급과 상권별 판촉이 매출에 도움이 될 수 있어요.",
+     "가두 대리점과 아울렛에서 모두 성장세가 나타나, 두 채널 모두 확장 여지가 있을 수 있어요.",
+     "지역 상권에서 40~50대 방문이 전년 대비 약 40% 늘었다고 해, 이 연령대 접점 강화가 참고가 될 수 있어요."
+    ],
+    "extra": "기사에는 전체 매장 수나 브랜드 전체 매출 증가율, 구체적인 매출액은 나오지 않아요. 1억원 이상 매장은 의정부, 미아, 강서, 안양 등 주요 상권에 고르게 분포했어요.",
+    "figure": {
+     "type": "flow",
+     "title": "매출 호조 요인",
+     "steps": [
+      "이른 추위",
+      "겨울 상품 적기 공급",
+      "상권별 경품·판촉",
+      "24개점 1억 돌파"
+     ]
+    },
+    "terms": []
+   },
+   "collected_at": "2026-12-05T20:27:45Z",
+   "why": "가두점 중심 남성복이 판촉과 빠른 대응으로 성과를 낸 사례예요.",
+   "pick": 4
+  },
+  {
+   "id": "gnews-ff72f0abee",
+   "title": "Tech for Retail: Alphalyr, Chronopost, Ingenico et Paperweight AI recompensé",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcjRRdVVDb2lxRXAxS1R3TExSdjRkYTJTb0s1aENIZ3pOQ1FrX0dOU3NkdVJXMzVYWm9URkF0WURkYWgzNzFoQzc0QzBjcjQzOWptZ0Z3SXlBM05zVWlHN1hRdGhxVVBNc1huNHBvUTZsQ011QktkZWJtMkk3RkZBWEVWWHpkQkp3RDIwSWk0MkV0YXBWT2ZSeXpVblRSeFBVQUNyRkVUMGs2dHdyVzNfSzRHcTg2OW93UGcwaVd3?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (FR)",
+   "cat": "retail",
+   "headline": "리테일 기술 시상식 'Tech for Retail', 알파리르·크로노포스트 등 수상",
+   "tag": "리테일테크",
+   "detail": {
+    "points": [
+     "FashionNetwork 프랑스판은 Tech for Retail에서 Alphalyr, Chronopost, Ingenico, Paperweight AI가 상을 받았다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-05T20:27:45Z",
+   "why": "유럽 리테일 현장에서 주목받는 기술 기업들을 확인할 수 있어요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-3f1d23cc98",
+   "title": "Quand le vêtement de sport devient une icône urbaine",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONnFqQ1Q2VHRNUlNJaklfU1lpam8tZXVHQmxZZXRfTy14NndmUGJjZElvZUQ4Tk12SWVjX1dMNTBFcE5ZbjhSbEsycFhDWmo4NWJpbnFxTU1hS0tsa1pyNW82cXVuUkNKYllhcVQ4eTN5UUNWcHVNVnJtVmFyQU1YUTNGZ1ppLUtFTmFDQi1CNGp3aEhhMlFLaXY2SVNjVDVuR0Eza3dLTQ?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "Les Echos (FR)",
+   "cat": "market",
+   "headline": "스포츠웨어가 도시 패션의 아이콘이 되기까지",
+   "tag": "트렌드",
+   "detail": {
+    "points": [
+     "Les Echos는 스포츠웨어가 어떻게 도시를 대표하는 아이콘이 되었는지를 다뤘다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-05T20:27:45Z",
+   "why": "스포츠웨어의 일상복화 흐름은 국내 브랜드 기획에도 이어지는 주제예요.",
    "brief": true
   }
  ]
