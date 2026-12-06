@@ -2,172 +2,6 @@
  "schema": 2,
  "items": [
   {
-   "id": "ktnews-346997ca94",
-   "title": "과잉생산 관세 카드 내민 미국…아시아 공급망 ‘흔들’",
-   "url": "https://www.ktnews.com/news/articleView.html?idxno=150521",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "한국섬유신문",
-   "cat": "material",
-   "headline": "미국, 한국 포함 14개 경제권에 무역법 301조 관세 추진",
-   "tag": "관세",
-   "detail": {
-    "points": [
-     "미국 무역대표부(USTR)가 25일(현지시간) 무역법 301조를 근거로 14개 경제권 대상 관세 추진에 나섰어요.",
-     "대상에 한국, 중국, 인도, 베트남, 방글라데시, 인도네시아, 일본, 대만 등 아시아 주요 생산·수출국이 들어 있어요.",
-     "중국 외 베트남·인도·방글라데시로 생산을 나눠 온 글로벌 패션기업이 관세 격차와 비용을 다시 따져야 해요."
-    ],
-    "so_what": [
-     "베트남·방글라데시 등에서 생산하는 협력사가 있다면 국가별 관세 변화가 원가에 어떻게 닿을지 점검해 볼 수 있어요.",
-     "미국 수출이나 미국향 바이어를 둔 회사는 바이어의 생산지 재검토 움직임을 살펴볼 수 있어요."
-    ],
-    "extra": "원문 전체를 열지 못해 수집된 앞부분만 정리했어요. 구체적인 관세율, 시행 시점, 한국 업계에 미치는 영향은 확인하지 못해 적지 않았어요. 제목의 '301조'는 금액이 아니라 무역법 301조를 뜻해요.",
-    "figure": null,
-    "terms": [
-     {
-      "term": "무역법 301조",
-      "meaning": "불공정하다고 보는 무역 관행에 미국이 관세 등 보복 조치를 할 수 있게 하는 법 조항이에요."
-     },
-     {
-      "term": "USTR",
-      "meaning": "미국 무역대표부로, 미국의 통상 협상과 무역 정책을 맡는 기관이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-11-29T07:24:44Z",
-   "why": "베트남·방글라데시 등 생산지마다 관세 차이가 생겨요. 소싱 전략을 다시 점검해야 할 때예요.",
-   "pick": 9
-  },
-  {
-   "id": "ktnews-8f5bdaaab7",
-   "title": "매출 떨어지고 규제 조여오고…쉬인·테무·알리 “어쩌나”",
-   "url": "https://www.ktnews.com/news/articleView.html?idxno=150520",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "한국섬유신문",
-   "cat": "retail",
-   "headline": "쉬인 美 1억달러 합의·테무 EU 개선…매출도 감소",
-   "tag": "C커머스",
-   "detail": {
-    "points": [
-     "쉬인은 미국 연방거래위원회(FTC)와 1억달러 규모로 합의했어요.",
-     "합의는 소비자 기만과 공급망 정보 관련 의혹을 풀기 위한 거예요.",
-     "테무는 EU에서 가격 표시, 상품 후기, 구매 유도 방식을 고치기로 했어요."
-    ],
-    "so_what": [
-     "중국계 플랫폼이 규제 때문에 운영 방식을 바꾸는 중이라, 가격·판촉 경쟁 구도도 달라질 수 있어요.",
-     "쉬인의 유럽 매출이 두 자릿수 줄었다고 해요. 저가 플랫폼의 성장세가 예전 같지 않을 수 있어요."
-    ],
-    "extra": "원문을 끝까지 열지 못해 수집된 본문 범위에서만 정리했어요. 알리바바의 해외 이커머스 사업도 역성장했다고 전해지지만, 세부 수치와 기간은 확인하지 못했어요.",
-    "figure": null,
-    "terms": [
-     {
-      "term": "울트라패스트패션",
-      "meaning": "아주 빠른 속도로 많은 신상품을 싸게 내놓는 패션 사업 방식이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-11-29T07:24:44Z",
-   "why": "중국 플랫폼이 규제로 주춤하는 지금이 국내 플랫폼과 브랜드에 경쟁 판도가 바뀔 기회예요.",
-   "pick": 7,
-   "buzz": true
-  },
-  {
-   "id": "kr-fashionbiz-231423",
-   "title": "“패션기업 일하는 방식 바꾼다” AI 네이티브 패션 2027 성료",
-   "url": "https://fashionbiz.co.kr/article/231423",
-   "source": "krsite",
-   "region": "kr",
-   "outlet": "패션비즈",
-   "cat": "market",
-   "headline": "'AI 네이티브 패션 2027' 성료, 업무 방식 AI 중심 재설계 논의",
-   "tag": "AI",
-   "detail": {
-    "points": [
-     "11월 25일 성수동 KT&G 상상플래닛에서 'AI 네이티브 패션 2027' 컨퍼런스가 열렸어요.",
-     "연사들은 AI를 도구로 쓰는 데서 나아가 업무 방식을 AI 중심으로 다시 짜야 한다고 했어요.",
-     "같은 날 대구 제조기업 10곳이 참여한 1:1 소싱 상담회도 열렸어요."
-    ],
-    "so_what": [
-     "AI 툴을 하나 더하는 수준을 넘어, 기획부터 고객 피드백까지 업무 흐름과 데이터를 함께 정비하는 과제가 될 수 있어요.",
-     "생성형 AI는 아직 기대가 식는 단계라는 진단이라, 성급한 대규모 투자보다 단계적 도입을 고민해 볼 수 있어요.",
-     "브랜드 정체성, 소재·패턴 같은 패션 고유 지식이 AI 활용의 경쟁력이 될 수 있어요."
-    ],
-    "extra": "행사 주제는 '경영부터 실무까지, AI로 일하는 패션기업'이었어요. 한국섬유개발연구원과 디토앤디토가 기획했고 대구광역시가 후원했어요. 기사에 구체적인 도입 성과 수치는 없어요.",
-    "figure": {
-     "type": "compare",
-     "title": "AI를 대하는 두 가지 방식",
-     "before": "AI를 쓰는 회사: 기존 업무에 AI를 도구로 더해요.",
-     "after": "AI로 일하는 회사: AI를 중심에 두고 업무 방식을 새로 설계해요.",
-     "before_label": "AI를 쓰는 회사",
-     "after_label": "AI로 일하는 회사"
-    },
-    "terms": [
-     {
-      "term": "AI 네이티브",
-      "meaning": "AI를 중심에 두고 업무와 조직을 처음부터 설계하는 방식이에요."
-     },
-     {
-      "term": "AX",
-      "meaning": "AI 전환을 뜻해요. 업무 전반을 AI 중심으로 바꾸는 일이에요."
-     },
-     {
-      "term": "환멸의 골짜기",
-      "meaning": "기술에 대한 과한 기대가 식고 실망이 나오는 시기예요."
-     }
-    ]
-   },
-   "collected_at": "2026-11-29T07:24:44Z",
-   "why": "패션 회사가 일하는 방식을 AI로 어떻게 바꾸는지 국내 동향을 살펴볼 수 있어요.",
-   "pick": 4
-  },
-  {
-   "id": "gnews-611a2629b2",
-   "title": "Mode: quatre collaborations pour affronter l'hiver 2026",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSUxVREVFSk9ZY0JWVWxvUmFuOGd4eXI0NGRTYkxIZDhlX2JkNXRHYXM0T21nVnVFblJjazlFd1BxRXktX0JVaExhaFlfQ1BteW14dEhmYVJnWHljMlJtY1JTQ1FsbEh2Ty1QSlpvaDJDb3dPa3g0R2FWVUo1UXJaMmtQVkxnekw0YmkzVjJyOFlGN0dkRzRocS1CNkU0RFZEUFBqRA?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (FR)",
-   "cat": "market",
-   "headline": "2026 겨울 시즌을 겨냥한 패션 협업 4건",
-   "tag": "협업",
-   "detail": {
-    "points": [
-     "FashionNetwork(프랑스어판)는 2026년 겨울을 맞아 협업 4건이 나왔다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-11-29T07:24:44Z",
-   "why": "겨울 시즌 협업 흐름을 훑어보고 다음 협업 기획에 참고할 만해요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-83a0fa244d",
-   "title": "Les détaillants de mode masculine achèteraient moins, mais mieux",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMnJNZUlKYU4wTkZBbk1TenhrYnJWVGU0cnNha3NweVJSaUJLLTBGaHZoNlQ2TC1GanFtbDhLbzlJR3YyMUtvNzFzN0hJNUdzbGloRzFKYkRJazhmcnNtaVRJT01EZTk3Vmd5bTNUNzU0aXpnQXJEd09uQVh4OTFXSkltREZBNkx3ZGFEaDhuMmNUV3kzSmxTWG9GQ2hpT1U4MklSSjZqUngzMzlPeHBhTQ?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (FR)",
-   "cat": "retail",
-   "headline": "남성복 리테일러, 매입은 줄이되 더 신중하게",
-   "tag": "바잉",
-   "detail": {
-    "points": [
-     "FashionNetwork(FR)는 남성복 리테일러들이 물량은 줄이고 더 신중하게 매입할 것이라고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-11-29T07:24:44Z",
-   "why": "해외 리테일러의 바잉 기조가 보수적으로 바뀌고 있어요. 수주·홀세일 전략에 참고하세요.",
-   "brief": true
-  },
-  {
    "id": "kr-fashionbiz-231432",
    "title": "\"K-패션 뉴 성장 공식 세웠다\" R2W · 토니웩, 국내서 만들고 세계로",
    "url": "https://fashionbiz.co.kr/article/231432",
@@ -2164,6 +1998,108 @@
    "collected_at": "2026-12-06T02:20:05Z",
    "why": "국내에서도 인기 있는 영국 브랜드가 투자를 받은 소식으로, 향후 확장 방향을 지켜볼 만해요.",
    "buzz": true,
+   "brief": true
+  },
+  {
+   "id": "hypebeast-fb2518c5b6",
+   "title": "BEAMS PLUS and Suntory Whisky Toki® Partner on a Bowling Shirt Collection Built Around the Finer Details",
+   "url": "https://hypebeast.com/2026/12/beams-plus-suntory-whisky-toki-bowling-shirt-collection",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Hypebeast",
+   "cat": "market",
+   "headline": "빔즈 플러스×산토리 토키, 볼링 셔츠 컬렉션 협업",
+   "tag": "협업",
+   "detail": {
+    "points": [
+     "빔즈 플러스가 산토리 위스키 토키와 볼링 셔츠 컬렉션을 처음으로 함께 내놓아요.",
+     "빔즈 창립 50주년, 토키 10주년을 맞아 나온 협업이고, 셔츠는 일본에서 자수를 놓아요.",
+     "12월 17일 목요일에 beams-america.com과 새로 연 빔즈 플러스 로스앤젤레스에서 출시해요."
+    ],
+    "so_what": [
+     "주류 브랜드와 패션 편집숍이 기념일에 맞춰 협업하는 사례예요. 식음료 브랜드와의 협업 아이디어를 짤 때 참고할 수 있어요.",
+     "하이볼과 볼링 셔츠가 모두 미국에서 시작해 일본에서 다듬어졌다는 공통 이야기로 협업을 풀었어요. 협업 스토리 구성에 참고할 수 있어요."
+    ],
+    "extra": "빔즈는 일본의 대표 편집숍이고, 토키는 산토리의 일본 위스키예요. 이번 판매처는 미국 온라인몰과 로스앤젤레스 매장이에요. 가격과 상세 구성은 확인하지 못했어요.",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-06T11:51:28Z",
+   "why": "빔즈 50주년을 맞은 주류 브랜드와의 이종 협업 사례로 참고할 만해요",
+   "pick": 3
+  },
+  {
+   "id": "hypebeast-8ac6633cab",
+   "title": "Madhappy x Parachute's “Madhappy Sleep” Collection Makes Rest a Form of Self-Care",
+   "url": "https://hypebeast.com/2026/12/madhappy-parachute-capsule-collabortion-collection-release-info",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Hypebeast",
+   "cat": "market",
+   "headline": "매드해피×패러슈트, 첫 홈 컬렉션 '매드해피 슬립' 출시",
+   "tag": "협업",
+   "detail": {
+    "points": [
+     "LA 기반 매드해피와 패러슈트가 첫 홈 협업 '매드해피 슬립'을 내놨어요.",
+     "침구·가운·터키 타월에 협업 로고 플리스 의류까지 한 번에 구성했어요.",
+     "12월 4일 오전 9시(PST)에 두 브랜드 온라인몰과 매장에서 판매를 시작했어요."
+    ],
+    "so_what": [
+     "의류 브랜드가 침구·욕실 같은 홈 카테고리로 넓힐 때, 옷과 같은 소재·색으로 맞춘 구성이 하나의 방법일 수 있어요.",
+     "정신 건강과 휴식이라는 브랜드 가치를 제품으로 풀어낸 사례라, 라이프스타일 협업을 기획할 때 참고할 수 있어요."
+    ],
+    "extra": "매드해피는 정신 건강과 낙관을 내세우는 LA 브랜드예요. 패러슈트는 침구·욕실 등 홈 텍스타일 브랜드예요. 이번에 매드해피는 처음으로 홈 제품을 선보였어요. 가격은 확인하지 못했어요.",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-06T11:51:28Z",
+   "why": "패션 브랜드가 홈·라이프스타일로 넓히는 협업 사례로 참고할 만해요",
+   "pick": 3
+  },
+  {
+   "id": "gnews-53d98d590e",
+   "title": "1913 Group (Prada) e UNESCO-COI lanciano il 1° bando globale Sea Beyond per la tutela dell'oceano",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRXJMQ0FqSUdSRV9wMzNDSGR3dnhiVU1zb2xuckhtWHNFYi0xYy0wLWlFbGtQTzUtMWFoZUFzWFZRWXlFazFXMmdYNlF6VGJfT1lZTlNRM2t5eTlXQ29TLUlmdGJsU1M5NE5BSXlnX0NhbWZBNmVvRmlJd3FFQzdCSmxMRWVLQ3V6bHVrT3N1UFlDUU9tSTlYTGlmT2J0Tm1SVDdCRU9OTHYzSVJIaURNUGJMLWdvZXJRX1Jscm5OQ05mY21VMTFieWN0QzdRNW5FdWc?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (IT)",
+   "cat": "material",
+   "headline": "1913 그룹(프라다), 유네스코와 해양 보호 공모 '시 비욘드' 첫 시행",
+   "tag": "지속가능",
+   "detail": {
+    "points": [
+     "FashionNetwork(IT)는 1913 그룹(프라다)과 유네스코 해양위원회가 바다 보호를 위한 첫 글로벌 공모 '시 비욘드'를 연다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-06T11:51:28Z",
+   "why": "럭셔리 그룹의 지속가능성 활동 사례로 ESG 방향을 참고할 만해요",
+   "brief": true
+  },
+  {
+   "id": "gnews-35cc0e8ee3",
+   "title": "신세계라이브쇼핑, '쥬시꾸뛰르' 론칭…여성복 포트폴리오 확대",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ob3hZSFNGRzNpWndxWTNRekRpUTJRYXZrV25FYlBjVUJ3aFo3aHhZNG5FRUNhajB4eWZPWHNod2FaQ185cnlwN3F0MnBBTHg5eUJuNlhhUnhPREJwS2xxbjh1WV9jSVY0aVE?oc=5",
+   "source": "gnews",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "retail",
+   "headline": "신세계라이브쇼핑, '쥬시꾸뛰르' 론칭해 여성복 확대",
+   "tag": "론칭",
+   "detail": {
+    "points": [
+     "신세계라이브쇼핑이 '쥬시꾸뛰르'를 론칭하며 여성복 포트폴리오를 넓혀요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-06T11:51:28Z",
+   "why": "홈쇼핑 채널의 여성복 브랜드 확장 흐름을 확인할 수 있어요",
    "brief": true
   }
  ]
