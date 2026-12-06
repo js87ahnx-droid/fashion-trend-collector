@@ -2,177 +2,6 @@
  "schema": 2,
  "items": [
   {
-   "id": "kr-fashionbiz-231432",
-   "title": "\"K-패션 뉴 성장 공식 세웠다\" R2W · 토니웩, 국내서 만들고 세계로",
-   "url": "https://fashionbiz.co.kr/article/231432",
-   "source": "krsite",
-   "region": "kr",
-   "outlet": "패션비즈",
-   "cat": "brand",
-   "headline": "R2W·토니웩, 국내 소재·제조사와 손잡고 해외 확대",
-   "tag": "해외진출",
-   "detail": {
-    "points": [
-     "한국패션협회 '올인코리아'로 브랜드가 국내 소재·제조 기업과 기획 단계부터 협업해요.",
-     "R2W는 소담텍스타일 등과 프리미엄 원단을 개발했고, 한남 플래그십 매출의 약 절반이 해외 고객이에요.",
-     "토니웩은 HS-Knit와 메리노 울 니트를 만들었고, 2026년 3월 도쿄 파르코에서 팝업을 열었어요."
-    ],
-    "so_what": [
-     "국내 소재·제조사와 기획 단계부터 협업하면 소량 생산과 리오더 대응에 유리할 수 있어요.",
-     "소재 차별화에 해외 DTC·팝업을 함께 쓰는 해외 진출 방식을 참고할 수 있어요.",
-     "협회 지원사업을 소재 개발과 사업화에 활용하는 방안을 살펴볼 수 있어요."
-    ],
-    "extra": "올인코리아는 산업통상부의 K-섬유·패션 협력 강화 및 글로벌 브랜드 육성 사업의 일환이에요. 2024~2026년 총 23개 브랜드가 참여했어요. R2W는 더라스트, 토니웩은 이티씨컴퍼니 브랜드예요.",
-    "figure": {
-     "type": "compare",
-     "title": "두 브랜드의 협업 방식",
-     "before": "여성 컨템퍼러리. 소담텍스타일 등과 프리미엄 원단 개발. 해외 DTC·팝업 계획.",
-     "after": "모던 클래식. HS-Knit와 메리노 울 100% 젠더리스 니트 개발. 도쿄 팝업 운영.",
-     "before_label": "R2W",
-     "after_label": "토니웩"
-    },
-    "terms": [
-     {
-      "term": "DTC",
-      "meaning": "브랜드가 자사몰 등에서 고객에게 직접 파는 방식이에요."
-     },
-     {
-      "term": "리오더",
-      "meaning": "잘 팔리는 상품을 추가로 주문해 다시 생산하는 거예요."
-     }
-    ]
-   },
-   "collected_at": "2026-11-29T17:49:23Z",
-   "why": "국내에서 만들어 해외로 파는 K패션 브랜드의 성장 방식을 참고할 수 있어요.",
-   "pick": 5
-  },
-  {
-   "id": "hypebeast-2bdda77c7a",
-   "title": "Timberland x Aimé Leon Dore Remaster the 6-Inch Boot in Twill-Embossed C.F. Stead Leather",
-   "url": "https://hypebeast.com/2026/11/timberland-aime-leon-dore-fall-winter-fw-2026-collaboration-collection-release-info",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Hypebeast",
-   "cat": "market",
-   "headline": "팀버랜드×에메 레온 도르, 5번째 협업으로 6인치 부츠 재해석",
-   "tag": "협업",
-   "detail": {
-    "points": [
-     "팀버랜드와 에메 레온 도르가 협업 다섯 번째로 6인치 방수 부츠를 새로 내놨어요.",
-     "갑피에 C.F. Stead 방수 가죽을 쓰고, 능직(트윌) 무늬 엠보싱과 ALD 로고를 넣었어요.",
-     "컬러는 휘트와 블랙이고 가격은 260달러예요. 스웨이드 반안 재킷도 함께 나왔어요."
-    ],
-    "so_what": [
-     "익숙한 아이콘 제품은 소재 질감 같은 작은 변화만으로도 협업 상품이 될 수 있어요. 기획할 때 참고할 만해요.",
-     "재킷은 에메 레온 도르에서만 팔아요. 채널을 나눠 협업 상품을 차별화하는 방식으로 볼 수 있어요."
-    ],
-    "extra": "6인치 부츠는 1973년에 처음 나온 팀버랜드의 대표 워크부츠예요. 에메 레온 도르는 뉴욕 기반 브랜드로, 팀버랜드와의 협업이 이번이 다섯 번째예요.",
-    "figure": {
-     "type": "compare",
-     "title": "이번 협업에서 바뀐 점과 그대로인 점",
-     "before": "방수막, 단열재 400g, 쿠션 깔창, 러그 밑창 등 기존 성능은 유지",
-     "after": "C.F. Stead 방수 가죽에 트윌 느낌 엠보싱, ALD 로고 추가",
-     "before_label": "그대로",
-     "after_label": "바뀐 부분"
-    },
-    "terms": [
-     {
-      "term": "트윌",
-      "meaning": "사선 방향의 결이 보이는 직물 짜임이에요. 청바지 원단이 대표적이에요."
-     },
-     {
-      "term": "엠보싱",
-      "meaning": "표면에 무늬를 눌러 입체감을 내는 가공이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-11-29T17:49:23Z",
-   "why": "장수 협업이 어떻게 소재·디테일로 신선함을 유지하는지 참고할 만해요.",
-   "pick": 3
-  },
-  {
-   "id": "hypebeast-623d2a0a89",
-   "title": "Aesop Refills Keep the Amber Bottle Going With 66% Less Plastic",
-   "url": "https://hypebeast.com/2026/11/aesop-refills-announcement-info",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Hypebeast",
-   "cat": "material",
-   "headline": "이솝, 500mL 병보다 플라스틱 66% 적은 리필 파우치 출시",
-   "tag": "친환경",
-   "detail": {
-    "points": [
-     "이솝이 단일 소재 리필 파우치를 내놓았고, 500mL 병보다 플라스틱을 66% 적게 써요.",
-     "첫 라인업은 바디 클렌저 3종이고, 핸드워시 2종이 연내 추가돼요.",
-     "앰버 보틀은 계속 쓰고, 파우치를 빈 병에 부어 채우는 방식이며 정기배송도 생겼어요."
-    ],
-    "so_what": [
-     "브랜드 상징인 용기를 바꾸지 않고 리필로 플라스틱을 줄인 사례라, 리필 기획 때 참고할 수 있어요.",
-     "리필을 정기배송과 묶어 재구매를 이끄는 방식은 자사 리필·구독 상품을 구상할 때 참고가 될 수 있어요."
-    ],
-    "extra": "이솝은 1987년 멜버른에서 시작했고, 앰버 보틀이 대표 이미지예요. 500mL 병은 이미 안료와 펌프를 뺀 전부를 100% 재활용 플라스틱으로 만들어요. 전 세계 300개 넘는 매장에서는 빈 용기를 회수하는 프로그램도 운영해요.",
-    "figure": {
-     "type": "flow",
-     "title": "리필 사용 방법",
-     "steps": [
-      "파우치 구매",
-      "빈 앰버병에 붓기",
-      "정기배송 수령"
-     ]
-    },
-    "terms": []
-   },
-   "collected_at": "2026-11-29T17:49:23Z",
-   "why": "단일 소재 리필 포장은 뷰티·라이프스타일 브랜드의 포장 전략에 참고가 돼요.",
-   "pick": 3
-  },
-  {
-   "id": "gnews-afa3008a03",
-   "title": "주아드, '취향' 중심 하이엔드 웨딩 시장 공략",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5lWGxMVTF0T3psWjVsYzJsV05OZk1oYzdNeklodGJGQkdfTTZtYXNCQ0RHMFk3LVlHWU9IeUVFUV9RRzMzak4yQjZmek01ekszMzV3aDE5UXhxem5kWnZoOUFWREdZN3BaLVJTeXBXTDN5ZkE?oc=5",
-   "source": "gnews",
-   "region": "kr",
-   "outlet": "어패럴뉴스",
-   "cat": "brand",
-   "headline": "주아드, '취향' 앞세워 하이엔드 웨딩 시장 공략",
-   "tag": "전략",
-   "detail": {
-    "points": [
-     "어패럴뉴스는 주아드가 '취향'을 중심에 두고 하이엔드 웨딩 시장을 공략한다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-11-29T17:49:23Z",
-   "why": "웨딩 수요를 취향 중심으로 공략하는 주얼리 전략을 볼 수 있어요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-1d50a24d7a",
-   "title": "Jonak déménage de quelques mètres, mais voit plus grand dans le Marais",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZG1VS3BnaHQ1VktpTmRVSEdiV0FrTnZNV01VdERORHhzcHZNckZQSU5TdDVWZkFId3k4UUZYUjNCMlB1cUxzeWVHQV9jNVlnazJ3bDJfWTI0dV9fNmI4STA3SkRvQXIySmROWDUyRDV0MEJVcldhRThJalRPcTltY0FCVVlaN0pRbTJyU2lmZjZtbW0zekxMZlo3amJ3YnpEMldWRUJWLV83UEhXTnBRTV82bW1ZbVYy?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (FR)",
-   "cat": "retail",
-   "headline": "조나크, 파리 마레 지구서 매장 옮기며 규모 키워",
-   "tag": "매장",
-   "detail": {
-    "points": [
-     "FashionNetwork(FR)는 조나크가 마레 지구에서 몇 미터만 옮기지만 더 큰 매장을 노린다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-11-29T17:49:23Z",
-   "why": "파리 핵심 상권에서 매장을 키우는 사례로 현지 리테일 흐름을 볼 수 있어요.",
-   "brief": true
-  },
-  {
    "id": "kr-fashionbiz-231434",
    "title": "나흘 만에 1만명 발길… 무신사스탠다드, 필리핀 1호점 흥행",
    "url": "https://fashionbiz.co.kr/article/231434",
@@ -2100,6 +1929,141 @@
    },
    "collected_at": "2026-12-06T11:51:28Z",
    "why": "홈쇼핑 채널의 여성복 브랜드 확장 흐름을 확인할 수 있어요",
+   "brief": true
+  },
+  {
+   "id": "kr-fashionbiz-231581",
+   "title": "[월요기획] “올 한 해 어떤 일들이?” 패션마켓 핫 이슈 10",
+   "url": "https://fashionbiz.co.kr/article/231581",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션비즈",
+   "cat": "market",
+   "headline": "패션비즈 선정 2026 패션마켓 핫 이슈 10",
+   "tag": "결산",
+   "detail": {
+    "points": [
+     "K-패션 해외 확장, 외국인 관광객 소비, 체험형 매장이 올해 시장의 큰 흐름이에요.",
+     "백화점은 대형점 중심으로 양극화되고, SPA와 가성비 채널은 고물가 속에서 커졌어요.",
+     "러닝·웰니스, 현백코어, IP 협업, 스마트 글라스, 인플루언서 브랜드도 핫 이슈로 꼽혔어요."
+    ],
+    "so_what": [
+     "외국인 매출 비중이 큰 매장이 늘고 있어서, 상권별로 외국인 대상 상품과 서비스를 따로 짤 수 있어요.",
+     "팝업보다 브랜드를 체험하는 공간이 주목받아서, 매장 기획의 무게를 옮기는 방안을 고민할 수 있어요.",
+     "IP 협업이 많아져 캐릭터만으로는 차별화가 어려워서, 브랜드와 어울리는 독창적 기획이 더 중요할 수 있어요."
+    ],
+    "extra": "패션비즈 12월호 기획으로, 2026년 한 해 시장을 10가지 주제로 돌아봤어요. 방한 외국인 관광객은 11월 초 처음 연 2000만명을 넘었고, 국내 SPA 시장은 올해 3조3000억원으로 10.7% 커졌어요.",
+    "figure": {
+     "type": "bars",
+     "title": "백화점 3사 외국인 매출(올해 누적)",
+     "unit": "억원",
+     "bars": [
+      {
+       "label": "롯데(1~10월)",
+       "value": 10000
+      },
+      {
+       "label": "신세계(1~9월)",
+       "value": 8500
+      },
+      {
+       "label": "현대(1~9월)",
+       "value": 8050
+      }
+     ]
+    },
+    "terms": [
+     {
+      "term": "리테일테인먼트",
+      "meaning": "매장에서 전시·카페·체험 등을 함께 즐기게 하는 판매 전략이에요."
+     },
+     {
+      "term": "IP",
+      "meaning": "캐릭터·만화·게임 등 지식재산권으로, 협업 상품에 활용해요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-06T20:29:15Z",
+   "why": "올해 업계 주요 이슈를 한눈에 정리해 내년 사업 계획을 세울 때 점검용으로 좋아요.",
+   "pick": 5
+  },
+  {
+   "id": "kr-fashionbiz-231623",
+   "title": "맥카지(MACKAGE), 루카 모드리치와 협업한 2026 겨울 캠페인 ‘The Art of Precision’ 공개",
+   "url": "https://fashionbiz.co.kr/article/231623",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션비즈",
+   "cat": "market",
+   "headline": "맥카지, 루카 모드리치와 FW26 아우터 캠페인 공개",
+   "tag": "캠페인",
+   "detail": {
+    "points": [
+     "맥카지가 축구선수 루카 모드리치와 2026 겨울 캠페인 'The Art of Precision'을 공개했어요.",
+     "기능성과 장인정신, 퍼포먼스와 우아함의 균형을 내세운 FW26 컬렉션이에요.",
+     "3-in-1 발마칸 코트, 리버시블 다운 재킷 등 아우터가 중심이고 공식 온라인 스토어에서 볼 수 있어요."
+    ],
+    "so_what": [
+     "스포츠 스타를 내세워 아우터의 기능성과 격식을 함께 알리는 방식은 겨울 캠페인을 기획할 때 참고할 수 있어요.",
+     "탈부착·리버시블처럼 한 벌로 여러 방식으로 입는 구성을 앞세워, 다용도 아우터 기획에 힌트가 될 수 있어요."
+    ],
+    "extra": "맥카지는 1999년 캐나다 몬트리올에서 시작한 럭셔리 아우터웨어 브랜드예요. 모드리치는 2018년 발롱도르 수상자이며 크로아티아 대표팀 주장이고, 현재 AC 밀란에서 뛰어요. 기사에는 가격이나 판매 수치가 없어요.",
+    "figure": null,
+    "terms": [
+     {
+      "term": "발롱도르",
+      "meaning": "한 해 가장 뛰어난 축구 선수에게 주는 상이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-06T20:29:15Z",
+   "why": "프리미엄 아우터 브랜드가 스포츠 스타를 모델로 기용한 겨울 시즌 마케팅 사례예요.",
+   "pick": 2
+  },
+  {
+   "id": "gnews-1de9903ae1",
+   "title": "Lululemon Faces Quarterly Test as New CEO Seeks to Revive Sales",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWm5yci1oeDN1LUlaSFNRT2ctOTI4ZkN6WGxyUDdDUUNncmEtTGo5d3loMTYtZXVlUVZIaWwxV0JOMWVWcXI4TjZSQmxDMjd4XzJzalk0TUhiOEtKMTBxTHFFd2tuMmoyV1gyY0FDSGJ5X0lyV1RpdjlQcTgwTEtINUg5d056R0NQck5yQkhES0RMN2RwOXlaTkJFdEpIZmt4dWZjRnNfX1dmckxjT3hDaXByMWRHQQ?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "The Business of Fashion",
+   "cat": "brand",
+   "headline": "룰루레몬, 새 CEO 체제서 매출 회복 걸린 분기 실적 시험대",
+   "tag": "실적",
+   "detail": {
+    "points": [
+     "The Business of Fashion은 룰루레몬이 새 CEO 아래 매출 회복을 노리며 분기 실적 발표를 앞두고 있다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-06T20:29:15Z",
+   "why": "애슬레저 선두 브랜드의 반등 여부는 국내 애슬레저 사업 전략에도 참고가 돼요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-e8aec50042",
+   "title": "내셔널지오그래픽, 브랜드 체질 바꾸고 제2의 도약",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96QWdnNmdxUjlRSk1aaTk5c3lIZnNnaWV0OXNGRXlXdUpnZWh3OVZIOGZLR0p3N21xTl9wRjdJblA2WWlxQVQycnBPUUVRMEdYRHBqRDRXZnEwSngwNk9xOGx6RFRDZWtxY295N185Q0dTakRoa3c?oc=5",
+   "source": "gnews",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "brand",
+   "headline": "내셔널지오그래픽, 브랜드 체질 개선으로 재도약 노려",
+   "tag": "전략",
+   "detail": {
+    "points": [
+     "어패럴뉴스는 내셔널지오그래픽이 브랜드 체질을 바꾸고 제2의 도약에 나선다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-06T20:29:15Z",
+   "why": "라이선스 아웃도어 브랜드의 재정비 방향을 보면 경쟁 브랜드 전략 점검에 도움이 돼요.",
    "brief": true
   }
  ]
