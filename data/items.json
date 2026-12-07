@@ -2,189 +2,6 @@
  "schema": 2,
  "items": [
   {
-   "id": "glossy-8a02509104",
-   "title": "‘There is still a little bit more risk aversion’: How beauty M&A is shaping up for 2027",
-   "url": "https://www.glossy.co/beauty/there-is-still-a-little-bit-more-risk-aversion-how-beauty-ma-is-shaping-up-for-2027/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Glossy",
-   "cat": "brand",
-   "headline": "2027 뷰티 M&A, 소형·신중 거래 속 더마 브랜드 주목",
-   "tag": "M&A",
-   "detail": {
-    "points": [
-     "2026년 상반기 공개 뷰티 거래의 86%가 1억 달러 미만이었어요.",
-     "같은 기간 10억 달러를 넘는 거래는 공개되지 않았어요.",
-     "투자자는 SNS 인기보다 오래 가는 브랜드와 더마·의학 기반 스킨케어를 눈여겨봐요."
-    ],
-    "so_what": [
-     "바이럴로 뜬 신생 브랜드는 매각 매력이 떨어질 수 있어요. 꾸준한 고객층과 수익성이 더 중요해질 수 있어요.",
-     "더마·과학 기반 스킨케어는 모방 제품(듀프) 확산 속에서도 투자 관심을 받을 수 있어요.",
-     "아마존·틱톡숍 같은 새 채널 운영력과 관세 대응력이 브랜드 가치 평가에 영향을 줄 수 있어요."
-    ],
-    "extra": "대형 뷰티 그룹은 아마존과 틱톡숍으로 흔들리는 기존 유통을 손보느라 인수에 소극적이에요. 에스티로더와 Puig의 합병 무산도 에스티로더의 인수 의욕을 낮췄다고 해요. 그래도 Puig는 Artessence 지분 75%를 13.1억 달러에 인수하기로 했어요.",
-    "figure": {
-     "type": "bars",
-     "title": "2026년 상반기 공개 뷰티 거래 구성",
-     "unit": "%",
-     "bars": [
-      {
-       "label": "1억 달러 미만",
-       "value": 86
-      },
-      {
-       "label": "그 외",
-       "value": 14
-      }
-     ]
-    },
-    "terms": [
-     {
-      "term": "M&A",
-      "meaning": "기업 인수·합병을 뜻해요."
-     },
-     {
-      "term": "듀프",
-      "meaning": "인기 제품과 비슷하게 만든 저렴한 모방 제품이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-11-30T08:17:34Z",
-   "why": "아마존·틱톡샵 변수로 투자 심리가 보수적이에요. 뷰티·패션 매각·투자를 준비한다면 참고할 만합니다.",
-   "pick": 5
-  },
-  {
-   "id": "glossy-eccde63693",
-   "title": "Inside E.l.f.’s 5-days-a-week Twitch strategy",
-   "url": "https://www.glossy.co/beauty/elf-twitch-livestreaming-strategy/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Glossy",
-   "cat": "market",
-   "headline": "이엘에프, 5년째 트위치 주 5회 라이브로 커뮤니티 구축",
-   "tag": "라이브",
-   "detail": {
-    "points": [
-     "이엘에프는 e.l.f.YOU 채널에서 주 5일 방송해요. 아마존 광고 측은 트위치 브랜드 중 최다라고 해요.",
-     "트위치콘에서 733명이 동시에 메이크업을 해 기네스 기록을 세웠고, 채팅 투표로 룩을 정했어요.",
-     "채널 목표는 안전한 커뮤니티와 크리에이터 거점이며, 채널별 성과는 공개하지 않아요."
-    ],
-    "so_what": [
-     "자사 채널을 크리에이터 모임 장소로 꾸준히 운영하면 캠페인마다 새로 판을 짜는 부담을 줄일 수 있어요.",
-     "라이브를 매출 채널로만 보지 않고 오락·팬덤 공간으로 보는 접근이 참고가 될 수 있어요.",
-     "트위치에 쇼퍼블 광고가 열리는 만큼 게임·라이브 플랫폼 커머스도 테스트 후보로 볼 수 있어요."
-    ],
-    "extra": "이엘에프는 2021년 포트나이트 크리에이터 Loserfruit와 협업한 뒤 주간 방송을 시작했어요. 트위치는 아마존 소유로, 11월 13일부터 미국·캐나다 광고주에게 쇼퍼블 영상 광고 베타를 열었어요. 이엘에프 측은 아직 틱톡숍이 가장 강하다고 말했어요.",
-    "figure": {
-     "type": "bars",
-     "title": "이엘에프 트위치 주요 수치",
-     "unit": "명/%",
-     "bars": [
-      {
-       "label": "트위치콘 동시 메이크업 인원(명)",
-       "value": 733
-      },
-      {
-       "label": "GRWM 방송시간 증가율(%)",
-       "value": 43
-      }
-     ]
-    },
-    "terms": [
-     {
-      "term": "GRWM",
-      "meaning": "Get Ready With Me의 약자로, 준비 과정을 보여 주는 콘텐츠예요."
-     },
-     {
-      "term": "쇼퍼블 광고",
-      "meaning": "영상을 보다가 바로 상품을 담거나 살 수 있는 광고예요."
-     }
-    ]
-   },
-   "collected_at": "2026-11-30T08:17:34Z",
-   "why": "한 플랫폼에 꾸준히 라이브하며 커뮤니티를 키운 사례로, 라이브 커머스 전략에 참고할 만해요.",
-   "pick": 4
-  },
-  {
-   "id": "ktnews-496485a3c2",
-   "title": "한국패션협회, AI·데이터 실무 컨퍼런스 성료",
-   "url": "https://www.ktnews.com/news/articleView.html?idxno=150541",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "한국섬유신문",
-   "cat": "market",
-   "headline": "한국패션협회, AI·데이터 실무 이슈 컨퍼런스 운영",
-   "tag": "AI교육",
-   "detail": {
-    "points": [
-     "한국패션협회가 산업통상부 지원으로 '2026년 이슈 컨퍼런스'를 운영했어요.",
-     "패션기업의 디지털 전환과 임직원 직무 전문성을 높이는 게 목적이에요.",
-     "AI 활용, 데이터 기반 의사결정, 상품기획, 브랜드 손익관리 등을 다뤘어요."
-    ],
-    "so_what": [
-     "AI 트렌드 파악, AI 검색 최적화(GEO), 숏폼 알고리즘 이해가 교육 주제로 올라온 만큼, 기획·마케팅 실무에서 비중이 커질 수 있어요.",
-     "상품기획과 브랜드 손익관리가 함께 다뤄진 점에서, MD와 기획 직무에 숫자 중심의 판단 역량이 더 요구될 수 있어요."
-    ],
-    "extra": "원문 페이지가 다른 주소의 오류 페이지로 넘어가서 열리지 않았어요. 그래서 수집된 본문의 앞부분만 바탕으로 정리했어요. 참가 규모, 일정, 성과 같은 세부 내용은 확인하지 못했어요.",
-    "figure": null,
-    "terms": [
-     {
-      "term": "GEO",
-      "meaning": "AI 검색 답변에 브랜드나 상품이 잘 노출되도록 콘텐츠를 다듬는 일이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-11-30T08:17:34Z",
-   "why": "AI 트렌드 센싱·GEO·손익관리 등 업계가 원하는 실무 역량을 한눈에 볼 수 있어요.",
-   "pick": 3
-  },
-  {
-   "id": "gnews-86af2ad504",
-   "title": "Iconix s'associe à G-III pour élargir l'offre de Pony aux vêtements de sport et de loisirs",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcjN5d0owX2ptUnA5ZDJzUmFEdnlDTHJsY1piN0x3RmZmT0NMMEZweTczWWFQVWdtUmdkOVVnRHVEbm14X2V1Q2IwMkE3eWZDQXhpX2o0WnQwVjhzbTVLc0VmVHdiSmRQNGp2aTBfdXpJb0JyYXZGb0ZGa3pBeHU2YUxudEZzckJGMzNoT21HZ2VQSGxGVkxUOHlXUHRibHctaFVLNkhzZXR0MFdKTUVaeFJKQTM4TF93a1dPOHlkUUlCNXlzTXNhUkQzWVZYVkpocFBUSA?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (FR)",
-   "cat": "brand",
-   "headline": "아이코닉스, G-III와 손잡고 포니를 스포츠·레저웨어로 확대",
-   "tag": "라이선스",
-   "detail": {
-    "points": [
-     "FashionNetwork(프랑스어판)는 아이코닉스가 G-III와 손잡고 포니의 상품을 스포츠·레저웨어로 넓힌다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-11-30T08:17:34Z",
-   "why": "브랜드 라이선스로 카테고리를 넓히는 사례라 라이선스 사업을 검토할 때 참고할 만해요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-e08df724ba",
-   "title": "미스토홀딩스, '미스토타워 강남' 신사옥 이전",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQU2J5N3JkamFQakhTX08zakhqVjVKMG9SbWZpVUxfendjc1lZU2cwMVF5VHZqbzVPSXlBSU9ZMXE0TzJpZXBiTFd1RkU3dG9rYW5xcHBVSndaSnE2TjJpU21ma0x0UE5GT2ptYVJLbjVqWGJiZFFtY2x0eFRPMTFoSDNKNGVPV0VmN1RHelhEMkYzSnpyZ1EtNEkxQVc?oc=5",
-   "source": "gnews",
-   "region": "kr",
-   "outlet": "어패럴뉴스",
-   "cat": "brand",
-   "headline": "미스토홀딩스, '미스토타워 강남' 신사옥으로 이전",
-   "tag": "사옥",
-   "detail": {
-    "points": [
-     "어패럴뉴스는 미스토홀딩스가 '미스토타워 강남' 신사옥으로 이전한다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-11-30T08:17:34Z",
-   "why": "휠라 모회사의 본사 이전 소식으로, 국내 주요 패션 그룹의 움직임을 확인할 수 있어요.",
-   "brief": true
-  },
-  {
    "id": "pambianco-e5b52c1883",
    "title": "Bernard Arnault affida a Damien Bertrand il timone di Louis Vuitton",
    "url": "https://www.pambianconews.com/2026/11/30/bernard-arnault-affida-a-damien-bertrand-il-timone-di-louis-vuitton-502468/",
@@ -2093,6 +1910,150 @@
    },
    "collected_at": "2026-12-07T02:32:38Z",
    "why": "해외 브랜드가 국내 주요 몰에서 팝업을 이어가고 있어요. 팝업 장소 선정에 참고할 만합니다.",
+   "brief": true
+  },
+  {
+   "id": "ktnews-e2a32a138a",
+   "title": "국회 섬유패션 순환경제 혁신포럼’ 개최",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=150737",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "material",
+   "headline": "국회 섬유패션 순환경제 포럼…폐의류 재활용 인프라 논의",
+   "tag": "순환경제",
+   "detail": {
+    "points": [
+     "국회의원회관에서 '섬유패션 순환경제 혁신포럼'이 열렸어요.",
+     "정성호·김성원·박지혜 의원이 공동 주최하고 한국섬유소재연구원 등이 주관했어요.",
+     "정부와 업계는 선별·분류 인프라와 소재별 실증으로 경제성을 확인해야 한다고 공감했어요."
+    ],
+    "so_what": [
+     "폐의류 재활용은 선별·분류 체계와 경제성 검증이 먼저라는 분위기라, 재활용 소재 도입 계획에 참고할 수 있어요.",
+     "민간 투자를 이끌겠다는 논의가 나온 만큼, 향후 입법·예산 지원 소식이 협업이나 소재 소싱 기회가 될 수 있어요."
+    ],
+    "extra": "원문 전체를 열지 못해 수집된 앞부분만 바탕으로 정리했어요. 주최 측은 입법·예산 지원과 국방섬유 국산화 연계도 언급했지만 세부 내용은 확인하지 못했어요. 포럼에는 기후에너지환경부·산업통상부 관계자와 기업, 협단체, 연구기관 등 50여 명이 참석했어요.",
+    "figure": {
+     "type": "flow",
+     "title": "폐의류 재활용 산업화 논의 흐름",
+     "steps": [
+      "선별·분류 인프라",
+      "소재별 실증",
+      "경제성 검증",
+      "민간 투자 유치"
+     ]
+    },
+    "terms": [
+     {
+      "term": "실증",
+      "meaning": "실제 현장에서 기술이 통하는지, 수익이 나는지 시험해 확인하는 일이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-07T13:20:08Z",
+   "why": "폐의류 재활용 입법·예산 방향이 나오고 있어 국내 패션사의 재고·소재 전략에 영향이 있어요.",
+   "pick": 6
+  },
+  {
+   "id": "glossy-a2012293cb",
+   "title": "Glossy+ Research: A-Frame Brands, Ritual and other brands prioritize new customer acquisition this holiday season",
+   "url": "https://www.glossy.co/research/glossy-research-a-frame-brands-ritual-and-other-brands-prioritize-new-customer-acquisition-this-holiday-season/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Glossy",
+   "cat": "market",
+   "headline": "올 홀리데이 광고, 신규 고객 겨냥 59%로 여전히 우선",
+   "tag": "소비동향",
+   "detail": {
+    "points": [
+     "브랜드·리테일러 종사자의 59%가 올 홀리데이 광고의 주 대상을 신규 고객이라고 답했어요.",
+     "기존 고객이 주 대상이라는 응답은 41%로, 지난해보다 1%p 늘었어요.",
+     "Ritual은 한정 혜택·시즌 상품·사은품으로 재구매를 끌어내라고 조언해요."
+    ],
+    "so_what": [
+     "연말 성수기엔 신규 유입이 늘어나는 구간이라, 신규 확보와 재구매 유도를 함께 설계해 볼 수 있어요.",
+     "비슷한 규모의 브랜드끼리 사은품을 교환하면 비용을 아끼며 서로의 고객층에 닿을 수 있어요.",
+     "AI가 대신 상품을 찾아주는 흐름이 커지면 신규 고객 유입 채널 전략도 달라질 수 있어요."
+    ],
+    "extra": "A-Frame Brands의 Ari Bloom 대표는 홀리데이 기간 전체 고객 중 신규 비중이 20~30% 늘어난다고 봐요. 조사의 표본 수와 방법은 기사에 나오지 않아요. 미국 시장 기준이에요.",
+    "figure": {
+     "type": "bars",
+     "title": "홀리데이 광고의 주 대상 (%)",
+     "unit": "%",
+     "bars": [
+      {
+       "label": "2026 신규 고객",
+       "value": 59
+      },
+      {
+       "label": "2026 기존 고객",
+       "value": 41
+      },
+      {
+       "label": "2025 신규 고객",
+       "value": 60
+      },
+      {
+       "label": "2025 기존 고객",
+       "value": 40
+      }
+     ]
+    },
+    "terms": [
+     {
+      "term": "사은품 증정(GWP)",
+      "meaning": "gift-with-purchase. 상품을 사면 사은품을 주는 판촉 방식이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-07T13:20:08Z",
+   "why": "연말 신규 고객을 재구매 고객으로 바꾸려는 해외 브랜드 전략이 연말 마케팅 계획에 참고가 돼요.",
+   "pick": 5
+  },
+  {
+   "id": "vogue-6d2dedca26",
+   "title": "Gen Z’s Latest Jewelry Obsession? Loose Gems",
+   "url": "https://www.vogue.com/article/gen-zs-latest-jewelry-obsession-loose-gems",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Vogue Business",
+   "cat": "market",
+   "headline": "Z세대의 새 주얼리 관심사는 '나석(루스 젬스톤)'",
+   "tag": "Z세대",
+   "detail": {
+    "points": [
+     "Vogue Business는 Z세대가 세팅하지 않은 보석 원석(루스 젬스톤)에 빠졌다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-07T13:20:08Z",
+   "why": "라이브 경매 등으로 번지는 Z세대 보석 소비 흐름을 주얼리 기획에 참고할 만해요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-fec2255abe",
+   "title": "노스페이스, 이탈리아 커피 브랜드 ‘비알레띠’와 협업",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWXR1eXk1a0xEamNwVUlHcG9Ib1dDWFlmdXhqQmtFaEFYYkpieHlkY1p3am9CbTNtTEhFZkw2dE1acUhlSVg3aUZhckV4ZmQ4djdNZDJ1NzVBRlFDX3dGeHp6SHlVUFNLNnBBTnpjc0Z4bVgxNUU5OElxWUJoaW41QklSSm83UXk0dFN3TUh0eUVHVWtERlhjNEtlTzJlZw?oc=5",
+   "source": "gnews",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "market",
+   "headline": "노스페이스, 이탈리아 커피 브랜드 비알레띠와 협업",
+   "tag": "협업",
+   "detail": {
+    "points": [
+     "어패럴뉴스는 노스페이스가 이탈리아 커피 브랜드 '비알레띠'와 협업한다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-07T13:20:08Z",
+   "why": "아웃도어 브랜드의 이종 업종 협업 사례로 참고할 만해요.",
    "brief": true
   }
  ]
