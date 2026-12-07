@@ -2,128 +2,6 @@
  "schema": 2,
  "items": [
   {
-   "id": "kr-fashionbiz-231434",
-   "title": "나흘 만에 1만명 발길… 무신사스탠다드, 필리핀 1호점 흥행",
-   "url": "https://fashionbiz.co.kr/article/231434",
-   "source": "krsite",
-   "region": "kr",
-   "outlet": "패션비즈",
-   "cat": "retail",
-   "headline": "무신사스탠다드 필리핀 1호점, 나흘 만에 1만명 방문",
-   "tag": "해외진출",
-   "detail": {
-    "points": [
-     "무신사스탠다드가 동남아 첫 오프라인 매장인 필리핀 1호점을 마카티 글로리에타에 열었어요.",
-     "매장은 1층 1,124㎡ 규모이고, 오픈 나흘 만에 누적 방문객이 1만 명을 넘었어요.",
-     "더운 날씨에 맞춘 쿨탠다드 확대와 지프니 팝업, 한류 이벤트로 현지화를 시도했어요."
-    ],
-    "so_what": [
-     "한국 브랜드가 동남아에서 직접 매장을 내는 흐름이 보여요. 해외 확장을 구상한다면 참고할 수 있어요.",
-     "기후에 맞춘 소재 중심 상품과 한류 콘텐츠 활용이 현지화 방식으로 쓰였어요. 해외 상품·마케팅 기획에 참고할 수 있어요.",
-     "방문객 수만 공개됐고 매출은 없어요. 흥행이 실제 판매로 이어졌는지는 더 지켜봐야 할 수 있어요."
-    ],
-    "extra": "무신사스탠다드는 무신사의 모던 베이직 캐주얼웨어 브랜드예요. 이번 매장을 시작으로 필리핀 현지 시장 공략을 본격화하고, 주요 도시로 K-패션 소비 기반을 넓힐 계획이라고 해요.",
-    "figure": {
-     "type": "flow",
-     "title": "필리핀 1호점 현지화 전략",
-     "steps": [
-      "기후 맞춤 상품",
-      "쿨탠다드 확대",
-      "지프니 팝업",
-      "한류 오픈 행사"
-     ]
-    },
-    "terms": []
-   },
-   "collected_at": "2026-11-30T00:11:28Z",
-   "why": "국내 SPA 브랜드가 동남아에 처음 낸 매장이 반응을 얻고 있어 해외 진출을 검토할 때 참고가 돼요",
-   "pick": 7
-  },
-  {
-   "id": "kr-fashionbiz-231436",
-   "title": "북촌에서 만나는 빈폴 37년… ‘한옥 오브 큐리오시티’ 팝업 오픈",
-   "url": "https://fashionbiz.co.kr/article/231436",
-   "source": "krsite",
-   "region": "kr",
-   "outlet": "패션비즈",
-   "cat": "retail",
-   "headline": "빈폴, 북촌 한옥 팝업 '한옥 오브 큐리오시티' 내년 1월 10일까지",
-   "tag": "팝업",
-   "detail": {
-    "points": [
-     "빈폴이 서울 북촌로 재동 36에서 2027년 1월 10일까지 브랜드 체험 팝업을 열어요.",
-     "한옥과 양옥에 니트 설치물, 아카이브 전시, 나만의 빈폴북 만들기 체험을 꾸몄어요.",
-     "서울 케이블 스웨터·머플러 등 팝업 한정 상품을 팔고, 배우 김선호의 오디오 도슨트도 있어요."
-    ],
-    "so_what": [
-     "브랜드 역사와 아카이브를 체험으로 풀어 보여 주는 방식이라, 헤리티지 브랜드의 팝업 기획에 참고할 수 있어요.",
-     "팝업을 FW 캠페인과 묶고 한정 상품을 판매해, 캠페인·매출을 함께 노리는 구조로 볼 수 있어요.",
-     "빈폴은 2027년 하반기 서울 주요 상권에 플래그십 스토어를 열 계획이라, 이번 팝업이 그 준비 단계일 수 있어요."
-    ],
-    "extra": "빈폴은 삼성물산패션부문의 클래식 캐주얼 브랜드로 1989년에 시작했어요. 이번 팝업은 2026년 FW 캠페인 '인투 유어 에센셜'(9월 시작)과 이어져 있어요.",
-    "figure": null,
-    "terms": [
-     {
-      "term": "플래그십 스토어",
-      "meaning": "브랜드를 대표하는 큰 규모의 핵심 매장이에요."
-     },
-     {
-      "term": "아카이브",
-      "meaning": "브랜드가 모아 둔 과거 제품·자료 기록이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-11-30T00:11:28Z",
-   "why": "삼성물산 패션이 한옥 공간에서 헤리티지 팝업을 여는 사례라 브랜드 체험 공간을 기획할 때 참고가 돼요",
-   "pick": 5
-  },
-  {
-   "id": "gnews-f2a97743d1",
-   "title": "Les héritiers d'Armani envisageraient d'acquérir une fraction de la maison de couture à l'occasion d'une cession de participation",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPc3REOXpYQ3BzaDZ0NjVlWmkxVFE1RTlMN2F6Nno3RVhGb1lsS2c2R1VrbXJNQk9ESkZ4N3huc3paRjNqOS1IVGxYY2YxSjJfWEFyTUgzYlR2UFZlUlVURGs5WktxYW00TURXOTBsMElLMzEyQjdmTG1nYVJ1b2gwR3VXRFpDdDdsQmNkOHhMalBnMVdzSEdoNldhVEtvaEpXTXFVa1NjX1hidl9Fb1dqbjdKX0c4cTR2RFpZckpSNzhHSkZtYXQ3cjFwYjRJWUpvZDlHRHZZUC1oLXZYc0JyMS0wWFVMVUpkNXNTRmwxT0kxbTdKYWVCWEhEMHRBbGo5ZlZGbXBOTjk?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (FR)",
-   "cat": "brand",
-   "headline": "아르마니 상속인들, 지분 매각 때 일부 직접 인수 검토",
-   "tag": "지분",
-   "detail": {
-    "points": [
-     "아르마니 상속인들이 지분 매각을 계기로 회사 지분 일부를 직접 인수하는 방안을 검토 중이라고 해요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-11-30T00:11:28Z",
-   "why": "아르마니 지분 매각 구도에 상속인들도 끼어들 수 있어, 럭셔리 업계 M&A 흐름을 볼 때 참고할 만해요",
-   "brief": true
-  },
-  {
-   "id": "gnews-a252a3e953",
-   "title": "글로벌 애슬레저 투톱, 백화점에서 맞불",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQalRNZjNSSUZ3Wk52SjdiR21XT3RtWXU5VzI0dUFoMDZjU0VGdkZZVmkyZ1ZCOWI4ODJCLVZCXzZmeEFGMG9QZGoyZ09KREpCMUROYVhsYTdOcm9Ia0NfTGVvWV8zM1YyLUlBbTlONWZkLTF4eUlwZFllSk5WVGhCRF9R?oc=5",
-   "source": "gnews",
-   "region": "kr",
-   "outlet": "어패럴뉴스",
-   "cat": "retail",
-   "headline": "글로벌 애슬레저 양강, 백화점에서 정면 대결",
-   "tag": "백화점",
-   "detail": {
-    "points": [
-     "글로벌 애슬레저 브랜드 두 곳이 백화점에서 맞붙고 있다고 어패럴뉴스는 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-11-30T00:11:28Z",
-   "why": "애슬레저 브랜드들의 백화점 경쟁이 세지고 있어 매장 위치와 MD를 정할 때 참고할 만해요",
-   "brief": true
-  },
-  {
    "id": "glossy-8a02509104",
    "title": "‘There is still a little bit more risk aversion’: How beauty M&A is shaping up for 2027",
    "url": "https://www.glossy.co/beauty/there-is-still-a-little-bit-more-risk-aversion-how-beauty-ma-is-shaping-up-for-2027/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
@@ -2064,6 +1942,157 @@
    },
    "collected_at": "2026-12-06T20:29:15Z",
    "why": "라이선스 아웃도어 브랜드의 재정비 방향을 보면 경쟁 브랜드 전략 점검에 도움이 돼요.",
+   "brief": true
+  },
+  {
+   "id": "ktnews-1ed6c89609",
+   "title": "무신사 스탠다드 제주점, 11일 만에 거래액 10억 돌파",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=150713",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "retail",
+   "headline": "무신사 스탠다드 제주점, 11일 만에 거래액 10억·방문 4만명",
+   "tag": "매장",
+   "detail": {
+    "points": [
+     "무신사 스탠다드 제주 도남점이 개점 11일 만에 누적 거래액 10억원을 넘겼어요.",
+     "같은 기간 방문객은 4만명을 넘었고, 개점 후 5일간 거래액은 역대 오프라인 매장 중 최고예요.",
+     "첫 구매 고객 중 무신사 구매 이력이 없는 신규 고객이 31%로, 전체 오프라인 매장 평균 24%보다 높았어요."
+    ],
+    "so_what": [
+     "오프라인 매장이 온라인 구매 이력이 없는 새 고객을 끌어오는 통로가 될 수 있어요.",
+     "제주처럼 첫 진출하는 지역에서는 관광객과 현지 수요가 함께 몰려 초기 성과가 커질 수 있어요."
+    ],
+    "extra": "제주 도남점은 11월 26일에 문을 열었고, 12월 6일까지 11일간의 실적이 공개됐어요. 제주 지역 첫 무신사 스탠다드 오프라인 매장이에요.",
+    "figure": {
+     "type": "compare",
+     "title": "첫 구매 고객 중 신규 고객 비중",
+     "before": "전체 오프라인 매장 평균 24%",
+     "after": "제주 도남점 31%",
+     "before_label": "전체 평균",
+     "after_label": "제주 도남점"
+    },
+    "terms": []
+   },
+   "collected_at": "2026-12-07T02:32:38Z",
+   "why": "신규 고객 비중이 31%로 평균보다 높아요. 지방 거점 매장이 새 고객을 모으는 효과를 보여 줍니다.",
+   "pick": 7
+  },
+  {
+   "id": "kr-fashionbiz-231649",
+   "title": "샵리스트 K뷰티 매출, 판매 1년 만에 약 10배… ‘매일 한 품목 100엔’ 코너 인기",
+   "url": "https://fashionbiz.co.kr/article/231649",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션비즈",
+   "cat": "retail",
+   "headline": "일본 샵리스트, K뷰티 일평균 주문액 1년 새 약 10배",
+   "tag": "일본진출",
+   "detail": {
+    "points": [
+     "샵리스트는 한국 화장품 판매 1년 만에 관련 매출이 약 10배로 늘었다고 밝혔어요.",
+     "올해 11월 1~29일 하루 평균 주문액은 지난해 11월의 약 10배, 10월보다 51% 많아요.",
+     "하루 한 품목을 100엔에 파는 코너가 인기예요. 11월 K뷰티 주문의 절반 이상에 이 코너 상품이 들어 있어요."
+    ],
+    "so_what": [
+     "일본에서 낯선 신생 브랜드는 100엔 본품 같은 낮은 문턱의 체험 행사로 첫 구매를 끌어낼 수 있어요.",
+     "한국 본사와 직접 계약해 일본 고객에게 바로 보내는 직송 방식은 일본 진출을 고민하는 브랜드의 선택지가 될 수 있어요.",
+     "이 코너 구매자의 70% 이상이 다른 상품도 함께 샀다는 점은 미끼 상품이 추가 구매로 이어질 수 있음을 보여줘요."
+    ],
+    "extra": "샵리스트 한국 법인인 샵리스트코리아가 한국 신생 화장품 브랜드와 직접 계약해 상품을 공급받아요. 11월 현재 입점 브랜드는 100개가 넘고, 매달 10여 개가 새로 들어와요. 1년간 일본 소비자가 산 상품은 1,000여 종이에요.",
+    "figure": {
+     "type": "flow",
+     "title": "샵리스트 K뷰티 직송 구조",
+     "steps": [
+      "한국 브랜드 본사",
+      "샵리스트코리아 계약",
+      "일본 소비자 직송"
+     ]
+    },
+    "terms": []
+   },
+   "collected_at": "2026-12-07T02:32:38Z",
+   "why": "일본 패션 플랫폼에서 K뷰티 매출이 빠르게 늘고 있어요. 일본 온라인 시장에 진출할 기회를 가늠해 볼 만합니다.",
+   "pick": 5
+  },
+  {
+   "id": "ktnews-66e03645c6",
+   "title": "LCDC HOME, 성수 첫 매장…성장 기반 다진다",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=150714",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "retail",
+   "headline": "에스제이그룹 엘씨디씨홈, 성수에 첫 오프라인 매장 열어",
+   "tag": "매장",
+   "detail": {
+    "points": [
+     "에스제이그룹의 리빙 브랜드 엘씨디씨홈이 서울 성수동에 첫 오프라인 매장을 열었어요.",
+     "지난 5월 론칭 뒤 온라인 중심으로 팔다가, 이번에 처음 상설 매장을 냈어요.",
+     "매장 '더 퍼스트 룸'에서 세라믹 테이블웨어, 홈 프레그런스, 협업 상품 등 80개 스타일을 선보여요."
+    ],
+    "so_what": [
+     "온라인으로 시작한 리빙 브랜드가 성수의 복합문화공간에서 고객과 직접 만나는 방식을 택했어요. 브랜드 철학을 체험시키려는 흐름일 수 있어요.",
+     "패션 회사의 리빙·라이프스타일 확장에서도 성수 같은 상권의 체험형 공간이 브랜드 검증 무대로 쓰일 수 있어요."
+    ],
+    "extra": "매장은 성수동 복합문화공간 엘씨디씨서울 3층에 있어요. 이 공간은 브랜드의 출발점이 된 곳이라고 해요. 원문 전체는 열람하지 못해 확보된 본문 범위에서만 정리했어요.",
+    "figure": null,
+    "terms": [
+     {
+      "term": "홈 프레그런스",
+      "meaning": "디퓨저, 캔들처럼 집 안에 향을 더하는 제품을 말해요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-07T02:32:38Z",
+   "why": "온라인으로 시작한 리빙 브랜드가 오프라인으로 넓히는 사례예요. 패션 회사의 라이프스타일 확장에 참고가 됩니다.",
+   "pick": 4
+  },
+  {
+   "id": "gnews-bed326dccb",
+   "title": "Freitag lève la bâche sur une première boutique à Paris",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUDlqQzVhSUJzRVRxRGZQN2JMdnVVT2QzdnpjMEYxRXFMSkpzQUgtdWoxLVotSG5heDI4U09hbGE2TVZGOTBVVkcwb01OYzlBNkpPUFpqTnBOaGNGcFV0ZjcwRk9iMXp3dmtXb1lqeUxUc25LY0JQVjNqS2d3REFuLXNvTFZObVptUEZTbS1tS0hqV0x6aEpSdEZ4SkJUcXlnanVPT0hn?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (FR)",
+   "cat": "retail",
+   "headline": "프라이탁, 파리에 첫 매장 연다",
+   "tag": "매장",
+   "detail": {
+    "points": [
+     "FashionNetwork(프랑스판)는 프라이탁이 파리에 첫 매장을 연다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-07T02:32:38Z",
+   "why": "업사이클링 가방 브랜드가 파리에 첫 매장을 내요. 해외 주요 도시 진출 흐름으로 볼 만합니다.",
+   "brief": true
+  },
+  {
+   "id": "gnews-849dde9900",
+   "title": "아웃도어 보이스, 더현대 서울 이어 롯데월드몰서 팝업",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90VHE5eFE4OXA3aWhwQmM5TzVvZXByVHFQWDZ1TUZLTTVMeklRZmxxODUwc3kydG5faVpKbjhaWXlQc1NSNzlyYUFDNWhHdnhxRWk0LVhlM3lSMVdnOFdvY2ZCdUJnVlFYbDZjU25iSlRrOU9FU2c?oc=5",
+   "source": "gnews",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "retail",
+   "headline": "아웃도어 보이스, 더현대 서울 이어 롯데월드몰서 팝업",
+   "tag": "팝업",
+   "detail": {
+    "points": [
+     "어패럴뉴스는 아웃도어 보이스가 더현대 서울에 이어 롯데월드몰에서 팝업을 연다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-07T02:32:38Z",
+   "why": "해외 브랜드가 국내 주요 몰에서 팝업을 이어가고 있어요. 팝업 장소 선정에 참고할 만합니다.",
    "brief": true
   }
  ]
