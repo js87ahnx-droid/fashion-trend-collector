@@ -2,193 +2,6 @@
  "schema": 2,
  "items": [
   {
-   "id": "pambianco-d177569100",
-   "title": "Il Gruppo Prada cambia nome: diventa 1913 Group. Bertelli: “Ci impegniamo a coltivare la nostra eredità”",
-   "url": "https://www.pambianconews.com/2026/12/01/il-gruppo-prada-cambia-nome-diventa-1913-group-bertelli-ci-impegniamo-a-coltivare-la-nostra-eredita-502593/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Pambianco (IT)",
-   "cat": "brand",
-   "headline": "프라다 그룹, 사명 '1913 그룹'으로 변경…즉시 적용",
-   "tag": "사명변경",
-   "detail": {
-    "points": [
-     "프라다 그룹이 오늘부터 회사 이름을 '1913 그룹'으로 바꿨어요.",
-     "사명 변경은 공식 발표와 동시에 바로 효력이 생겼어요.",
-     "회사는 그룹의 변화와 넓어진 글로벌 포트폴리오를 담으면서, 뿌리와 가치도 잇겠다고 밝혔어요."
-    ],
-    "so_what": [
-     "그룹 이름만 바뀐 것인지 개별 브랜드명도 바뀌는지는 확인한 내용이 없어요. 거래 문서나 호칭에 쓰는 이름을 점검해 볼 수 있어요.",
-     "여러 브랜드를 묶는 그룹 이름을 따로 세우는 흐름은 우리 회사의 포트폴리오 전략을 생각할 때 참고할 수 있어요."
-    ],
-    "extra": "제목에는 베르텔리(Bertelli)가 유산을 가꾸는 데 힘쓰겠다고 말했다는 내용이 있어요. 다만 본문 전체는 읽지 못해 세부 배경은 담지 못했어요. 1913은 프라다가 시작된 해로 알려져 있어요.",
-    "figure": {
-     "type": "compare",
-     "title": "그룹 이름 변경",
-     "before": "프라다 그룹(Prada Group)",
-     "after": "1913 그룹(1913 Group), 즉시 적용",
-     "before_label": "이전",
-     "after_label": "오늘부터"
-    },
-    "terms": [
-     {
-      "term": "포트폴리오",
-      "meaning": "그룹이 보유하고 운영하는 브랜드들의 묶음을 말해요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-01T16:02:41Z",
-   "why": "포트폴리오를 넓히는 럭셔리 그룹의 재편 신호라 멀티브랜드 전략을 볼 때 참고할 만해요",
-   "pick": 8,
-   "buzz": true
-  },
-  {
-   "id": "ktnews-c2495bfa95",
-   "title": "섬산련, 베트남 부가세 400억 피해 해소 촉구",
-   "url": "https://www.ktnews.com/news/articleView.html?idxno=150574",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "한국섬유신문",
-   "cat": "material",
-   "headline": "섬산련, 베트남 대사에 부가세 환급 지연 해결 요청",
-   "tag": "생산기지",
-   "detail": {
-    "points": [
-     "섬산련이 베트남 진출 한국 섬유패션기업의 부가세 환급 지연 해결을 요청했어요.",
-     "변영만 상근부회장이 1일 부 호 주한 베트남 대사를 만나 환급 정상화에 협조를 당부했어요.",
-     "현지 기업에서 원·부자재를 사는 거래에 쓰는 내국수출입제도 관련 환급이 막힌 상황이에요."
-    ],
-    "so_what": [
-     "베트남에 생산기지가 있거나 임가공을 맡기는 회사라면 현지 부가세 환급 지연이 자금 흐름에 영향을 줄 수 있어요.",
-     "베트남 협력 공장의 원·부자재 조달 구조와 세금 처리 방식을 점검해 볼 수 있어요."
-    ],
-    "extra": "원문 본문은 일부만 확인했어요. 제목에는 피해 규모가 400억이라고 나오지만, 통화와 산정 기준은 본문에서 확인하지 못했어요.",
-    "figure": null,
-    "terms": [
-     {
-      "term": "내국수출입제도",
-      "meaning": "일정 요건을 갖춘 현지 국내 거래를 수출입 거래로 인정해 주는 제도예요."
-     },
-     {
-      "term": "부가세 환급",
-      "meaning": "원재료 구입 때 낸 부가가치세를 나중에 돌려받는 절차예요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-01T16:02:41Z",
-   "why": "베트남에서 생산하는 국내 기업의 자금 흐름과 소싱 비용에 직접 영향을 주는 문제예요",
-   "pick": 6
-  },
-  {
-   "id": "fashionunited_it-b7c6814d20",
-   "title": "Qual è il Color of the year 2027 di Pantone? Ecco Aqua Splash",
-   "url": "https://fashionunited.it/news/moda/qual-e-il-color-of-the-year-2027-di-pantone-ecco-aqua-splash/2026120132395",
-   "source": "feed",
-   "region": "global",
-   "outlet": "FashionUnited (IT)",
-   "cat": "market",
-   "headline": "팬톤 2027 올해의 컬러는 청록빛 '아쿠아 스플래시'",
-   "tag": "트렌드",
-   "detail": {
-    "points": [
-     "팬톤이 2027년 올해의 컬러로 청록 계열 14-4812 아쿠아 스플래시를 골랐어요.",
-     "바다 물빛에서 따온 색으로, 유연함·적응력·자유로운 움직임을 상징한다고 설명해요.",
-     "보시덩(Bosideng)과 불로바(Bulova) 등이 공식 파트너로 참여해 관련 제품을 내놓아요."
-    ],
-    "so_what": [
-     "하이패션·액티브웨어·일상복에 두루 쓸 수 있다고 팬톤이 제안해, 다음 시즌 컬러 기획에 참고할 수 있어요.",
-     "색이 달라 보이는 직물, 반사 크롬 마감, 시폰 같은 가벼운 소재와 잘 맞는다고 해서 소재·마감 기획에도 힌트가 될 수 있어요.",
-     "신발·액세서리에는 포인트 컬러로 제안돼, 부담이 적은 소품부터 시도해 볼 수 있어요."
-    ],
-    "extra": "작년 2026년 올해의 컬러는 팬톤 역사상 첫 흰색인 클라우드 댄서였고, 지루하다거나 시기에 맞지 않는다는 비판이 있었어요. 이번에는 다시 채도 있는 색으로 돌아왔어요. 팬톤은 이 색을 해양 재활용, 수생 생태계 보호 같은 환경 이슈와도 연결해요.",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-01T16:02:41Z",
-   "why": "2027 시즌 컬러 기획과 마케팅 소재로 바로 쓰일 기준 색상이에요",
-   "pick": 5,
-   "buzz": true
-  },
-  {
-   "id": "glossy-ccb995a526",
-   "title": "Instagram Reels and product demos are coming out ahead in creator content",
-   "url": "https://www.glossy.co/beauty/instagram-reels-and-product-demos-are-coming-out-ahead-in-creator-content/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Glossy",
-   "cat": "market",
-   "headline": "크리에이터 콘텐츠, 인스타 릴스·제품 시연이 강세",
-   "tag": "인플루언서",
-   "detail": {
-    "points": [
-     "Glossy가 2026년 1~10월 게시물 2,198건과 캠페인 20건을 분석했어요.",
-     "상위 게시물은 인스타그램이 1,121건으로 가장 많았고, 릴스가 사진·캐러셀보다 좋았어요.",
-     "게시물당 평균 반응은 틱톡이 2,978로 가장 높지만 편차가 커요."
-    ],
-    "so_what": [
-     "성과를 안정적으로 예측해야 하는 캠페인엔 인스타그램 릴스를 중심에 둘 수 있어요.",
-     "틱톡은 위험을 감수하고 폭발적 도달을 노리는 브랜드에 맞을 수 있어요.",
-     "신규 카테고리 진입이나 성분 설명엔 제품 시연 콘텐츠를 늘리고, 협찬 예산 배분도 고민해 볼 수 있어요."
-    ],
-    "extra": "데이터는 Dash Social이 모았고 캠페인은 Glossy 편집팀이 골랐어요. 데이터 제한으로 틱톡 조회수는 집계되지 않았어요. 뷰티 브랜드 중심 분석이라 패션에 그대로 적용하긴 어려울 수 있어요.",
-    "figure": {
-     "type": "bars",
-     "title": "플랫폼별 게시물당 평균 반응",
-     "unit": "건",
-     "bars": [
-      {
-       "label": "틱톡",
-       "value": 2978
-      },
-      {
-       "label": "페이스북",
-       "value": 1819
-      },
-      {
-       "label": "인스타그램",
-       "value": 829
-      },
-      {
-       "label": "유튜브",
-       "value": 193
-      }
-     ]
-    },
-    "terms": [
-     {
-      "term": "캐러셀",
-      "meaning": "사진 여러 장을 옆으로 넘겨 보는 인스타그램 게시물 형식이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-01T16:02:41Z",
-   "why": "크리에이터 마케팅 예산을 어떤 형식과 플랫폼에 나눌지 정할 때 참고가 돼요",
-   "pick": 5
-  },
-  {
-   "id": "gnews-5bbdfe2455",
-   "title": "Les ventes et les bénéfices de Bestseller progressent au cours d’une année difficile",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZW9oNnRkYkNxRzEzVnIzSjA5M0lCRTZHZWpETzRFTjBScmw2NWFYbEdoWjd0WXNldGxPdXRBWjl1R19KWThwTTJKek1jUElsa1BJTTM1bm5NMkZVRDJRSzlabDNhZ3hXSDRWQUZ2SVNDcVIwQTRMTHFnd01rZk16clRsbWt5NzVUUDRBSzhCMVhFMDFfNFZXQVZMQVZ1Y0RfMDlXb1VFcldOYjZfRTNKWXIzWnRGQVNWMkxmODRSTkkzSXVaUFlHNXhCX0s?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (FR)",
-   "cat": "brand",
-   "headline": "베스트셀러, 어려운 한 해에도 매출·이익 늘어",
-   "tag": "실적",
-   "detail": {
-    "points": [
-     "FashionNetwork(FR)는 Bestseller가 어려운 한 해에도 매출과 이익이 늘었다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-01T16:02:41Z",
-   "why": "어려운 업황에서도 실적을 늘린 대형 패션 그룹이라 흐름을 볼 만해요",
-   "brief": true
-  },
-  {
    "id": "pambianco-dc141d3fa0",
    "title": "Per Kering i gioielli valgono oro: l’obiettivo è raddoppiare il business al 2030. E margini a doppia cifra",
    "url": "https://www.pambianconews.com/2026/12/02/per-kering-i-gioielli-valgono-oro-lobiettivo-e-raddoppiare-il-business-al-2030-e-margini-a-doppia-cifra-502731/",
@@ -1986,6 +1799,183 @@
    },
    "collected_at": "2026-12-08T04:22:31Z",
    "why": "내년 명품 시장 회복 정도를 가늠할 수 있어 수입 브랜드 사업 계획을 세울 때 참고가 돼요",
+   "brief": true
+  },
+  {
+   "id": "ktnews-419190be0c",
+   "title": "어메이징크리, 글로벌 6개국 성장판 확대 승부수",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=150778",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "brand",
+   "headline": "어메이징크리, 올해 매출 700억 전망…일본 거점 해외 확대",
+   "tag": "해외진출",
+   "detail": {
+    "points": [
+     "에이엠씨알의 골프웨어 어메이징크리가 올해 매출 700억 원(VAT 포함)을 낼 것으로 보여요.",
+     "전년 매출 603억 원보다 16% 늘어난 수치이고, 내년 목표는 800억 원이에요.",
+     "국내에선 여성 고객을 늘려 체질을 바꿨고, 해외에선 일본을 거점으로 삼아요."
+    ],
+    "so_what": [
+     "프리미엄 골프웨어 성장이 둔해도 여성 고객 확대로 두 자릿수 성장이 가능하다는 사례로 볼 수 있어요.",
+     "일본을 해외 거점으로 삼는 전략은 해외 진출을 준비하는 국내 브랜드에 참고가 될 수 있어요."
+    ],
+    "extra": "원문 전체는 열리지 않아 일부 본문만 근거로 정리했어요. 제목에 나온 6개국의 구체적인 국가와 일정은 확인하지 못했어요.",
+    "figure": {
+     "type": "bars",
+     "title": "어메이징크리 매출 추이",
+     "unit": "억 원",
+     "bars": [
+      {
+       "label": "전년",
+       "value": 603
+      },
+      {
+       "label": "올해 전망",
+       "value": 700
+      },
+      {
+       "label": "내년 목표",
+       "value": 800
+      }
+     ]
+    },
+    "terms": [
+     {
+      "term": "VAT",
+      "meaning": "부가가치세예요. 이번 매출 수치에는 세금이 포함돼 있어요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-08T18:21:00Z",
+   "why": "골프웨어 시장이 둔화하는데도 16% 성장했어요. 여성 고객 확대와 해외 전략을 참고할 만합니다.",
+   "pick": 6
+  },
+  {
+   "id": "glossy-4c700df44a",
+   "title": "Beauty Briefing: Athletes are the new face of fragrance",
+   "url": "https://www.glossy.co/beauty/beauty-briefing-athletes-are-the-new-face-of-fragrance/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Glossy",
+   "cat": "market",
+   "headline": "향수 모델로 운동선수 뜬다…로레알은 부진 브랜드 감원 검토",
+   "tag": "모델",
+   "detail": {
+    "points": [
+     "마담그레이, 아르마프, 솔 데 자네이루 등이 농구·축구·레이싱 선수를 향수 얼굴로 세워요.",
+     "솔 데 자네이루는 3개월 동안 선수 협업을 세 건 했고, 피를루는 올림픽 체조 선수를 첫 앰배서더로 뒀어요.",
+     "로레알이 어반디케이 등 부진 브랜드의 감원을 검토 중이라고 전해졌지만, 인원은 공개되지 않았어요."
+    ],
+    "so_what": [
+     "대형 스포츠 경기 시기에 맞춘 선수 협업은 향수·뷰티 캠페인 기획에서 참고할 만한 방식일 수 있어요.",
+     "선수는 SNS로 대회가 없는 시기에도 팬과 소통해서, 크리에이터형 파트너로 검토해 볼 수 있어요.",
+     "팬텀 올해의 색 같은 트렌드 이슈에 맞춰 빠르게 제품·콘텐츠를 내는 방식도 참고할 수 있어요."
+    ],
+    "extra": "원문은 향수와 선수의 조합이 향기가 주는 추억·향수 감성, 선수의 일상을 엿보고 싶은 팬 심리와 맞는다고 설명해요. 로레알 감원 대상으로 어반디케이, 유스투더피플, 잇코스메틱스가 거론돼요. 팬톤 올해의 색 협업으로 배스앤바디웍스는 캔들을, 메이블린은 메이크업 튜토리얼을 냈어요.",
+    "figure": null,
+    "terms": [
+     {
+      "term": "앰배서더",
+      "meaning": "브랜드를 대표해 알리는 공식 홍보 모델이에요."
+     },
+     {
+      "term": "듀프",
+      "meaning": "비싼 제품과 비슷하게 만든 저렴한 대체품이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-08T18:21:00Z",
+   "why": "향수 광고에 운동선수를 기용하는 흐름이라 국내 브랜드도 모델을 고를 때 참고할 만해요.",
+   "pick": 5
+  },
+  {
+   "id": "fashionunited_it-cfeff69d23",
+   "title": "Aeffe e Pollini: chiesti altri 60 giorni per presentare i piani di ristrutturazione",
+   "url": "https://fashionunited.it/news/business/aeffe-e-pollini-chiesti-altri-60-giorni-per-presentare-i-piani-di-ristrutturazione/2026120732450",
+   "source": "feed",
+   "region": "global",
+   "outlet": "FashionUnited (IT)",
+   "cat": "brand",
+   "headline": "에페·폴리니, 구조조정 최종 신청 기한 60일 연장 요청",
+   "tag": "구조조정",
+   "detail": {
+    "points": [
+     "에페와 자회사 폴리니가 12월 5일 볼로냐 법원에 제출 기한 60일 연장을 신청했어요.",
+     "현재 기한은 12월 9일이고, 위기 해결 수단의 최종 신청서를 내야 해요.",
+     "폴리니는 인수 관심 기업을 추리고, 에페는 경쟁 입찰로 시장 반응을 확인해요."
+    ],
+    "so_what": [
+     "두 회사의 자산이 따로 팔릴 수 있어서, 협업·납품 거래처는 브랜드 운영 주체가 바뀔 가능성을 살펴볼 수 있어요.",
+     "산업 투자자들이 폴리니에 관심을 보여, 이탈리아 패션 자산 인수 움직임이 이어질 수 있어요."
+    ],
+    "extra": "두 회사는 2026년 10월 9일 예비 신청을 냈고, 법원이 임명한 임시 관리인과 협의해 왔어요. Oxy Capital Italia는 에페 자산만 2027년 1월 31일까지 인수하겠다는 구속력 있는 제안을 유지한다고 밝혔어요. 두 회사의 절차는 따로 진행되지만 조율해서 추진해요.",
+    "figure": {
+     "type": "flow",
+     "title": "구조조정 진행 흐름",
+     "steps": [
+      "10/9 예비 신청",
+      "12/5 연장 신청",
+      "인수 제안 선별",
+      "최종 계획안 제출"
+     ]
+    },
+    "terms": [
+     {
+      "term": "구속력 있는 제안",
+      "meaning": "제안자가 조건을 지켜야 하는, 철회하기 어려운 정식 인수 제안이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-08T18:21:00Z",
+   "why": "매각을 진행 중인 에페의 구조조정 일정이 늦어졌어요. 이탈리아 브랜드 인수를 검토한다면 볼 만합니다.",
+   "pick": 5
+  },
+  {
+   "id": "sole24ore-504e3c693c",
+   "title": "Natale 2026, il lusso scommette su un mese di crescita",
+   "url": "https://www.ilsole24ore.com/art/natale-2026-lusso-scommette-un-mese-crescita-AJQdbWcC",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Il Sole 24 Ore (IT)",
+   "cat": "market",
+   "headline": "베인 \"4분기 럭셔리 한 자릿수 성장\"…연말 니치 선물 수요",
+   "tag": "소비동향",
+   "detail": {
+    "points": [
+     "Il Sole 24 Ore는 베인앤컴퍼니가 2026년 4분기 럭셔리 시장이 한 자릿수 성장을 보일 것으로 보고, 이탈리아 멀티브랜드 매장들은 선물용 니치 제품 수요가 늘었다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-08T18:21:00Z",
+   "why": "연말 럭셔리 수요 전망과 니치 선물 수요 흐름을 연말 MD 계획에 참고할 수 있어요.",
+   "brief": true
+  },
+  {
+   "id": "wkorea-f4af087fdd",
+   "title": "새로운 감각을 그려내는 공간, 크롬하츠 신세계백화점 강남점 리뉴얼 오픈",
+   "url": "https://www.wkorea.com/2026/12/08/%ec%83%88%eb%a1%9c%ec%9a%b4-%ea%b0%90%ea%b0%81%ec%9d%84-%ea%b7%b8%eb%a0%a4%eb%82%b4%eb%8a%94-%ea%b3%b5%ea%b0%84-%ed%81%ac%eb%a1%ac%ed%95%98%ec%b8%a0-%ec%8b%a0%ec%84%b8%ea%b3%84%eb%b0%b1%ed%99%94/",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "W코리아",
+   "cat": "retail",
+   "headline": "크롬하츠, 신세계 강남점 매장 44평 규모로 리뉴얼 오픈",
+   "tag": "매장",
+   "detail": {
+    "points": [
+     "W코리아는 크롬하츠가 신세계백화점 강남점 매장을 새로 디자인해 다시 열었다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-08T18:21:00Z",
+   "why": "하이엔드 브랜드가 백화점 매장을 새로 꾸민 사례라 매장 VMD 흐름을 볼 수 있어요.",
    "brief": true
   }
  ]
