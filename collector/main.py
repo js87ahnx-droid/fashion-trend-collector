@@ -1,4 +1,4 @@
-"""3시간마다 진입점: 수집 → 광고 필터 → 중복 제거 → 분류 → 상세 작성 → 저장(대체 반영) → 정리."""
+"""2시간마다 진입점: 수집 → 광고 필터 → 중복 제거 → 분류 → 상세 작성 → 저장(대체 반영) → 정리."""
 from __future__ import annotations
 
 import json
@@ -18,9 +18,9 @@ SOURCES = [("feeds", feeds), ("krsite", krsite), ("gnews", gnews)]
 DATA = Path(os.environ.get("DATA_DIR", Path(__file__).resolve().parents[1] / "data"))
 SKIP_MEMORY = timedelta(days=8)   # 수집 창(48시간)·보관(7일)보다 길게 — 건너뛴 글이 다시 들어오지 않게
 GROUP = {"feed": "feeds"}   # 글의 source 값 → status.sources 키 (krsite·gnews는 이름이 같음)
-DETAIL_PER_RUN = 5            # 회차당 상세 최대 (5×8회 = 하루 40)
-BRIEF_SLOTS = 2               # 그중 brief 글 몫 — pick이 없어 늘 뒤로 밀리므로 먼저 준다
-DETAIL_PER_DAY = 40           # 최근 24시간 상세 호출 상한(성공·근거 부족·실패 모두 셈) — 수동 실행이 겹칠 때의 안전장치
+DETAIL_PER_RUN = 10           # 회차당 상세 최대 (10×12회 = 하루 120). 2026-12-09 사용자 결정으로 5→10 — store.MAX_PER_RUN과 같게
+BRIEF_SLOTS = 4               # 그중 brief 글 몫 — pick이 없어 늘 뒤로 밀리므로 먼저 준다
+DETAIL_PER_DAY = 120          # 최근 24시간 상세 호출 상한(성공·근거 부족·실패 모두 셈) — 수동 실행이 겹칠 때의 안전장치
 FAIL_LIMIT = 2                # 상세가 예외로 이만큼 실패하면 건너뛴 글로 기억
 DAY = timedelta(hours=24)
 
@@ -29,15 +29,18 @@ def pick_for_detail(labeled: list[dict], n: int) -> list[dict]:
     """pick 순으로 정렬된 분류 결과에서 상세 n건. brief 글에 BRIEF_SLOTS자리를 먼저 주고, 남는 자리는 서로 채운다."""
     briefs = [c for c in labeled if c.get("brief")]
     normal = [c for c in labeled if not c.get("brief")]
-    # brief 몫 중 첫 자리는 국내 글(어패럴뉴스 등)에 먼저 — 해외 brief 매체가 많아 국내 소식이 밀리지 않게 (2026-11-14 사용자 결정)
-    kr = next((c for c in briefs if c.get("region") == "kr"), None)
-    if kr is not None:
-        briefs = [kr] + [c for c in briefs if c is not kr]
-    # 자리가 줄면(하루 상한 막판) brief 몫부터 줄인다: 5자리 → brief 2, 4 → 1, 3 이하 → 0 (남으면 아래에서 채움)
+    # 자리가 줄면(하루 상한 막판) brief 몫부터 줄인다: 10자리 → brief 4, 9 → 3, 8 → 2, 7 → 1, 6 이하 → 0 (남으면 아래에서 채움)
     take_b = min(BRIEF_SLOTS, len(briefs), max(0, n - (DETAIL_PER_RUN - BRIEF_SLOTS)))
     take_n = min(n - take_b, len(normal))
     take_b = min(len(briefs), n - take_n)
-    chosen = {id(c) for c in briefs[:take_b] + normal[:take_n]}
+    # brief 자리의 절반(올림)까지는 국내 글(어패럴뉴스 등)에 먼저 — 해외 brief 매체가 많아 국내 소식이 밀리지 않게
+    # (2026-11-14 사용자 결정 "2자리 중 1자리"를 12-09 4자리로 늘리며 같은 비율로). 해외가 모자라면 남은 국내로 채운다.
+    kr = [c for c in briefs if c.get("region") == "kr"]
+    gl = [c for c in briefs if c.get("region") != "kr"]
+    q = min(len(kr), -(-take_b // 2))
+    pick_b = kr[:q] + gl[: take_b - q]
+    pick_b += kr[q: q + take_b - len(pick_b)]
+    chosen = {id(c) for c in pick_b + normal[:take_n]}
     return [c for c in labeled if id(c) in chosen]
 
 

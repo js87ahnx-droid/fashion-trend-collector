@@ -9,7 +9,7 @@ SCHEMA_VERSION = 2
 SOURCES = ("feed", "krsite", "gnews")
 CATS = ("brand", "retail", "market", "material", "people")
 REGIONS = ("kr", "global")
-MAX_PER_RUN = 5
+MAX_PER_RUN = 10   # 회차당 저장 상한 — main.DETAIL_PER_RUN과 같게(작으면 상세를 하고도 저장 못 함, 테스트로 묶음)
 RETENTION = timedelta(days=7)
 SUPERSEDED_RETENTION = timedelta(days=3)
 REQUIRED = ("id", "title", "url", "source", "region", "outlet", "cat", "headline", "tag", "detail", "collected_at")

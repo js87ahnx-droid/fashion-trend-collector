@@ -364,13 +364,13 @@ class Many:
 
 
 def test_daily_cap_counts_calls_not_saves(tmp_path):
-    """S5 AC③ — 24시간 안 상세 호출 38회(저장된 글은 그보다 적어도) + 후보 5건 → 상세 2회만, 이후 40개."""
-    store.save_json(tmp_path / "status.json", {"detail_calls": [store.iso(NOW - timedelta(hours=h % 23 + 0.5)) for h in range(38)]
+    """S5 AC③ / v3 C1⑤ — 24시간 안 상세 호출 118회 + 후보 5건 → 상세 2회만, deferred 3, 이후 120개. 다음 회차는 분류도 안 함."""
+    store.save_json(tmp_path / "status.json", {"detail_calls": [store.iso(NOW - timedelta(hours=h % 23 + 0.5)) for h in range(118)]
                                                 + [store.iso(NOW - timedelta(hours=30))]})
     client = FakeClient(label_all())
     st = main.run(NOW, tmp_path, client, sources=[("feeds", Many(5))])
     assert len(detail_calls_of(client)) == 2
-    assert len(st["detail_calls"]) == 40 and st["run"]["deferred"] == 3        # 30시간 전 기록은 빠짐
+    assert len(st["detail_calls"]) == 120 and st["run"]["deferred"] == 3       # 30시간 전 기록은 빠짐
     client = FakeClient(label_all())
     st = main.run(NOW + timedelta(minutes=5), tmp_path, client, sources=[("feeds", Many(5, prefix="g"))])
     assert client.calls == [] and "하루 상한" in st["run"]["note"]             # 상한이면 분류도 안 함
@@ -415,34 +415,60 @@ def test_two_failures_then_skipped(tmp_path):
     assert client.calls == []
 
 
-def test_brief_gets_two_slots():
-    """S5 AC③-5 — 일반 8 + brief 3 → 상세 5건 중 brief 2, 일반 3."""
-    labeled = [r(f"n{i}", "x") | {"pick": 9 - i} for i in range(8)] + [r(f"b{i}", "y", brief=True) | {"pick": 0} for i in range(3)]
-    got = main.pick_for_detail(labeled, 5)
-    assert [g["id"] for g in got] == ["n0", "n1", "n2", "b0", "b1"]
-    assert [g["id"] for g in main.pick_for_detail(labeled[7:], 5)] == ["n7", "b0", "b1", "b2"]   # 남는 자리는 서로 채움
+def test_brief_gets_four_slots():
+    """S5 AC③-5 / v3 C1① — 일반 16 + brief 6 → 상세 10건 중 brief 4, 일반 6."""
+    labeled = [r(f"n{i}", "x") | {"pick": 19 - i} for i in range(16)] + [r(f"b{i}", "y", brief=True) | {"pick": 0} for i in range(6)]
+    got = [g["id"] for g in main.pick_for_detail(labeled, 10)]
+    assert got == [f"n{i}" for i in range(6)] + ["b0", "b1", "b2", "b3"]
+    assert [g["id"] for g in main.pick_for_detail(labeled[15:], 10)] == ["n15", "b0", "b1", "b2", "b3", "b4", "b5"]   # 남는 자리는 서로 채움
 
 
-def test_brief_first_slot_goes_to_korean():
-    """brief 2자리 중 1자리는 국내 brief(예: 어패럴뉴스)에 먼저 — 해외 brief가 앞에 많아도."""
-    labeled = ([r(f"n{i}", "x") | {"pick": 9 - i} for i in range(5)]
-               + [r(f"g{i}", "해외", brief=True) | {"pick": 0} for i in range(4)]
-               + [r("k0", "국내", brief=True, region="kr", outlet="어패럴뉴스") | {"pick": 0},
-                  r("k1", "국내2", brief=True, region="kr", outlet="어패럴뉴스") | {"pick": 0}])
-    got = [g["id"] for g in main.pick_for_detail(labeled, 5)]
-    assert got == ["n0", "n1", "n2", "g0", "k0"]                       # 국내 1 + 해외 1 (국내가 둘이어도 1자리만 우선)
-    only_global = [c for c in labeled if c["region"] != "kr"]
-    assert [g["id"] for g in main.pick_for_detail(only_global, 5)] == ["n0", "n1", "n2", "g0", "g1"]
+@pytest.mark.parametrize("n,briefs", [(10, 4), (9, 3), (8, 2), (7, 1), (6, 0), (3, 0)])
+def test_brief_share_shrinks_first(n, briefs):
+    """v3 C1② — 자리가 줄면 brief 몫부터 줄인다."""
+    labeled = [r(f"n{i}", "x") | {"pick": 19 - i} for i in range(16)] + [r(f"b{i}", "y", brief=True) | {"pick": 0} for i in range(6)]
+    got = main.pick_for_detail(labeled, n)
+    assert len(got) == n and sum(bool(g.get("brief")) for g in got) == briefs
 
 
-def test_eight_runs_a_day_never_starve(tmp_path):
-    """S5 AC③-6 — 하루 8회차(회차마다 후보 10건) → 회차마다 상세 5건, 0건인 회차 없음."""
+def _kr_mix(n_kr, n_gl, kr_first=True):
+    kr = [r(f"k{i}", f"국내{i}", brief=True, region="kr", outlet="어패럴뉴스") | {"pick": 0} for i in range(n_kr)]
+    gl = [r(f"g{i}", f"해외{i}", brief=True) | {"pick": 0} for i in range(n_gl)]
+    normal = [r(f"n{i}", "x") | {"pick": 19 - i} for i in range(8)]
+    return normal + (kr + gl if kr_first else gl + kr)
+
+
+def _count(got):
+    ids = [g["id"] for g in got]
+    return sum(i.startswith("k") for i in ids), sum(i.startswith("g") for i in ids)
+
+
+@pytest.mark.parametrize("n_kr,n_gl,n,want", [
+    (3, 4, 10, (2, 2)),    # 국내 3건이어도 4자리 중 절반(2)까지만 먼저
+    (1, 4, 10, (1, 3)),
+    (0, 4, 10, (0, 4)),
+    (3, 4, 8, (1, 1)),     # 자리 8 → brief 2 → 국내 1·해외 1 (예전 2자리 규칙과 같음)
+    (3, 1, 10, (3, 1)),    # 해외가 모자라면 남은 국내로 채움
+])
+def test_korean_brief_quota(n_kr, n_gl, n, want):
+    """v3 C1③ — brief 자리의 절반(올림)까지 국내 먼저. 국내 글이 pick 순서상 앞이어도 그 이상은 안 가져감."""
+    assert _count(main.pick_for_detail(_kr_mix(n_kr, n_gl), n)) == want
+    assert _count(main.pick_for_detail(_kr_mix(n_kr, n_gl, kr_first=False), n)) == want
+
+
+def test_twelve_runs_a_day_never_starve(tmp_path):
+    """S5 AC③-6 / v3 C1④ — 하루 12회차(2시간 간격, 회차마다 후보 15건) → 회차마다 상세 10건, 0건인 회차 없음."""
     per_run = []
-    for k in range(8):
+    for k in range(12):
         client = FakeClient(label_all())
-        main.run(NOW + timedelta(hours=3 * k), tmp_path, client, sources=[("feeds", Many(10, prefix=f"r{k}"))])
+        main.run(NOW + timedelta(hours=2 * k), tmp_path, client, sources=[("feeds", Many(15, prefix=f"r{k}"))])
         per_run.append(len(detail_calls_of(client)))
-    assert per_run == [5] * 8
+    assert per_run == [10] * 12
+
+
+def test_store_cap_matches_detail_cap():
+    """v3 C1⑥ — 저장 상한이 상세 상한보다 작으면 상세를 하고도 저장 못 한다."""
+    assert store.MAX_PER_RUN == main.DETAIL_PER_RUN == 10
 
 
 def test_usage_recorded_by_model(tmp_path):
@@ -487,5 +513,5 @@ def test_brief_slots_shrink_first_when_room_is_small():
     labeled = [r(f"n{i}", "x") | {"pick": 9 - i} for i in range(4)] + [r(f"b{i}", "y", brief=True) | {"pick": 0} for i in range(3)]
     assert [g["id"] for g in main.pick_for_detail(labeled, 1)] == ["n0"]
     assert [g["id"] for g in main.pick_for_detail(labeled, 3)] == ["n0", "n1", "n2"]
-    assert [g["id"] for g in main.pick_for_detail(labeled, 4)] == ["n0", "n1", "n2", "b0"]
+    assert [g["id"] for g in main.pick_for_detail(labeled, 4)] == ["n0", "n1", "n2", "n3"]   # v3: 6자리 이하면 brief 몫 0
     assert [g["id"] for g in main.pick_for_detail(labeled[3:], 3)] == ["n3", "b0", "b1"]   # 일반 글이 모자라면 brief로 채움
