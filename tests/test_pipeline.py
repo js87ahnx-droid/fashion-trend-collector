@@ -448,12 +448,19 @@ def _count(got):
     (1, 4, 10, (1, 3)),
     (0, 4, 10, (0, 4)),
     (3, 4, 8, (1, 1)),     # 자리 8 → brief 2 → 국내 1·해외 1 (예전 2자리 규칙과 같음)
+    (3, 4, 9, (2, 1)),     # 자리 9 → brief 3 → 국내 2(올림)·해외 1
     (3, 1, 10, (3, 1)),    # 해외가 모자라면 남은 국내로 채움
 ])
 def test_korean_brief_quota(n_kr, n_gl, n, want):
     """v3 C1③ — brief 자리의 절반(올림)까지 국내 먼저. 국내 글이 pick 순서상 앞이어도 그 이상은 안 가져감."""
     assert _count(main.pick_for_detail(_kr_mix(n_kr, n_gl), n)) == want
     assert _count(main.pick_for_detail(_kr_mix(n_kr, n_gl, kr_first=False), n)) == want
+
+
+def test_korean_brief_keeps_pick_order():
+    """국내 글끼리도 pick(입력) 순서대로 — k0·k1이 먼저, 해외도 g0·g1."""
+    got = [g["id"] for g in main.pick_for_detail(_kr_mix(3, 4), 10)]
+    assert got == [f"n{i}" for i in range(6)] + ["k0", "k1", "g0", "g1"]
 
 
 def test_twelve_runs_a_day_never_starve(tmp_path):
