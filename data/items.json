@@ -2124,6 +2124,113 @@
    "collected_at": "2026-12-09T05:42:32Z",
    "why": "올해 패션대상 수상자로 업계 주목 인물을 확인할 수 있어요",
    "brief": true
+  },
+  {
+   "id": "pambianco-be7cafacd8",
+   "title": "Kering entra (a sorpresa) nel capitale di Willy Chavarria",
+   "url": "https://www.pambianconews.com/2026/12/09/kering-entra-a-sorpresa-nel-capitale-di-willy-chavarria-502969/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Pambianco (IT)",
+   "cat": "brand",
+   "headline": "케링, 윌리 차바리아 소수 지분 인수 확인",
+   "tag": "투자",
+   "detail": {
+    "points": [
+     "케링이 멕시코계 미국인 디자이너 윌리 차바리아의 브랜드 지분 일부를 인수했어요.",
+     "케링은 올해 초 인수했다고 보그 비즈니스에 확인해 줬어요.",
+     "지분율과 인수 금액은 공개되지 않았어요."
+    ],
+    "so_what": [
+     "케링이 큰 인수 대신 개성 있는 디자이너 브랜드에 소수 지분으로 투자하는 흐름을 보여줘요. 신진 브랜드 협업·투자 기회를 볼 때 참고할 수 있어요."
+    ],
+    "extra": "기사는 케링이 이번에 앞서 Icicle에도 투자했다고 전해요. 대형 인수보다 신중한 소규모 투자를 택하는 모습으로 해석해요. 케링은 루카 데 메오가 이끌고 있어요. 원문 전체는 열지 못해 제공된 발췌 기준으로 정리했어요.",
+    "figure": null,
+    "terms": [
+     {
+      "term": "소수 지분",
+      "meaning": "회사 경영권을 갖지 못하는 50% 미만의 지분이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-09T13:46:18Z",
+   "why": "대형 인수 대신 디자이너 브랜드에 지분 투자하는 케링의 새 전략을 엿볼 수 있어요",
+   "pick": 7,
+   "buzz": true
+  },
+  {
+   "id": "ktnews-d883a726f2",
+   "title": "글로벌 브랜드 78%, AI 콘텐츠 활용한다…득실은 제각각",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=150806",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "market",
+   "headline": "패션 광고, AI냐 수작업이냐가 브랜드 신뢰를 좌우",
+   "tag": "AI마케팅",
+   "detail": {
+    "points": [
+     "생성형 AI가 패션·뷰티 업계의 콘텐츠 제작과 마케팅 방식을 바꾸고 있어요.",
+     "프라다와 리바이스는 올해 연말 캠페인에 수작업 애니메이션을 써서 사람의 창의성을 내세웠어요.",
+     "디올은 수작업으로 만든 광고가 AI 제작물이라는 의혹을 받아, 제작 방식이 신뢰의 변수가 됐어요."
+    ],
+    "so_what": [
+     "광고를 AI로 만들었는지, 사람이 만들었는지가 브랜드 신뢰에 영향을 줄 수 있어요. 제작 방식을 어떻게 밝힐지 미리 정해 두면 좋아요.",
+     "브랜드 성격에 따라 AI 활용과 수작업 강조 중 맞는 전략이 다를 수 있어요."
+    ],
+    "extra": "원문 접속이 막혀 일부 본문만 확인했어요. 제목에 나온 '글로벌 브랜드 78%' 수치와 AI 활용의 득실 내용은 확인하지 못해 적지 않았어요.",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-09T13:46:18Z",
+   "why": "AI 광고가 브랜드 신뢰도에 영향을 주는 만큼 콘텐츠 제작 방침을 세울 때 참고할 만해요",
+   "pick": 6
+  },
+  {
+   "id": "vogue-4e33e3f968",
+   "title": "Bourgeois Label Balzac Is Paris’s Next Affordable Luxury Export",
+   "url": "https://www.vogue.com/article/bourgeois-label-balzac-is-pariss-next-affordable-luxury-export",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Vogue Business",
+   "cat": "brand",
+   "headline": "프랑스 컨템포러리 브랜드 발작, 미국·영국 진출 노려",
+   "tag": "해외진출",
+   "detail": {
+    "points": [
+     "Vogue Business는 프랑스 컨템포러리 브랜드 Balzac이 미국·영국 성장을 노린다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-09T13:46:18Z",
+   "why": "명품 가격이 오르면서 커진 중간 가격대 '어포더블 럭셔리' 수요를 살펴볼 수 있어요",
+   "brief": true
+  },
+  {
+   "id": "voguekr-1e65dfd160",
+   "title": "마티유 블라지의 2027 공방 컬렉션 쇼, 방콕 향한다",
+   "url": "https://www.vogue.co.kr/2026/12/09/%eb%a7%88%ed%8b%b0%ec%9c%a0-%eb%b8%94%eb%9d%bc%ec%a7%80%ec%9d%98-2027-%ea%b3%b5%eb%b0%a9-%ec%bb%ac%eb%a0%89%ec%85%98-%ec%87%bc-%eb%b0%a9%ec%bd%95-%ed%96%a5%ed%95%9c%eb%8b%a4/",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "보그코리아",
+   "cat": "market",
+   "headline": "샤넬, 2027 공방 컬렉션 5월 방콕서 다시 선보여",
+   "tag": "패션쇼",
+   "detail": {
+    "points": [
+     "마티유 블라지의 2027 공방 컬렉션 쇼가 방콕에서 열린다고 해요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-09T13:46:18Z",
+   "why": "명품 브랜드가 아시아 시장을 겨냥해 쇼 장소를 고르는 흐름을 볼 수 있어요",
+   "brief": true
   }
  ]
 }
