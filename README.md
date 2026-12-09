@@ -1,10 +1,10 @@
 # 패션 동향 수집함
 
-국내외 패션 업계 소식(BoF·Vogue Business·WWD·국내 패션 산업지 등)을 3시간마다 모아
+국내외 패션 업계 소식(BoF·Vogue Business·WWD·국내 패션 산업지 등)을 2시간마다 모아
 Claude가 한국어로 정리해 주제별로 보여 주는 정적 사이트. [AI 동향 수집함](https://github.com/js87ahnx-droid/ai-trend-collector)의 코드를 복사해 패션용으로 고쳤다(따로 운영).
 
 - 화면: GitHub Pages (`web/index.html` + `data/items.json`·`data/status.json`)
-- 수집: GitHub Actions `17 */3 * * *` → `python -m collector.main` → `data/` 커밋 → Pages 재배포
+- 수집: GitHub Actions `17 */2 * * *` → `python -m collector.main` → `data/` 커밋 → Pages 재배포
 
 ## 설정
 
@@ -66,7 +66,7 @@ User-Agent는 `fashion-trend-news/1.0 (+https://github.com/js87ahnx-droid)` — 
 | 출처별·매체별 실패 격리 | `collector/main.py` 수집 루프, 각 출처 `fetch`의 매체 루프 |
 | 매체별 건수·실패 사유 | `data/status.json`의 `sources.*.outlets`, 화면 하단 "수집 상태" |
 | LLM 호출 | 분류 회차당 1회(Opus), 상세 글마다 1회(Sonnet, web fetch 1회·4천 토큰) |
-| 비용 상한 | 회차당 상세 5건(그중 brief 2자리, `main.DETAIL_PER_RUN`·`BRIEF_SLOTS`), 최근 24시간 40회(`DETAIL_PER_DAY`, 실패 포함) |
+| 비용 상한 | 회차당 상세 10건(그중 brief 4자리, 국내 글이 그 절반까지 먼저 — `main.DETAIL_PER_RUN`·`BRIEF_SLOTS`, 저장 상한 `store.MAX_PER_RUN`도 10), 최근 24시간 120회(`DETAIL_PER_DAY`, 실패 포함). 2026-12-09 사용자 결정으로 약 2배 |
 | 사용량 기록 | `status.json`의 `run.usage`(모델별 토큰) · `usage_24h`(최근 24시간) |
 | 계속 실패하는 글 | 상세 예외 2번이면 건너뜀(`data/failures.json` → `skipped.json`) |
 | 보관 | 7일(`store.RETENTION`), 대체된 글은 3일 |
