@@ -1977,6 +1977,153 @@
    "collected_at": "2026-12-08T18:21:00Z",
    "why": "하이엔드 브랜드가 백화점 매장을 새로 꾸민 사례라 매장 VMD 흐름을 볼 수 있어요.",
    "brief": true
+  },
+  {
+   "id": "fashionunited_it-a7dc44bb5a",
+   "title": "Pinterest Predicts 2027: da \"Extradressed\" a \"Plaidstruck\", cosa devono pianificare i retailer della moda",
+   "url": "https://fashionunited.it/news/moda/pinterest-predicts-2027-da-extradressed-a-plaidstruck-cosa-devono-pianificare-i-retailer-della-moda/2026120832457",
+   "source": "feed",
+   "region": "global",
+   "outlet": "FashionUnited (IT)",
+   "cat": "market",
+   "headline": "핀터레스트 2027 예측: 엑스트라드레스드·체크 주목",
+   "tag": "트렌드",
+   "detail": {
+    "points": [
+     "핀터레스트는 2027년을 알고리즘 유행보다 자기 스타일을 만드는 소비자의 해로 봐요.",
+     "가장 상업성이 큰 트렌드로 2010년대 블로거풍의 화려한 엑스트라드레스드를 꼽았어요.",
+     "화려한 체크·타탄 중심의 플레이드스트럭도 주요 트렌드이고, 젤리 체크 네일 저장이 3,570% 늘었어요."
+    ],
+    "so_what": [
+     "완성된 룩을 내놓기보다 포인트 아이템, 액세서리, 편한 베이직을 함께 구성해 고객이 고르게 할 수 있어요.",
+     "엑스트라드레스드와 체크는 액세서리 등 일부 아이템부터 소규모로 시험해 볼 수 있어요.",
+     "구매 전 검색의 96%에 브랜드명이 없어서, 구매 전 단계에서 노출되는 콘텐츠 전략이 중요할 수 있어요."
+    ],
+    "extra": "핀터레스트는 매달 800억 건이 넘는 이용자 신호를 바탕으로 해마다 예측을 내놓아요. 이번 리포트는 2027년 트렌드 21개를 꼽았고, 패션 외에 홈·푸드·여행 항목도 있어요. 지난 7년간 적중률이 약 90%라고 회사 측은 주장해요.",
+    "figure": {
+     "type": "bars",
+     "title": "핀터레스트 2027 트렌드 관련 증가율",
+     "unit": "%",
+     "bars": [
+      {
+       "label": "젤리 체크 네일 저장",
+       "value": 3570
+      },
+      {
+       "label": "펜던트 벨트체인 저장",
+       "value": 260
+      },
+      {
+       "label": "사이버 시길리즘 저장",
+       "value": 230
+      },
+      {
+       "label": "스코티시 워크웨어 클릭",
+       "value": 155
+      },
+      {
+       "label": "맥시 슬립스커트 클릭",
+       "value": 130
+      },
+      {
+       "label": "2010년대 패션 검색",
+       "value": 125
+      }
+     ]
+    },
+    "terms": [
+     {
+      "term": "아웃바운드 클릭",
+      "meaning": "핀터레스트에서 판매처나 브랜드 사이트로 넘어가는 클릭이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-09T05:42:32Z",
+   "why": "내년 상품 기획에 참고할 소비자 검색 기반 트렌드 키워드를 정리했어요",
+   "pick": 5
+  },
+  {
+   "id": "kr-fashionbiz-231726",
+   "title": "서울시, ‘2027 F/W 서울패션위크’ 참가 브랜드 선정 결과 발표",
+   "url": "https://fashionbiz.co.kr/article/231726",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션비즈",
+   "cat": "market",
+   "headline": "서울시, 2027 F/W 서울패션위크 20개 브랜드 선정",
+   "tag": "패션위크",
+   "detail": {
+    "points": [
+     "서울시가 2027 F/W 서울패션위크에 설 브랜드 총 20곳을 발표했어요.",
+     "런웨이 패션쇼는 17개 브랜드이고, 프레젠테이션 쇼는 켈리신·드마크·비뮈에트 3곳이에요.",
+     "행사는 2027년 3월 9일부터 14일까지 DDP 등 서울 곳곳에서 열려요."
+    ],
+    "so_what": [
+     "곽현주컬렉션, 이상봉, 한나신 등 참가 브랜드를 미리 확인해 시즌 트렌드 조사나 협업 후보를 챙겨볼 수 있어요.",
+     "3월 행사 전에 바이어 초청, 홍보, 촬영 일정을 준비하는 데 참고할 수 있어요."
+    ],
+    "extra": "서울시는 서울 소재 패션 브랜드를 발굴해 세계적인 브랜드로 키우겠다는 취지를 밝혔어요. 글로벌 패션 브랜드 육성 사업 참여 브랜드와 기업쇼는 따로 공지할 예정이고, 오프쇼 브랜드는 이번 발표에 들어 있지 않아요. 참가 브랜드 간담회는 12월 넷째 주에 열려요.",
+    "figure": null,
+    "terms": [
+     {
+      "term": "프레젠테이션 쇼",
+      "meaning": "런웨이 대신 전시나 발표 형식으로 새 컬렉션을 보여주는 방식이에요."
+     },
+     {
+      "term": "오프쇼",
+      "meaning": "공식 일정 밖에서 브랜드가 따로 여는 패션쇼예요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-09T05:42:32Z",
+   "why": "내년 서울패션위크 참가 디자이너 브랜드를 미리 확인해 협업·바잉에 참고할 수 있어요",
+   "pick": 4
+  },
+  {
+   "id": "vogue-d7ba3fe893",
+   "title": "The Menswear Brand That Charges a $12,000 Membership Fee",
+   "url": "https://www.vogue.com/article/the-menswear-brand-that-charges-a-dollar12000-membership-fee",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Vogue Business",
+   "cat": "brand",
+   "headline": "가입비 1만2000달러 받는 남성복 브랜드 NB44, 확장 가능할까",
+   "tag": "멤버십",
+   "detail": {
+    "points": [
+     "Vogue Business는 NB44가 1만2000달러 가입비를 내는 회원에게만 고급 남성복을 파는 멤버십 클럽을 만들었다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-09T05:42:32Z",
+   "why": "회원제로만 파는 럭셔리 남성복 모델이라 판매 방식 실험 사례로 볼 만해요",
+   "brief": true
+  },
+  {
+   "id": "gnews-28a72cb857",
+   "title": "조동주·최범석 대표, 대한민국 패션대상 '대통령표창' 수상",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GMWdpV0hmekdrNWJ0a3pOV3Z3UnUtdDZUVGo3R3NibXV2d3daS1hSdVkzeFBwSHEzd0hqYkVJcHgyQXo5V0ZPT2pXWnpCSzdSUkJWeXRzbUNfcTg1N1VYOU13Nks4QTVtNzdRTnhSWC16UnFidnc?oc=5",
+   "source": "gnews",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "people",
+   "headline": "조동주·최범석 대표, 패션대상 대통령표창 수상",
+   "tag": "수상",
+   "detail": {
+    "points": [
+     "어패럴뉴스는 조동주·최범석 대표가 대한민국 패션대상에서 '대통령표창'을 받았다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-09T05:42:32Z",
+   "why": "올해 패션대상 수상자로 업계 주목 인물을 확인할 수 있어요",
+   "brief": true
   }
  ]
 }
