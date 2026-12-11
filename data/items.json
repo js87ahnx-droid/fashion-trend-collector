@@ -2,132 +2,6 @@
  "schema": 2,
  "items": [
   {
-   "id": "glossy-6834a0b982",
-   "title": "Luxury Briefing: Can Dior and Chanel turn cultural hype into sales?",
-   "url": "https://www.glossy.co/fashion/luxury/luxury-briefing-dior-chanel-cultural-relevance-2027/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Glossy",
-   "cat": "market",
-   "headline": "디올·샤넬, 대형 쇼의 화제성을 매출로 잇는 시험대",
-   "tag": "럭셔리",
-   "detail": {
-    "points": [
-     "디올이 더블린에서 2027 프리폴 쇼를 열었고, 현지 백화점 브라운 토마스는 행사 전부터 매출이 늘었어요.",
-     "Traackr 데이터에서 10월 샤넬이 크리에이터 마케팅 가치 점유율 7.5%로 1위, 루이 비통이 7.45%로 2위예요.",
-     "케링은 12억 유로 규모 주얼리 사업을 2030년까지 두 배로 키우겠다고 밝혔어요."
-    ],
-    "so_what": [
-     "대형 쇼의 효과는 현지 매장 준비에서 갈릴 수 있어요. 디올은 인력 지원, 상품 진열, 옥외광고를 쇼에 맞춰 함께 움직였어요.",
-     "명품 노출이 너무 많으면 오히려 구매 욕구가 줄 수 있어요. 화제성보다 제품에 들인 공을 보여 주는 소통이 중요해질 수 있어요.",
-     "협찬 콘텐츠 가치는 줄고 자발적 콘텐츠는 늘었어요. 소규모·중간 크리에이터 활용도 검토할 만해요."
-    ],
-    "extra": "더블린 행사 패널은 웰니스 소비, 리세일 확산, 제품 수명에 대한 관심을 명품 수요의 변수로 꼽았어요. McKinsey는 2027년 미국 명품 매출이 3~5% 늘고, 유럽과 중국은 0~2% 늘 것으로 봤어요.",
-    "figure": {
-     "type": "bars",
-     "title": "2027년 명품 매출 성장 전망(McKinsey, 상단 기준)",
-     "unit": "%",
-     "bars": [
-      {
-       "label": "미국",
-       "value": 5
-      },
-      {
-       "label": "유럽·중국",
-       "value": 2
-      }
-     ]
-    },
-    "terms": [
-     {
-      "term": "VIT",
-      "meaning": "Traackr가 쓰는 지표로, 크리에이터 콘텐츠의 노출·영향력·신뢰를 합산한 값이에요."
-     },
-     {
-      "term": "프리폴",
-      "meaning": "가을 시즌 전에 선보이는 중간 시즌 컬렉션이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-04T09:40:23Z",
-   "why": "쇼·이벤트로 얻은 화제성을 실제 매출로 연결하는 럭셔리 브랜드의 고민을 살펴볼 수 있어요.",
-   "pick": 5
-  },
-  {
-   "id": "pambianco-edb15c6bf6",
-   "title": "Gli Usa impattano ancora sull’eyewear italiano. Ma si riduce il calo dell’export",
-   "url": "https://www.pambianconews.com/2026/12/03/gli-usa-impattano-ancora-sulleyewear-italiano-ma-si-riduce-il-calo-dellexport-502826/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Pambianco (IT)",
-   "cat": "material",
-   "headline": "이탈리아 안경 수출 1~8월 34.6억유로, 1.3% 줄어…감소 폭은 줄어",
-   "tag": "수출",
-   "detail": {
-    "points": [
-     "2026년 1~8월 이탈리아 안경 업계 수출액은 34.6억유로예요.",
-     "전년 같은 기간보다 1.3% 줄었어요.",
-     "6월 말에는 2.7% 감소였어요. 감소 폭이 줄었어요."
-    ],
-    "so_what": [
-     "미국 시장이 여전히 이탈리아 안경 수출에 부담이라는 점에서, 안경·선글라스를 수입하거나 협업하는 회사는 미국 수요 흐름을 함께 볼 수 있어요."
-    ],
-    "extra": "수치는 이탈리아 안경 업계 단체 Anfao의 최신 자료에 담긴 내용이에요. 수출 품목은 안경테, 선글라스, 렌즈를 포함해요. 원문 전체는 열람하지 못해 국가별 상세 수치는 확인하지 못했어요.",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-04T09:40:23Z",
-   "why": "미국 관세 영향이 아이웨어 수출에 계속 미치고 있어, 대미 수출 전략을 짤 때 참고할 만해요.",
-   "pick": 4
-  },
-  {
-   "id": "gnews-da32f3680d",
-   "title": "Inside Kering’s Designer Reset",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdERkLUh0VHhmODVVLVgza1E1aHlsYXJzN0p6R3dSd2xaX3FSV2VYdTV3dTVlZDJGTXB1MkFHVHFmejZORzRjQTVtbmRIOWJOMWZLMkUwLUtPaXRUZk5zOFhEVmdRYmd1RmJKdnJSMk9QbUgzUTE3Q2ZVcDVEYUdMT0k2SGR3LVU?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "The Business of Fashion",
-   "cat": "brand",
-   "headline": "케링의 디자이너 재정비, 그 속사정",
-   "tag": "디자이너",
-   "detail": {
-    "points": [
-     "케링의 디자이너 재정비를 안에서 들여다본 기사예요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-04T09:40:23Z",
-   "why": "케링이 브랜드 디자이너들을 재정비하는 흐름을 이해하는 데 도움이 돼요.",
-   "buzz": true,
-   "brief": true
-  },
-  {
-   "id": "gnews-83cd1506bd",
-   "title": "압소바 × 마이멜로디, 롯데백화점 동탄점 팝업스토어 오픈",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91RXR0cWtOY2JVNXJMV2EyLU9EdWlmQUJsb1FHSFZMelVBeExuZDVqWjdDNlZPRjhqaFdCSXFWczNBaTVXZWhtM0k1TmNoMHkxS3c1VjgxLUhueVUxQ29tT1FrOGRxN3BsaGctU3p6M082eEMyalE?oc=5",
-   "source": "gnews",
-   "region": "kr",
-   "outlet": "어패럴뉴스",
-   "cat": "retail",
-   "headline": "압소바×마이멜로디, 롯데백화점 동탄점 팝업 오픈",
-   "tag": "팝업",
-   "detail": {
-    "points": [
-     "어패럴뉴스는 압소바와 마이멜로디가 협업해 롯데백화점 동탄점에 팝업스토어를 열었다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-04T09:40:23Z",
-   "why": "아동복 브랜드가 캐릭터 IP로 백화점 팝업을 여는 사례예요.",
-   "brief": true
-  },
-  {
    "id": "kr-fashionn-63382",
    "title": "자라의 인디텍스, 2026년 9개월 누적 매출 8.4% 증가한 43조6천500억원 기록",
    "url": "https://www.fashionn.com/board/read_new.php?table=1025&number=63382",
@@ -2643,6 +2517,275 @@
    },
    "collected_at": "2026-12-10T22:53:33Z",
    "why": "미국 연말 소비 규모를 가늠할 수 있어 미국에 수출하거나 진출하려는 회사가 참고할 만해요",
+   "brief": true
+  },
+  {
+   "id": "ktnews-4bbd97dc51",
+   "title": "EU, 모피 전면 금지 결국 보류했다…2033년 자율 퇴출 제안",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=150887",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "material",
+   "headline": "EU, 모피 전면 금지 보류…2033년 말까지 자율 퇴출 제안",
+   "tag": "규제",
+   "detail": {
+    "points": [
+     "EU 집행위원회가 12월 9일 시민발의안 '퍼 프리 유럽'의 후속 정책을 발표했어요.",
+     "모피용 동물 사육을 2033년 말까지 업계가 스스로 접도록 촉구했어요.",
+     "EU 차원의 전면 금지 입법은 보류됐어요."
+    ],
+    "so_what": [
+     "유럽 모피 사육이 줄어들 전망이라, 모피 소재를 쓰는 상품은 장기적으로 조달 불확실성을 점검해 볼 수 있어요.",
+     "전면 금지는 아니어도 동물복지 기준이 강해지는 흐름이라, 모피 대체 소재 기획을 미리 검토할 수 있어요."
+    ],
+    "extra": "'퍼 프리 유럽'은 모피 사육 금지를 요구한 유럽 시민 서명 운동이에요. 집행위는 기존 사육시설을 개선하는 것만으로는 동물복지 문제를 풀기 어렵다고 본 것으로 전해져요. 회원국에는 시설 폐쇄, 업종 전환, 노동자 재교육 등을 지원하라고 권고한 것으로 보여요. 수집된 본문이 일부라 세부 내용은 원문 확인이 필요해요.",
+    "figure": {
+     "type": "flow",
+     "title": "EU 모피 정책 흐름",
+     "steps": [
+      "시민발의안 제기",
+      "12/9 후속 정책",
+      "전면 금지 보류",
+      "2033년 말 자율 퇴출"
+     ]
+    },
+    "terms": []
+   },
+   "collected_at": "2026-12-11T15:01:21Z",
+   "why": "유럽 모피 산업이 줄어들 수밖에 없어 퍼 소재 소싱과 대체 소재 계획을 다시 볼 때예요.",
+   "pick": 6
+  },
+  {
+   "id": "kr-fashionn-63463",
+   "title": "팬톤, 2027 올해의 컬러! 평온함과 활력 ‘아쿠아 스플래시’ 선정",
+   "url": "https://www.fashionn.com/board/read_new.php?table=1006&number=63463",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션엔",
+   "cat": "market",
+   "headline": "팬톤 2027 올해의 컬러는 블루그린 '아쿠아 스플래시'",
+   "tag": "트렌드",
+   "detail": {
+    "points": [
+     "팬톤이 2027 올해의 컬러로 PANTONE 14-4812 아쿠아 스플래시를 골랐어요.",
+     "블루의 평온함에 그린의 치유·조화를 더한, 물에서 따온 블루그린 색이에요.",
+     "변화 속 유연성, 회복과 재충전, 지속가능성의 메시지를 담았어요."
+    ],
+    "so_what": [
+     "패션에서는 개성과 자유로운 자기표현의 색으로 제안돼, 2027년 컬러 기획 때 참고할 수 있어요.",
+     "뷰티·인테리어·패키지 등 여러 분야로 제안된 색이라, 협업이나 마케팅 컬러 테마로 쓸 수 있어요.",
+     "해양 자원 재활용과 생태계 보호 메시지가 담겨, 친환경 콘셉트 캠페인과 엮어 볼 수 있어요."
+    ],
+    "extra": "팬톤은 매년 올해의 컬러를 발표하고, 업계가 이를 트렌드 참고로 삼아요. 론칭 행사는 마이애미, 상하이, 서울, 뭄바이 4곳에서 열려요. 서울 행사는 12월 11일 JW 메리어트 동대문 스퀘어 서울에서 진행돼요.",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-11T15:01:21Z",
+   "why": "내년 컬러 기획과 마케팅 비주얼 방향을 정할 때 기준으로 삼기 좋은 발표입니다.",
+   "pick": 6
+  },
+  {
+   "id": "fashionunited_it-5f92e69c3f",
+   "title": "Tendam (Cortefiel) acquisisce il 65% di Silbon",
+   "url": "https://fashionunited.it/news/business/tendam-cortefiel-acquisisce-il-65-di-silbon/2026121032487",
+   "source": "feed",
+   "region": "global",
+   "outlet": "FashionUnited (IT)",
+   "cat": "brand",
+   "headline": "코르테필 모회사 텐담, 스페인 실본 지분 65% 인수 합의",
+   "tag": "인수",
+   "detail": {
+    "points": [
+     "텐담이 코르도바 기반 패션 브랜드 실본의 지분 65% 인수에 합의했어요.",
+     "금액은 공개되지 않았고, 규제 승인을 거쳐 2027년 1분기 완료가 목표예요.",
+     "실본은 매출 8,900만 유로에 매장 약 150개이고, 창업자 CEO가 계속 이끌어요."
+    ],
+    "so_what": [
+     "텐담이 새 대주주 아래에서 인수로 몸집을 키우는 전략을 시작했어요. 다른 중견 브랜드 인수도 이어질 수 있어요.",
+     "인수 뒤에도 실본이 브랜드 정체성과 독립 운영을 유지한다고 해요. 색이 뚜렷한 브랜드가 인수 대상이 될 수 있어요."
+    ],
+    "extra": "텐담은 2025년 7월 말 아랍에미리트의 2PointZero(구 Multiply Group)가 최대주주가 된 뒤 새 성장 전략을 추진해요. 이번이 그 전략의 첫 인수예요. 2PointZero가 키우는 수직 계열 리테일 부문 강화도 목표예요. 텐담의 2025 회계연도 순매출은 14억 6,730만 유로였어요.",
+    "figure": null,
+    "terms": [
+     {
+      "term": "수직 계열 리테일",
+      "meaning": "기획·생산부터 유통·판매까지 한 그룹이 직접 맡는 소매 사업 방식이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-11T15:01:21Z",
+   "why": "유럽 중가 패션 그룹이 인수로 브랜드를 늘리는 흐름이라 포트폴리오 전략에 참고가 됩니다.",
+   "pick": 5
+  },
+  {
+   "id": "glossy-5cc687d4c0",
+   "title": "Luxury Briefing: Luxury fashion’s new buyers are betting on a market in crisis",
+   "url": "https://www.glossy.co/fashion/luxury/luxury-briefing-luxury-fashion-new-owners-frasers-marc-jacobs/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Glossy",
+   "cat": "brand",
+   "headline": "럭셔리 불황 속 리테일러·라이선스사가 브랜드 인수 확대",
+   "tag": "인수",
+   "detail": {
+    "points": [
+     "Frasers Group이 Harvey Nichols를 £43.3 million에 인수하고 Hugo Boss 지분을 50.08%로 늘렸어요.",
+     "G-III와 WHP Global은 LVMH에서 Marc Jacobs를 인수해 50대50 합작사로 운영해요.",
+     "Kering은 Willy Chavarria 등에 소수 지분 투자를 이어가며 주얼리 확장도 노려요."
+    ],
+    "so_what": [
+     "불황기엔 리테일러와 라이선스 전문사가 새 주인이 될 수 있어요. 브랜드 운영 방식이 도매·라이선스 중심으로 바뀔 수 있어요.",
+     "유통 확대와 할인은 브랜드 희소성을 떨어뜨릴 수 있어요. 상위 고객의 반응을 살피는 게 중요할 수 있어요.",
+     "중산층이 더 저렴한 쪽으로 옮겨 가는 만큼 접근 가능한 가격대 라인의 기회가 커질 수 있어요."
+    ],
+    "extra": "사모펀드는 기존 패션 투자 회수에 어려움을 겪고 있고, 국부펀드도 더 신중해졌다고 해요. 이 빈틈을 리테일러와 브랜드 관리사가 채우고 있어요. 다만 Frasers의 럭셔리 부문 영업이익은 40.4% 줄었어요.",
+    "figure": {
+     "type": "compare",
+     "title": "Marc Jacobs 새 운영 구조",
+     "before": "LVMH가 브랜드를 직접 소유하고 운영",
+     "after": "G-III·WHP 50대50 합작사가 소유, G-III가 판매 운영",
+     "before_label": "인수 전",
+     "after_label": "인수 후"
+    },
+    "terms": [
+     {
+      "term": "라이선스",
+      "meaning": "브랜드 이름을 쓰고 제품을 만들어 팔 권리를 계약으로 주는 방식이에요."
+     },
+     {
+      "term": "합작사(JV)",
+      "meaning": "두 회사가 함께 지분을 갖고 세운 회사예요."
+     },
+     {
+      "term": "소수 지분 투자",
+      "meaning": "경영권 없이 일부 지분만 사는 투자예요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-11T15:01:21Z",
+   "why": "불황에 브랜드를 사들이는 흐름이라 라이선스·인수 전략을 세울 때 참고가 됩니다.",
+   "pick": 5
+  },
+  {
+   "id": "glossy-c47a809d84",
+   "title": "Lola Blankets have made $300 blankets into a coveted accessory. But are they worth it?",
+   "url": "https://www.glossy.co/pop/lola-blankets-have-made-300-blankets-into-a-coveted-accessory-but-are-they-worth-it/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Glossy",
+   "cat": "market",
+   "headline": "롤라 블랭킷, 스탠리컵처럼 '갖고 싶은 담요'가 되다",
+   "tag": "소비트렌드",
+   "detail": {
+    "points": [
+     "롤라 블랭킷은 125~425달러 담요를 명품 가방처럼 갖고 싶은 물건으로 만들었어요.",
+     "셀레나 고메즈의 Rare Beauty와 한정 협업을 냈고, 파우치를 블러시·향수와 묶어 팔아요.",
+     "2025년에 100만 장 넘게 팔렸고, 주 고객은 25~50세 여성이에요."
+    ],
+    "so_what": [
+     "일상 소품도 셀럽 노출과 협업이 더해지면 상징템이 될 수 있어요. 폴리에스터 소재인데도 높은 가격이 통했다는 점이 눈에 띄어요.",
+     "뷰티 브랜드와 리빙 소품을 묶은 한정 번들은 협업 기획에 참고할 만해요.",
+     "Pinterest가 2027년 흐름으로 꼽은 '집에서의 편안함'은 홈·라운지 상품 기획에 단서가 될 수 있어요."
+    ],
+    "extra": "롤라는 2021년 형제가 만든 브랜드로 Nordstrom, Bloomingdale's에서 팔아요. 뉴욕 양키스 공식 담요 파트너이고, 2026년 9월 뉴욕패션위크에서는 담요를 스톨처럼 보여 줬어요. 다만 2025년 Wirecutter 리뷰는 세탁 후 부드러움이 줄었다고 평가했어요.",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-11T15:01:21Z",
+   "why": "생활용품을 프리미엄 상징템으로 만든 사례라 굿즈·라이프스타일 기획에 참고할 만합니다.",
+   "pick": 4
+  },
+  {
+   "id": "vogue-d9f4e51e7b",
+   "title": "Beauty Dealmakers Are Done Overpaying For Hype. What’s Next?",
+   "url": "https://www.vogue.com/article/beauty-dealmakers-are-done-overpaying-for-hype-whats-next",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Vogue Business",
+   "cat": "brand",
+   "headline": "뷰티 M&A, 2026년 둔화…'화제성 프리미엄' 시대 끝나",
+   "tag": "투자",
+   "detail": {
+    "points": [
+     "Vogue Business는 뷰티 업계 인수합병이 화제성만 보고 비싸게 값을 쳐주던 시대가 끝났다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-11T15:01:21Z",
+   "why": "뷰티 브랜드를 사고팔 때 기준이 바뀌고 있어 투자 유치나 매각 전략에 참고가 됩니다.",
+   "brief": true
+  },
+  {
+   "id": "gnews-ef9133ad21",
+   "title": "How ‘Girlification’ Took Over Sportswear",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRC1LTmltcktUX3prQ1lLUDNtaUFNWU5iVFBpa3k1UW13ZS1LUExmVHR5QmlVWkZsN2RxZmZQZXdCSldFYXVWcFNneDExSEllang1Y0FBTUxwZUl0Y29IdlYzaU9tSjdvNmxGQnpPb0l6V3FTdGJOaU5hTFRpV0RZVlpueHhlMERsOUt1TXBIYWo2VTNjTFU0TFlUb0hOanVhMm8xYkVpbm80RVZDZThNQ1ZJYm81SGUzLWQ5Z0V3?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "The Business of Fashion",
+   "cat": "market",
+   "headline": "스포츠웨어를 휩쓴 '걸리피케이션' 트렌드",
+   "tag": "트렌드",
+   "detail": {
+    "points": [
+     "The Business of Fashion은 '걸리피케이션'이 스포츠웨어를 휩쓸었다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-11T15:01:21Z",
+   "why": "스포츠웨어가 여성 소비자 쪽으로 옮겨 가는 흐름이라 애슬레저 기획에 참고가 돼요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-1a588551dc",
+   "title": "Goyard passe en tête du classement Rebag 2026, devant Hermès",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYmlVR0NXNmpBTFNTRmpJU1ZSVWRmUFRZRjYwcjdVUWtsbnlRZWhuOTE4RTlTT3dsd0VMQVlZRlFsRS0tcEx3ZnM4enlWdUl1Y1o4VHBhLXFUMy1PTS1Fc1ZNMGMzdVgyZVV1dmhfRXpkQ0ZGTGViZHJIM3d1cF9acGZ4UkZZT3c1Y0s4bUR5MTdJU25ELUJ0ME9tUDd5emI1ZzUzdmo5UkNFTzg?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (FR)",
+   "cat": "market",
+   "headline": "고야드, 리백 2026 순위서 에르메스 제치고 1위",
+   "tag": "리세일",
+   "detail": {
+    "points": [
+     "FashionNetwork는 고야드가 리백 2026 순위에서 에르메스를 제치고 1위에 올랐다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-11T15:01:21Z",
+   "why": "중고 시장에서 가치가 높게 매겨지는 브랜드 흐름을 엿볼 수 있어요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-60845988e2",
+   "title": "더네이쳐홀딩스, 20억 원 규모 자사주 매입",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vWEgyZV9RRWlYNjRSblUxTy1yYVdKX1dLV2pRenluZHJuOXE1eXhlelF2U1R3OFUxMkdBYXR2bFJXLXI3b0g4SXYwaW9CVU9EMHFRcEJhMG1NS1NpVElsN0pPU3JTOFAtSXdEVjRjT3VlN1BDTHc?oc=5",
+   "source": "gnews",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "brand",
+   "headline": "더네이쳐홀딩스, 20억 원 규모 자사주 매입",
+   "tag": "자사주",
+   "detail": {
+    "points": [
+     "어패럴뉴스는 더네이쳐홀딩스가 20억 원 규모의 자사주를 매입한다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-11T15:01:21Z",
+   "why": "상장 패션 기업이 주가를 관리하는 움직임이라 업계 재무 흐름을 볼 수 있어요.",
    "brief": true
   }
  ]
