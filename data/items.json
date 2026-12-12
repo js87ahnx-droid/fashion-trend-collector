@@ -2,310 +2,6 @@
  "schema": 2,
  "items": [
   {
-   "id": "kr-fashionn-63382",
-   "title": "자라의 인디텍스, 2026년 9개월 누적 매출 8.4% 증가한 43조6천500억원 기록",
-   "url": "https://www.fashionn.com/board/read_new.php?table=1025&number=63382",
-   "source": "krsite",
-   "region": "kr",
-   "outlet": "패션엔",
-   "cat": "brand",
-   "headline": "인디텍스, 9개월 누적 매출 305억 유로로 8.4% 증가",
-   "tag": "실적",
-   "detail": {
-    "points": [
-     "2026 회계연도 9개월(2~10월) 누적 매출은 305억 유로로 전년보다 8.4% 늘었어요.",
-     "누적 영업이익은 64억 유로(8.2%↑), 순이익은 50억 유로(7.8%↑)예요.",
-     "3분기(8~10월) 매출은 108억 유로로 9.7% 늘었고, 11월 1~28일 매출도 고정환율로 8% 늘었어요."
-    ],
-    "so_what": [
-     "자라를 가진 글로벌 SPA가 가을·겨울 시즌에도 두 자릿수에 가까운 성장을 이어가고 있어요. 경쟁 환경이 쉽지 않을 수 있어요.",
-     "매장 수가 5,463개로 늘고 온라인과 물류에도 계속 투자하고 있어요. 국내 브랜드도 채널 운영 방식을 비교해 볼 수 있어요."
-    ],
-    "extra": "인디텍스는 자라를 비롯한 여러 브랜드를 운영하는 스페인 기업이에요. 회계연도가 2월에 시작해 이듬해 1월에 끝나요. 이번 기사에는 지역별·브랜드별 실적과 연간 전망은 나오지 않아요.",
-    "figure": {
-     "type": "bars",
-     "title": "인디텍스 9개월 누적 실적",
-     "unit": "억 유로",
-     "bars": [
-      {
-       "label": "매출",
-       "value": 305
-      },
-      {
-       "label": "매출총이익",
-       "value": 183
-      },
-      {
-       "label": "영업이익",
-       "value": 64
-      },
-      {
-       "label": "순이익",
-       "value": 50
-      }
-     ]
-    },
-    "terms": [
-     {
-      "term": "고정환율",
-      "meaning": "환율 변동 영향을 빼고 같은 환율로 비교한 성장률이에요."
-     },
-     {
-      "term": "매출총이익",
-      "meaning": "매출에서 상품 원가를 뺀 이익이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-04T20:48:34Z",
-   "why": "자라 모회사가 꾸준히 성장하고 있어 SPA 경쟁 구도와 가격 전략을 점검할 때 기준이 돼요",
-   "pick": 8,
-   "buzz": true
-  },
-  {
-   "id": "pambianco-58b278aa77",
-   "title": "Vinted, rumors su nuovi finanziamenti: verso una valutazione da 16 mld",
-   "url": "https://www.pambianconews.com/2026/12/04/vinted-rumors-su-nuovi-finanziamenti-verso-una-valutazione-da-16-mld-502880/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Pambianco (IT)",
-   "cat": "brand",
-   "headline": "빈티드, 기업가치 160억유로 투자 유치 협상설",
-   "tag": "투자",
-   "detail": {
-    "points": [
-     "블룸버그 보도에 따르면 빈티드가 새 투자 라운드를 협의 중이에요.",
-     "이번 라운드로 기업가치가 최대 160억유로까지 오를 수 있다고 해요.",
-     "투자 금액은 아직 분명하지 않아요."
-    ],
-    "so_what": [
-     "중고 거래 플랫폼에 대한 투자자 관심이 여전히 크다는 신호일 수 있어요. 국내 중고·리세일 전략을 점검해 볼 수 있어요."
-    ],
-    "extra": "원문 전체는 접근하지 못했고, 수집된 도입부만 바탕으로 정리했어요. 확정된 계약이 아니라 협상 중이라는 보도예요.",
-    "figure": null,
-    "terms": [
-     {
-      "term": "투자 라운드",
-      "meaning": "회사가 투자자에게 지분을 주고 자금을 모으는 한 차례의 투자 유치예요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-04T20:48:34Z",
-   "why": "중고 패션 플랫폼 몸값이 계속 오르고 있어 리세일 사업 가치를 다시 볼 만해요",
-   "pick": 6,
-   "buzz": true
-  },
-  {
-   "id": "vogue-4fcd0da700",
-   "title": "From Trend-Chasing to Culture-Making: Beauty and Wellness’s New Era",
-   "url": "https://www.vogue.com/article/from-trend-chasing-to-culture-making-beauty-and-wellnesss-new-era",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Vogue Business",
-   "cat": "people",
-   "headline": "보그 비즈니스 서밋, 뷰티·웰니스 '문화 만들기' 시대 논의",
-   "tag": "서밋",
-   "detail": {
-    "points": [
-     "Vogue Business는 뉴욕 글로벌 서밋에서 뷰티·웰니스의 현재와 미래를 논의했다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-04T20:48:34Z",
-   "why": "뷰티·웰니스가 유행 추종에서 문화 창출로 옮겨 가는 흐름을 업계 인사들이 짚었어요",
-   "brief": true
-  },
-  {
-   "id": "gnews-ec7a975f02",
-   "title": "Cet automne, les revendications sociales concernent aussi les commerces",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTlAtY20ybEZTaV9RdnR3Zi1zNFo4Z1VpOHhtYVhHVlNzNnZSaFNKX2F0TVdBVlhxU1JvVHU2UmFFcDFDM2s3dUlubk91QWRmWkpyMzYybmVtSjRVUDQ0TEdCWjFGQmlrM3BpUnh3MGhXZXZvOGE2XzVIa20tYXBEdGo3ei12dmpyYWNFNDFMRUVZUUIxZDE3STUxRFFjQlAxbmZfN3l6S2tUTEZ3b2s1TTZGQ0dCek5pZ0E?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (FR)",
-   "cat": "retail",
-   "headline": "올가을 사회적 요구, 상점·소매업에도 해당",
-   "tag": "노동",
-   "detail": {
-    "points": [
-     "FashionNetwork(FR)는 올가을 사회적 요구가 상점·소매업에도 해당된다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-04T20:48:34Z",
-   "why": "매장 인력을 둘러싼 노동 이슈가 커지는 흐름이라 리테일 운영 측면에서 지켜볼 만해요",
-   "brief": true
-  },
-  {
-   "id": "hypebeast-a00660e3a8",
-   "title": "McQueen Reveals New Creative Director & Prada Group Rebrands to 1913 Group in This Week's Top Fashion News",
-   "url": "https://hypebeast.com/2026/12/mcqueen-chanel-saint-lauren-levis-prada-ishowspeed-virgil-ablog-surpreme",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Hypebeast",
-   "cat": "brand",
-   "headline": "맥퀸 새 디렉터에 Virginia Burlina, 프라다 그룹은 1913 그룹으로",
-   "tag": "인사",
-   "detail": {
-    "points": [
-     "케링이 알렉산더 맥퀸 새 디렉터로 마르지엘라 출신 Virginia Burlina를 발표했어요.",
-     "프라다 그룹이 사명을 1913 그룹으로 바꿔 모회사와 프라다 브랜드를 분리했어요.",
-     "리바이스는 생로랑 501 협업을 확정했고, 샤넬 Matthieu Blazy는 올해의 디자이너상을 받았어요."
-    ],
-    "so_what": [
-     "케링이 디렉터를 잇따라 바꾸고 있어요. 브랜드 방향이 달라질 수 있어, 협업·벤치마킹 대상의 변화를 지켜볼 만해요.",
-     "프라다 브랜드 비중은 줄고 미우미우와 베르사체가 커졌어요. 한 브랜드에 기대지 않는 포트폴리오 구성의 참고 사례가 될 수 있어요.",
-     "리바이스×생로랑 캡슐은 생로랑 매장 약 50곳에서만 팔아요. 한정 유통으로 희소성을 만드는 사례로 볼 수 있어요."
-    ],
-    "extra": "Burlina는 2025년 10월부터 메종 마르지엘라에서 남녀 디자인을 이끌었고, 맥퀸에서는 사라 버튼 이후 두 번째 여성 수장이에요. 케링은 CEO Luca de Meo 아래에서 발렌시아가에 Martine Rose를 앉히는 등 크리에이티브 개편을 하고 있어요.",
-    "figure": {
-     "type": "bars",
-     "title": "프라다 그룹 매출 비중 변화",
-     "unit": "%",
-     "bars": [
-      {
-       "label": "프라다 이전",
-       "value": 83
-      },
-      {
-       "label": "프라다 최근",
-       "value": 61
-      },
-      {
-       "label": "미우미우 3분기",
-       "value": 29
-      }
-     ]
-    },
-    "terms": []
-   },
-   "collected_at": "2026-12-05T02:54:17Z",
-   "why": "케링과 프라다의 디렉터 교체·사명 변경이 겹쳐 럭셔리 업계 재편 흐름을 볼 수 있어요",
-   "pick": 6,
-   "buzz": true
-  },
-  {
-   "id": "fashionunited_it-58d257f335",
-   "title": "Mango amplia la linea teen e lancia il brand Rilly by Mango",
-   "url": "https://fashionunited.it/news/business/mango-amplia-la-linea-teen-e-lancia-il-brand-rilly-by-mango/2026120432434",
-   "source": "feed",
-   "region": "global",
-   "outlet": "FashionUnited (IT)",
-   "cat": "brand",
-   "headline": "망고, 틴 라인을 새 브랜드 '릴리 바이 망고'로 확장",
-   "tag": "론칭",
-   "detail": {
-    "points": [
-     "망고가 청소년 라인 망고 틴을 발전시킨 새 사업부 릴리 바이 망고를 선보였어요.",
-     "대상은 10대 후반부터 25세까지의 젊은 층으로, 기존 틴보다 연령대가 넓어졌어요.",
-     "2026년 연 매출 약 1억 2천만 유로, 85개국 이상 진출을 바탕으로 해외 확장을 노려요."
-    ],
-    "so_what": [
-     "글로벌 SPA가 10대~20대 초반을 별도 브랜드로 키우고 있어요. 국내 영캐주얼·주니어 브랜드도 이 연령대 전략을 점검해 볼 수 있어요.",
-     "남녀 모두를 겨냥한 캐주얼 구성이라, 젠더 구분 없는 라인 기획의 참고가 될 수 있어요."
-    ],
-    "extra": "망고 틴은 2021년에 아동복과 성인복 사이의 빈틈을 메우려고 시작했어요. 이번 발표는 금요일 보도자료로 나왔고, 판매 채널이나 매장 계획은 확인되지 않았어요. 캠페인 슬로건은 'Try of life'예요.",
-    "figure": {
-     "type": "compare",
-     "title": "망고 틴 → 릴리 바이 망고",
-     "before": "망고 틴: 2021년 시작, 아동복과 성인복 사이를 메운 청소년 라인",
-     "after": "릴리 바이 망고: 10대 후반~25세까지 겨냥, 독자 정체성의 브랜드",
-     "before_label": "망고 틴",
-     "after_label": "릴리"
-    },
-    "terms": []
-   },
-   "collected_at": "2026-12-05T02:54:17Z",
-   "why": "글로벌 SPA가 10대 타깃을 별도 브랜드로 키우는 흐름이라 신규 브랜드 기획에 참고가 돼요",
-   "pick": 5
-  },
-  {
-   "id": "glossy-145684b262",
-   "title": "Glossy Pop Newsletter: Grand Theft Auto VI’s in-game fashion is sparking real-life influence. Plus, Glamzilla’s 2027 beauty picks",
-   "url": "https://www.glossy.co/fashion/glossy-pop-newsletter-grand-theft-auto-vis-in-game-fashion-is-becoming-a-real-life-influence-tool/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Glossy",
-   "cat": "market",
-   "headline": "GTA6 게임 속 패션이 실제 스타일·브랜드 관심으로 번져",
-   "tag": "게임패션",
-   "detail": {
-    "points": [
-     "GTA6는 11월 19일 출시됐고, 주인공 제이슨과 루시아가 입는 의상이 수백 가지예요.",
-     "이용자들이 게임 속 코디를 SNS에 올리고, 틱톡에서는 실제 제품을 찾아 제휴 링크와 함께 재현해요.",
-     "게임 속 가상 브랜드는 나이키·카시오·에르메스 등을 빗댄 것이라 소비자가 알아봐요."
-    ],
-    "so_what": [
-     "게임 속 코디가 SNS 콘텐츠가 되는 만큼, 크리에이터 협업이나 룩 재현 콘텐츠를 기획해 볼 수 있어요.",
-     "록스타는 게임 안 협찬을 팔지 않아요. 브랜드가 직접 들어가기 어려워 패러디 브랜드와 닮은 제품이 간접 노출 효과를 낼 수 있어요.",
-     "RRL, 구찌, MISBHV처럼 영감을 준 브랜드가 언급되니, 비슷한 무드의 상품을 점검해 볼 만해요."
-    ],
-    "extra": "GTA6는 미국 플로리다 마이애미를 본뜬 가상 도시 바이스시티가 배경이에요. 시계 업체 베젤은 아직 판매 영향을 측정하지 않았지만, 고객들이 게임 속 시계를 보고 실물을 원한다고 전했어요.",
-    "figure": {
-     "type": "compare",
-     "title": "게임 속 가상 브랜드와 실제 브랜드",
-     "before": "Eris(스포츠웨어), Takio(시계), Perseus(가방), B&G Ark Royal(시계)",
-     "after": "Nike, Casio, Hermès Birkin, Audemars Piguet Royal Oak",
-     "before_label": "게임 속",
-     "after_label": "실제 브랜드"
-    },
-    "terms": []
-   },
-   "collected_at": "2026-12-05T02:54:17Z",
-   "why": "게임 속 의상이 SNS에서 실제 착장 트렌드로 퍼지고 있어 신규 마케팅 채널로 볼 만해요",
-   "pick": 4
-  },
-  {
-   "id": "gnews-4da22a07ef",
-   "title": "Can Virality Create a Sportswear Empire?",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeUpRVXM5eXBvendjaEFqejVoSTFyZWxEaEttN052R2ZXVzd6NE9OTjI2UENnSEJOb1pJWml0Z3hfREhhb3Vzal8xNEZ3WkJGZkJ2QkZnZjJPOUtCazdlUTZhMjEwbnh5NFgwaENKZXlzVlZVMlpkX1ZsZEVYdnpFM3RzZGF5Rmp3QlJYZ2IxY19aZlp5ckE?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "The Business of Fashion",
-   "cat": "market",
-   "headline": "바이럴만으로 스포츠웨어 제국을 만들 수 있을까",
-   "tag": "바이럴",
-   "detail": {
-    "points": [
-     "The Business of Fashion은 바이럴만으로 스포츠웨어 제국을 만들 수 있을지 묻는 기사를 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-05T02:54:17Z",
-   "why": "SNS 화제성을 브랜드 성장으로 이을 수 있는지에 관한 분석이라 마케팅 전략에 참고가 돼요",
-   "brief": true
-  },
-  {
-   "id": "gnews-ec4f72520c",
-   "title": "Le Black Friday \"n'a pas inversé la tendance\" après une rentrée difficile",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdGtvbHFSSU9BSXpqUUs0SWRVNWlfRERZclk0MW16UkFuZ0haa3dhZGQtaFBMd0hLMXFGUTc4c2pOZkVDclg5Tlo1WUM3OGhIaU9yeHdBQmYyUVB1QVlSWjJ5ZXR5ZVBkT01CcHoyR3p4akNDY2lYOTN6SlBoQ0hadWdDLWpTWGlEV1JCYWd0NUFZRkNFWGMyRmZUR3pLMFo1RHlhMmRJS2tvcExwdDhoMEpQYllxeE5FZmVJ?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (FR)",
-   "cat": "market",
-   "headline": "프랑스 블프, 부진한 가을 시장 흐름 못 바꿔",
-   "tag": "소비동향",
-   "detail": {
-    "points": [
-     "FashionNetwork는 블랙프라이데이가 어려웠던 가을 시즌 이후의 흐름을 바꾸지 못했다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-05T02:54:17Z",
-   "why": "유럽 소비 부진이 블랙프라이데이에도 이어진다는 신호라 해외 시장 판단에 참고가 돼요",
-   "brief": true
-  },
-  {
    "id": "kr-fashionn-63379",
    "title": "LF 던스트, 중국 광저우 이어 항저우까지 세력 확장! 전세계 30여개국 진출 광폭 행보",
    "url": "https://www.fashionn.com/board/read_new.php?table=1006&number=63379",
@@ -2786,6 +2482,250 @@
    },
    "collected_at": "2026-12-11T15:01:21Z",
    "why": "상장 패션 기업이 주가를 관리하는 움직임이라 업계 재무 흐름을 볼 수 있어요.",
+   "brief": true
+  },
+  {
+   "id": "kr-fashionbiz-231825",
+   "title": "디자이노블, 포스텍 근전도 동작 인식 기술 이전받아… 피지컬 AI 기반 봉제 자동화 공동개발",
+   "url": "https://fashionbiz.co.kr/article/231825",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션비즈",
+   "cat": "material",
+   "headline": "디자이노블, 포스텍 기술로 봉제 자동화 AI 공동개발",
+   "tag": "봉제자동화",
+   "detail": {
+    "points": [
+     "디자이노블이 포스텍 김기훈 교수팀의 근전도 기반 동작 인식 기술을 이전받았어요.",
+     "숙련자의 손동작과 힘 쓰는 방식을 학습해 원단 집기부터 재봉까지 자동화를 추진해요.",
+     "2028년까지 소프트 그리퍼 로봇 기술과 숙련자 작업 학습 데이터를 만든다는 계획이에요."
+    ],
+    "so_what": [
+     "OEM·ODM 생산처의 숙련 인력 부족과 인건비 부담을 로봇으로 덜려는 시도라, 생산 파트너 선정 기준에 영향을 줄 수 있어요.",
+     "다품종 생산 대응이 목표라서 품질 편차를 줄이는 데 도움이 될 수 있어요. 다만 현장 실증 전이라 지켜봐야 해요."
+    ],
+    "extra": "과학기술정보통신부와 연구개발특구진흥재단의 'AI글로벌빅테크 육성사업'으로 추진돼요. 기술이전 계약은 지난 7월에 맺었고, 장기 목표는 의류 제조 무인공장이에요. 호텔 침구 정리나 물류센터 분류 같은 다른 산업으로의 확장도 검토해요.",
+    "figure": {
+     "type": "flow",
+     "title": "자동화를 추진하는 봉제 공정",
+     "steps": [
+      "원단 취급",
+      "원단 집기",
+      "정렬",
+      "재봉"
+     ]
+    },
+    "terms": [
+     {
+      "term": "근전도",
+      "meaning": "근육이 움직일 때 나오는 전기 신호를 피부에서 재는 방식이에요."
+     },
+     {
+      "term": "피지컬 AI",
+      "meaning": "AI가 로봇 같은 실물 장치를 움직여 실제 작업을 하는 기술이에요."
+     },
+     {
+      "term": "소프트 그리퍼",
+      "meaning": "원단처럼 부드러운 소재를 상하지 않게 집는 유연한 로봇 손이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-12T08:13:16Z",
+   "why": "봉제 인력이 모자란 상황에서 AI 자동화가 생산 방식을 바꿀 수 있어 지켜볼 만해요.",
+   "pick": 5
+  },
+  {
+   "id": "glossy-4a3ae710cd",
+   "title": "What Grand Theft Auto VI’s sexy Miami clothes say about the fashion trends today",
+   "url": "https://www.glossy.co/podcasts/what-grand-theft-auto-vis-sexy-miami-clothes-say-about-the-fashion-trends-today/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Glossy",
+   "cat": "market",
+   "headline": "GTA6 마이애미 패션이 보여 주는 '섹시의 귀환'",
+   "tag": "트렌드",
+   "detail": {
+    "points": [
+     "GTA VI가 11월 말 출시돼 첫날 약 40억 달러어치가 팔렸다고 전해져요.",
+     "팬들이 게임 속 마이애미풍 의상에 열광하고, 인플루언서가 현실에서 따라 입어요.",
+     "편집장 Jill Manoff는 조용한 럭셔리 대신 섹시한 스타일이 돌아왔다고 봐요."
+    ],
+    "so_what": [
+     "게임 속 룩이 실제 스타일링으로 이어지고 있어요. 게임 콜라보나 게임 룩 콘텐츠를 마케팅 소재로 검토할 수 있어요.",
+     "화려하고 몸에 붙는 레트로·스포츠·클럽웨어 수요가 커질 수 있어요. 다음 시즌 기획에서 참고할 수 있어요."
+    ],
+    "extra": "Glossy 팟캐스트에서 기자 Danny Parisi, Zofia Zwieglinska와 편집장 Jill Manoff가 이 현상을 논의했어요. 팬들이 룩을 공유하는 GTAFits 사이트에는 마이애미 비치풍, 레트로 스타일이 많아요. Manoff가 이미지 검색을 해 보니 Revolve, Fashion Nova, Retrofête 같은 브랜드 룩과 비슷했어요.",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-12T08:13:16Z",
+   "why": "게임 속 의상이 화제가 되는 이유를 보면 젊은 층의 스타일 흐름을 읽을 수 있어요.",
+   "pick": 3
+  },
+  {
+   "id": "kr-eyesmag-165799",
+   "title": "팀버랜드 x 데님 티어스, 첫 협업 컬렉션 출시",
+   "url": "https://www.eyesmag.com/posts/165799/timberland-denim-tears-first-collab",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "아이즈매거진",
+   "cat": "market",
+   "headline": "팀버랜드×데님 티어스 첫 협업…국내 5종 출시",
+   "tag": "협업",
+   "detail": {
+    "points": [
+     "팀버랜드와 데님 티어스가 처음으로 협업 컬렉션을 냈어요.",
+     "국내에는 부츠 2종과 의류 3종(데님 재킷·팬츠, 램스킨 레더 재킷)이 나와요.",
+     "2026년 12월 12일부터 스타필드 코엑스몰 매장과 공식 홈페이지에서 팔아요."
+    ],
+    "so_what": [
+     "창립자의 어린 시절 기억 같은 개인 이야기를 중심에 둔 협업 방식이 통할 수 있어요.",
+     "국내 판매처를 매장 한 곳과 공식몰로 좁힌 점은 한정 물량 운영일 수 있어요."
+    ],
+    "extra": "데님 티어스는 트레메인 에모리가 만든 브랜드예요. 이번 컬렉션은 그가 뉴욕 퀸즈에서 팀버랜드 부츠를 신던 기억에서 출발했어요. 캠페인에는 뉴욕 출신 래퍼 제이다키스 등이 참여했어요. 기사에 가격은 나와 있지 않아요.",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-12T08:13:16Z",
+   "why": "헤리티지 브랜드가 스트리트 디자이너와 손잡는 협업 방식을 참고할 수 있어요.",
+   "pick": 3
+  },
+  {
+   "id": "pambianco-8aabe67adb",
+   "title": "Il Governo rifinanzia il credito d’imposta per il design. Capasa (Cnmi): “Risposta importante”",
+   "url": "https://www.pambianconews.com/2026/12/11/il-governo-rifinanzia-il-credito-dimposta-per-il-design-capasa-cnmi-risposta-importante-503187/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Pambianco (IT)",
+   "cat": "material",
+   "headline": "이탈리아 정부, 디자인 세액공제 2027년 5천만유로 재편성 추진",
+   "tag": "정책",
+   "detail": {
+    "points": [
+     "이탈리아 정부가 예산법 개정안을 내고 디자인·미적 기획 활동 세액공제를 2027년에도 이어가기로 했어요.",
+     "2027년 재원은 5천만 유로로, 2026년 6천만 유로보다 1천만 유로 줄었어요.",
+     "공제율은 인정 비용의 10%로 그대로예요."
+    ],
+    "so_what": [
+     "이탈리아에서 디자인·개발을 하거나 이탈리아 업체와 협업하는 곳은 2027년에도 지원이 이어질 수 있다는 점을 눈여겨볼 만해요."
+    ],
+    "extra": "원문 전체를 읽지 못해 본문 일부만 확인했어요. 개정안이 제출된 단계라 국회 통과 여부와 세부 조건은 따로 확인이 필요해요. 제목에 따르면 이탈리아 패션협회(CNMI) 회장 카파사는 이번 조치를 중요한 응답이라고 평가했어요.",
+    "figure": {
+     "type": "bars",
+     "title": "디자인 세액공제 재원",
+     "unit": "백만 유로",
+     "bars": [
+      {
+       "label": "2026년",
+       "value": 60
+      },
+      {
+       "label": "2027년",
+       "value": 50
+      }
+     ]
+    },
+    "terms": [
+     {
+      "term": "세액공제",
+      "meaning": "정해진 비용을 쓰면 낼 세금에서 일정 비율을 깎아 주는 제도예요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-12T08:13:16Z",
+   "why": "이탈리아 정부가 디자인 개발을 어떻게 지원하는지 보여 줘 국내 정책 논의에 참고가 돼요.",
+   "pick": 3
+  },
+  {
+   "id": "sole24ore-509192ad33",
+   "title": "Dal tessuto al territorio: Manteco investe nel progetto «Made in Casentino»",
+   "url": "https://www.ilsole24ore.com/art/dal-tessuto-territorio-manteco-investe-progetto-made-casentino-AJvk9wiC",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Il Sole 24 Ore (IT)",
+   "cat": "material",
+   "headline": "만테코, '메이드 인 카센티노' 투자…2026년 20% 성장 전망",
+   "tag": "원단",
+   "detail": {
+    "points": [
+     "Il Sole 24 Ore는 토스카나 기업 만테코가 '메이드 인 카센티노'에 투자하고 2026년을 +20%로 마감할 전망이라고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-12T08:13:16Z",
+   "why": "이탈리아 원단 회사가 전통 직물을 되살리고 지역에 투자하는 흐름을 볼 수 있어요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-bff190aa3f",
+   "title": "How Coach Connects With Gen Z",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTXlHbHYzeDk4SkJxMk5JRmtzeEM2RHJndHMyQU5xMEhKTTNNLUV2WHBXcUFaQ1FwcW5pX3BmVi1kdzgzTTVTQkkyLWJVQ3gtRmxFcW9wWElsTDhqR0tENWN0bmIyRVlJVkk0QWh5bXRqOXVMaXhZc05ialVfZjNWZTZPdzI5djVsU1FGX25yNTBfNFhSbTEtOGM1RXB6emo1cG1CX3F4QnBYSkhOZXowTDgwUDZZTUE?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "The Business of Fashion",
+   "cat": "market",
+   "headline": "코치는 Z세대와 어떻게 통하나",
+   "tag": "Z세대",
+   "detail": {
+    "points": [
+     "The Business of Fashion은 코치가 Z세대와 어떻게 소통하는지를 다뤘다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-12T08:13:16Z",
+   "why": "Z세대를 겨냥하는 브랜드의 마케팅 방향을 잡을 때 참고할 수 있어요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-537ff40455",
+   "title": "Andrea Rosso nominato Vicepresidente del Consorzio Re.Crea",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZXM0ZTBXWUN3Vy1XZVZtTmM3U3V2c1k1V3gtMzk0UWFEV0M0bTBQMzFMZWdsRXliSmZNTmlNVE1qdVF6Nm5DeEJjR1VfMVJSYjBVLVYtckkxbXJOWUhjY1lrcFdLMEdrMGJ6c3BCd2xXdUMwaklxVzJiSTdGTDcwNUhXdGx0cldveWNTR0FucjJvcng1ckZraU1FNzZLVmFabmUwTzBzdVIzUQ?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (IT)",
+   "cat": "material",
+   "headline": "안드레아 로소, 컨소시엄 'Re.Crea' 부회장에 선임",
+   "tag": "순환경제",
+   "detail": {
+    "points": [
+     "FashionNetwork 이탈리아판은 안드레아 로소가 컨소시엄 Re.Crea의 부회장에 선임됐다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-12T08:13:16Z",
+   "why": "이탈리아 패션 업계가 섬유 재활용 체계를 어떻게 만들어 가는지 볼 수 있어요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-869d741314",
+   "title": "The Key to Winning Over Gen Z in 2027: ‘Little Luxuries’",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeUI4UG4yV09sSG9paXlmaWU2RjhnUnJndTc3ay1DUkw0cWExNjFUNWx5WXNPY3QxNFhwdWgyY19wbnhfRVBZT1VibHZic0Z6WmhIdkp0a0JPR2lpT2RWZXdEMmI1RVJIV3pBZ295Yi1jYjAxVlpxRWxFdURhU05SZkw5X3VZQXFqeVE2eXZ2Q3dxX2prblllNVpMSmNTT1RXVEZsSWE5c1N4Y3FTVjNKb3dn?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "The Business of Fashion",
+   "cat": "market",
+   "headline": "2027년 Z세대 공략의 핵심은 '작은 사치'",
+   "tag": "소비트렌드",
+   "detail": {
+    "points": [
+     "The Business of Fashion은 2027년 Z세대를 사로잡는 열쇠가 '작은 사치(Little Luxuries)'라고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-12T08:13:16Z",
+   "why": "Z세대의 작은 사치 소비는 내년 상품·가격 기획에 참고가 돼요.",
    "brief": true
   }
  ]
