@@ -2,228 +2,6 @@
  "schema": 2,
  "items": [
   {
-   "id": "fashionunited_it-5566dacc57",
-   "title": "Gap Inc.:i clienti indirizzati dall'Ai convertono meglio e spendono il 13% in più per visita",
-   "url": "https://fashionunited.it/news/business/gap-inc-i-clienti-indirizzati-dallai-convertono-meglio-e-spendono-il-13-in-piu-per-visita/2026120432430",
-   "source": "feed",
-   "region": "global",
-   "outlet": "FashionUnited (IT)",
-   "cat": "retail",
-   "headline": "갭, 블프 주말 AI 유입 8배…방문당 지출 13% 많아",
-   "tag": "AI커머스",
-   "detail": {
-    "points": [
-     "갭 미국 사이트의 AI 플랫폼 유입 트래픽이 블프 주말에 전년보다 약 8배 늘었어요.",
-     "AI로 들어온 고객은 다른 채널보다 구매 전환이 잘 되고, 방문당 지출도 약 13% 많았어요.",
-     "AI 유입은 아직 전체 디지털 트래픽에서 작은 비중이고, 갭은 AI 상품 발견 기능을 개발 중이에요."
-    ],
-    "so_what": [
-     "AI 챗봇·검색에서 상품이 잘 노출되도록 상품 정보와 설명을 정비하는 일이 중요해질 수 있어요.",
-     "AI 유입 고객의 전환율과 객단가를 따로 떼어 보는 지표 관리가 필요해질 수 있어요.",
-     "규모는 아직 작아서, 큰 투자 전에 자사 사이트의 AI 유입 추이부터 확인해 볼 수 있어요."
-    ],
-    "extra": "갭은 Old Navy, Gap, Banana Republic, Athleta를 운영해요. 수치는 미국 사이트의 블랙프라이데이 주말(목~월) 기준이에요. CTO Sven Gerjets는 에이전틱 커머스가 아직 초기 단계라고 봤어요.",
-    "figure": {
-     "type": "compare",
-     "title": "AI 유입 효과",
-     "before": "전년 블프 주말 AI 유입 트래픽을 1로 본 기준",
-     "after": "올해 블프 주말 약 8배, 방문당 지출 약 13% 많음",
-     "before_label": "전년 블프",
-     "after_label": "올해 블프"
-    },
-    "terms": [
-     {
-      "term": "에이전틱 커머스",
-      "meaning": "AI가 소비자를 대신해 상품을 찾고 고르고 구매까지 돕는 쇼핑 방식이에요."
-     },
-     {
-      "term": "전환율",
-      "meaning": "사이트 방문자 중 실제로 구매한 사람의 비율이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-06T02:20:05Z",
-   "why": "AI 검색으로 들어온 고객이 구매 전환과 지출이 높아 온라인몰 유입 전략을 다시 짤 때 참고할 만해요.",
-   "pick": 6
-  },
-  {
-   "id": "hypebeast-e34db775e8",
-   "title": "Srixon and MANORS Unveil \"The Lost Swing\" Equipment and Apparel Collaboration",
-   "url": "https://hypebeast.com/2026/12/srixon-manors-golf-the-lost-swing-equipment-apparel-collaboration-release-info",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Hypebeast",
-   "cat": "market",
-   "headline": "스릭슨×매너스, 골프 클럽·의류 협업 '더 로스트 스윙' 출시",
-   "tag": "협업",
-   "detail": {
-    "points": [
-     "스릭슨과 매너스가 협업 컬렉션 '더 로스트 스윙'을 공개했어요.",
-     "ZXi5+ 아이언에 매너스 시그니처 디자인을 넣은 한정판이고, Z-STAR DIAMOND 골프공과 의류도 함께 나와요.",
-     "잃어버린 스윙을 되찾는 골퍼의 현대판 민담을 캠페인 이야기로 썼어요."
-    ],
-    "so_what": [
-     "골프 장비 브랜드와 라이프스타일 브랜드가 클럽·공·의류를 한 세트로 묶었어요. 골프웨어 협업 기획의 참고가 될 수 있어요.",
-     "제품 스펙보다 이야기로 풀어 낸 캠페인이라, 마케팅에서 스토리텔링 사례로 볼 수 있어요."
-    ],
-    "extra": "스릭슨은 골프 클럽과 공을 만드는 브랜드예요. 매너스(MANORS)는 골프 라이프스타일 브랜드로 소개돼요. 기사에는 가격과 수량이 나오지 않아요.",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-06T02:20:05Z",
-   "why": "골프 장비 브랜드와 라이프스타일 골프웨어의 협업 사례로, 국내 골프웨어 기획에 참고할 만해요.",
-   "pick": 3
-  },
-  {
-   "id": "gnews-676f7106e7",
-   "title": "La Farnesina lancia Costumitaly e annuncia una partnership con Pitti per il 2027",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNV0JvM1JUclVPM0J3MVVjY2V4bExrRGNfbGdqSW92VEJFSnI3WkFCaWc4cTdmcEZnZGZqSlhoYVVqQ2c2aHV4OTdZQVBabm1OYTlFcXZFTnRhODFVQ2tUUk9JUDlBTjl6TlhRb3FBYnpwTndDRkZqSzl6RXVZU2M0cTltN2ZIRkp3cFQ1ZEZ1QXJxc3NES3ljZHVjbXh1LXpKV1QzeElZMThiMU9yOWVZVWVWT2xrYjRZVVhJOHQ2a241MFJTOGJv?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (IT)",
-   "cat": "market",
-   "headline": "이탈리아 외교부, 'Costumitaly' 출범…2027년 피티와 협력",
-   "tag": "산업정책",
-   "detail": {
-    "points": [
-     "FashionNetwork 이탈리아판은 이탈리아 외교부(라 파르네시나)가 Costumitaly를 출범하고 2027년 피티와의 협력을 발표했다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-06T02:20:05Z",
-   "why": "이탈리아 정부가 패션 산업 해외 홍보를 어떻게 지원하는지 볼 수 있어요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-2b0c40fc78",
-   "title": "스튜디오 니콜슨, ‘1686 파트너스’로부터 전략적 투자 유치",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qNUZFZ2NuTFhwZ21VbVBnZzV4eWFLNWRnazJodjF3cWVRSWIxYWYxaTlPSmtVV09wSFBPeDJNZW16MlducDVabHhqSlR1RFhadTh0NGJnSGRoVGw3blFXVVVZcm5KWkwxWVpiRGNuQ1FIc2E2TGc?oc=5",
-   "source": "gnews",
-   "region": "kr",
-   "outlet": "어패럴뉴스",
-   "cat": "brand",
-   "headline": "스튜디오 니콜슨, '1686 파트너스'에서 전략적 투자 유치",
-   "tag": "투자",
-   "detail": {
-    "points": [
-     "어패럴뉴스는 스튜디오 니콜슨이 '1686 파트너스'로부터 전략적 투자를 유치했다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-06T02:20:05Z",
-   "why": "국내에서도 인기 있는 영국 브랜드가 투자를 받은 소식으로, 향후 확장 방향을 지켜볼 만해요.",
-   "buzz": true,
-   "brief": true
-  },
-  {
-   "id": "hypebeast-fb2518c5b6",
-   "title": "BEAMS PLUS and Suntory Whisky Toki® Partner on a Bowling Shirt Collection Built Around the Finer Details",
-   "url": "https://hypebeast.com/2026/12/beams-plus-suntory-whisky-toki-bowling-shirt-collection",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Hypebeast",
-   "cat": "market",
-   "headline": "빔즈 플러스×산토리 토키, 볼링 셔츠 컬렉션 협업",
-   "tag": "협업",
-   "detail": {
-    "points": [
-     "빔즈 플러스가 산토리 위스키 토키와 볼링 셔츠 컬렉션을 처음으로 함께 내놓아요.",
-     "빔즈 창립 50주년, 토키 10주년을 맞아 나온 협업이고, 셔츠는 일본에서 자수를 놓아요.",
-     "12월 17일 목요일에 beams-america.com과 새로 연 빔즈 플러스 로스앤젤레스에서 출시해요."
-    ],
-    "so_what": [
-     "주류 브랜드와 패션 편집숍이 기념일에 맞춰 협업하는 사례예요. 식음료 브랜드와의 협업 아이디어를 짤 때 참고할 수 있어요.",
-     "하이볼과 볼링 셔츠가 모두 미국에서 시작해 일본에서 다듬어졌다는 공통 이야기로 협업을 풀었어요. 협업 스토리 구성에 참고할 수 있어요."
-    ],
-    "extra": "빔즈는 일본의 대표 편집숍이고, 토키는 산토리의 일본 위스키예요. 이번 판매처는 미국 온라인몰과 로스앤젤레스 매장이에요. 가격과 상세 구성은 확인하지 못했어요.",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-06T11:51:28Z",
-   "why": "빔즈 50주년을 맞은 주류 브랜드와의 이종 협업 사례로 참고할 만해요",
-   "pick": 3
-  },
-  {
-   "id": "hypebeast-8ac6633cab",
-   "title": "Madhappy x Parachute's “Madhappy Sleep” Collection Makes Rest a Form of Self-Care",
-   "url": "https://hypebeast.com/2026/12/madhappy-parachute-capsule-collabortion-collection-release-info",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Hypebeast",
-   "cat": "market",
-   "headline": "매드해피×패러슈트, 첫 홈 컬렉션 '매드해피 슬립' 출시",
-   "tag": "협업",
-   "detail": {
-    "points": [
-     "LA 기반 매드해피와 패러슈트가 첫 홈 협업 '매드해피 슬립'을 내놨어요.",
-     "침구·가운·터키 타월에 협업 로고 플리스 의류까지 한 번에 구성했어요.",
-     "12월 4일 오전 9시(PST)에 두 브랜드 온라인몰과 매장에서 판매를 시작했어요."
-    ],
-    "so_what": [
-     "의류 브랜드가 침구·욕실 같은 홈 카테고리로 넓힐 때, 옷과 같은 소재·색으로 맞춘 구성이 하나의 방법일 수 있어요.",
-     "정신 건강과 휴식이라는 브랜드 가치를 제품으로 풀어낸 사례라, 라이프스타일 협업을 기획할 때 참고할 수 있어요."
-    ],
-    "extra": "매드해피는 정신 건강과 낙관을 내세우는 LA 브랜드예요. 패러슈트는 침구·욕실 등 홈 텍스타일 브랜드예요. 이번에 매드해피는 처음으로 홈 제품을 선보였어요. 가격은 확인하지 못했어요.",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-06T11:51:28Z",
-   "why": "패션 브랜드가 홈·라이프스타일로 넓히는 협업 사례로 참고할 만해요",
-   "pick": 3
-  },
-  {
-   "id": "gnews-53d98d590e",
-   "title": "1913 Group (Prada) e UNESCO-COI lanciano il 1° bando globale Sea Beyond per la tutela dell'oceano",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRXJMQ0FqSUdSRV9wMzNDSGR3dnhiVU1zb2xuckhtWHNFYi0xYy0wLWlFbGtQTzUtMWFoZUFzWFZRWXlFazFXMmdYNlF6VGJfT1lZTlNRM2t5eTlXQ29TLUlmdGJsU1M5NE5BSXlnX0NhbWZBNmVvRmlJd3FFQzdCSmxMRWVLQ3V6bHVrT3N1UFlDUU9tSTlYTGlmT2J0Tm1SVDdCRU9OTHYzSVJIaURNUGJMLWdvZXJRX1Jscm5OQ05mY21VMTFieWN0QzdRNW5FdWc?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (IT)",
-   "cat": "material",
-   "headline": "1913 그룹(프라다), 유네스코와 해양 보호 공모 '시 비욘드' 첫 시행",
-   "tag": "지속가능",
-   "detail": {
-    "points": [
-     "FashionNetwork(IT)는 1913 그룹(프라다)과 유네스코 해양위원회가 바다 보호를 위한 첫 글로벌 공모 '시 비욘드'를 연다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-06T11:51:28Z",
-   "why": "럭셔리 그룹의 지속가능성 활동 사례로 ESG 방향을 참고할 만해요",
-   "brief": true
-  },
-  {
-   "id": "gnews-35cc0e8ee3",
-   "title": "신세계라이브쇼핑, '쥬시꾸뛰르' 론칭…여성복 포트폴리오 확대",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ob3hZSFNGRzNpWndxWTNRekRpUTJRYXZrV25FYlBjVUJ3aFo3aHhZNG5FRUNhajB4eWZPWHNod2FaQ185cnlwN3F0MnBBTHg5eUJuNlhhUnhPREJwS2xxbjh1WV9jSVY0aVE?oc=5",
-   "source": "gnews",
-   "region": "kr",
-   "outlet": "어패럴뉴스",
-   "cat": "retail",
-   "headline": "신세계라이브쇼핑, '쥬시꾸뛰르' 론칭해 여성복 확대",
-   "tag": "론칭",
-   "detail": {
-    "points": [
-     "신세계라이브쇼핑이 '쥬시꾸뛰르'를 론칭하며 여성복 포트폴리오를 넓혀요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-06T11:51:28Z",
-   "why": "홈쇼핑 채널의 여성복 브랜드 확장 흐름을 확인할 수 있어요",
-   "brief": true
-  },
-  {
    "id": "kr-fashionbiz-231581",
    "title": "[월요기획] “올 한 해 어떤 일들이?” 패션마켓 핫 이슈 10",
    "url": "https://fashionbiz.co.kr/article/231581",
@@ -2704,6 +2482,195 @@
    },
    "collected_at": "2026-12-13T00:07:51Z",
    "why": "백화점이 리빙·라이프스타일 수입 브랜드를 늘리는 흐름을 볼 수 있어요",
+   "brief": true
+  },
+  {
+   "id": "hypebeast-4b7b3bd749",
+   "title": "Willo Perron Designs sacai's Relocated LANDMARK Store in Hong Kong",
+   "url": "https://hypebeast.com/2026/12/willo-perron-designs-sacai-relocated-landmark-store-hong-kong",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Hypebeast",
+   "cat": "retail",
+   "headline": "사카이, 홍콩 랜드마크 매장 이전 오픈…윌로 페론 설계",
+   "tag": "매장",
+   "detail": {
+    "points": [
+     "사카이가 홍콩 랜드마크 매장을 옮겨 12월 9일 새로 열었어요.",
+     "윌로 페론이 건축용 외장 부품을 조형적인 진열 기구로 바꿔 설계했어요.",
+     "오픈 기념 단독 상품으로 데님 재킷(HKD 10,500)과 폴로셔츠(HKD 3,400)를 냈어요."
+    ],
+    "so_what": [
+     "매장 설계를 디자이너의 브랜드 해석과 묶는 방식은 국내 브랜드가 매장 콘셉트를 잡을 때 참고할 수 있어요.",
+     "오픈 기념 단독 상품과 2027 봄·여름 선공개를 함께 내는 방식은 방문을 이끄는 장치로 쓸 수 있어요."
+    ],
+    "extra": "페론은 사카이의 베이징 타이쿠리 싼리툰 플래그십과 셀프리지스 매장 설계도 맡았어요. 이번 매장은 그 설계 언어를 이어가며 곡선 형태를 외관까지 넓혔어요. 매장은 Landmark Atrium 지하 1층에 있고, 매일 10:30부터 19:30까지 열어요.",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-13T13:26:16Z",
+   "why": "공사 자재를 집기로 바꾼 매장 디자인이 플래그십 기획에 참고가 돼요",
+   "pick": 2
+  },
+  {
+   "id": "gnews-24031f0f70",
+   "title": "Saucony installe son \"Pioneer Hub\" dans le Marais à Paris et accélère son plan d'expansion dans des villes clés",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOT3Z3Nkd0R1N0SjRBQjRITVNSdDFFZTJmVnRNSXVnOTQ3akk4NmdlRFhxbWl3SWxDT0NzbkxBbUtVcDJUV1lkQUFRMF9KQ3k4TThXa1NXdTEzWmtNUGNVTTl6bE1sSzdCZmhMczJ4bkc2RmFWM3RqRjNzWm5pSmh1WUswWDRQMFJ1Tll0LXlvU1lxU0pQOWxVdE1XUllWNUZxM09ORl9JLUFZVUY0R2VJNE5tOUdGWWUyUVRKNzUxd0JIQ3lPS0tsVU5mUVh6aVlzeE1Na3lLQXRMQnEyRllXUXlrbFBTTU1nWFhDQ0hn?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (FR)",
+   "cat": "retail",
+   "headline": "써코니, 파리 마레에 '파이오니어 허브' 열고 도시 확장 가속",
+   "tag": "매장",
+   "detail": {
+    "points": [
+     "FashionNetwork(프랑스판)는 써코니가 파리 마레에 '파이오니어 허브'를 열고 주요 도시 확장 계획을 가속한다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-13T13:26:16Z",
+   "why": "러닝 브랜드가 주요 도시 거점 매장으로 확장하는 방식을 볼 수 있어요",
+   "brief": true
+  },
+  {
+   "id": "gnews-a489150a16",
+   "title": "A Tokyo, dans les coulisses du très sélect club privé de Berluti",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcWJNS1ZHMVdoa3E4ZW5GX0JRbVJTeVpSNXJlNDI2bzExSThKR1Q3UnhwcTA5aHdJU05FUlpPWG9YY3hFeldwWFNZQ0VxRTFIQ1lMYnVwOF8wTmZfLWU1SnB1czZSR0pJZFdsWmNXeWN0OVN6eW40eS1XeGdQa3Z1Z3NqbWRfU0hLeDkyNWxhV0FLeUF6d2RRUzd3TWZ6WEI5SDlQSWtTRTV0eXA5WmlOZkF3VjhOUQ?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "Les Echos (FR)",
+   "cat": "market",
+   "headline": "벨루티, 도쿄 회원제 프라이빗 클럽 내부 공개",
+   "tag": "VIC",
+   "detail": {
+    "points": [
+     "Les Echos는 도쿄에 있는 벨루티의 선별된 회원제 프라이빗 클럽의 내부를 들여다봤다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-13T13:26:16Z",
+   "why": "명품 브랜드의 회원제 고객 관리 방식을 엿볼 수 있어요",
+   "brief": true
+  },
+  {
+   "id": "gnews-300bbc98f6",
+   "title": "Il rilancio di La Perla prosegue da Harrods con un pop-up, una vetrina dedicata e articoli speciali",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMUJpMS1aMG5VeHpkNGRKNUpMR191RWJNRmMzZi1wNjVpNzg2SVRLWi1QUE11a3hUZ0hIZHhqemU0NkJjVjQwaXZfYmw0RmpwY0c2bDhsc0hhV29NbWlmUnMwZDhleGNtaERVLWNhRGRRTjF2NHBrQU1CVkZVQU5TT0tpWnl0WXhNWVgxcUFBaUZKdUhkN09kR290RlNhSXZDVFhwNUJkQzJYX2VPQ0QzeW83QWFJWWRla3lWLThleXZzeU9SWVlQVnVWejhwS3RXTkJuemF5NURHSXdfZmlF?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (IT)",
+   "cat": "retail",
+   "headline": "라펠라, 해러즈 팝업·전용 윈도로 재건 이어가",
+   "tag": "팝업",
+   "detail": {
+    "points": [
+     "FashionNetwork 이탈리아판은 라펠라가 해러즈에서 팝업과 전용 윈도, 스페셜 아이템으로 재도약을 이어간다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-13T13:26:16Z",
+   "why": "재건 중인 브랜드가 백화점 팝업을 어떻게 활용하는지 참고할 만해요",
+   "brief": true
+  },
+  {
+   "id": "gnews-1a9f9d8c6d",
+   "title": "남성 크로커다일, 우량 매장 늘리기",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82bjlGc2tfRUNZR0s4ME1janR2bTY4S0FMTzRfN2VFeHY3Rld1VTZkblNCUnN0YmFaLUhDcGZmckczLXZsTThNcHNiWHZkR1RXbG1OTTd2NUJFYXNOLW1jNlp6bUgtU2ttY1VHZm5rWDNUdTFJUnc?oc=5",
+   "source": "gnews",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "retail",
+   "headline": "남성 크로커다일, 우량 매장 늘리기 나서",
+   "tag": "매장",
+   "detail": {
+    "points": [
+     "어패럴뉴스는 남성 크로커다일이 우량 매장을 늘리는 데 나섰다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-13T13:26:16Z",
+   "why": "남성복 브랜드의 매장 효율화 전략을 확인할 수 있어요",
+   "brief": true
+  },
+  {
+   "id": "gnews-82f129f157",
+   "title": "Aigle confie sa distribution en Italie à Manifattura Mario Colombo & C",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPR09mdXhRbkVVMjRCdWN4V3dNeFMzSHc0d2NXd2ktZXJteDJfMUNsM0s3dWVWTHpNUFFaNGUtLXRhWnJxc29RSnRJMXZEclBYTXkyMWJZTnAxclMtdWJSZHY5V0NjcWM3STRobmVDc1pCUDV3UWNqMUZVR01DT2ItLVFYNEo5VVQySkdYWExiWmF3YWZocUZqc0M0alRONlpYVkNRZnUzS0twWWk1dHFjdE9iakpFQnM?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (FR)",
+   "cat": "retail",
+   "headline": "에이글, 이탈리아 유통을 마니파투라 마리오 콜롬보에 맡겨",
+   "tag": "유통",
+   "detail": {
+    "points": [
+     "FashionNetwork(FR)는 에이글이 이탈리아 유통을 Manifattura Mario Colombo & C에 맡겼다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-13T13:26:16Z",
+   "why": "해외 진출 때 현지 유통사에 맡기는 방식을 참고할 수 있어요",
+   "brief": true
+  },
+  {
+   "id": "gnews-79a6739a13",
+   "title": "'올리브영' 초격차 행보…美 오프라인·국내 특화 매장 증설",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pcm53dzd3VnZHMElWS3JCVUl0ZFlvN1hTNlBMQ0dNQzVTUXlWQy01OUFNMHY3UFBxZkxvSm0wNktVcUVnUUxBV1NXRGZ0M0FlYmNmNEVNZzBrTE1nQTZvSHpPUGlPUzdtMkplR3F4ZUk4OTE0TWc?oc=5",
+   "source": "gnews",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "retail",
+   "headline": "올리브영, 미국 오프라인 진출·국내 특화 매장 늘려",
+   "tag": "매장",
+   "detail": {
+    "points": [
+     "어패럴뉴스는 올리브영이 미국 오프라인 매장 진출과 국내 특화 매장 증설에 나선다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-13T13:26:16Z",
+   "why": "국내 대표 H&B 유통사의 해외·오프라인 전략은 입점 브랜드에도 중요해요",
+   "brief": true
+  },
+  {
+   "id": "gnews-d615bd72d4",
+   "title": "K헤어케어, 차세대 시장으로 '중남미' 주목",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTRy1ORVJNaWpzY2dORE1zN2pvSXp6N1dMRGdRMEFEanh3em9oZkdyTlV4MUxCTkp5MkxlbXp6UXBQbG1jcEsyU00tZ2JzWGxWeWM1aUxsNFRCX1VtZ3pxMFBoSmE3dzdCLThLMDNiY3gxeG94YkE?oc=5",
+   "source": "gnews",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "market",
+   "headline": "K헤어케어, 다음 시장으로 중남미 주목",
+   "tag": "해외시장",
+   "detail": {
+    "points": [
+     "어패럴뉴스는 K헤어케어가 차세대 시장으로 중남미에 주목하고 있다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-13T13:26:16Z",
+   "why": "K뷰티의 다음 수출 지역이 어디인지 가늠할 수 있어요",
    "brief": true
   }
  ]
