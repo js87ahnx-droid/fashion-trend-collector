@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import logging
 import os
+from urllib.parse import urlparse
 from concurrent.futures import ThreadPoolExecutor
 
 from . import classify
@@ -13,6 +14,13 @@ log = logging.getLogger("collector")
 MODEL = os.environ.get("ANTHROPIC_DETAIL_MODEL", "claude-sonnet-5-5")   # 2026-11-13 사용자 결정(비용)
 WORKERS = 4
 WEB_FETCH = {"type": "web_fetch_20260209", "name": "web_fetch", "max_uses": 1, "max_content_tokens": 4000}
+
+
+def fetch_tool(url: str) -> dict:
+    """원문 호스트(와 www를 붙이거나 뗀 주소)만 열 수 있는 web fetch 도구 — 글 속 문장이 다른 사이트를 열게 꾀어도 막힌다(2026-12-14 보안 점검)."""
+    host = (urlparse(url).hostname or "").lower()
+    alt = host[4:] if host.startswith("www.") else "www." + host
+    return WEB_FETCH | {"allowed_domains": [host, alt]}
 MAX_CONTINUE = 3
 
 STYLE = """문체:
@@ -136,7 +144,7 @@ def write(item: dict, client, usage: classify.Usage | None = None) -> dict:
     else:
         prompt = PROMPT.format(style=STYLE, title=item["title"], outlet=item.get("outlet", ""), headline=item["headline"],
                                cat=item["cat"], url=item["url"], body=body)
-        tools = {"tools": [WEB_FETCH]}
+        tools = {"tools": [fetch_tool(item["url"])]}
     messages = [{"role": "user", "content": prompt}]
     if usage:
         usage.count("detail_items")

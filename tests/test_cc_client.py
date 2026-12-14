@@ -33,10 +33,12 @@ def test_args_tools_and_env_without_api_key(monkeypatch):
     msgs = [{"role": "user", "content": "프롬프트"}]
     fmt = {"format": {"type": "json_schema", "schema": SCHEMA}}
     c.beta.messages.create(model="claude-opus-5-5", messages=msgs, output_config=fmt, max_tokens=10, fallbacks="default")
-    c.beta.messages.create(model="claude-sonnet-5-5", messages=msgs, output_config=fmt, tools=[{"type": "web_fetch"}])
+    c.beta.messages.create(model="claude-sonnet-5-5", messages=msgs, output_config=fmt, tools=[{"type": "web_fetch", "allowed_domains": ["wwd.com", "www.wwd.com"]}])
     (a1, kw1), (a2, _) = calls
     assert a1[:2] == ["claude", "-p"] and a1[a1.index("--tools") + 1] == "" and "--allowedTools" not in a1   # 분류: 도구 없음
-    assert a2[a2.index("--tools") + 1] == "WebFetch" and a2[a2.index("--allowedTools") + 1] == "WebFetch"     # 상세: WebFetch만
+    assert a2[a2.index("--tools") + 1] == "WebFetch"                                                        # 상세: WebFetch만
+    assert a2[a2.index("--allowedTools") + 1] == "WebFetch(domain:wwd.com),WebFetch(domain:www.wwd.com)"   # 원문 호스트만
+    assert a1[a1.index("--setting-sources") + 1] == ""                                                      # 개인 설정의 전체 허용을 안 읽음
     assert a1[a1.index("--model") + 1] == "claude-opus-5-5" and json.loads(a1[a1.index("--json-schema") + 1]) == SCHEMA
     assert a1[a1.index("--permission-mode") + 1] == "dontAsk"
     assert a1[a1.index("--system-prompt") + 1] == cc_client.SYSTEM                                         # 기본 프롬프트 대체
@@ -95,3 +97,9 @@ def test_detail_write_through_claude_code_client():
     out = detail.write(item, c)
     assert out["headline"] == "고친 헤드라인" and out["detail"]["points"] == ["하나", "둘", "셋"]
     assert "WebFetch" in calls[0][0]
+
+
+def test_webfetch_rules_reject_odd_domains():
+    assert cc_client.webfetch_rules([{"type": "web_fetch"}]) == "WebFetch"
+    with pytest.raises(cc_client.ClaudeCodeError):
+        cc_client.webfetch_rules([{"allowed_domains": ["evil.com),Bash(*"]}])

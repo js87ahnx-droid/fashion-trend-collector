@@ -338,6 +338,8 @@ def test_detail_models_tools_and_brief_prompt():
     assert "tools" not in brief_call and brief_call["model"] == "claude-sonnet-5-5"
     assert "요약 문장" in brief_call["messages"][0]["content"] and "근거에 없는 숫자" in brief_call["messages"][0]["content"]
     assert normal_call["tools"][0]["max_uses"] == 1 and normal_call["tools"][0]["max_content_tokens"] == 4000
+    assert normal_call["tools"][0]["allowed_domains"] == ["ex.com", "www.ex.com"]          # v5: 원문 호스트만 열림
+    assert detail.fetch_tool("https://www.Vogue.com/a")["allowed_domains"] == ["www.vogue.com", "vogue.com"]
     assert normal_call["model"] == "claude-sonnet-5-5"
 
 

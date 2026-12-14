@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import shutil
 import subprocess
 import tempfile
@@ -31,6 +32,20 @@ class ClaudeCodeError(Exception):
     pass
 
 
+DOMAIN_RE = re.compile(r"^[a-z0-9-]+(\.[a-z0-9-]+)+$")
+
+
+def webfetch_rules(tools) -> str:
+    """API 도구의 allowed_domains → Claude Code 권한 규칙 `WebFetch(domain:호스트)`. 도메인이 없으면 제한 없는 WebFetch."""
+    domains = [d for t in tools or [] for d in t.get("allowed_domains") or []]
+    if not domains:
+        return "WebFetch"
+    bad = [d for d in domains if not DOMAIN_RE.match(d)]
+    if bad:
+        raise ClaudeCodeError(f"열 수 없는 도메인 모양: {bad[:3]}")
+    return ",".join(f"WebFetch(domain:{d})" for d in domains)
+
+
 class ClaudeCodeClient:
     def __init__(self, exe: str | None = None, run=subprocess.run, timeout: int = TIMEOUT):
         self.exe = exe or shutil.which("claude") or "claude"
@@ -38,12 +53,14 @@ class ClaudeCodeClient:
         self.timeout = timeout
         self.beta = SimpleNamespace(messages=SimpleNamespace(create=self.create))
 
-    def args(self, model: str, schema: dict, web: bool) -> list[str]:
+    def args(self, model: str, schema: dict, web: str | None) -> list[str]:
+        """web: None이면 도구 없음, 아니면 --allowedTools에 넣을 WebFetch 규칙."""
         # Claude Code 기본 시스템 프롬프트(코딩 도우미용, 수만 토큰)를 짧은 것으로 바꿔 구독 사용량을 아낀다.
         return [self.exe, "-p", "--output-format", "json", "--json-schema", json.dumps(schema, ensure_ascii=False),
                 "--model", model, "--permission-mode", "dontAsk", "--system-prompt", SYSTEM,
+                "--setting-sources", "",   # 사용자·프로젝트 설정(전체 허용 규칙 등)을 읽지 않는다 — 어디서 돌려도 아래 규칙만
                 "--strict-mcp-config", "--disable-slash-commands", "--no-session-persistence",
-                "--tools", "WebFetch" if web else "", *(["--allowedTools", "WebFetch"] if web else []),
+                "--tools", "WebFetch" if web else "", *(["--allowedTools", web] if web else []),
                 # 원문 글이 도구를 계속 부르게 꾀어도 여기서 끊는다 (원문 1번 + 넘어간 주소 1번 + 여유 5)
                 "--max-turns", "7" if web else "5"]
 
@@ -54,7 +71,7 @@ class ClaudeCodeClient:
         env = {k: v for k, v in os.environ.items() if k not in HIDDEN_ENV}
         with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as cwd:
             try:
-                p = self._run(self.args(model, schema, bool(tools)), input=messages[0]["content"], capture_output=True,
+                p = self._run(self.args(model, schema, webfetch_rules(tools) if tools else None), input=messages[0]["content"], capture_output=True,
                               text=True, encoding="utf-8", timeout=self.timeout, cwd=cwd, env=env)
             except subprocess.TimeoutExpired as e:
                 raise ClaudeCodeError(f"claude -p {self.timeout}초 안에 안 끝남") from e
