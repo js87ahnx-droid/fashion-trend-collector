@@ -8,10 +8,9 @@ on:
     branches: [main]
     paths: ["web/**", ".github/workflows/collect.yml"]
 
+# 기본은 읽기만. 필요한 job에만 필요한 권한을 준다 (남이 쓴 글을 다루는 수집 job에 배포용 권한을 주지 않게, 2026-12-14)
 permissions:
-  contents: write
-  pages: write
-  id-token: write
+  contents: read
 
 concurrency:
   group: collect
@@ -20,6 +19,9 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write   # 수집 데이터 커밋
+      pages: read       # configure-pages
     timeout-minutes: 40   # 최악: 분류 300초 + 상세 10건 4병렬 3묶음×300초 + 설치·테스트
     steps:
       - uses: actions/checkout@v4
@@ -69,6 +71,9 @@ jobs:
   deploy:
     needs: collect
     runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
