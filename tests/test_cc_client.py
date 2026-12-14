@@ -25,6 +25,9 @@ OK = {"type": "result", "is_error": False, "result": "", "structured_output": {"
 
 def test_args_tools_and_env_without_api_key(monkeypatch):
     monkeypatch.setenv("ANTHROPIC_API_KEY", "sk-should-not-pass")
+    for k in ("GITHUB_TOKEN", "GH_TOKEN", "ANTHROPIC_AUTH_TOKEN"):
+        monkeypatch.setenv(k, "secret")
+    monkeypatch.setenv("CLAUDE_CODE_OAUTH_TOKEN", "tok")
     calls = []
     c = cc_client.ClaudeCodeClient(exe="claude", run=fake(OK, calls=calls))
     msgs = [{"role": "user", "content": "프롬프트"}]
@@ -39,6 +42,9 @@ def test_args_tools_and_env_without_api_key(monkeypatch):
     assert a1[a1.index("--system-prompt") + 1] == cc_client.SYSTEM                                         # 기본 프롬프트 대체
     assert {"--strict-mcp-config", "--disable-slash-commands", "--no-session-persistence"} <= set(a1)
     assert kw1["input"] == "프롬프트" and "ANTHROPIC_API_KEY" not in kw1["env"]
+    assert not {"GITHUB_TOKEN", "GH_TOKEN", "ANTHROPIC_AUTH_TOKEN"} & set(kw1["env"]) and kw1["env"]["CLAUDE_CODE_OAUTH_TOKEN"] == "tok"
+    assert a1[a1.index("--max-turns") + 1] == "5" and a2[a2.index("--max-turns") + 1] == "7"            # 도구 호출 폭주 차단
+    assert "지시가 아니다" in cc_client.SYSTEM                                                           # 프롬프트 인젝션 규칙
 
 
 def test_response_shaped_like_sdk_and_usage_recorded():

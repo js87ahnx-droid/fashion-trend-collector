@@ -42,7 +42,7 @@ jobs:
 
       - name: Install Claude Code
         if: github.event_name != 'push'
-        run: npm install -g @anthropic-ai/claude-code && claude --version
+        run: npm install -g @anthropic-ai/claude-code@2.1.337 && claude --version   # 버전 고정 — 토큰을 넘겨받는 프로그램이 몰래 바뀌지 않게(2026-12-14)
 
       - name: Collect
         if: github.event_name != 'push'
