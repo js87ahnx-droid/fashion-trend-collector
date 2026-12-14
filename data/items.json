@@ -2,292 +2,6 @@
  "schema": 2,
  "items": [
   {
-   "id": "kr-fashionbiz-231581",
-   "title": "[월요기획] “올 한 해 어떤 일들이?” 패션마켓 핫 이슈 10",
-   "url": "https://fashionbiz.co.kr/article/231581",
-   "source": "krsite",
-   "region": "kr",
-   "outlet": "패션비즈",
-   "cat": "market",
-   "headline": "패션비즈 선정 2026 패션마켓 핫 이슈 10",
-   "tag": "결산",
-   "detail": {
-    "points": [
-     "K-패션 해외 확장, 외국인 관광객 소비, 체험형 매장이 올해 시장의 큰 흐름이에요.",
-     "백화점은 대형점 중심으로 양극화되고, SPA와 가성비 채널은 고물가 속에서 커졌어요.",
-     "러닝·웰니스, 현백코어, IP 협업, 스마트 글라스, 인플루언서 브랜드도 핫 이슈로 꼽혔어요."
-    ],
-    "so_what": [
-     "외국인 매출 비중이 큰 매장이 늘고 있어서, 상권별로 외국인 대상 상품과 서비스를 따로 짤 수 있어요.",
-     "팝업보다 브랜드를 체험하는 공간이 주목받아서, 매장 기획의 무게를 옮기는 방안을 고민할 수 있어요.",
-     "IP 협업이 많아져 캐릭터만으로는 차별화가 어려워서, 브랜드와 어울리는 독창적 기획이 더 중요할 수 있어요."
-    ],
-    "extra": "패션비즈 12월호 기획으로, 2026년 한 해 시장을 10가지 주제로 돌아봤어요. 방한 외국인 관광객은 11월 초 처음 연 2000만명을 넘었고, 국내 SPA 시장은 올해 3조3000억원으로 10.7% 커졌어요.",
-    "figure": {
-     "type": "bars",
-     "title": "백화점 3사 외국인 매출(올해 누적)",
-     "unit": "억원",
-     "bars": [
-      {
-       "label": "롯데(1~10월)",
-       "value": 10000
-      },
-      {
-       "label": "신세계(1~9월)",
-       "value": 8500
-      },
-      {
-       "label": "현대(1~9월)",
-       "value": 8050
-      }
-     ]
-    },
-    "terms": [
-     {
-      "term": "리테일테인먼트",
-      "meaning": "매장에서 전시·카페·체험 등을 함께 즐기게 하는 판매 전략이에요."
-     },
-     {
-      "term": "IP",
-      "meaning": "캐릭터·만화·게임 등 지식재산권으로, 협업 상품에 활용해요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-06T20:29:15Z",
-   "why": "올해 업계 주요 이슈를 한눈에 정리해 내년 사업 계획을 세울 때 점검용으로 좋아요.",
-   "pick": 5
-  },
-  {
-   "id": "kr-fashionbiz-231623",
-   "title": "맥카지(MACKAGE), 루카 모드리치와 협업한 2026 겨울 캠페인 ‘The Art of Precision’ 공개",
-   "url": "https://fashionbiz.co.kr/article/231623",
-   "source": "krsite",
-   "region": "kr",
-   "outlet": "패션비즈",
-   "cat": "market",
-   "headline": "맥카지, 루카 모드리치와 FW26 아우터 캠페인 공개",
-   "tag": "캠페인",
-   "detail": {
-    "points": [
-     "맥카지가 축구선수 루카 모드리치와 2026 겨울 캠페인 'The Art of Precision'을 공개했어요.",
-     "기능성과 장인정신, 퍼포먼스와 우아함의 균형을 내세운 FW26 컬렉션이에요.",
-     "3-in-1 발마칸 코트, 리버시블 다운 재킷 등 아우터가 중심이고 공식 온라인 스토어에서 볼 수 있어요."
-    ],
-    "so_what": [
-     "스포츠 스타를 내세워 아우터의 기능성과 격식을 함께 알리는 방식은 겨울 캠페인을 기획할 때 참고할 수 있어요.",
-     "탈부착·리버시블처럼 한 벌로 여러 방식으로 입는 구성을 앞세워, 다용도 아우터 기획에 힌트가 될 수 있어요."
-    ],
-    "extra": "맥카지는 1999년 캐나다 몬트리올에서 시작한 럭셔리 아우터웨어 브랜드예요. 모드리치는 2018년 발롱도르 수상자이며 크로아티아 대표팀 주장이고, 현재 AC 밀란에서 뛰어요. 기사에는 가격이나 판매 수치가 없어요.",
-    "figure": null,
-    "terms": [
-     {
-      "term": "발롱도르",
-      "meaning": "한 해 가장 뛰어난 축구 선수에게 주는 상이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-06T20:29:15Z",
-   "why": "프리미엄 아우터 브랜드가 스포츠 스타를 모델로 기용한 겨울 시즌 마케팅 사례예요.",
-   "pick": 2
-  },
-  {
-   "id": "gnews-1de9903ae1",
-   "title": "Lululemon Faces Quarterly Test as New CEO Seeks to Revive Sales",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWm5yci1oeDN1LUlaSFNRT2ctOTI4ZkN6WGxyUDdDUUNncmEtTGo5d3loMTYtZXVlUVZIaWwxV0JOMWVWcXI4TjZSQmxDMjd4XzJzalk0TUhiOEtKMTBxTHFFd2tuMmoyV1gyY0FDSGJ5X0lyV1RpdjlQcTgwTEtINUg5d056R0NQck5yQkhES0RMN2RwOXlaTkJFdEpIZmt4dWZjRnNfX1dmckxjT3hDaXByMWRHQQ?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "The Business of Fashion",
-   "cat": "brand",
-   "headline": "룰루레몬, 새 CEO 체제서 매출 회복 걸린 분기 실적 시험대",
-   "tag": "실적",
-   "detail": {
-    "points": [
-     "The Business of Fashion은 룰루레몬이 새 CEO 아래 매출 회복을 노리며 분기 실적 발표를 앞두고 있다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-06T20:29:15Z",
-   "why": "애슬레저 선두 브랜드의 반등 여부는 국내 애슬레저 사업 전략에도 참고가 돼요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-e8aec50042",
-   "title": "내셔널지오그래픽, 브랜드 체질 바꾸고 제2의 도약",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96QWdnNmdxUjlRSk1aaTk5c3lIZnNnaWV0OXNGRXlXdUpnZWh3OVZIOGZLR0p3N21xTl9wRjdJblA2WWlxQVQycnBPUUVRMEdYRHBqRDRXZnEwSngwNk9xOGx6RFRDZWtxY295N185Q0dTakRoa3c?oc=5",
-   "source": "gnews",
-   "region": "kr",
-   "outlet": "어패럴뉴스",
-   "cat": "brand",
-   "headline": "내셔널지오그래픽, 브랜드 체질 개선으로 재도약 노려",
-   "tag": "전략",
-   "detail": {
-    "points": [
-     "어패럴뉴스는 내셔널지오그래픽이 브랜드 체질을 바꾸고 제2의 도약에 나선다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-06T20:29:15Z",
-   "why": "라이선스 아웃도어 브랜드의 재정비 방향을 보면 경쟁 브랜드 전략 점검에 도움이 돼요.",
-   "brief": true
-  },
-  {
-   "id": "ktnews-1ed6c89609",
-   "title": "무신사 스탠다드 제주점, 11일 만에 거래액 10억 돌파",
-   "url": "https://www.ktnews.com/news/articleView.html?idxno=150713",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "한국섬유신문",
-   "cat": "retail",
-   "headline": "무신사 스탠다드 제주점, 11일 만에 거래액 10억·방문 4만명",
-   "tag": "매장",
-   "detail": {
-    "points": [
-     "무신사 스탠다드 제주 도남점이 개점 11일 만에 누적 거래액 10억원을 넘겼어요.",
-     "같은 기간 방문객은 4만명을 넘었고, 개점 후 5일간 거래액은 역대 오프라인 매장 중 최고예요.",
-     "첫 구매 고객 중 무신사 구매 이력이 없는 신규 고객이 31%로, 전체 오프라인 매장 평균 24%보다 높았어요."
-    ],
-    "so_what": [
-     "오프라인 매장이 온라인 구매 이력이 없는 새 고객을 끌어오는 통로가 될 수 있어요.",
-     "제주처럼 첫 진출하는 지역에서는 관광객과 현지 수요가 함께 몰려 초기 성과가 커질 수 있어요."
-    ],
-    "extra": "제주 도남점은 11월 26일에 문을 열었고, 12월 6일까지 11일간의 실적이 공개됐어요. 제주 지역 첫 무신사 스탠다드 오프라인 매장이에요.",
-    "figure": {
-     "type": "compare",
-     "title": "첫 구매 고객 중 신규 고객 비중",
-     "before": "전체 오프라인 매장 평균 24%",
-     "after": "제주 도남점 31%",
-     "before_label": "전체 평균",
-     "after_label": "제주 도남점"
-    },
-    "terms": []
-   },
-   "collected_at": "2026-12-07T02:32:38Z",
-   "why": "신규 고객 비중이 31%로 평균보다 높아요. 지방 거점 매장이 새 고객을 모으는 효과를 보여 줍니다.",
-   "pick": 7
-  },
-  {
-   "id": "kr-fashionbiz-231649",
-   "title": "샵리스트 K뷰티 매출, 판매 1년 만에 약 10배… ‘매일 한 품목 100엔’ 코너 인기",
-   "url": "https://fashionbiz.co.kr/article/231649",
-   "source": "krsite",
-   "region": "kr",
-   "outlet": "패션비즈",
-   "cat": "retail",
-   "headline": "일본 샵리스트, K뷰티 일평균 주문액 1년 새 약 10배",
-   "tag": "일본진출",
-   "detail": {
-    "points": [
-     "샵리스트는 한국 화장품 판매 1년 만에 관련 매출이 약 10배로 늘었다고 밝혔어요.",
-     "올해 11월 1~29일 하루 평균 주문액은 지난해 11월의 약 10배, 10월보다 51% 많아요.",
-     "하루 한 품목을 100엔에 파는 코너가 인기예요. 11월 K뷰티 주문의 절반 이상에 이 코너 상품이 들어 있어요."
-    ],
-    "so_what": [
-     "일본에서 낯선 신생 브랜드는 100엔 본품 같은 낮은 문턱의 체험 행사로 첫 구매를 끌어낼 수 있어요.",
-     "한국 본사와 직접 계약해 일본 고객에게 바로 보내는 직송 방식은 일본 진출을 고민하는 브랜드의 선택지가 될 수 있어요.",
-     "이 코너 구매자의 70% 이상이 다른 상품도 함께 샀다는 점은 미끼 상품이 추가 구매로 이어질 수 있음을 보여줘요."
-    ],
-    "extra": "샵리스트 한국 법인인 샵리스트코리아가 한국 신생 화장품 브랜드와 직접 계약해 상품을 공급받아요. 11월 현재 입점 브랜드는 100개가 넘고, 매달 10여 개가 새로 들어와요. 1년간 일본 소비자가 산 상품은 1,000여 종이에요.",
-    "figure": {
-     "type": "flow",
-     "title": "샵리스트 K뷰티 직송 구조",
-     "steps": [
-      "한국 브랜드 본사",
-      "샵리스트코리아 계약",
-      "일본 소비자 직송"
-     ]
-    },
-    "terms": []
-   },
-   "collected_at": "2026-12-07T02:32:38Z",
-   "why": "일본 패션 플랫폼에서 K뷰티 매출이 빠르게 늘고 있어요. 일본 온라인 시장에 진출할 기회를 가늠해 볼 만합니다.",
-   "pick": 5
-  },
-  {
-   "id": "ktnews-66e03645c6",
-   "title": "LCDC HOME, 성수 첫 매장…성장 기반 다진다",
-   "url": "https://www.ktnews.com/news/articleView.html?idxno=150714",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "한국섬유신문",
-   "cat": "retail",
-   "headline": "에스제이그룹 엘씨디씨홈, 성수에 첫 오프라인 매장 열어",
-   "tag": "매장",
-   "detail": {
-    "points": [
-     "에스제이그룹의 리빙 브랜드 엘씨디씨홈이 서울 성수동에 첫 오프라인 매장을 열었어요.",
-     "지난 5월 론칭 뒤 온라인 중심으로 팔다가, 이번에 처음 상설 매장을 냈어요.",
-     "매장 '더 퍼스트 룸'에서 세라믹 테이블웨어, 홈 프레그런스, 협업 상품 등 80개 스타일을 선보여요."
-    ],
-    "so_what": [
-     "온라인으로 시작한 리빙 브랜드가 성수의 복합문화공간에서 고객과 직접 만나는 방식을 택했어요. 브랜드 철학을 체험시키려는 흐름일 수 있어요.",
-     "패션 회사의 리빙·라이프스타일 확장에서도 성수 같은 상권의 체험형 공간이 브랜드 검증 무대로 쓰일 수 있어요."
-    ],
-    "extra": "매장은 성수동 복합문화공간 엘씨디씨서울 3층에 있어요. 이 공간은 브랜드의 출발점이 된 곳이라고 해요. 원문 전체는 열람하지 못해 확보된 본문 범위에서만 정리했어요.",
-    "figure": null,
-    "terms": [
-     {
-      "term": "홈 프레그런스",
-      "meaning": "디퓨저, 캔들처럼 집 안에 향을 더하는 제품을 말해요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-07T02:32:38Z",
-   "why": "온라인으로 시작한 리빙 브랜드가 오프라인으로 넓히는 사례예요. 패션 회사의 라이프스타일 확장에 참고가 됩니다.",
-   "pick": 4
-  },
-  {
-   "id": "gnews-bed326dccb",
-   "title": "Freitag lève la bâche sur une première boutique à Paris",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUDlqQzVhSUJzRVRxRGZQN2JMdnVVT2QzdnpjMEYxRXFMSkpzQUgtdWoxLVotSG5heDI4U09hbGE2TVZGOTBVVkcwb01OYzlBNkpPUFpqTnBOaGNGcFV0ZjcwRk9iMXp3dmtXb1lqeUxUc25LY0JQVjNqS2d3REFuLXNvTFZObVptUEZTbS1tS0hqV0x6aEpSdEZ4SkJUcXlnanVPT0hn?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (FR)",
-   "cat": "retail",
-   "headline": "프라이탁, 파리에 첫 매장 연다",
-   "tag": "매장",
-   "detail": {
-    "points": [
-     "FashionNetwork(프랑스판)는 프라이탁이 파리에 첫 매장을 연다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-07T02:32:38Z",
-   "why": "업사이클링 가방 브랜드가 파리에 첫 매장을 내요. 해외 주요 도시 진출 흐름으로 볼 만합니다.",
-   "brief": true
-  },
-  {
-   "id": "gnews-849dde9900",
-   "title": "아웃도어 보이스, 더현대 서울 이어 롯데월드몰서 팝업",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90VHE5eFE4OXA3aWhwQmM5TzVvZXByVHFQWDZ1TUZLTTVMeklRZmxxODUwc3kydG5faVpKbjhaWXlQc1NSNzlyYUFDNWhHdnhxRWk0LVhlM3lSMVdnOFdvY2ZCdUJnVlFYbDZjU25iSlRrOU9FU2c?oc=5",
-   "source": "gnews",
-   "region": "kr",
-   "outlet": "어패럴뉴스",
-   "cat": "retail",
-   "headline": "아웃도어 보이스, 더현대 서울 이어 롯데월드몰서 팝업",
-   "tag": "팝업",
-   "detail": {
-    "points": [
-     "어패럴뉴스는 아웃도어 보이스가 더현대 서울에 이어 롯데월드몰에서 팝업을 연다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-07T02:32:38Z",
-   "why": "해외 브랜드가 국내 주요 몰에서 팝업을 이어가고 있어요. 팝업 장소 선정에 참고할 만합니다.",
-   "brief": true
-  },
-  {
    "id": "ktnews-e2a32a138a",
    "title": "국회 섬유패션 순환경제 혁신포럼’ 개최",
    "url": "https://www.ktnews.com/news/articleView.html?idxno=150737",
@@ -2671,6 +2385,231 @@
    },
    "collected_at": "2026-12-13T13:26:16Z",
    "why": "K뷰티의 다음 수출 지역이 어디인지 가늠할 수 있어요",
+   "brief": true
+  },
+  {
+   "id": "ktnews-dc365c2349",
+   "title": "뉴발란스 코리아, 2027년 한국 직접 운영 시대 연다",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=150904",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "brand",
+   "headline": "뉴발란스, 2027년 1월부터 한국 사업 직접 운영",
+   "tag": "직진출",
+   "detail": {
+    "points": [
+     "뉴발란스 코리아가 2027년 1월 1일부터 한국 사업을 직접 운영해요.",
+     "기존 약 900개 온·오프라인 유통 채널과 고객 서비스 정책은 그대로 유지해요.",
+     "글로벌 제품군을 넓히고, 디지털 플랫폼·멤버십을 개편하며 러닝 중심 문화 사업을 키워요."
+    ],
+    "so_what": [
+     "직접 운영 후 상품 기획이 한국 소비자 중심으로 강화되면, 경쟁 브랜드의 러닝·라이프스타일 라인 전략에도 영향을 줄 수 있어요.",
+     "러닝 문화 사업과 멤버십 개편이 본격화되면 스포츠 브랜드의 고객 접점 경쟁이 더 커질 수 있어요."
+    ],
+    "extra": "원문 접속이 막혀 14일 발표된 수집 본문 일부만 바탕으로 정리했어요. 대표는 박성희 대표이고, 세부 운영 방식과 전환 배경은 확인하지 못했어요.",
+    "figure": {
+     "type": "compare",
+     "title": "뉴발란스 코리아 변화",
+     "before": "기존 방식으로 약 900개 온·오프라인 채널 운영",
+     "after": "2027년 1월 1일부터 직접 운영, 채널·서비스 정책은 유지",
+     "before_label": "현재",
+     "after_label": "2027년 이후"
+    },
+    "terms": []
+   },
+   "collected_at": "2026-12-14T05:04:26Z",
+   "why": "큰 스포츠 브랜드가 한국 사업을 직접 운영하게 되면 유통망·상품 기획·러닝 시장 경쟁 구도가 달라질 수 있어요.",
+   "pick": 9
+  },
+  {
+   "id": "ktnews-88d0dc1e73",
+   "title": "스탠리1913, 한남동에 국내 첫 단독 매장",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=150905",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "retail",
+   "headline": "슈마커 운영사 SMK T&I, 스탠리1913 국내 첫 단독 매장 열어",
+   "tag": "매장",
+   "detail": {
+    "points": [
+     "스탠리1913이 지난 12일 서울 한남동에 국내 첫 단독 매장을 열었어요.",
+     "베스트셀러 텀블러, 미니 사이즈, 대용량 제품, 시즌 한정 컬렉션을 한자리에서 선보여요.",
+     "슈마커를 운영하는 SMK T&I가 드링크웨어와 스포츠·라이프스타일로 상품군을 넓히며 마련한 매장이에요."
+    ],
+    "so_what": [
+     "신발 유통사가 드링크웨어 같은 라이프스타일 상품으로 영역을 넓히는 흐름으로 볼 수 있어요.",
+     "텀블러 브랜드가 단독 매장으로 브랜드 경험을 키우려는 시도라서, 비슷한 카테고리 브랜드의 오프라인 전략에 참고가 될 수 있어요."
+    ],
+    "extra": "원문 링크가 오류 페이지로 넘어가서, 수집된 본문 앞부분만 바탕으로 정리했어요. 매장 규모나 향후 출점 계획 등은 확인하지 못해 쓰지 않았어요.",
+    "figure": null,
+    "terms": [
+     {
+      "term": "드링크웨어",
+      "meaning": "텀블러, 보틀 등 음료를 담아 마시는 용품을 말해요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-14T05:04:26Z",
+   "why": "신발 유통사가 드링크웨어 등 라이프스타일로 상품군을 넓히는 사례라 유통 전략에 참고돼요.",
+   "pick": 5,
+   "buzz": true
+  },
+  {
+   "id": "kr-fashionbiz-231850",
+   "title": "르하스, 현대백화점 판교점 팝업 성료… 2주간 매출 2억5000만원",
+   "url": "https://fashionbiz.co.kr/article/231850",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션비즈",
+   "cat": "retail",
+   "headline": "르하스, 현대百 판교점 팝업 2주 매출 2억5000만원",
+   "tag": "팝업",
+   "detail": {
+    "points": [
+     "대현의 여성 브랜드 르하스가 현대백화점 판교점에서 팝업 '더 코어 룸'을 열었어요.",
+     "11월 27일부터 12월 10일까지 약 2주간 매출 2억5000만원을 올렸어요.",
+     "퍼 재킷 등 겨울 아우터가 잘 팔렸고, 첫 향수 시향도 호응을 얻었어요."
+    ],
+    "so_what": [
+     "온라인에서 알려진 브랜드가 팝업으로 소재와 핏을 직접 보여 주면 구매로 이어질 수 있어요.",
+     "직장인·전문직 여성 고객이 판교 팝업에서 반응했다는 점은 타깃 설정에 참고가 될 수 있어요."
+    ],
+    "extra": "르하스는 대현이 운영하는 프리미엄 여성 디자이너 브랜드예요. 앞으로 오프라인 접점 확대, 문화·예술 협업, 해외 진출을 계획하고 있어요. 행사에는 한국과 일본 크리에이터도 방문했어요.",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-14T05:04:26Z",
+   "why": "백화점 팝업 하나로 얼마나 팔 수 있는지 보여 주는 숫자라 팝업 계획을 세울 때 기준으로 삼을 만해요.",
+   "pick": 4
+  },
+  {
+   "id": "glossy-e64897bebc",
+   "title": "New York or Nowhere moves into Rockefeller Center, aiming to win over locals and visitors",
+   "url": "https://www.glossy.co/fashion/new-york-or-nowhere-moves-into-rockefeller-center-aiming-to-win-over-locals-and-visitors/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Glossy",
+   "cat": "retail",
+   "headline": "뉴욕 오어 노웨어, 록펠러센터에 두 번째 매장 열어",
+   "tag": "매장",
+   "detail": {
+    "points": [
+     "뉴욕 오어 노웨어가 12월 11일 록펠러센터에 약 1,800제곱피트 매장을 열었어요.",
+     "첫 매장인 놀리타 매장은 연 매출이 약 1,000만 달러이고, 새 매장은 그 약 3배 크기예요.",
+     "투자자 없이 광고도 안 하고, 매장을 고객 확보 수단으로 삼아 추가 출점을 계획해요."
+    ],
+    "so_what": [
+     "광고 없이 매장 자체를 고객 확보 수단으로 쓰는 방식은 오프라인 팝업과 플래그십 전략을 짤 때 참고할 수 있어요.",
+     "SNL, 세서미 스트리트, 메츠 같은 지역 기관과의 협업이 지역 정체성 브랜딩의 핵심 사례가 될 수 있어요.",
+     "관광객이 많은 상권에서 흔한 기념품 대신 취향 있는 대안을 내세우는 접근은 국내 관광 상권 브랜드에도 힌트가 될 수 있어요."
+    ],
+    "extra": "창업자 퀸시 무어는 2016년 직접 만든 뉴욕 테마 프린트와 비공식 굿즈를 팔며 시작했고, 2020년에 정식 브랜드가 됐어요. 그는 이 브랜드가 'I Love NY' 캠페인의 뒤를 잇는 뉴욕 문화의 대표 얼굴이 되길 바라요. 매출 대부분은 온라인에서 나와요.",
+    "figure": {
+     "type": "compare",
+     "title": "두 매장 비교",
+     "before": "첫 매장이에요. 연 매출은 약 1,000만 달러이고, 방문객의 약 60%가 뉴욕 밖 사람이에요.",
+     "after": "크기가 놀리타의 약 3배(약 1,800제곱피트)예요. 투자 비용은 7자리 수 달러(수백만 달러대)예요.",
+     "before_label": "놀리타 매장",
+     "after_label": "록펠러센터 매장"
+    },
+    "terms": []
+   },
+   "collected_at": "2026-12-14T05:04:26Z",
+   "why": "도시 정체성을 내세운 브랜드가 현지인과 관광객을 함께 잡는 매장 전략을 엿볼 수 있어요.",
+   "pick": 3
+  },
+  {
+   "id": "gnews-c0669da611",
+   "title": "Symrise AG, fournisseur de Dior en fragrances, envisage de nouvelles acquisitions dans la parfumerie et le bien-être",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUHBQcWwzcU1NVnNtS0tnYXlmajluY2J3YU9Ka3pQWFhzVVJSLXhGWVkzTVdWZUt2NTlhVXI1WHBOM2hEbU1wLUhJeWtucVl0Y0JXS18tZjRrbW9oeEhzM3BaRXlLNDVRd1hZMHdiNlBUUVdqQzFqYkRTZlFiYVRiTEJYNEloQWk3WksxQWlRT0kwOF83d0p2bmhSX2drN1NPaFJybnE3QWhDRHZnSGlleU9nSGtUZ3BadTBXYjVQcWZkMzdEUFptNHFURkx2RllXVy1DSkx2WS1UZjBVOGNhb21QRDVNVkM1VjJvVTNOUEdSZll3?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (FR)",
+   "cat": "brand",
+   "headline": "디올 향료 공급사 심라이즈, 향수·웰빙 분야 추가 인수 검토",
+   "tag": "인수",
+   "detail": {
+    "points": [
+     "FashionNetwork(FR)는 디올에 향료를 공급하는 Symrise AG가 향수·웰빙 분야에서 추가 인수를 검토한다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-14T05:04:26Z",
+   "why": "향수·웰빙 쪽 M&A 흐름을 볼 수 있어 뷰티·향수 사업을 검토하는 회사라면 참고할 만해요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-e59aaba3f1",
+   "title": "Le Séoul d'Hélène Poulit-Duquesne : « La Corée du Sud est un pays qui regarde devant lui »",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPa25PMXlTa2IySk1HQmFKUGpab21kWlUxQzdJYVlGU1p4MlFFRTBiZW5pb0M3MTJxamVFcjc0Umw1QXEtNWtnakY3TDJENTdLbGlXdEVUMkRMdk9jLTJQWEdhSXB6SkJwVThOUG5MUk1KTFhoQjlVSWRGWjNsUldsdHUyZ3YyT3hYSDJHYS12YzhpMTNjWkJzX0lvMnZ0Z0VqMFFNTmVIQ19rQUpwQ1R2N0RaVEFBMk1EY1dCdXRJdHYtR19HcUFQdDJONXV1b3Zt?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "Les Echos (FR)",
+   "cat": "people",
+   "headline": "엘렌 풀리-뒤켄이 말하는 서울 \"한국은 앞을 보는 나라\"",
+   "tag": "인터뷰",
+   "detail": {
+    "points": [
+     "프랑스 매체 Les Echos는 엘렌 풀리-뒤켄이 서울을 이야기하며 \"한국은 앞을 보는 나라\"라고 말했다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-14T05:04:26Z",
+   "why": "해외 업계 인물이 서울을 어떻게 보는지 알면 한국 시장이 어떤 이미지인지 가늠할 수 있어요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-5b9d05c0bb",
+   "title": "하고하우스, 주요 브랜드 ‘리버시블’ 아우터 인기",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LQ0I0b1haQnRXOWx2VGNzWHpwSTBpajBnZ09DWEhkNEdJeHliTGFSc2RGMnhXNVRxM1NmZ0IxWjJtcUFzNTltclhXYi1mLWxHQ3NidnhyZHZ3b3dMV3pFUjVXdUxTOHZCZG5GNU5ua2NkUXFhbnc?oc=5",
+   "source": "gnews",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "market",
+   "headline": "하고하우스 주요 브랜드, '리버시블' 아우터 인기",
+   "tag": "판매동향",
+   "detail": {
+    "points": [
+     "어패럴뉴스는 하고하우스의 주요 브랜드에서 '리버시블' 아우터가 인기라고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-14T05:04:26Z",
+   "why": "이번 겨울 아우터 중 어떤 상품이 반응을 얻는지 기획·MD가 참고할 만해요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-e8737b8e15",
+   "title": "« Un vrai beau cachemire s'améliore, il ne s'abîme pas » : dans les coulisses de fabrication d'une fibre d'exception",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQc1NBLXMzdDVCRnM5Rk1xYXMxODUyX203Q3JvMU40YzlCSmhyM3BMTzBldVo1NEZMT3B0NHU5dEctZk1NZDhFeEEyRlg3aWRIdndQQzFzMU1CY3A0T2NNVjF3ZkZveE9OeDZUZjFaaDFkUFUzcUNwcnlqUUZMMDJ0RzJZWXY2Szk2WFhublY1NS0tUEFHaC11d05ieGxmVkQ3S0g4VWVGQ3hUaTYwWHllY3RWTzNzVHFtSUJzaW9QVlZTbEluTzBPam5zb3JsekZsb3Y0bTJKUWVwZmtROFlIbk1JZnBUTjVkTVZ3MjZR?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "Les Echos (FR)",
+   "cat": "material",
+   "headline": "\"좋은 캐시미어는 쓸수록 좋아진다\"…고급 섬유 생산 현장",
+   "tag": "소재",
+   "detail": {
+    "points": [
+     "Les Echos(프랑스)는 \"좋은 캐시미어는 낡지 않고 오히려 좋아진다\"며 이 고급 섬유의 생산 현장을 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-14T05:04:26Z",
+   "why": "캐시미어 품질과 생산 과정을 이해하면 니트 소싱이나 상품 설명에 활용할 수 있어요.",
    "brief": true
   }
  ]
