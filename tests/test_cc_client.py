@@ -100,6 +100,7 @@ def test_detail_write_through_claude_code_client():
 
 
 def test_webfetch_rules_reject_odd_domains():
-    assert cc_client.webfetch_rules([{"type": "web_fetch"}]) == "WebFetch"
+    with pytest.raises(cc_client.ClaudeCodeError):
+        cc_client.webfetch_rules([{"type": "web_fetch"}])          # 허용 도메인이 없으면 기본 거부
     with pytest.raises(cc_client.ClaudeCodeError):
         cc_client.webfetch_rules([{"allowed_domains": ["evil.com),Bash(*"]}])

@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import logging
 import os
+import re
 from urllib.parse import urlparse
 from concurrent.futures import ThreadPoolExecutor
 
@@ -15,10 +16,19 @@ MODEL = os.environ.get("ANTHROPIC_DETAIL_MODEL", "claude-sonnet-5-5")   # 2026-1
 WORKERS = 4
 WEB_FETCH = {"type": "web_fetch_20260209", "name": "web_fetch", "max_uses": 1, "max_content_tokens": 4000}
 
+HOST_RE = re.compile(r"^[a-z0-9-]+(\.[a-z0-9-]+)+$")
 
-def fetch_tool(url: str) -> dict:
-    """원문 호스트(와 www를 붙이거나 뗀 주소)만 열 수 있는 web fetch 도구 — 글 속 문장이 다른 사이트를 열게 꾀어도 막힌다(2026-12-14 보안 점검)."""
-    host = (urlparse(url).hostname or "").lower()
+
+def fetch_tool(url: str) -> dict | None:
+    """원문 호스트(와 www를 붙이거나 뗀 주소)만 열 수 있는 web fetch 도구 — 글 속 문장이 다른 사이트를 열게 꾀어도 막힌다(2026-12-14 보안 점검).
+    한글 도메인은 punycode로, 끝의 점은 떼고 쓴다. 그래도 호스트 모양이 이상하면 None — 원문을 열지 않고 수집된 본문만 쓴다."""
+    host = (urlparse(url).hostname or "").lower().rstrip(".")
+    try:
+        host = host.encode("idna").decode("ascii")
+    except UnicodeError:
+        return None
+    if not HOST_RE.match(host):
+        return None
     alt = host[4:] if host.startswith("www.") else "www." + host
     return WEB_FETCH | {"allowed_domains": [host, alt]}
 MAX_CONTINUE = 3
@@ -144,7 +154,8 @@ def write(item: dict, client, usage: classify.Usage | None = None) -> dict:
     else:
         prompt = PROMPT.format(style=STYLE, title=item["title"], outlet=item.get("outlet", ""), headline=item["headline"],
                                cat=item["cat"], url=item["url"], body=body)
-        tools = {"tools": [fetch_tool(item["url"])]}
+        tool = fetch_tool(item["url"])
+        tools = {"tools": [tool]} if tool else {}   # 호스트가 이상하면 원문을 열지 않음
     messages = [{"role": "user", "content": prompt}]
     if usage:
         usage.count("detail_items")

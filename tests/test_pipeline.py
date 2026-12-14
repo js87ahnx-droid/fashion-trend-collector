@@ -340,6 +340,12 @@ def test_detail_models_tools_and_brief_prompt():
     assert normal_call["tools"][0]["max_uses"] == 1 and normal_call["tools"][0]["max_content_tokens"] == 4000
     assert normal_call["tools"][0]["allowed_domains"] == ["ex.com", "www.ex.com"]          # v5: 원문 호스트만 열림
     assert detail.fetch_tool("https://www.Vogue.com/a")["allowed_domains"] == ["www.vogue.com", "vogue.com"]
+    assert detail.fetch_tool("https://한겨레.kr/a")["allowed_domains"] == ["xn--h89at9srwx.kr", "www.xn--h89at9srwx.kr"]
+    assert detail.fetch_tool("https://ex.com./a")["allowed_domains"][0] == "ex.com"
+    assert detail.fetch_tool("https://localhost/a") is None and detail.fetch_tool("not a url") is None
+    client = FakeClient(detail_fn=lambda kw: msg(DETAIL))
+    detail.write(r("f-2", "x") | {"url": "https://intranet/a", "headline": "h", "cat": "brand"}, client)
+    assert "tools" not in client.calls[0]                                                    # 호스트가 이상하면 원문을 열지 않음
     assert normal_call["model"] == "claude-sonnet-5-5"
 
 
