@@ -2,322 +2,6 @@
  "schema": 2,
  "items": [
   {
-   "id": "ktnews-6b84cebf53",
-   "title": "아웃도어, 겨울 성수기에 못 웃다…11월 9곳 모두 역신장",
-   "url": "https://www.ktnews.com/news/articleView.html?idxno=150749",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "한국섬유신문",
-   "cat": "market",
-   "headline": "아웃도어 9개 브랜드 11월 매출 모두 줄어…합산 11.1%↓",
-   "tag": "시장동향",
-   "detail": {
-    "points": [
-     "노스페이스, K2 등 주요 9개 아웃도어 브랜드의 11월 매출이 모두 전년보다 줄었어요.",
-     "9개 브랜드 11월 합산 매출은 5061.1억원으로 전년 동기 대비 11.1% 감소했어요.",
-     "10월(-9.8%)에 이어 두 달 연속 역신장이고, 헤비다운보다 경량다운이 상대적으로 잘 팔렸어요."
-    ],
-    "so_what": [
-     "연중 매출 비중이 가장 큰 11월에 전 브랜드가 줄어, 겨울 성수기 실적 기대치와 재고 계획을 보수적으로 볼 필요가 있을 수 있어요.",
-     "헤비다운보다 경량다운이 상대적으로 강했던 만큼, 다음 시즌 아이템 구성과 물량 배분에 참고할 수 있어요."
-    ],
-    "extra": "지난해 11월에는 5개 브랜드가 성장하며 반등했지만, 올해는 다시 전 브랜드가 역신장했어요. 원문에서는 소비 위축을 주된 배경으로 짚었어요. 원문 페이지를 열지 못해 수집된 본문 범위만 정리했어요.",
-    "figure": null,
-    "terms": [
-     {
-      "term": "역신장",
-      "meaning": "매출이 전년 같은 기간보다 줄어든 것을 말해요."
-     },
-     {
-      "term": "경량다운",
-      "meaning": "충전재를 적게 넣어 가볍고 얇게 만든 다운 의류예요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-08T04:22:31Z",
-   "why": "매출이 가장 큰 달에 9개 브랜드가 모두 역신장해 겨울 재고와 물량 계획을 다시 점검해야 해요",
-   "pick": 8
-  },
-  {
-   "id": "glossy-cb8c3f24b3",
-   "title": "‘The new lipstick is a fragrance’: Interparfums’ Jean Madar on the state of the fragrance market",
-   "url": "https://www.glossy.co/beauty/the-new-lipstick-is-a-fragrance-interparfums-jean-madar-on-the-state-of-the-fragrance-market/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Glossy",
-   "cat": "people",
-   "headline": "인터파르팡 CEO \"향수 고성장은 비정상…불황엔 향수가 립스틱\"",
-   "tag": "인터뷰",
-   "detail": {
-    "points": [
-     "장 마다르 CEO는 2020년 이후 두 자릿수 성장이 정상이 아니었고, 시장이 제자리를 찾는 중이라고 봐요.",
-     "Circana 기준 미국 프레스티지 향수는 9월까지 62억 달러로 5% 늘었고, 매스 향수는 15% 늘었어요.",
-     "10대 남학생 고객이 늘고 있고, 인터파르팡 이커머스는 매출의 약 30%에 연 40%씩 커요."
-    ],
-    "so_what": [
-     "불황기엔 작은 용량이나 낮은 가격대 향수가 기분 전환용 소비로 잘 팔릴 수 있어요. 소용량·입문 라인업을 점검해 볼 만해요.",
-     "10대 남성 고객은 성분과 조향사까지 꼼꼼히 알아봐요. 매장 직원 교육과 온라인 콘텐츠를 이 수준에 맞출 필요가 있을 수 있어요.",
-     "아마존·틱톡숍의 성과가 백화점 등 오프라인의 브랜드 위상에도 영향을 줄 수 있어요. 채널 전략을 따로 보지 않는 편이 좋을 수 있어요."
-    ],
-    "extra": "인터파르팡은 페라가모, 코치, 반클리프 아펠 등의 향수를 만드는 회사예요. 마다르 CEO는 백화점이 브랜드의 권위를 세우는 곳이라고 보고, 프랑스 브랜드 아닉 구탈을 미국에서 다시 선보이고 있어요. 이 기사는 Glossy 뷰티&웰니스 서밋 발언을 정리했어요.",
-    "figure": {
-     "type": "bars",
-     "title": "미국 향수 매출 증가율 (전년 대비, 9월까지)",
-     "unit": "%",
-     "bars": [
-      {
-       "label": "프레스티지 향수",
-       "value": 5
-      },
-      {
-       "label": "매스 향수",
-       "value": 15
-      }
-     ]
-    },
-    "terms": [
-     {
-      "term": "프레스티지 향수",
-      "meaning": "백화점·전문 매장 등에서 파는 고급 향수예요."
-     },
-     {
-      "term": "매스 향수",
-      "meaning": "드럭스토어·마트 등에서 파는 대중 가격대 향수예요."
-     },
-     {
-      "term": "Circana",
-      "meaning": "미국 소비재 판매 데이터를 조사하는 시장조사 회사예요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-08T04:22:31Z",
-   "why": "뷰티에서 가장 빨리 크는 향수의 지속 가능성과 10대 남성 수요를 짚어 향수 라인을 검토할 때 참고할 만해요",
-   "pick": 5
-  },
-  {
-   "id": "vogue-5a4c19b3a6",
-   "title": "What’s In Store for Fashion Supply Chains This Winter?",
-   "url": "https://www.vogue.com/article/whats-in-store-for-fashion-supply-chains-this-winter",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Vogue Business",
-   "cat": "material",
-   "headline": "폭염 이어 혹한…이번 겨울 패션 공급망 과제는",
-   "tag": "공급망",
-   "detail": {
-    "points": [
-     "Vogue Business는 올겨울 패션 공급망이 어떤 상황에 놓였는지를 다룬 기사를 냈다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-08T04:22:31Z",
-   "why": "기후 변화가 생산기지에 주는 부담과 구매 관행 개선 요구를 짚어 소싱 계획에 참고할 만해요",
-   "brief": true
-  },
-  {
-   "id": "gnews-533ea6da6e",
-   "title": "UBS, 유럽 명품 내년 4% 성장 전망",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oaVlGcGlXaXpYU2pETjRpX2FGN1VzcUpSVlJVaThLUGNiSjdsaEJ1Nm4zX1RPckpfTzBxLVktTWNmdTE1dWpYSzFGV25hRXoyT21xZTRibEJyX0QtVjRsWGFZZlpzZktGdUJ6UEE0eThHTDVyT3c?oc=5",
-   "source": "gnews",
-   "region": "kr",
-   "outlet": "어패럴뉴스",
-   "cat": "market",
-   "headline": "UBS \"유럽 명품, 내년 4% 성장\" 전망",
-   "tag": "전망",
-   "detail": {
-    "points": [
-     "UBS가 유럽 명품 시장이 내년 4% 성장할 것으로 전망했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-08T04:22:31Z",
-   "why": "내년 명품 시장 회복 정도를 가늠할 수 있어 수입 브랜드 사업 계획을 세울 때 참고가 돼요",
-   "brief": true
-  },
-  {
-   "id": "ktnews-419190be0c",
-   "title": "어메이징크리, 글로벌 6개국 성장판 확대 승부수",
-   "url": "https://www.ktnews.com/news/articleView.html?idxno=150778",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "한국섬유신문",
-   "cat": "brand",
-   "headline": "어메이징크리, 올해 매출 700억 전망…일본 거점 해외 확대",
-   "tag": "해외진출",
-   "detail": {
-    "points": [
-     "에이엠씨알의 골프웨어 어메이징크리가 올해 매출 700억 원(VAT 포함)을 낼 것으로 보여요.",
-     "전년 매출 603억 원보다 16% 늘어난 수치이고, 내년 목표는 800억 원이에요.",
-     "국내에선 여성 고객을 늘려 체질을 바꿨고, 해외에선 일본을 거점으로 삼아요."
-    ],
-    "so_what": [
-     "프리미엄 골프웨어 성장이 둔해도 여성 고객 확대로 두 자릿수 성장이 가능하다는 사례로 볼 수 있어요.",
-     "일본을 해외 거점으로 삼는 전략은 해외 진출을 준비하는 국내 브랜드에 참고가 될 수 있어요."
-    ],
-    "extra": "원문 전체는 열리지 않아 일부 본문만 근거로 정리했어요. 제목에 나온 6개국의 구체적인 국가와 일정은 확인하지 못했어요.",
-    "figure": {
-     "type": "bars",
-     "title": "어메이징크리 매출 추이",
-     "unit": "억 원",
-     "bars": [
-      {
-       "label": "전년",
-       "value": 603
-      },
-      {
-       "label": "올해 전망",
-       "value": 700
-      },
-      {
-       "label": "내년 목표",
-       "value": 800
-      }
-     ]
-    },
-    "terms": [
-     {
-      "term": "VAT",
-      "meaning": "부가가치세예요. 이번 매출 수치에는 세금이 포함돼 있어요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-08T18:21:00Z",
-   "why": "골프웨어 시장이 둔화하는데도 16% 성장했어요. 여성 고객 확대와 해외 전략을 참고할 만합니다.",
-   "pick": 6
-  },
-  {
-   "id": "glossy-4c700df44a",
-   "title": "Beauty Briefing: Athletes are the new face of fragrance",
-   "url": "https://www.glossy.co/beauty/beauty-briefing-athletes-are-the-new-face-of-fragrance/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Glossy",
-   "cat": "market",
-   "headline": "향수 모델로 운동선수 뜬다…로레알은 부진 브랜드 감원 검토",
-   "tag": "모델",
-   "detail": {
-    "points": [
-     "마담그레이, 아르마프, 솔 데 자네이루 등이 농구·축구·레이싱 선수를 향수 얼굴로 세워요.",
-     "솔 데 자네이루는 3개월 동안 선수 협업을 세 건 했고, 피를루는 올림픽 체조 선수를 첫 앰배서더로 뒀어요.",
-     "로레알이 어반디케이 등 부진 브랜드의 감원을 검토 중이라고 전해졌지만, 인원은 공개되지 않았어요."
-    ],
-    "so_what": [
-     "대형 스포츠 경기 시기에 맞춘 선수 협업은 향수·뷰티 캠페인 기획에서 참고할 만한 방식일 수 있어요.",
-     "선수는 SNS로 대회가 없는 시기에도 팬과 소통해서, 크리에이터형 파트너로 검토해 볼 수 있어요.",
-     "팬텀 올해의 색 같은 트렌드 이슈에 맞춰 빠르게 제품·콘텐츠를 내는 방식도 참고할 수 있어요."
-    ],
-    "extra": "원문은 향수와 선수의 조합이 향기가 주는 추억·향수 감성, 선수의 일상을 엿보고 싶은 팬 심리와 맞는다고 설명해요. 로레알 감원 대상으로 어반디케이, 유스투더피플, 잇코스메틱스가 거론돼요. 팬톤 올해의 색 협업으로 배스앤바디웍스는 캔들을, 메이블린은 메이크업 튜토리얼을 냈어요.",
-    "figure": null,
-    "terms": [
-     {
-      "term": "앰배서더",
-      "meaning": "브랜드를 대표해 알리는 공식 홍보 모델이에요."
-     },
-     {
-      "term": "듀프",
-      "meaning": "비싼 제품과 비슷하게 만든 저렴한 대체품이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-08T18:21:00Z",
-   "why": "향수 광고에 운동선수를 기용하는 흐름이라 국내 브랜드도 모델을 고를 때 참고할 만해요.",
-   "pick": 5
-  },
-  {
-   "id": "fashionunited_it-cfeff69d23",
-   "title": "Aeffe e Pollini: chiesti altri 60 giorni per presentare i piani di ristrutturazione",
-   "url": "https://fashionunited.it/news/business/aeffe-e-pollini-chiesti-altri-60-giorni-per-presentare-i-piani-di-ristrutturazione/2026120732450",
-   "source": "feed",
-   "region": "global",
-   "outlet": "FashionUnited (IT)",
-   "cat": "brand",
-   "headline": "에페·폴리니, 구조조정 최종 신청 기한 60일 연장 요청",
-   "tag": "구조조정",
-   "detail": {
-    "points": [
-     "에페와 자회사 폴리니가 12월 5일 볼로냐 법원에 제출 기한 60일 연장을 신청했어요.",
-     "현재 기한은 12월 9일이고, 위기 해결 수단의 최종 신청서를 내야 해요.",
-     "폴리니는 인수 관심 기업을 추리고, 에페는 경쟁 입찰로 시장 반응을 확인해요."
-    ],
-    "so_what": [
-     "두 회사의 자산이 따로 팔릴 수 있어서, 협업·납품 거래처는 브랜드 운영 주체가 바뀔 가능성을 살펴볼 수 있어요.",
-     "산업 투자자들이 폴리니에 관심을 보여, 이탈리아 패션 자산 인수 움직임이 이어질 수 있어요."
-    ],
-    "extra": "두 회사는 2026년 10월 9일 예비 신청을 냈고, 법원이 임명한 임시 관리인과 협의해 왔어요. Oxy Capital Italia는 에페 자산만 2027년 1월 31일까지 인수하겠다는 구속력 있는 제안을 유지한다고 밝혔어요. 두 회사의 절차는 따로 진행되지만 조율해서 추진해요.",
-    "figure": {
-     "type": "flow",
-     "title": "구조조정 진행 흐름",
-     "steps": [
-      "10/9 예비 신청",
-      "12/5 연장 신청",
-      "인수 제안 선별",
-      "최종 계획안 제출"
-     ]
-    },
-    "terms": [
-     {
-      "term": "구속력 있는 제안",
-      "meaning": "제안자가 조건을 지켜야 하는, 철회하기 어려운 정식 인수 제안이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-08T18:21:00Z",
-   "why": "매각을 진행 중인 에페의 구조조정 일정이 늦어졌어요. 이탈리아 브랜드 인수를 검토한다면 볼 만합니다.",
-   "pick": 5
-  },
-  {
-   "id": "sole24ore-504e3c693c",
-   "title": "Natale 2026, il lusso scommette su un mese di crescita",
-   "url": "https://www.ilsole24ore.com/art/natale-2026-lusso-scommette-un-mese-crescita-AJQdbWcC",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Il Sole 24 Ore (IT)",
-   "cat": "market",
-   "headline": "베인 \"4분기 럭셔리 한 자릿수 성장\"…연말 니치 선물 수요",
-   "tag": "소비동향",
-   "detail": {
-    "points": [
-     "Il Sole 24 Ore는 베인앤컴퍼니가 2026년 4분기 럭셔리 시장이 한 자릿수 성장을 보일 것으로 보고, 이탈리아 멀티브랜드 매장들은 선물용 니치 제품 수요가 늘었다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-08T18:21:00Z",
-   "why": "연말 럭셔리 수요 전망과 니치 선물 수요 흐름을 연말 MD 계획에 참고할 수 있어요.",
-   "brief": true
-  },
-  {
-   "id": "wkorea-f4af087fdd",
-   "title": "새로운 감각을 그려내는 공간, 크롬하츠 신세계백화점 강남점 리뉴얼 오픈",
-   "url": "https://www.wkorea.com/2026/12/08/%ec%83%88%eb%a1%9c%ec%9a%b4-%ea%b0%90%ea%b0%81%ec%9d%84-%ea%b7%b8%eb%a0%a4%eb%82%b4%eb%8a%94-%ea%b3%b5%ea%b0%84-%ed%81%ac%eb%a1%ac%ed%95%98%ec%b8%a0-%ec%8b%a0%ec%84%b8%ea%b3%84%eb%b0%b1%ed%99%94/",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "W코리아",
-   "cat": "retail",
-   "headline": "크롬하츠, 신세계 강남점 매장 44평 규모로 리뉴얼 오픈",
-   "tag": "매장",
-   "detail": {
-    "points": [
-     "W코리아는 크롬하츠가 신세계백화점 강남점 매장을 새로 디자인해 다시 열었다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-08T18:21:00Z",
-   "why": "하이엔드 브랜드가 백화점 매장을 새로 꾸민 사례라 매장 VMD 흐름을 볼 수 있어요.",
-   "brief": true
-  },
-  {
    "id": "fashionunited_it-a7dc44bb5a",
    "title": "Pinterest Predicts 2027: da \"Extradressed\" a \"Plaidstruck\", cosa devono pianificare i retailer della moda",
    "url": "https://fashionunited.it/news/moda/pinterest-predicts-2027-da-extradressed-a-plaidstruck-cosa-devono-pianificare-i-retailer-della-moda/2026120832457",
@@ -3252,6 +2936,273 @@
    },
    "collected_at": "2026-12-15T01:35:22Z",
    "why": "내년 브랜드 차별화 방향으로 수작업·장인 기술이 거론되고 있어 전략 수립에 참고할 만해요.",
+   "brief": true
+  },
+  {
+   "id": "fashionunited_it-284549f555",
+   "title": "E' atteso per domani l’accordo per la cessione del 15% di Armani a L’Oréal ed EssilorLuxottica",
+   "url": "https://fashionunited.it/news/business/e-atteso-per-domani-laccordo-per-la-cessione-del-15-a-loreal-ed-essilorluxottica/2026121532556",
+   "source": "feed",
+   "region": "global",
+   "outlet": "FashionUnited (IT)",
+   "cat": "brand",
+   "headline": "아르마니 재단, 지분 15% 매각 승인…계약은 내일",
+   "tag": "지분매각",
+   "detail": {
+    "points": [
+     "아르마니 재단 이사회가 그룹 지분 15% 매각을 승인했어요.",
+     "매수자는 로레알, 에실로룩소티카, 아르마니 상속인들이에요.",
+     "계약 서명은 12월 16일로 예정됐고, 총액은 약 8억 유로로 전해졌어요."
+    ],
+    "so_what": [
+     "뷰티·아이웨어 대기업이 아르마니 주주가 되면서 협업이나 라이선스 사업이 더 커질 수 있어요.",
+     "기업가치가 약 50억 유로로 거론돼, 독립 럭셔리 브랜드의 몸값 기준으로 참고할 수 있어요."
+    ],
+    "extra": "조르조 아르마니가 2025년 9월 별세한 뒤 그룹 지분 전체가 재단으로 넘어갔어요. 이번 15%는 더 큰 지분 재편의 첫 단계로, 이후 추가 매각이나 상장(창업자 사후 5~8년 사이)도 검토 대상이에요. 재단은 최소 30.1%를 유지해야 해요.",
+    "figure": {
+     "type": "bars",
+     "title": "매각 지분 15%의 배분",
+     "unit": "%",
+     "bars": [
+      {
+       "label": "로레알",
+       "value": 10
+      },
+      {
+       "label": "에실로룩소티카",
+       "value": 2
+      },
+      {
+       "label": "상속인",
+       "value": 3
+      }
+     ]
+    },
+    "terms": []
+   },
+   "collected_at": "2026-12-15T21:39:17Z",
+   "why": "창업자가 떠난 뒤 럭셔리 하우스의 지배구조가 바뀌는 첫 사례라 업계 판도를 볼 수 있어요.",
+   "pick": 7,
+   "buzz": true
+  },
+  {
+   "id": "fashionunited_it-fd6bdea08f",
+   "title": "Moda, previsto il dimezzamento del traffico Google entro il 2028",
+   "url": "https://fashionunited.it/news/business/moda-previsto-il-dimezzamento-del-traffico-google-entro-il-2028/2026121532555",
+   "source": "feed",
+   "region": "global",
+   "outlet": "FashionUnited (IT)",
+   "cat": "retail",
+   "headline": "구글 유입 감소 뚜렷, 2028년 반토막 전망은 신중히",
+   "tag": "검색유입",
+   "detail": {
+    "points": [
+     "Seocrawl 분석에서 구글 유기적 클릭이 1년간 15% 줄었고, 하락폭은 계속 커지고 있어요.",
+     "Gartner는 2028년까지 브랜드 검색 유입이 50% 넘게 준다고 봤지만, 과거 예측이 빗나간 적도 있어요.",
+     "패션 리테일러는 유료 검색 비중이 2.8%에서 8.2%로 늘며 광고비 부담이 커졌어요."
+    ],
+    "so_what": [
+     "자사몰의 구글 무료 검색 유입에만 기대면 위험할 수 있어요. 유료 검색 의존과 비용 변화를 점검해 볼 만해요.",
+     "AI 답변에 인용되려면 공식몰 외에 리뷰·기사·플랫폼 정보도 관리해야 할 수 있어요. 공식 사이트는 AI 참조 출처의 5~10%뿐이에요.",
+     "정확한 상품 데이터와 스타일·분위기 중심 콘텐츠가 AI 검색 대응에 도움이 될 수 있어요."
+    ],
+    "extra": "구글 검색량은 오히려 늘고 있지만, AI 요약이 답을 바로 보여 줘서 외부 사이트로 가는 클릭이 줄고 있어요. 기사는 McKinsey의 20~50% 감소 전망도 소개하지만 방법론이 공개되지 않았다고 짚어요. 패션은 다른 업종보다 타격이 늦었지만 보호막이 약해지고 있어요.",
+    "figure": {
+     "type": "compare",
+     "title": "패션 리테일러 유료 검색 트래픽 비중 (Mapp)",
+     "before": "2024년 유료 검색 비중 2.8%",
+     "after": "2025년 유료 검색 비중 8.2%",
+     "before_label": "2024년",
+     "after_label": "2025년"
+    },
+    "terms": [
+     {
+      "term": "유기적 트래픽",
+      "meaning": "광고가 아니라 검색 결과에서 자연스럽게 들어오는 방문이에요."
+     },
+     {
+      "term": "AI 개요",
+      "meaning": "구글 검색 상단에 AI가 요약해 보여 주는 답변이에요."
+     },
+     {
+      "term": "Universal Commerce P",
+      "meaning": "구글 AI 안에서 바로 결제하게 하는 개방형 표준이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-15T21:39:17Z",
+   "why": "자사몰 유입이 크게 줄 수 있어 검색·마케팅 전략을 다시 짜야 할 때예요.",
+   "pick": 6
+  },
+  {
+   "id": "ktnews-1b895ddeb2",
+   "title": "피스피스스튜디오, 51만주 추가 소각…주주환원 가속",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=150944",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "brand",
+   "headline": "피스피스스튜디오, 대표 증여 주식 51만주 소각…주주환원 속도",
+   "tag": "주주환원",
+   "detail": {
+    "points": [
+     "피스피스스튜디오가 박화목 대표에게 무상으로 받은 자기주식 50만9160주를 모두 없애기로 했어요.",
+     "박화목 대표는 11월 11일 주주환원을 위해 보유주식 일부를 회사에 무상증여하겠다고 공시했어요.",
+     "회사는 이달 11일 주식을 넘겨받았고, 15일 이사회에서 전량 소각을 결정했어요."
+    ],
+    "so_what": [
+     "대표가 주식을 내놓아 소각하는 방식이라 회사 현금을 쓰지 않고 주주환원을 하는 사례로 볼 수 있어요.",
+     "상장 패션 회사는 주주환원 요구가 커질 때 비슷한 방식을 검토할 수 있어요."
+    ],
+    "extra": "소각은 회사가 가진 자기주식을 없애 전체 주식 수를 줄이는 일이에요. 보통 주당 가치를 높이는 주주환원 수단으로 쓰여요. 수집된 본문이 일부만 있어 소각 예정일과 발행주식 대비 비율은 확인하지 못했어요.",
+    "figure": {
+     "type": "flow",
+     "title": "소각 진행 순서",
+     "steps": [
+      "11/11 증여 공시",
+      "12/11 주식 취득",
+      "12/15 이사회 결정",
+      "주식 전량 소각"
+     ]
+    },
+    "terms": [
+     {
+      "term": "자기주식",
+      "meaning": "회사가 자기 회사 주식을 직접 갖고 있는 것을 말해요."
+     },
+     {
+      "term": "주주환원",
+      "meaning": "회사가 번 이익이나 자산을 주주에게 돌려주는 일이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-15T21:39:17Z",
+   "why": "상장 패션기업이 주주에게 이익을 돌려주는 방식의 사례라 IR 담당자가 참고할 만해요.",
+   "pick": 4
+  },
+  {
+   "id": "glossy-5edf57fe40",
+   "title": "USA Fencing is courting luxury brands ahead of the 2028 Olympics",
+   "url": "https://www.glossy.co/fashion/usa-fencing-luxury-brands-2028-olympics/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Glossy",
+   "cat": "market",
+   "headline": "미국 펜싱협회, LA28 앞두고 럭셔리 브랜드 파트너 유치 나서",
+   "tag": "스포츠마케팅",
+   "detail": {
+    "points": [
+     "USA Fencing이 디자이너 브리트니 버튼과 전 F1 챔피언 젠슨 버튼을 글로벌 앰배서더로 선임했어요.",
+     "LA 비트모어 호텔에 3만 2천 제곱피트 규모 접객 공간 '메종 데스크림'을 열 계획이에요.",
+     "회원의 32%가 럭셔리 구매층으로, 미국 성인 평균의 3.2배라는 조사 결과를 내세워요."
+    ],
+    "so_what": [
+     "럭셔리 브랜드가 테니스·골프·F1 너머로 스포츠 후원처를 넓히는 흐름일 수 있어요. 새 협업 후보를 살펴볼 만해요.",
+     "경기 관람보다 프라이빗 행사와 선수 이야기로 고객을 만나는 접객형 마케팅이 커지고 있어요. VIP 행사 기획에 참고할 수 있어요.",
+     "Caraa의 캡슐 컬렉션처럼 협회와 패션 브랜드의 상품 협업 사례도 있어요. 비주류 종목과의 협업 가능성을 볼 수 있어요."
+    ],
+    "extra": "상업 계약은 아직 확정 전이고, 지금까지 알려진 LA28 파트너는 Cloudflare예요. 협회 회원은 5만 명을 넘었고 2028년까지 7만 명이 목표예요. 파리 올림픽 이후 클럽 200곳 이상이 새로 문을 열었어요.",
+    "figure": {
+     "type": "bars",
+     "title": "USA Fencing 회원 수",
+     "unit": "명",
+     "bars": [
+      {
+       "label": "1년 전",
+       "value": 45157
+      },
+      {
+       "label": "현재(5만 명 이상)",
+       "value": 50000
+      },
+      {
+       "label": "LA28 목표",
+       "value": 70000
+      }
+     ]
+    },
+    "terms": [
+     {
+      "term": "LA28",
+      "meaning": "2028년 로스앤젤레스 올림픽을 뜻해요."
+     },
+     {
+      "term": "접객 공간(hospitality)",
+      "meaning": "후원사와 VIP를 초대해 대접하는 행사용 공간이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-15T21:39:17Z",
+   "why": "고소득층 스포츠를 활용한 럭셔리 후원 방식을 보여 줘서 스포츠 마케팅을 기획할 때 참고할 만해요.",
+   "pick": 3
+  },
+  {
+   "id": "vogue-9fda140e58",
+   "title": "Apple CEO John Ternus Talks Luxury, Creativity and Cultural Relevance",
+   "url": "https://www.vogue.com/article/apple-ceo-john-ternus-talks-luxury-creativity-and-cultural-relevance",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Vogue Business",
+   "cat": "people",
+   "headline": "애플 새 CEO 존 터너스, 럭셔리·창의성·웨어러블 개인화 말해",
+   "tag": "인터뷰",
+   "detail": {
+    "points": [
+     "보그 비즈니스는 애플 새 CEO 존 터너스가 럭셔리, 창의성, 문화적 영향력을 이야기했다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-15T21:39:17Z",
+   "why": "테크 기업이 프리미엄 웨어러블로 다가오는 흐름을 볼 수 있어요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-ca3c9889f2",
+   "title": "Saudi Fashion Awards 2026: la troisième génération de lauréats dévoilée",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSXRaV2JwbjZlcEpWVW9CZXdMV1JMSTk1TlZwakxDRzFtMy1qV3VBR1U2VFlncE1ZTndCS3dlbktZellkR0VBTTdxclhYY1FpMmtaeFROZ3R1VDRic0VvQXkyQWlnN3N2VG1FcnM4UmFFTlhseXNsN3lvaE9LdFExaGh1UDRid2FMQV8xUDBFR3hqWks0VThLSmpYOWNad2FCLXRDcDdPbmVNN19ONFMzeFNvTmJMbFI3Smc?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (FR)",
+   "cat": "people",
+   "headline": "사우디 패션 어워즈 2026, 세 번째 수상자 공개",
+   "tag": "시상",
+   "detail": {
+    "points": [
+     "FashionNetwork(FR)는 사우디 패션 어워즈 2026의 세 번째 수상자 그룹이 공개됐다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-15T21:39:17Z",
+   "why": "중동 패션 시장이 신진 디자이너를 키우는 움직임을 볼 수 있어요.",
+   "brief": true
+  },
+  {
+   "id": "vogue-9a3dbab8bb",
+   "title": "Inside the Rise of the AI Co-Founder",
+   "url": "https://www.vogue.com/article/inside-the-rise-of-the-ai-co-founder",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Vogue Business",
+   "cat": "people",
+   "headline": "'AI 공동창업자'의 부상, 사람의 창의성은 어떻게 지킬까",
+   "tag": "AI",
+   "detail": {
+    "points": [
+     "Vogue Business는 AI 도구를 받아들이면서도 기업의 가치를 만드는 사람과 창의적 사고를 잃지 않는 방법을 다뤘다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-15T21:39:17Z",
+   "why": "AI 도입이 늘어나는 지금, 조직이 무엇을 지켜야 할지 생각해 볼 수 있어요.",
    "brief": true
   }
  ]
