@@ -6,6 +6,9 @@ import re
 from dataclasses import dataclass, field
 from datetime import datetime
 
+BODY_MAX = 6000
+
+
 @dataclass
 class Context:
     now: datetime
@@ -14,7 +17,7 @@ class Context:
 
 
 def raw(*, id, title, url, source, region, outlet, brief=False, score=None, comments=None, excerpt="",
-        published_at=None) -> dict:
+        body="", published_at=None) -> dict:
     return {
         "id": id,
         "title": clean(title),
@@ -26,7 +29,7 @@ def raw(*, id, title, url, source, region, outlet, brief=False, score=None, comm
         "score": score,
         "comments": comments,
         "excerpt": clean(excerpt)[:300],
-        "body": clean(excerpt)[:3000],   # 상세 작성 때 원문을 못 읽으면 쓰는 대체 본문 (저장하지 않음)
+        "body": max(clean(body), clean(excerpt), key=len)[:BODY_MAX],   # 매체가 공개한 글 — 상세 작성 자료 (저장하지 않음)
         "published_at": published_at,
     }
 

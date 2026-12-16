@@ -286,3 +286,14 @@ def test_style_keep_hypebeast_fixture_counts():
     new = sum(feeds.style_keep(e["title"], e["summary"]) for e in es)
     assert new >= old   # (가)가 옛 규칙과 같으므로 새 규칙은 옛 규칙을 포함
     print(f"hypebeast fixture: {len(es)}건 중 옛 {old} → 새 {new}")
+
+
+def test_public_content_becomes_body():
+    """v6 P1 — RSS에 공개된 본문이 더 길면 body로, excerpt(분류·필터용)는 짧은 요약 그대로."""
+    tpl = ('<rss xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><item><title>t</title><link>https://x.dev/a</link>'
+           '<description>%s</description><content:encoded><![CDATA[<p>%s</p>]]></content:encoded></item></channel></rss>')
+    feed = feeds.FEEDS[0]
+    got = feeds.to_raw(feeds.parse(tpl % ("짧은 소개", "공개 본문 " * 2000))[0], feed)
+    assert got["excerpt"] == "짧은 소개" and got["body"].startswith("공개 본문") and len(got["body"]) == 6000
+    got = feeds.to_raw(feeds.parse(tpl % ("조금 더 긴 소개", "더"))[0], feed)
+    assert got["body"] == got["excerpt"] == "조금 더 긴 소개"

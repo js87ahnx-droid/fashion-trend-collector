@@ -135,6 +135,7 @@ def parse(xml_text: str, tz: timezone = timezone.utc) -> list[dict]:
             "guid": (e.findtext("guid") or "").strip(),
             "published": _date(e.findtext("pubDate"), tz),
             "summary": e.findtext("description") or e.findtext(CONTENT) or "",
+            "content": e.findtext(CONTENT) or "",   # 매체가 RSS에 공개한 본문
             "comments": (e.findtext("comments") or "").strip(),
             "categories": [(c.text or "").strip() for c in e.findall("category")],
         })
@@ -146,6 +147,7 @@ def parse(xml_text: str, tz: timezone = timezone.utc) -> list[dict]:
             "guid": (e.findtext(f"{ATOM}id") or "").strip(),
             "published": _date(e.findtext(f"{ATOM}published") or e.findtext(f"{ATOM}updated"), tz),
             "summary": e.findtext(f"{ATOM}content") or e.findtext(f"{ATOM}summary") or "",
+            "content": "",
             "comments": "",
             "categories": [c.get("term", "") for c in e.findall(f"{ATOM}category")],
         })
@@ -162,7 +164,7 @@ def to_raw(entry: dict, feed: Feed) -> dict | None:
     pub = entry["published"]
     return raw(id=f"{feed.key}-" + hashlib.sha1(key.encode()).hexdigest()[:10], title=entry["title"], url=url,
                source="feed", region=feed.region, outlet=feed.outlet, brief=not feed.fetchable,
-               excerpt=entry["summary"], published_at=pub.isoformat() if pub else None)
+               excerpt=entry["summary"], body=entry["content"], published_at=pub.isoformat() if pub else None)
 
 
 def fetch_feed(feed: Feed, ctx: Context, counts: dict | None = None) -> list[dict]:
