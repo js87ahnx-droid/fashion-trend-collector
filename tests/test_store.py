@@ -2,6 +2,8 @@ import json
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+import pytest
+
 from collector import store
 
 NOW = datetime(2026, 10, 30, 10, 37, tzinfo=timezone.utc)
@@ -169,3 +171,13 @@ def test_repo_data_files_are_valid_json():
     assert doc.get("schema") == store.SCHEMA_VERSION and isinstance(doc.get("items"), list)
     for name in ("status.json", "skipped.json", "failures.json"):
         assert isinstance(json.loads((data / name).read_text(encoding="utf-8")), dict)
+
+
+@pytest.mark.parametrize("seen, want", [
+    ("글자", None), (3, None), ({}, None), ({"summary": " ", "body": 5}, None), (None, None),
+    ({"summary": "요" * 400, "body": "본문"}, {"summary": "요" * 300, "body": "본문"}), ({"body": "본문", "x": 1}, {"body": "본문"}),
+])
+def test_seen_cells_cleaned_and_item_kept(seen, want):
+    """v6 P2④⑤ — 칸이 깨져 와도 글은 저장되고, 빈 칸은 빠진다."""
+    _, added = store.add_items([], [item(1, brief=True, detail={"points": ["하나"], "seen": seen})], NOW)
+    assert len(added) == 1 and added[0]["detail"].get("seen") == want

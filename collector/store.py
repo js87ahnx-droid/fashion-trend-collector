@@ -93,18 +93,29 @@ def clean_figure(fig) -> dict | None:
 
 
 def clean_detail(d, brief: bool = False) -> dict | None:
-    """일반 글은 핵심 2~3개가 있어야 통과. brief 글(원문을 읽지 않고 제목·요약만 본 글)은 핵심 1개로 통과하고,
+    """일반 글은 핵심 2~3개가 있어야 통과. brief 글(원문을 다 읽지 못한 글)은 핵심 1개와 본 데까지의 칸(seen)으로 통과하고,
     근거 밖 내용이 들어갈 수 있는 나머지 칸은 비운다."""
     if not isinstance(d, dict):
         return None
     points = [p for p in (_short(x, 200) for x in d.get("points") or []) if p][:3]
     if brief:
-        return {"points": points[:1], "so_what": [], "extra": "", "figure": None, "terms": []} if points else None
+        if not points:
+            return None
+        seen = clean_seen(d.get("seen"))
+        return {"points": points[:1], "so_what": [], "extra": "", "figure": None, "terms": []} | ({"seen": seen} if seen else {})
     so_what = [s for s in (_short(x, 320) for x in d.get("so_what") or []) if s][:3]
     if len(points) < 2:
         return None
     return {"points": points, "so_what": so_what, "extra": _short(d.get("extra"), 900) or "",
             "figure": clean_figure(d.get("figure")), "terms": clean_terms(d.get("terms"))}
+
+
+def clean_seen(seen) -> dict:
+    """공개된 부분 {summary, body} — 글자가 아니거나 빈 칸은 뺀다."""
+    if not isinstance(seen, dict):
+        return {}
+    cells = {"summary": _short(seen.get("summary"), 300), "body": _short(seen.get("body"), 500)}
+    return {k: v for k, v in cells.items() if v}
 
 
 def clean_terms(terms) -> list[dict]:

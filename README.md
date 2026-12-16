@@ -54,7 +54,9 @@ python -m venv .venv && .venv/Scripts/pip install -r requirements.txt -r require
 
 프랑스·이탈리아 매체는 `region="global"`(화면 표시 "해외")이고, 매체 이름에 (FR)·(IT)를 붙여 구분한다. 분류·상세 프롬프트는 외국어 원문이어도 한국어로 쓰게 한다.
 
-brief 글은 원문을 열지 않고 제목·매체·RSS 요약만으로 한 줄 소개를 쓰며, 화면에 "원문 미확인 · 제목만 소개"로 표시되고 오늘의 픽에 오르지 않는다.
+brief 글은 원문을 다 읽지 못한 글이다. 두 가지가 있다: 원문을 열지 않는 매체의 글, 그리고 열어 봤지만 막혔거나 일부만 읽힌 글(버리지 않고 brief로 저장).
+제목이 말하는 한 문장과, 실제로 본 자료가 있을 때만 "요약"·"보이는 본문" 칸(`detail.seen`)을 직접 요약해 담는다. 자료는 매체가 RSS에 공개한 글과 원문 사이트에서 열린 부분이다.
+목록에는 칸이 있으면 "일부 공개", 없으면 "원문 미확인 · 제목만 소개"로 표시되고 오늘의 픽에는 오르지 않는다.
 같은 소식을 원문을 읽은 글이 나중에 다루면 그 글이 brief 글을 대체한다.
 
 User-Agent는 `fashion-trend-news/1.0 (+https://github.com/js87ahnx-droid)` — 이름에 "collector"가 들어가면 한국섬유신문이 막는다. 브라우저로 위장하지 않는다.
@@ -70,7 +72,7 @@ User-Agent는 `fashion-trend-news/1.0 (+https://github.com/js87ahnx-droid)` — 
 | 사용량 기록 | `status.json`의 `run.usage`(모델별 토큰) · `usage_24h`(최근 24시간) |
 | 계속 실패하는 글 | 상세 예외 2번이면 건너뜀(`data/failures.json` → `skipped.json`) |
 | 보관 | 7일(`store.RETENTION`), 대체된 글은 3일 |
-| 원문 복사 금지 | 상세 프롬프트에 직접 요약·인용 금지, 저장 필드에 본문 없음 |
+| 원문 복사 금지 | 상세 프롬프트에 직접 요약·인용 금지, 원문은 저장하지 않음(`seen.body`는 우리말 요약, 500자 상한) |
 | 요청 한도 | `collector/http.py` 지수 백오프(429·5xx, `Retry-After` 존중) |
 | 6시간 멈추면 "업데이트 늦어짐" | `web/index.html` `LATE_MS` |
 

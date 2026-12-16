@@ -1,5 +1,6 @@
 """글 1건의 상세 — Claude Sonnet이 원문을 읽고 핵심·업계에 주는 의미·보강 설명·그래픽 명세를 쓴다.
-brief 글(원문을 열지 않는 매체)은 도구 없이 제목·매체·RSS 요약만으로 한 줄 소개를 쓴다."""
+brief 글(원문을 열지 않는 매체)은 도구 없이 제목·RSS 요약·RSS에 공개된 본문만으로 소개한다.
+원문을 다 읽지 못한 일반 글도 버리지 않고 brief로 바꿔, 본 데까지만 칸(summary·body)에 나눠 담는다."""
 from __future__ import annotations
 
 import logging
@@ -41,16 +42,26 @@ STYLE = """문체:
 - 어려운 말(EBITDA, 홀세일 등)은 쉬운 말로 바꾸거나, 꼭 필요하면 그대로 쓰고 terms에서 풀이한다.
 """
 
+# 원문을 다 읽지 못한 글에서 채우는 칸 — 화면의 "공개된 부분만 정리했어요"
+SEEN_RULE = """- 아래 '요약'과 '공개된 본문'은 매체가 공개한 자료다. 자료가 문장 중간에 잘렸으면("…", "[…]" 등) 뒷내용을 짐작해 채우지 말고 그 문장은 뺀다.
+- points: 제목이 말하는 내용 한 문장(80자 이내) 1개. 제목에 없는 내용을 보태지 않는다.
+- summary: '요약'이 전하는 내용을 우리말 1~2문장으로(120자 이내). 제목과 같은 말뿐이면 "".
+- body: 실제로 본 본문에 더 나온 사실을 우리말 2~4문장으로(250자 이내). summary와 같은 말을 되풀이하지 않는다. 본문을 보지 못했으면 "".
+- 원문을 못 열었다는 말은 화면에 따로 나오니 쓰지 않는다."""
+
 PROMPT = """너는 국내 패션 회사 직장인을 위한 업계 뉴스 큐레이터다. 아래 기사의 원문을 web_fetch로 읽고
-(실패하면 '수집된 본문'만 사용) 독자가 원문을 열지 않고도 무슨 일인지, 우리 일에 무슨 뜻인지 알 수 있게 한국어로 정리하라.
+(실패하면 '요약'과 '공개된 본문'만 사용) 독자가 원문을 열지 않고도 무슨 일인지, 우리 일에 무슨 뜻인지 알 수 있게 한국어로 정리하라.
 
 {style}
 규칙:
-- insufficient: 원문을 읽지 못했고 수집된 본문만으로는 핵심 3가지를 사실대로 쓸 수 없으면 true
-  (그때 나머지 필드는 비워도 된다). 그 외엔 false.
+- access: 무엇까지 보고 썼는지. full=원문을 끝까지 읽었거나 '공개된 본문'이 글 전체임, partial=본문을 일부만 봄(유료벽·잘린 글),
+  title=제목과 요약만 봄.
+- insufficient: 본 자료만으로는 핵심 3가지를 사실대로 쓸 수 없으면 true, 그 외엔 false.
 - 원문 문장을 그대로 옮기지 말고 직접 요약한다. 직접 인용 금지.
 - 원문에 없는 사실·숫자를 지어내지 않는다. 확인 못 한 부분은 쓰지 않는다.
 - headline: 원문을 읽고 우리 헤드라인이 틀렸거나 과장됐으면 고친 헤드라인(한국어 45자 이내), 맞으면 그대로.
+
+access가 full이고 insufficient가 false일 때:
 - points: 무슨 일인지 핵심 3개, 각 한 문장 (80자 이내)
 - so_what: 이 소식이 국내 패션 회사에 무엇을 뜻하는지 1~3개, 각 120자 이내. 원문에 근거가 있는 범위에서만,
   "~할 수 있어요"처럼 단정하지 않는 말로. 근거가 없으면 빈 배열.
@@ -61,6 +72,11 @@ PROMPT = """너는 국내 패션 회사 직장인을 위한 업계 뉴스 큐레
   쓰지 않는 필드는 빈 문자열·빈 배열·0으로.
 - terms: 본문(headline·points·so_what·extra)에 남은 어려운 말 0~3개.
   term은 용어 그대로, meaning은 한 문장 풀이(60자 이내). 없으면 빈 배열.
+- summary·body는 "".
+
+그 밖일 때(원문을 다 읽지 못함):
+{seen_rule}
+- so_what·extra·terms는 비우고, figure는 type="none".
 
 기사:
 - 제목: {title}
@@ -68,34 +84,41 @@ PROMPT = """너는 국내 패션 회사 직장인을 위한 업계 뉴스 큐레
 - 우리 헤드라인: {headline}
 - 카테고리: {cat}
 - 원문: {url}
-- 수집된 본문: {body}
+- 요약: {summary}
+- 공개된 본문: {body}
 """
 
 BRIEF_PROMPT = """너는 국내 패션 회사 직장인을 위한 업계 뉴스 큐레이터다. 아래 기사는 원문을 열 수 없다(유료이거나 수집을 막은 매체).
-아래 '근거'(제목·매체·요약)만 보고 무슨 소식인지 한국어로 짧게 소개하라.
+아래 '근거'(제목·매체·요약·공개된 본문)만 보고 무슨 소식인지 한국어로 소개하라.
 
 {style}
 규칙:
 - 근거에 없는 숫자·이유·인명·회사명·전망을 쓰지 않는다. 추측하지 않는다.
-- 이 글은 원래 제목만으로 소개하는 글이다. 제목이 있으면 insufficient는 false로 두고, 제목이 말하는 것을
-  "<매체>는 ~라고 전했어요" 식으로 한 문장 쓴다. 제목이 비었거나 뜻을 알 수 없을 때만 true.
+- 근거의 문장을 그대로 옮기지 말고 직접 요약한다. 직접 인용 금지.
+- insufficient: 제목이 비었거나, 근거를 다 봐도 무슨 소식인지 알 수 없을 때만 true. 자료가 짧다는 이유로는 true로 하지 않는다.
+- access: '공개된 본문'이 있으면 partial, 없으면 title.
 - headline: 근거에 맞는 한국어 헤드라인(45자 이내). 우리 헤드라인이 근거와 맞으면 그대로.
-- points: 근거(제목·요약)가 말하는 내용 한 문장(80자 이내) 1개만. 제목을 옮기되 내용을 보태지 않는다.
+{seen_rule}
+- points의 한 문장은 "<매체>는 ~라고 전했어요" 식으로 쓴다.
 - so_what·extra·terms는 비우고, figure는 type="none".
 
 근거:
 - 제목: {title}
 - 매체: {outlet}
-- 요약: {body}
+- 요약: {summary}
+- 공개된 본문: {body}
 - 우리 헤드라인: {headline}
 """
 
 SCHEMA = {
     "type": "object",
     "properties": {
+        "access": {"type": "string", "enum": ["full", "partial", "title"]},
         "insufficient": {"type": "boolean"},
         "headline": {"type": "string"},
         "points": {"type": "array", "items": {"type": "string"}},
+        "summary": {"type": "string"},
+        "body": {"type": "string"},
         "so_what": {"type": "array", "items": {"type": "string"}},
         "extra": {"type": "string"},
         "figure": {
@@ -135,25 +158,58 @@ SCHEMA = {
             },
         },
     },
-    "required": ["insufficient", "headline", "points", "so_what", "extra", "figure", "terms"],
+    "required": ["access", "insufficient", "headline", "points", "summary", "body", "so_what", "extra", "figure", "terms"],
     "additionalProperties": False,
 }
 
 
 class Insufficient(classify.LLMError):
-    """정리할 근거가 부족한 글 — 다시 시도해도 같으므로 건너뛴 글로 기억한다."""
+    """소개할 수 없는 글 — 다시 시도해도 같으므로 건너뛴 글로 기억한다."""
+
+
+PUBLIC_BODY_MIN = 600   # 공개된 글이 이보다 길어야 '본문'으로 친다. 짧으면 요약
+
+
+def evidence(item: dict) -> tuple[str, str]:
+    """매체가 공개한 자료를 (요약, 본문)으로 나눈다. 없으면 빈 문자열."""
+    body, excerpt = item.get("body") or "", item.get("excerpt") or ""
+    return (excerpt, body) if len(body) > PUBLIC_BODY_MIN else (body or excerpt, "")
+
+
+def settle(item: dict, data: dict) -> dict:
+    """응답을 저장할 모양으로. 원문을 다 읽은 글이 아니면 brief로 바꾸고, 실제로 본 자료가 있는 칸만 남긴다."""
+    headline = (data.pop("headline", "") or "").strip()[:60] or item["headline"]
+    access, insufficient = data.pop("access", "full"), data.pop("insufficient", False)
+    cells = {k: data.pop(k, "") for k in ("summary", "body")}
+    points = [p for p in data.get("points") or [] if isinstance(p, str) and p.strip()]
+    out = item | {"headline": headline}
+    summary, body = evidence(item)
+    if item.get("brief"):
+        if insufficient and not body:
+            raise Insufficient("제목만으로 무슨 소식인지 알 수 없음")
+        partial = False              # 원문을 열지 않았으니 공개된 자료가 전부다
+    elif access == "full" and not insufficient and len(points) >= 2:
+        return out | {"detail": data}
+    elif item.get("replaces"):
+        raise Insufficient("저장된 소개와 같은 소식인데 원문을 다 읽지 못함")
+    else:
+        partial = access == "partial"
+        log.info("본 데까지만 저장(%s) %s", access, item["id"])
+    seen = {"summary": cells["summary"] if summary or body or partial else "",
+            "body": cells["body"] if body or partial else ""}
+    return out | {"brief": True, "detail": {"points": points[:1] or [headline], "seen": seen}}
 
 
 def write(item: dict, client, usage: classify.Usage | None = None) -> dict:
     """item에 detail을 붙여 반환. 서버 도구가 pause_turn으로 멈추면 이어서 요청(글 1건 = 상세 1회로 센다)."""
-    body = (item.get("body") or item.get("excerpt") or "(없음)")[:3000]
+    summary, body = (x or "(없음)" for x in evidence(item))
     if item.get("brief"):        # 원문 페이지를 열지 않는다 — 도구 없음
-        prompt = BRIEF_PROMPT.format(style=STYLE, title=item["title"], outlet=item.get("outlet", ""), body=body,
-                                     headline=item["headline"])
+        prompt = BRIEF_PROMPT.format(style=STYLE, title=item["title"], outlet=item.get("outlet", ""), summary=summary, body=body,
+                                     headline=item["headline"], seen_rule=SEEN_RULE)
         tools = {}
     else:
         prompt = PROMPT.format(style=STYLE, title=item["title"], outlet=item.get("outlet", ""), headline=item["headline"],
-                               cat=item["cat"], url=item["url"], body=body)
+                               cat=item["cat"], url=item["url"], summary=summary, body=body, seen_rule=SEEN_RULE)
         tool = fetch_tool(item["url"])
         tools = {"tools": [tool]} if tool else {}   # 호스트가 이상하면 원문을 열지 않음
     messages = [{"role": "user", "content": prompt}]
@@ -172,12 +228,7 @@ def write(item: dict, client, usage: classify.Usage | None = None) -> dict:
         if usage:
             usage.add(resp)
         if resp.stop_reason != "pause_turn":
-            data = classify.final_json(resp)
-            if data.pop("insufficient", False):
-                raise Insufficient("원문을 읽지 못했고 본문이 부족함")
-            headline = (data.pop("headline", "") or "").strip()
-            fixed = {"headline": headline[:60]} if headline else {}
-            return item | fixed | {"detail": data}
+            return settle(item, classify.final_json(resp))
         messages = messages + [{"role": "assistant", "content": resp.content}]
     raise classify.LLMError("pause_turn 반복 — 상세 작성 중단")
 
@@ -189,8 +240,8 @@ def write_all(items: list[dict], client, usage: classify.Usage | None = None
     def one(it):
         try:
             return write(it, client, usage), None
-        except Insufficient:
-            log.info("근거 부족으로 건너뜀 %s", it["id"])
+        except Insufficient as e:
+            log.info("근거 부족으로 건너뜀 %s: %s", it["id"], e)
             return None, ("insufficient", it["id"])
         except Exception as e:
             log.warning("상세 실패 %s: %s", it["id"], e)

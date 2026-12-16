@@ -134,16 +134,71 @@ def test_detail_failure_isolated():
     assert [o["id"] for o in ok] == ["hn-1", "hn-3"] and "hn-2" in errs[0] and thin == [] and failed == ["hn-2"]
 
 
-def test_detail_insufficient_reported_separately():
-    def det(kw):
-        if "hn-2" in kw["messages"][0]["content"]:
-            return msg(DETAIL | {"insufficient": True})
-        return msg(DETAIL | {"insufficient": False})
+def label(id_="f-1", **kw):
+    return r(id_, "t", **kw) | {"headline": "우리 헤드라인", "cat": "brand", "pick": 7, "replaces": None}
 
-    items = [r(f"hn-{i}", "t") | {"headline": "h", "cat": "brand"} for i in (1, 2)]
-    ok, errs, thin, failed = detail.write_all(items, FakeClient(detail_fn=det))
-    assert [o["id"] for o in ok] == ["hn-1"] and errs == [] and thin == ["hn-2"] and failed == []
-    assert "insufficient" not in ok[0]["detail"]
+
+def write_with(item, **answer):
+    return detail.write(item, FakeClient(detail_fn=lambda kw: msg(DETAIL | {"summary": "요약 칸", "body": "본문 칸"} | answer)))
+
+
+@pytest.mark.parametrize("answer", [{"access": "full", "insufficient": True}, {"access": "partial", "insufficient": False},
+                                    {"access": "title", "insufficient": False}, {"access": "full", "points": ["하나뿐"]}])
+def test_unread_article_becomes_brief(answer):
+    """v6 P2① — 원문을 다 읽지 못한 일반 글은 버리지 않고 brief로."""
+    out = write_with(label(excerpt="RSS 요약"), **answer)
+    assert out["brief"] is True and len(out["detail"]["points"]) == 1 and out["detail"]["seen"]["summary"] == "요약 칸"
+
+
+def test_unread_article_without_points_uses_headline():
+    out = write_with(label(), access="title", points=[" "], headline="")
+    assert out["detail"]["points"] == ["우리 헤드라인"]
+
+
+def test_fully_read_article_has_no_seen():
+    """v6 P2⑦."""
+    out = write_with(label(excerpt="요약"), access="full", insufficient=False)
+    assert out["brief"] is False and len(out["detail"]["points"]) == 3
+    assert not {"seen", "summary", "body", "access", "insufficient"} & set(out["detail"])
+
+
+@pytest.mark.parametrize("kw, access, want", [
+    ({}, "title", ("", "")),                                              # 자료가 제목뿐이면 두 칸 모두 비움
+    ({"excerpt": "요약"}, "title", ("요약 칸", "")),                         # 요약만 있으면 본문 칸은 비움
+    ({}, "partial", ("요약 칸", "본문 칸")),                                 # 원문 일부를 직접 봄
+    ({"excerpt": "요약", "body": "본" * 700}, "title", ("요약 칸", "본문 칸")),
+    ({"excerpt": "요약", "brief": True}, "partial", ("요약 칸", "")),         # 원문을 열지 않는 매체는 access를 믿지 않음
+    ({"excerpt": "요약", "brief": True, "body": "본" * 700}, "partial", ("요약 칸", "본문 칸")),
+    ({"brief": True}, "partial", ("", "")),
+])
+def test_cells_need_evidence(kw, access, want):
+    """v6 P2③ — 자료가 없는 칸은 모델이 채워 와도 비운다."""
+    seen = write_with(label(**kw), access=access)["detail"]["seen"]
+    assert (seen["summary"], seen["body"]) == want
+
+
+def test_only_two_reasons_to_skip():
+    """v6 P2② — 저장된 소개를 대체하려던 글, 제목 뜻을 알 수 없고 본문도 없는 brief 글만 건너뛴다."""
+    items = [label("f-1") | {"replaces": "g-1"}, label("g-2", brief=True), label("g-3", brief=True, body="본" * 700), label("f-4")]
+    client = FakeClient(detail_fn=lambda kw: msg(DETAIL | {"insufficient": True}))
+    ok, errs, thin, failed = detail.write_all(items, client)
+    assert [o["id"] for o in ok] == ["g-3", "f-4"] and thin == ["f-1", "g-2"] and errs == [] and failed == []
+
+
+def test_public_text_reaches_prompts():
+    for brief in (True, False):
+        client = FakeClient()
+        detail.write(label(excerpt="짧은 요약", body="공개 본문 " * 150, brief=brief), client)
+        prompt = client.calls[0]["messages"][0]["content"]
+        assert "- 요약: 짧은 요약\n- 공개된 본문: 공개 본문 공개" in prompt
+        assert "짐작해 채우지 말고" in prompt and "그대로 옮기지 말고" in prompt and "비워도 된다" not in prompt
+
+
+def test_seen_saved_end_to_end(tmp_path):
+    ans = DETAIL | {"access": "partial", "insufficient": True, "summary": "요약", "body": "가" * 600}
+    main.run(NOW, tmp_path, FakeClient(label_all(), lambda kw: msg(ans)), sources=[("feeds", Many(1))])
+    it = store.load_items(tmp_path / "items.json")[0]
+    assert it["brief"] is True and "pick" not in it and it["detail"]["seen"] == {"summary": "요약", "body": "가" * 500}
 
 
 class Boom:
@@ -385,7 +440,7 @@ def test_daily_cap_counts_calls_not_saves(tmp_path):
 
 
 def test_insufficient_and_failures_still_count(tmp_path):
-    """S5 AC③-2 — 근거 부족·예외도 detail_calls에 셈."""
+    """S5 AC③-2 — 원문을 못 읽은 글(brief로 저장)·예외도 detail_calls에 셈."""
     def det(kw):
         text = kw["messages"][0]["content"]
         if "normal 0" in text:
@@ -395,7 +450,7 @@ def test_insufficient_and_failures_still_count(tmp_path):
         return msg(DETAIL)
 
     st = main.run(NOW, tmp_path, FakeClient(label_all(), det), sources=[("feeds", Many(3))])
-    assert len(st["detail_calls"]) == 3 and st["run"]["added"] == 1
+    assert len(st["detail_calls"]) == 3 and st["run"]["added"] == 2
 
 
 def test_detail_calls_carry_over_runs(tmp_path):
@@ -510,9 +565,10 @@ def test_usage_recorded_by_model(tmp_path):
 
 # --- S9 리뷰 반영 ---
 
-def test_rejected_detail_counts_as_failure(tmp_path):
-    """상세는 왔지만 핵심이 1줄뿐이라 저장 검증에서 떨어진 일반 글 — 두 번이면 건너뛴 글로."""
+def test_rejected_detail_counts_as_failure(tmp_path, monkeypatch):
+    """상세는 왔지만 저장 검증에서 떨어진 일반 글 — 두 번이면 건너뛴 글로."""
     bad = {"points": ["하나뿐"], "so_what": [], "extra": "", "figure": None, "terms": []}
+    monkeypatch.setattr(store, "valid_item", lambda item: False)
     src = Many(1)
     st = main.run(NOW, tmp_path, FakeClient(label_all(), lambda kw: msg(bad)), sources=[("feeds", src)])
     assert st["run"]["added"] == 0 and "형식 불량" in st["run"]["note"]
