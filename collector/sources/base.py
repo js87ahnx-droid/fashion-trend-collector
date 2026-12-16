@@ -7,6 +7,7 @@ from dataclasses import dataclass, field
 from datetime import datetime
 
 BODY_MAX = 6000
+EXCERPT_MAX = 300
 
 
 @dataclass
@@ -28,7 +29,7 @@ def raw(*, id, title, url, source, region, outlet, brief=False, score=None, comm
         "brief": brief,
         "score": score,
         "comments": comments,
-        "excerpt": clean(excerpt)[:300],
+        "excerpt": clean(excerpt)[:EXCERPT_MAX],
         "body": max(clean(body), clean(excerpt), key=len)[:BODY_MAX],   # 매체가 공개한 글 — 상세 작성 자료 (저장하지 않음)
         "published_at": published_at,
     }

@@ -9,7 +9,7 @@ from collector import classify, detail, main, store
 from collector.sources.base import raw
 
 NOW = datetime(2026, 10, 30, 12, 37, tzinfo=timezone.utc)
-DETAIL = {"points": ["핵심 하나", "핵심 둘", "핵심 셋"], "so_what": ["업계 의미"], "extra": "",
+DETAIL = {"access": "full", "insufficient": False, "points": ["핵심 하나", "핵심 둘", "핵심 셋"], "so_what": ["업계 의미"], "extra": "",
           "figure": {"type": "flow", "title": "", "before": "", "after": "", "before_label": "", "after_label": "",
                      "steps": ["입력", "출력"], "unit": "", "bars": [], "text": "", "speaker": ""}}
 
@@ -165,6 +165,7 @@ def test_fully_read_article_has_no_seen():
 @pytest.mark.parametrize("kw, access, want", [
     ({}, "title", ("", "")),                                              # 자료가 제목뿐이면 두 칸 모두 비움
     ({"excerpt": "요약"}, "title", ("요약 칸", "")),                         # 요약만 있으면 본문 칸은 비움
+    ({}, "full", ("요약 칸", "본문 칸")),                                    # 끝까지 읽었지만 핵심 3개가 안 나오는 짧은 글
     ({}, "partial", ("요약 칸", "본문 칸")),                                 # 원문 일부를 직접 봄
     ({"excerpt": "요약", "body": "본" * 700}, "title", ("요약 칸", "본문 칸")),
     ({"excerpt": "요약", "brief": True}, "partial", ("요약 칸", "")),         # 원문을 열지 않는 매체는 access를 믿지 않음
@@ -173,7 +174,7 @@ def test_fully_read_article_has_no_seen():
 ])
 def test_cells_need_evidence(kw, access, want):
     """v6 P2③ — 자료가 없는 칸은 모델이 채워 와도 비운다."""
-    seen = write_with(label(**kw), access=access)["detail"]["seen"]
+    seen = write_with(label(**kw), access=access, insufficient=access == "full")["detail"]["seen"]
     assert (seen["summary"], seen["body"]) == want
 
 
@@ -192,6 +193,14 @@ def test_public_text_reaches_prompts():
         prompt = client.calls[0]["messages"][0]["content"]
         assert "- 요약: 짧은 요약\n- 공개된 본문: 공개 본문 공개" in prompt
         assert "짐작해 채우지 말고" in prompt and "그대로 옮기지 말고" in prompt and "비워도 된다" not in prompt
+
+
+def test_cut_text_is_marked_and_missing_access_is_not_full():
+    summary, body = detail.evidence(r("f-1", "t", excerpt="요" * 400, body="본" * 9000))
+    assert summary.endswith("요…") and body.endswith("…(여기서 잘림)")
+    assert detail.evidence(r("f-1", "t", excerpt="짧음", body="본" * 700)) == ("짧음", "본" * 700)
+    answer = {k: v for k, v in DETAIL.items() if k != "access"}
+    assert detail.write(label(), FakeClient(detail_fn=lambda kw: msg(answer)))["brief"] is True
 
 
 def test_seen_saved_end_to_end(tmp_path):

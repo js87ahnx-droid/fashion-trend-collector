@@ -10,6 +10,7 @@ from urllib.parse import urlparse
 from concurrent.futures import ThreadPoolExecutor
 
 from . import classify
+from .sources.base import BODY_MAX, EXCERPT_MAX
 
 log = logging.getLogger("collector")
 
@@ -47,6 +48,7 @@ SEEN_RULE = """- 아래 '요약'과 '공개된 본문'은 매체가 공개한 �
 - points: 제목이 말하는 내용 한 문장(80자 이내) 1개. 제목에 없는 내용을 보태지 않는다.
 - summary: '요약'이 전하는 내용을 우리말 1~2문장으로(120자 이내). 제목과 같은 말뿐이면 "".
 - body: 실제로 본 본문에 더 나온 사실을 우리말 2~4문장으로(250자 이내). summary와 같은 말을 되풀이하지 않는다. 본문을 보지 못했으면 "".
+- 이때는 용어 풀이 칸이 없으니 어려운 말은 쉬운 말로 바꿔 쓴다.
 - 원문을 못 열었다는 말은 화면에 따로 나오니 쓰지 않는다."""
 
 PROMPT = """너는 국내 패션 회사 직장인을 위한 업계 뉴스 큐레이터다. 아래 기사의 원문을 web_fetch로 읽고
@@ -54,7 +56,7 @@ PROMPT = """너는 국내 패션 회사 직장인을 위한 업계 뉴스 큐레
 
 {style}
 규칙:
-- access: 무엇까지 보고 썼는지. full=원문을 끝까지 읽었거나 '공개된 본문'이 글 전체임, partial=본문을 일부만 봄(유료벽·잘린 글),
+- access: 무엇까지 보고 썼는지. full=원문을 끝까지 읽었거나 '공개된 본문'이 글 전체임(잘렸다는 표시가 있으면 전체가 아님), partial=본문을 일부만 봄(유료벽·잘린 글),
   title=제목과 요약만 봄.
 - insufficient: 본 자료만으로는 핵심 3가지를 사실대로 쓸 수 없으면 true, 그 외엔 false.
 - 원문 문장을 그대로 옮기지 말고 직접 요약한다. 직접 인용 금지.
@@ -173,13 +175,18 @@ PUBLIC_BODY_MIN = 600   # 공개된 글이 이보다 길어야 '본문'으로 �
 def evidence(item: dict) -> tuple[str, str]:
     """매체가 공개한 자료를 (요약, 본문)으로 나눈다. 없으면 빈 문자열."""
     body, excerpt = item.get("body") or "", item.get("excerpt") or ""
+    # 우리가 자른 자료는 잘렸다고 알린다 — 모델이 글 전체로 보지 않게
+    if len(body) >= BODY_MAX:
+        body += " …(여기서 잘림)"
+    if len(excerpt) >= EXCERPT_MAX:
+        excerpt += "…"
     return (excerpt, body) if len(body) > PUBLIC_BODY_MIN else (body or excerpt, "")
 
 
 def settle(item: dict, data: dict) -> dict:
     """응답을 저장할 모양으로. 원문을 다 읽은 글이 아니면 brief로 바꾸고, 실제로 본 자료가 있는 칸만 남긴다."""
     headline = (data.pop("headline", "") or "").strip()[:60] or item["headline"]
-    access, insufficient = data.pop("access", "full"), data.pop("insufficient", False)
+    access, insufficient = data.pop("access", "title"), data.pop("insufficient", False)
     cells = {k: data.pop(k, "") for k in ("summary", "body")}
     points = [p for p in data.get("points") or [] if isinstance(p, str) and p.strip()]
     out = item | {"headline": headline}
@@ -193,7 +200,7 @@ def settle(item: dict, data: dict) -> dict:
     elif item.get("replaces"):
         raise Insufficient("저장된 소개와 같은 소식인데 원문을 다 읽지 못함")
     else:
-        partial = access == "partial"
+        partial = access in ("partial", "full")   # full인데 핵심이 모자란 짧은 글도 본문을 본 것이다
         log.info("본 데까지만 저장(%s) %s", access, item["id"])
     seen = {"summary": cells["summary"] if summary or body or partial else "",
             "body": cells["body"] if body or partial else ""}

@@ -89,7 +89,7 @@ def test_make_client_picks_by_env(monkeypatch):
 
 def test_detail_write_through_claude_code_client():
     """상세 작성 경로가 claude -p 응답으로 끝까지 돈다(도구는 WebFetch)."""
-    d = {"insufficient": False, "headline": "고친 헤드라인", "points": ["하나", "둘", "셋"], "so_what": [], "extra": "",
+    d = {"access": "full", "insufficient": False, "headline": "고친 헤드라인", "points": ["하나", "둘", "셋"], "so_what": [], "extra": "",
          "figure": {"type": "none"}, "terms": []}
     calls = []
     c = cc_client.ClaudeCodeClient(exe="claude", run=fake({**OK, "structured_output": d}, calls=calls))
