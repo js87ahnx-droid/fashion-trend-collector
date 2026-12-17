@@ -4081,6 +4081,310 @@
    "collected_at": "2026-12-17T08:25:40Z",
    "why": "골프웨어 브랜드가 골프장 프로샵 채널을 넓히려는 움직임이에요",
    "brief": true
+  },
+  {
+   "id": "kr-fashionbiz-231964",
+   "title": "아동복 빈·블루테일 전개사 이현어패럴, 27년 만에 사업 중단",
+   "url": "https://fashionbiz.co.kr/article/231964",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션비즈",
+   "cat": "brand",
+   "headline": "아동복 빈·블루테일 이현어패럴, 27년 만에 사업 중단",
+   "tag": "폐업",
+   "detail": {
+    "points": [
+     "이현어패럴이 당좌거래 정지로 폐업 절차를 밟고 있어요.",
+     "백화점 매장을 모두 철수했고, 신사동 직영점과 자체 온라인몰도 닫았어요.",
+     "매장 매니저와 협력사 일부가 대금을 못 받았고, 본사 직원 퇴직금도 풀리지 않았어요."
+    ],
+    "so_what": [
+     "빈·블루테일과 거래했거나 같은 백화점 라인에 있던 협력사라면 미수금과 남은 재고를 점검해 볼 수 있어요.",
+     "백화점 아동복 매장에 빈 자리가 생기면, 입점을 노리는 브랜드에는 기회가 될 수 있어요."
+    ],
+    "extra": "빈은 1999년, 블루테일은 2006년에 론칭했어요. 업계에서는 아동복 시장의 성장 한계, 중국 진출 성과 부진, 지난해 론칭한 성인 캐주얼 '에데닉'의 투자 대비 낮은 매출을 부진 원인으로 봐요.",
+    "figure": null,
+    "terms": [
+     {
+      "term": "당좌거래 정지",
+      "meaning": "어음·수표 대금을 못 막아 은행이 당좌 계좌 거래를 막은 상태예요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-17T16:32:04Z",
+   "why": "당좌거래 정지로 폐업 수순을 밟고 있어요. 저출산 속 아동복 시장의 어려움과 거래처 리스크를 살펴야 합니다.",
+   "pick": 7
+  },
+  {
+   "id": "glossy-5fcd309966",
+   "title": "Poshmark, ThredUp, Fashionphile ramp up holiday promotions as shoppers turn to resale",
+   "url": "https://www.glossy.co/fashion/poshmark-thredup-fashionphile-ramp-up-holiday-promotions-as-shoppers-turn-to-resale/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Glossy",
+   "cat": "retail",
+   "headline": "포시마크·스레드업·패션파일, 연말 중고 판촉 강화",
+   "tag": "리세일",
+   "detail": {
+    "points": [
+     "포시마크·스레드업·패션파일이 연말 할인, 팝업, 라이브 판매로 중고 수요를 노려요.",
+     "미국 성인 70% 넘게 중고 선물을 주거나 받을 의향이 있다고 해요.",
+     "스레드업과 패션파일은 틱톡숍 등 라이브 커머스를 처음 또는 적극 활용해요."
+    ],
+    "so_what": [
+     "중고 플랫폼이 블랙프라이데이 같은 대형 행사에 정면으로 뛰어들어, 신상품 브랜드와 할인 경쟁 구도가 될 수 있어요.",
+     "틱톡숍·왓낫 라이브 판매가 성과를 내는 만큼, 유일한 상품이나 재고가 한정된 품목은 라이브 판매와 잘 맞을 수 있어요.",
+     "한정 증정품으로 지금 사야 할 이유와 재방문을 함께 만드는 방식은 참고할 만해요."
+    ],
+    "extra": "미국 소비자는 경기 부담 때문에 연말 지출을 조절하고 있어요. 전미소매협회 조사로는 연말 쇼핑객의 56%가 경제 상황이 지출에 영향을 준다고 답했어요. 이런 분위기가 중고 선물에 대한 거부감을 줄이고 있어요.",
+    "figure": {
+     "type": "bars",
+     "title": "중고 선물·연말 소비 관련 조사 (미국)",
+     "unit": "%",
+     "bars": [
+      {
+       "label": "중고 선물 줄/받을 의향",
+       "value": 70
+      },
+      {
+       "label": "중고·빈티지 선물 선호",
+       "value": 55
+      },
+      {
+       "label": "경기가 지출에 영향",
+       "value": 56
+      }
+     ]
+    },
+    "terms": []
+   },
+   "collected_at": "2026-12-17T16:32:04Z",
+   "why": "할인·라이브커머스·팝업으로 중고를 연말 선물로 밀어요. 리세일 사업 구상에 참고할 만합니다.",
+   "pick": 5
+  },
+  {
+   "id": "fashionista-8ba700d8e4",
+   "title": "A Fashion Brand's Guide to Weathering Demand Spikes (Best of 2026)",
+   "url": "https://fashionista.com/2026/12/fashion-brands-production-strategy-sudden-demand-viral-2",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Fashionista",
+   "cat": "people",
+   "headline": "바이럴 뒤 주문 폭주, 신진 브랜드가 버티는 법",
+   "tag": "인사이트",
+   "detail": {
+    "points": [
+     "갑작스러운 주문 폭주를 감당하지 못하면 인기 있는 신진 브랜드도 무너질 수 있고, 전문가들이 대비법을 알려줘요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "바이럴로 주문이 갑자기 몰리면 신진 디자이너 브랜드가 위기를 맞을 수 있어서, 업계 전문가들이 대비법을 짚어줘요.",
+     "body": "Hanifa는 생산 지연과 배송 문제로 3월에 생산을 무기한 멈췄다가 11월에 다시 문을 열었어요. Martine Rose도 2026 가을 컬렉션 생산을 취소했어요. 전문가들은 공장과 탄탄한 관계 맺기, 공급처 분산, 자금 계획을 강조해요. 공장은 선금을 요구하고, 백화점·편집숍 대금은 6~8개월 뒤에 들어올 수도 있다고 해요."
+    }
+   },
+   "collected_at": "2026-12-17T16:32:04Z",
+   "why": "갑작스런 주문 급증이 재고·생산 위기로 번지지 않게 하는 방법을 전문가들이 조언해요.",
+   "brief": true
+  },
+  {
+   "id": "pambianco-d1cb2b5d8e",
+   "title": "Centri commerciali, nei dieci mesi vendite e ingressi a +1,7%. Abbigliamento a +1,2%",
+   "url": "https://www.pambianconews.com/2026/12/17/centri-commerciali-vendite-e-ingressi-a-17-nei-dieci-mesi-abbigliamento-a-12-503756/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Pambianco (IT)",
+   "cat": "retail",
+   "headline": "이탈리아 쇼핑몰 1~10월 매출 1.7%↑, 의류는 1.2%↑",
+   "tag": "유통동향",
+   "detail": {
+    "points": [
+     "2026년 1~10월 이탈리아 쇼핑몰 매출은 전년 동기보다 1.7% 늘었어요.",
+     "방문객 수도 같은 1.7% 늘었고, 의류는 1.2%로 평균보다 낮게 컸어요.",
+     "소매업체 80%는 매장을 늘릴 계획이고, 90%는 오프라인 확장을 노려요."
+    ],
+    "so_what": [
+     "의류가 쇼핑몰 평균보다 덜 큰 만큼, 이탈리아 쇼핑몰 입점 때는 외식·건강 같은 방문 유도 업종과의 시너지를 따져볼 수 있어요.",
+     "소매업체들이 오프라인 확장을 이어가고 매장 면적은 유지하거나 줄이려 해요. 국내에서도 매장 효율 중심의 출점 전략이 힘을 얻을 수 있어요."
+    ],
+    "extra": "조사는 CNCC와 EY의 관측 자료로, 이탈리아 전역 약 300개 쇼핑몰과 1만 개 매장을 꾸준히 추적한 결과예요. 소매업체 설문은 이번에 주택용품·전자제품 업체를 대상으로 했어요. 의류 업체 조사는 아니에요.",
+    "figure": {
+     "type": "bars",
+     "title": "2026년 1~10월 업종별 매출 증감",
+     "unit": "%",
+     "bars": [
+      {
+       "label": "가전·전자",
+       "value": 3.8
+      },
+      {
+       "label": "외식",
+       "value": 3.4
+      },
+      {
+       "label": "퍼스널케어·건강",
+       "value": 3.4
+      },
+      {
+       "label": "의류",
+       "value": 1.2
+      }
+     ]
+    },
+    "terms": [
+     {
+      "term": "리테일 파크",
+      "meaning": "차로 접근하기 쉬운 대형 매장이 모인 교외형 상업 단지예요."
+     },
+     {
+      "term": "클릭 앤 콜렉트",
+      "meaning": "온라인으로 주문하고 매장에서 찾아가는 방식이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-17T16:32:04Z",
+   "why": "유럽 오프라인 쇼핑몰 매출과 방문객이 함께 늘었어요. 해외 오프라인 유통 흐름을 읽는 데 도움이 됩니다.",
+   "pick": 3
+  },
+  {
+   "id": "pambianco-162216263d",
+   "title": "Valentino posticipa l’appuntamento annuale con la couture a luglio",
+   "url": "https://www.pambianconews.com/2026/12/17/valentino-posticipa-lappuntamento-annuale-con-la-couture-a-luglio-503703/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Pambianco (IT)",
+   "cat": "brand",
+   "headline": "발렌티노, 쿠튀르 쇼를 7월 패션위크 기간으로 옮겨",
+   "tag": "일정",
+   "detail": {
+    "points": [
+     "Vogue Business에 따르면 발렌티노 쿠튀르 쇼가 7월 패션위크 기간에 열려요.",
+     "그동안 쿠튀르 쇼는 파리에서 1월에 한 번 여는 방식이었고, 이번 변경은 더 넓은 전략 일정의 일부예요.",
+     "브랜드와 주주 Mayhoola·Kering은 알레산드로 미켈레 퇴진설을 근거 없다고 부인했어요."
+    ],
+    "so_what": [
+     "주요 하우스가 쿠튀르 일정을 바꾸면 시즌 캠페인과 VIP 행사, 협업 시점도 함께 달라질 수 있어요.",
+     "퇴진설 부인과 주주의 신뢰 표명은 미켈레 체제가 길게 갈 거라는 신호예요. 브랜드 방향이 이어질 수 있어요."
+    ],
+    "extra": "미켈레는 발렌티노에서 쿠튀르 디자이너로 데뷔했어요. 2025년 1월 'Vertigineux'와 2026년 1월 'Kaiserpanorama'가 파리에서 연출과 스토리텔링으로 주목받았어요. CEO 리카르도 벨리니는 최근 WWD에서 새 디자이너에게 시간을 줘야 한다고 말했어요.",
+    "figure": {
+     "type": "compare",
+     "title": "발렌티노 쿠튀르 쇼 일정",
+     "before": "파리에서 1월에 쿠튀르 쇼 한 번 진행",
+     "after": "7월 패션위크 기간에 쿠튀르 쇼 진행",
+     "before_label": "기존",
+     "after_label": "변경"
+    },
+    "terms": [
+     {
+      "term": "쿠튀르",
+      "meaning": "고객 맞춤으로 수작업 제작하는 최고급 의상이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-17T16:32:04Z",
+   "why": "미켈레 체제 발렌티노가 쿠튀르 일정을 바꿨어요. 퇴진설이 나왔던 만큼 브랜드 행보를 지켜볼 만합니다.",
+   "pick": 3
+  },
+  {
+   "id": "vogue-76248de3de",
+   "title": "Can Fashion Filter Out Microplastics?",
+   "url": "https://www.vogue.com/article/can-fashion-filter-out-microplastics",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Vogue Business",
+   "cat": "material",
+   "headline": "미세플라스틱 줄이라는 압박, 패션업계 커져",
+   "tag": "환경",
+   "detail": {
+    "points": [
+     "Vogue Business는 패션업계가 미세플라스틱을 걸러낼 수 있는지 묻는 기사를 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "수십 년간 진전이 더뎠지만, 패션업계가 미세섬유와 미세플라스틱 문제를 발생 단계에서부터 해결하라는 압박이 커지고 있어요."
+    }
+   },
+   "collected_at": "2026-12-17T16:32:04Z",
+   "why": "미세섬유·미세플라스틱을 원천에서 줄이라는 압박이 커지고 있어요. 소재 선택에 영향을 줄 수 있습니다.",
+   "brief": true
+  },
+  {
+   "id": "sole24ore-32afaf7d70",
+   "title": "L’Oréal ottiene la “tripla A” da Cdp per l’undicesimo anno consecutivo",
+   "url": "https://www.ilsole24ore.com/art/l-oreal-ottiene-tripla-a-cdp-l-undicesimo-anno-consecutivo-AJst92oC",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Il Sole 24 Ore (IT)",
+   "cat": "material",
+   "headline": "로레알, CDP 환경평가 11년 연속 '트리플 A'",
+   "tag": "ESG",
+   "detail": {
+    "points": [
+     "Il Sole 24 Ore는 로레알이 CDP에서 11년 연속으로 '트리플 A' 등급을 받았다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "로레알이 독립적인 글로벌 환경 정보 공개 평가 기관 CDP에서 11년 연속 '트리플 A'를 받았어요. 이 평가는 그룹의 선도적인 역할을 인정한 것이라고 해요."
+    }
+   },
+   "collected_at": "2026-12-17T16:32:04Z",
+   "why": "글로벌 뷰티 1위의 환경 공시 성과예요. ESG 평가 대응 기준을 가늠해 볼 수 있습니다.",
+   "brief": true
+  },
+  {
+   "id": "gnews-2e2696fd63",
+   "title": "Loops Raises $5 Million",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBMemVhWGFERnBQSVZReDVCaFVmNVYza1FQQjhZM2RiSTRhVlJlRXVMakp2VXVybFVLeUpmYlBIdDh0azkyTXFHd1RTZVhIU2JJM3RhcnBiTHVKTmFsSkx5MW5YQ1hxcnBiTnZBdUEwaHFMNHFCS3V0SQ?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "The Business of Fashion",
+   "cat": "brand",
+   "headline": "룹스, 500만달러 투자 유치",
+   "tag": "투자",
+   "detail": {
+    "points": [
+     "The Business of Fashion은 룹스(Loops)가 500만달러 투자를 유치했다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-17T16:32:04Z",
+   "why": "BoF가 다룬 투자 유치 소식이에요. 패션 관련 스타트업 투자 흐름을 볼 수 있습니다.",
+   "brief": true
+  },
+  {
+   "id": "gnews-e9ad67145a",
+   "title": "Les BHV de province vont bientôt changer de nom",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcWp6eG1FNy1XM0F0dFhmY1NTalU2MG9YTFF4T3BKVnRISmF5cHBJYzMzTWxZSVh1VzZpaENRS3Vxd0VMemc3LXVrZk9BQzFjQ2diLS1Qc2pob2E0WHQzUmlzR2RzSmNjdkY4NjJ6ZkRkZ3doZV91dHFMY01RQ25aUHJ5bkJXcmhXU1FEdGQ5ZnpOMlNQTjI4N0dKZw?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (FR)",
+   "cat": "retail",
+   "headline": "프랑스 지방 BHV 백화점들, 곧 이름 바꾼다",
+   "tag": "백화점",
+   "detail": {
+    "points": [
+     "FashionNetwork(프랑스판)는 지방에 있는 BHV 매장들이 곧 이름을 바꾼다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-17T16:32:04Z",
+   "why": "프랑스 백화점 BHV의 지방 매장이 간판을 바꿉니다. 유럽 백화점 재편 흐름을 보여 줘요.",
+   "brief": true
   }
  ]
 }
