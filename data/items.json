@@ -2987,7 +2987,9 @@
    },
    "collected_at": "2026-12-16T19:55:19Z",
    "why": "멀버리·맥퀸·버버리 등 주요 쇼 일정을 미리 알면 시즌 리서치 계획을 세우기 좋아요",
-   "brief": true
+   "brief": true,
+   "superseded_by": "fashionista-f1773cad21",
+   "superseded_at": "2026-12-17T22:02:20Z"
   },
   {
    "id": "gnews-e9752ea8a7",
@@ -4384,6 +4386,293 @@
    },
    "collected_at": "2026-12-17T16:32:04Z",
    "why": "프랑스 백화점 BHV의 지방 매장이 간판을 바꿉니다. 유럽 백화점 재편 흐름을 보여 줘요.",
+   "brief": true
+  },
+  {
+   "id": "wwd-3a17fa558b",
+   "title": "Nike Narrowly Misses Q2 Expectations as Multi-year Turnaround Persists",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/nike-nke-q2-2027-earnings-miss-stock-price-1239504687/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "WWD",
+   "cat": "brand",
+   "headline": "나이키 2분기 매출 110억2천만달러, 11% 감소…예상 소폭 밑돌아",
+   "tag": "실적",
+   "detail": {
+    "points": [
+     "나이키 2분기 실적이 시장 예상을 소폭 밑돌았고, 여러 해째 이어지는 회복 작업도 계속되고 있어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "이번 분기 순매출은 110억2천만달러로, 작년 같은 기간보다 11% 줄었어요."
+    }
+   },
+   "collected_at": "2026-12-17T22:02:20Z",
+   "why": "스포츠웨어 1위의 부진이 길어지고 있어요. 국내 스포츠·아웃도어 유통과 가격 전략에 영향을 줄 수 있습니다.",
+   "buzz": true,
+   "brief": true
+  },
+  {
+   "id": "ktnews-c5ef183ba8",
+   "title": "글로벌 패션 브랜드, 방글라데시 임금 인상 구매단가에 반영",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=151031",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "material",
+   "headline": "방글라데시 최저임금 36% 인상 추진, 글로벌 브랜드 단가 반영",
+   "tag": "소싱",
+   "detail": {
+    "points": [
+     "방글라데시에서 옷을 만드는 글로벌 패션 브랜드들이 임금 인상분을 구매단가에 반영하기로 했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "방글라데시 정부가 의류 노동자 월 최저임금을 1만 2500타카에서 1만 7000타카로 36% 올리는 방안을 추진해요. 브랜드들은 늘어나는 인건비를 공장에만 맡기지 않고 나눠 부담하겠다는 입장이에요."
+    }
+   },
+   "collected_at": "2026-12-17T22:02:20Z",
+   "why": "이미 계약한 물량까지 단가를 조정해요. 방글라데시에서 생산하는 국내 회사도 원가 부담을 점검해야 합니다.",
+   "brief": true
+  },
+  {
+   "id": "kr-fashionbiz-231963",
+   "title": "[해외리포트] 케어링이 미는 중국 로컬 럭셔리 '아이시클' 내수 넘어 글로벌로",
+   "url": "https://fashionbiz.co.kr/article/231963",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션비즈",
+   "cat": "brand",
+   "headline": "케링이 미는 中 로컬 럭셔리 '아이시클', 내수 넘어 글로벌로",
+   "tag": "해외리포트",
+   "detail": {
+    "points": [
+     "중국 로컬 럭셔리의 내수 점유율이 2020년 15%에서 2025년 30%로 커졌어요.",
+     "케링이 아이시클에 소수지분을 투자하고, 구찌 출신 사바토 드 사르노를 크리에이티브 디렉터로 앉혔어요.",
+     "아이시클은 2025년 매출 RMB 3.5bn, 중국 270개·해외 5개 매장이며 파리 패션위크에도 참가해요."
+    ],
+    "so_what": [
+     "중국 소비자가 가격과 취향, 애국 소비 흐름 때문에 로컬 럭셔리를 더 찾고 있어요. 중국 진출 전략을 다시 점검할 수 있어요.",
+     "광고보다 철학, 전시 후원, 브랜드 책자로 이미지를 쌓는 방식은 고급 브랜드 마케팅의 참고가 될 수 있어요.",
+     "해외용 라인과 내수용 라인이 다르면 브랜드가 하나로 보이기 어려워요. 라인 통합이 앞으로 과제가 될 수 있어요."
+    ],
+    "extra": "케링은 중국 내 럭셔리 사업이 부진한 가운데 로컬 브랜드를 키우려 해요. 사르노는 2027/28 가을·겨울 컬렉션으로 데뷔하고, 핸드백·구두·안경 같은 잡화를 새로 키울 것으로 보여요.",
+    "figure": {
+     "type": "bars",
+     "title": "중국 내수 브랜드의 럭셔리·프리미엄 시장 점유율",
+     "unit": "%",
+     "bars": [
+      {
+       "label": "2020년",
+       "value": 15
+      },
+      {
+       "label": "2025년",
+       "value": 30
+      }
+     ]
+    },
+    "terms": [
+     {
+      "term": "궈차오",
+      "meaning": "자국 브랜드와 문화를 선호하는 중국의 국풍·애국 소비 흐름이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-17T22:02:20Z",
+   "why": "중국에서 서구 럭셔리가 주춤하고 로컬 브랜드가 크고 있어요. 중국 진출 전략을 다시 볼 만합니다.",
+   "pick": 5
+  },
+  {
+   "id": "ktnews-9747b3a7a6",
+   "title": "부산 섬유산업, 신발 넘어 '미래 모빌리티'로 간다",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=151030",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "material",
+   "headline": "부산 신평산단 섬유기업, 신발 소재 넘어 모빌리티 섬유로 확장",
+   "tag": "소재",
+   "detail": {
+    "points": [
+     "부산 섬유산업이 신발 소재를 넘어 미래 모빌리티용 섬유로 영역을 넓히고 있어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "부산 신평산단 섬유기업들이 신발 소재 중심에서 자동차·조선·항공용 첨단 섬유로 넓혀 가고 있어요. 부산패션칼라산업협동조합 등이 지난 16일 섬유표면처리 특화단지 지원사업 2차년도 성과발표회를 열었어요."
+    }
+   },
+   "collected_at": "2026-12-17T22:02:20Z",
+   "why": "국내 소재 업체들이 사업을 바꾸고 있어요. 신발·의류용 원단 공급처가 어떻게 달라질지 살펴볼 만합니다.",
+   "brief": true
+  },
+  {
+   "id": "pambianco-31d258e99e",
+   "title": "EssilorLuxottica blinda la licenza con il Gruppo Armani: ancora insieme fino al 2042",
+   "url": "https://www.pambianconews.com/2026/12/17/essilorluxottica-blinda-la-licenza-con-il-gruppo-armani-ancora-insieme-fino-al-2042-503737/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Pambianco (IT)",
+   "cat": "brand",
+   "headline": "에실로룩소티카, 아르마니 안경 라이선스 5년 연장…2042년까지",
+   "tag": "라이선스",
+   "detail": {
+    "points": [
+     "에실로룩소티카와 아르마니 그룹이 안경 라이선스 계약을 5년 더 늘렸어요.",
+     "2037년 12월 31일까지였던 계약이 2042년 12월 31일까지로 늦춰졌어요.",
+     "같은 날 아르마니 지분 15% 매각도 발표됐고, 로레알이 10%, 에실로룩소티카가 2%를 가져가요."
+    ],
+    "so_what": [
+     "아르마니 안경은 2042년까지 에실로룩소티카가 맡아요. 이 분야의 브랜드·유통 구도는 당분간 바뀌지 않을 수 있어요.",
+     "아르마니는 파트너를 길게 가져가는 방식을 내세워요. 라이선스를 쓰는 브랜드는 장기 계약을 협상 카드로 삼을 수 있어요."
+    ],
+    "extra": "두 회사의 협업은 1988년 레오나르도 델 베키오와 조르조 아르마니가 첫 안경 컬렉션을 낸 데서 시작됐어요. 2022년에 15년 재계약을 했고, 이번에 다시 늘렸어요. 지분 매각 대금은 공개되지 않았고, 그룹 가치는 약 50억 유로로 알려졌어요.",
+    "figure": {
+     "type": "compare",
+     "title": "아르마니 안경 라이선스 만료 시점",
+     "before": "기존 계약은 2037년 12월 31일에 끝나요.",
+     "after": "연장 후 2042년 12월 31일에 끝나요.",
+     "before_label": "기존",
+     "after_label": "연장 후"
+    },
+    "terms": []
+   },
+   "collected_at": "2026-12-17T22:02:20Z",
+   "why": "지분 매각 뒤에도 아르마니가 핵심 파트너와 계속 손잡아요. 라이선스 사업 구조를 이해하는 데 도움이 됩니다.",
+   "pick": 4
+  },
+  {
+   "id": "fashionista-f1773cad21",
+   "title": "London Fashion Week's Fall 2027 Schedule Has Arrived",
+   "url": "https://fashionista.com/2026/12/london-fashion-week-fall-2027-schedule",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Fashionista",
+   "cat": "market",
+   "headline": "런던 패션위크 27FW 잠정 일정 공개…69개 참가",
+   "tag": "패션위크",
+   "detail": {
+    "points": [
+     "런던 패션위크 2027 가을 시즌이 2월 18일부터 22일까지 열려요.",
+     "잠정 일정에 69개 디자이너가 올랐지만 런웨이·프레젠테이션 구분과 시간은 아직 없어요.",
+     "크리스토퍼 케인의 멀버리 두 번째 컬렉션이 열리고, 맥퀸도 이번 시즌 쇼를 열어요."
+    ],
+    "so_what": [
+     "뉴욕 다음 순서인 런던에서는 신진·독립 브랜드를 많이 볼 수 있어요. 바이어와 MD는 발굴할 브랜드를 미리 골라 둘 수 있어요.",
+     "구체적인 시간과 쇼 형식이 아직 안 나왔어요. 출장이나 온라인 시청 계획은 확정 일정이 나온 뒤 짜는 편이 안전해요."
+    ],
+    "extra": "런던 패션위크는 패션 먼스에서 뉴욕 다음에 열려요. 영국패션협회(BFC)가 주최하고, 로라 웨어 CEO가 참석자를 늘리고 젊은 디자이너의 성장을 이어 가려고 재활성화 전략을 펴고 있어요. 맥퀸은 최근 버지니아 불리나를 크리에이티브 디렉터로 선임했지만, 이번 시즌에 그가 데뷔하는지는 확인되지 않았어요.",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-17T22:02:20Z",
+   "why": "해외 시즌 일정을 미리 알면 바잉·출장·마케팅 계획을 짜는 데 도움이 돼요.",
+   "pick": 3,
+   "buzz": true,
+   "replaces": "vogue-73e1542ee9"
+  },
+  {
+   "id": "sole24ore-82af7e1e62",
+   "title": "Bulgari, la storia ispira il futuro: «Prioritario formare i nuovi talenti»",
+   "url": "https://www.ilsole24ore.com/art/bulgari-storia-ispira-futuro-prioritario-formare-nuovi-talenti-AJ3XtroC",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Il Sole 24 Ore (IT)",
+   "cat": "people",
+   "headline": "불가리 디렉터 루치아 실베스트리 \"새 인재 양성이 최우선\"",
+   "tag": "인터뷰",
+   "detail": {
+    "points": [
+     "Il Sole 24 Ore는 불가리가 역사에서 미래의 영감을 얻고 있고, 새로운 인재를 키우는 일을 가장 우선으로 둔다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "크리에이티브 디렉터 루치아 실베스트리가 발렌차에서 로마까지 이어지는 젊은 인재용 학교와 교육 과정에 투자 중인 상황을 전했어요. 장인 기술이 혁신의 영감이 된다는 내용이에요."
+    }
+   },
+   "collected_at": "2026-12-17T22:02:20Z",
+   "why": "럭셔리 브랜드가 장인 기술을 이을 학교와 교육 과정에 투자하는 방향을 볼 수 있어요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-1c3cfd9598",
+   "title": "Inside Songmont’s International Expansion Plans",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQamNtNERQRE1VUHEzSEozY1RScHBkMkNrVGpUUkpibEdwYk9ZaGxGaU5mRThPOVFMUHNaRDJ4MGVxbmFDbmU5ck9QRlBEeVFUcURWclQ2VkVOX2l1LUM4cVVxWUgyUjdpcUlsX0RiWk1YcWkyZlVBTWpVYy1mLWx2bXIyS2Z0ekY5QlZmdXRLQTlFMHZUMnFwekkzUkcwY1k2UGdxMDc1NmZvNmZCNzk4?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "The Business of Fashion",
+   "cat": "brand",
+   "headline": "송몬트의 해외 진출 계획",
+   "tag": "해외진출",
+   "detail": {
+    "points": [
+     "The Business of Fashion은 송몬트의 해외 진출 계획을 들여다봤다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-17T22:02:20Z",
+   "why": "아시아 가방 브랜드가 해외로 나가는 방식을 보여 줘요. 국내 브랜드의 해외 전략에 참고할 만합니다.",
+   "brief": true
+  },
+  {
+   "id": "gnews-7c9c3b45a9",
+   "title": "Canada Goose nomme son nouveau directeur commercial",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRTJBR3ZrQTlNWml6T1ZqUk1XXzhXSmMxLXIwaWpkZ1VkT2djczk3TWZySUh6dy1MNzZiVzdOX0tCYWhmemNiU0VfZ2RNSDBibDhFY1VleDFZQ2gwcm9PT202YnlrbkJncTBlWkw3amw0NkdPLV92cEZyNHhLNDFsM25CUGZfLW9GYnZjTXk0Q0dpazZYNHVscm90dElUUUJf?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (FR)",
+   "cat": "brand",
+   "headline": "캐나다구스, 새 영업 책임자 선임",
+   "tag": "인사",
+   "detail": {
+    "points": [
+     "FashionNetwork(프랑스판)는 캐나다구스가 새 영업 책임자(커머셜 디렉터)를 선임했다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-17T22:02:20Z",
+   "why": "프리미엄 아우터 브랜드의 영업 책임자가 바뀌었어요. 영업 전략이 달라질지 지켜볼 만합니다.",
+   "brief": true
+  },
+  {
+   "id": "gnews-798c754e0c",
+   "title": "Avec Longchamp, la fondation Amipi ouvre son usine de Cholet à la maroquinerie",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSUVQX3ZFTG9VdUFCVVk4dl9GN0hHVWNNQldQakZzTFdCNDUzSGVUcDFLZkFZb0M4aElwNFBnVmdHSUZWLTlSRnp4SDViSnJHdzlGd1AzTk9QRjZTSEdtOUJIR3NNZld3VXZtZjNSSk83TGJTQWFjOU4wZmVSb2pvLW9yNjF2ZHFsMEFGT0tnM0JLWXdHRk96YTVRYng4SWk0QmJHaE9teG04cllKbWo5cngyOUhXM3JQcEVwNDh1bGR3ODJPcjc2eDRKSGtiQll0YjFaTQ?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "Les Echos (FR)",
+   "cat": "material",
+   "headline": "롱샴과 아미피 재단, 숄레 공장에서 가죽 잡화 생산",
+   "tag": "생산",
+   "detail": {
+    "points": [
+     "Les Echos는 아미피 재단이 롱샴과 함께 숄레 공장을 가죽 잡화 분야로 넓힌다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-17T22:02:20Z",
+   "why": "프랑스에서 가죽 잡화 생산 기반을 넓히는 움직임이에요. 소싱 흐름을 살필 때 참고하세요.",
    "brief": true
   }
  ]
