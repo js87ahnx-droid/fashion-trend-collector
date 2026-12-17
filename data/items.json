@@ -3678,6 +3678,377 @@
    "collected_at": "2026-12-16T22:53:08Z",
    "why": "이상 고온이 아우터 판매에 영향을 줄 수 있어 시즌 기획을 점검해 볼 만해요",
    "brief": true
+  },
+  {
+   "id": "pambianco-728533f5db",
+   "title": "Giornata nera del lusso: crolla Cucinelli (-8%). Pesa il taglio di Barclays su Lvmh ed Hermès",
+   "url": "https://www.pambianconews.com/2026/12/16/giornata-nera-del-lusso-in-borsa-crolla-cucinelli-8-pesa-il-taglio-di-barclays-su-lvmh-ed-hermes-503651/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Pambianco (IT)",
+   "cat": "brand",
+   "headline": "럭셔리주 급락…쿠치넬리 약 8%↓, 해킹 보도·바클레이스 하향",
+   "tag": "주가",
+   "detail": {
+    "points": [
+     "이날 주요 럭셔리주가 1.9~8% 내렸고, 이탈리아 그룹과 중간 가격대 브랜드가 더 크게 빠졌어요.",
+     "쿠치넬리는 약 8% 하락했고, 현지 언론은 랜섬웨어 공격과 30만 달러 요구를 전했어요.",
+     "바클레이스가 업종 전망과 에르메스·LVMH 투자의견을 낮췄고, 인디텍스가 시총에서 LVMH를 넘어섰어요."
+    ],
+    "so_what": [
+     "중국 수요와 가격에 민감한 소비자 비중이 큰 브랜드일수록 시장 눈초리가 엄격해질 수 있어요. 해외 본사의 실적 발표와 한국 물량 계획을 살펴볼 만해요.",
+     "쿠치넬리 해킹 건은 현지 언론 보도 단계이고 회사 입장은 없어요. 협업하는 해외 브랜드의 정보 보안 관리도 점검해 볼 수 있어요."
+    ],
+    "extra": "쿠치넬리 해킹 소식은 현지 언론 보도이며 회사는 아직 공식 입장을 내지 않았어요. 기사에 따르면 에르메스 주가는 올해 들어 40% 넘게 빠졌고, LVMH는 최근 6개월간 약 30% 내렸어요.",
+    "figure": {
+     "type": "bars",
+     "title": "이날 주가 하락폭(대략)",
+     "unit": "%",
+     "bars": [
+      {
+       "label": "쿠치넬리",
+       "value": 8
+      },
+      {
+       "label": "에실로룩소티카",
+       "value": 4
+      },
+      {
+       "label": "케링",
+       "value": 4
+      },
+      {
+       "label": "몽클레르",
+       "value": 3
+      },
+      {
+       "label": "에르메스",
+       "value": 2.5
+      },
+      {
+       "label": "LVMH",
+       "value": 2
+      }
+     ]
+    },
+    "terms": [
+     {
+      "term": "랜섬웨어",
+      "meaning": "파일을 암호화하거나 공개하겠다며 돈을 요구하는 해킹 방식이에요."
+     },
+     {
+      "term": "투자의견 하향",
+      "meaning": "증권사가 해당 주식의 전망을 이전보다 나쁘게 평가하는 것이에요."
+     },
+     {
+      "term": "시가총액",
+      "meaning": "주가에 발행 주식 수를 곱한 회사의 시장 가치예요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-17T01:25:19Z",
+   "why": "대형 증권사가 럭셔리 전망을 낮춰 업계 경기 둔화 신호로 읽을 수 있어요",
+   "pick": 6,
+   "buzz": true
+  },
+  {
+   "id": "fashionunited_it-916286c280",
+   "title": "Gli archivi come asset class: cosa significano le aste per i brand di moda",
+   "url": "https://fashionunited.it/news/business/gli-archivi-come-asset-class-cosa-significano-le-aste-per-i-brand-di-moda/2026121632566",
+   "source": "feed",
+   "region": "global",
+   "outlet": "FashionUnited (IT)",
+   "cat": "market",
+   "headline": "다이애나 드레스 720만달러 낙찰…패션 아카이브가 자산이 된다",
+   "tag": "아카이브",
+   "detail": {
+    "points": [
+     "다이애나 '리벤지 드레스'가 소더비 뉴욕에서 7,196,000달러에 낙찰돼 경매 드레스 최고가를 냈어요.",
+     "마이클 잭슨 '스릴러' 재킷은 13.3백만 달러로, 2011년 낙찰가의 7배를 넘었어요.",
+     "Dior·Margiela 등 디자이너 아카이브도 전량 낙찰되며 사설 박물관·젊은 컬렉터 수요가 커졌어요."
+    ],
+    "so_what": [
+     "샘플·프로토타입·유니크 피스를 버리지 않고 보관하고 기록해 두는 일이 장기 브랜드 자산 관리가 될 수 있어요.",
+     "자사 제품의 재판매·경매 가격을 브랜드 힘의 지표로 추적해 볼 수 있어요.",
+     "아카이브를 디지털 고객 경험과 연결하는 것이 과제로 지적돼, 마케팅 소재로 쓸 여지가 있어요."
+    ],
+    "extra": "기사는 패션·럭셔리 중고 시장이 2,100억~2,200억 달러 규모로 신상품보다 약 3배 빠르게 큰다고 전해요. 반면 2025년 에르메스 버킨·켈리백 가격은 0.2% 내렸고, 출처가 특별한 작품만 기록을 세운다고 해요.",
+    "figure": {
+     "type": "bars",
+     "title": "주요 경매 낙찰가(백만 단위)",
+     "unit": "백만 달러/유로",
+     "bars": [
+      {
+       "label": "다이애나 드레스(달러)",
+       "value": 7.196
+      },
+      {
+       "label": "마릴린 먼로 드레스 2016(달러)",
+       "value": 4.8
+      },
+      {
+       "label": "마이클 잭슨 재킷(달러)",
+       "value": 13.3
+      },
+      {
+       "label": "Dior 95점 컬렉션(유로)",
+       "value": 6.19
+      },
+      {
+       "label": "Margiela 아카이브(유로)",
+       "value": 1.39
+      }
+     ]
+    },
+    "terms": [
+     {
+      "term": "아카이브",
+      "meaning": "브랜드가 과거 컬렉션의 의류·스케치·자료를 모아 보관한 것이에요."
+     },
+     {
+      "term": "로트",
+      "meaning": "경매에 나오는 한 건의 출품 단위예요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-17T01:25:19Z",
+   "why": "브랜드 아카이브를 자산으로 관리·활용하는 흐름을 이해하는 데 도움이 돼요",
+   "pick": 3
+  },
+  {
+   "id": "pambianco-5488d115a6",
+   "title": "L’India nel mirino dello sportswear: Hoka aprirà fino a 20 negozi in tre anni",
+   "url": "https://www.pambianconews.com/2026/12/16/lindia-nel-mirino-dello-sportswear-hoka-aprira-fino-a-20-negozi-in-tre-anni-503587/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Pambianco (IT)",
+   "cat": "retail",
+   "headline": "호카, 인도 진출…3년 내 단독 매장 최대 20곳",
+   "tag": "해외진출",
+   "detail": {
+    "points": [
+     "호카가 현지 업체 Agilitas Sports와 손잡고 인도에 공식 진출해요.",
+     "Agilitas는 2~3년 안에 호카 단독 매장을 15~20곳 열 계획이에요.",
+     "첫 매장은 12월 자이푸르에 열고, 온라인몰은 이달 말 문을 열어요."
+    ],
+    "so_what": [
+     "인도가 스포츠 브랜드의 새 성장 시장으로 떠오르고 있어요. 해외 진출이나 소싱을 보는 팀은 흐름을 눈여겨볼 만해요.",
+     "호카는 직접 진출하지 않고 현지 파트너 방식을 택했어요. 해외 진출을 검토할 때 참고할 수 있어요."
+    ],
+    "extra": "Agilitas는 2023년 푸마 인도 출신 경영진이 세웠어요. 나이키도 11월 투자자 행사에서 인도를 가장 큰 기회 중 하나로 꼽았고, 5년 안에 인도 사업을 3배로 키우겠다고 밝혔어요.",
+    "figure": {
+     "type": "bars",
+     "title": "인도 스포츠 의류·신발 시장 규모",
+     "unit": "십억 달러",
+     "bars": [
+      {
+       "label": "현재(약)",
+       "value": 9
+      },
+      {
+       "label": "2031년 전망(약)",
+       "value": 14
+      }
+     ]
+    },
+    "terms": []
+   },
+   "collected_at": "2026-12-17T01:25:19Z",
+   "why": "스포츠 브랜드들이 인도를 새 성장 시장으로 보는 흐름을 확인할 수 있어요",
+   "pick": 3
+  },
+  {
+   "id": "kr-fashionbiz-231935",
+   "title": "‘다운 5단계로 세분화’ 헤지스골프, 기온 맞춤 오프시즌 컬렉션 선봬",
+   "url": "https://fashionbiz.co.kr/article/231935",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션비즈",
+   "cat": "market",
+   "headline": "헤지스골프, 다운 5단계 세분화…오프시즌 컬렉션 선봬",
+   "tag": "기후",
+   "detail": {
+    "points": [
+     "헤지스골프가 다운 아우터를 기존 3단계에서 초경량·중경량을 더한 5단계로 늘렸어요.",
+     "올 F/W 아우터 스타일 수를 전년보다 10% 늘리고, 일상에서 입기 좋은 제품을 강화했어요.",
+     "9~11월 점퍼 매출은 전년 동기 대비 20%, 여성 점퍼는 40% 늘었어요."
+    ],
+    "so_what": [
+     "겨울에도 따뜻한 날이 늘면서, 두께 단계를 촘촘히 나눈 상품 구성이 골프웨어 기획의 한 방향이 될 수 있어요.",
+     "필드 전용보다 일상에서도 입는 디자인이 잘 팔리는 흐름이라, 타운웨어 겸용 기획을 점검해 볼 수 있어요."
+    ],
+    "extra": "헤지스골프는 LF가 전개하는 브랜드예요. 앞서 '로고로고' 컬렉션으로 스마트 레이어링을 제안했고, 이번에 아우터를 취향별로 더 나눴어요. 2027년에는 기능성 소재와 제품 설계 전문성을 높일 계획이에요.",
+    "figure": {
+     "type": "bars",
+     "title": "헤지스골프 대표 다운 점퍼 판매율",
+     "unit": "%",
+     "bars": [
+      {
+       "label": "남성용",
+       "value": 70
+      },
+      {
+       "label": "여성용",
+       "value": 83
+      }
+     ]
+    },
+    "terms": [
+     {
+      "term": "레이어링",
+      "meaning": "옷을 여러 겹 겹쳐 입어 온도에 맞게 조절하는 입는 방식이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-17T01:25:19Z",
+   "why": "따뜻한 겨울에 맞춰 아우터 기획을 바꾸는 사례라 시즌 기획에 참고돼요",
+   "pick": 3
+  },
+  {
+   "id": "wwd-f18a64566f",
+   "title": "Johnston & Murphy Puts a Spotlight on Houston With 5 New Store Openings",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/johnston-murphy-houston-texas-store-openings-2026-1239502906/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "WWD",
+   "cat": "retail",
+   "headline": "존스턴앤머피, 휴스턴에 매장 5곳 새로 열어…공항점 포함",
+   "tag": "출점",
+   "detail": {
+    "points": [
+     "존스턴앤머피가 미국 텍사스 휴스턴 지역에 새 매장 5곳을 연다고 해요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "이번 확장에는 조지 부시 인터컨티넨탈 공항의 세 번째 매장 개점이 들어 있어요."
+    }
+   },
+   "collected_at": "2026-12-17T01:25:19Z",
+   "why": "공항 같은 특수 상권까지 묶어 한 지역에 집중 출점하는 사례로 참고할 만해요",
+   "brief": true
+  },
+  {
+   "id": "fashionista-a127cc6c95",
+   "title": "Which Beauty Retailers Are Winning the Indie Perfume Race? (Best of 2026)",
+   "url": "https://fashionista.com/2026/12/retailers-competing-with-indie-fragrance-brands-2",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Fashionista",
+   "cat": "retail",
+   "headline": "인디 향수 수요 커져…뷰티 리테일러들 니치 향수 구색 경쟁",
+   "tag": "향수",
+   "detail": {
+    "points": [
+     "인디·니치 향수 인기가 커지면서 뷰티 리테일러들이 취급 브랜드를 넓히는 경쟁을 벌이고 있어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "니치 향수에 대한 관심이 커지고 있어요. 리테일러가 구색을 넓히지 않으면 새 고객을 놓치고 뒤처질 수 있다는 내용이에요.",
+     "body": "프렝탕 뉴욕은 향수 매장 중앙 대리석 테이블에 대중 브랜드 없이 인디 향수만 진열했어요. 니치 향수 시장은 2025년 85억 5천만 달러에서 2035년 224억 7천만 달러로 커질 전망이에요. 바니스가 문을 닫은 뒤 독립 편집숍이 성장했고, 센트바는 4개 매장에 댈러스 출점을 계획 중이에요."
+    }
+   },
+   "collected_at": "2026-12-17T01:25:19Z",
+   "why": "니치 향수 구색이 리테일러 경쟁력이 되고 있어 뷰티·편집숍 MD가 볼 만해요",
+   "brief": true
+  },
+  {
+   "id": "gnews-aa94ef26c8",
+   "title": "India Court Pauses Scrutiny of Myntra After Challenge",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdThHMm9iTjVzbmlUWHpXend2bUdYZFdRdXNES1Q2Y0EzUWo3ckhQMmQybUJBWFFLRXctQ3hlY1pDTmN3TTVRTVdZS01aZVY0cEtBaTZXOVFQV1RaazVpenNpWF9YU3haYjdDTnhNbGQ1eTE3eFJaV202cDlIY0EzMnplOHVHVUxn?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "The Business of Fashion",
+   "cat": "retail",
+   "headline": "인도 법원, 민트라 조사 일시 중단",
+   "tag": "규제",
+   "detail": {
+    "points": [
+     "The Business of Fashion은 인도 법원이 이의 제기를 받아들여 민트라에 대한 조사를 일시 중단했다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-17T01:25:19Z",
+   "why": "인도 이커머스 규제 흐름을 볼 수 있어 현지 진출을 검토하는 회사에 참고가 돼요",
+   "brief": true
+  },
+  {
+   "id": "gnews-0cf5af89ef",
+   "title": "L'Oréal et EssilorLuxottica entrent au capital de Giorgio Armani à hauteur de 10% et 2%",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUVNRWWotbkFGZmtaQ1Y4eUkzVE1MUVp5d2Q2dTdwbTlHU1VqLV9XS2ZmTGJqN3ZxZ0VDMzhVb2NxSnpibDhkbkJ2ZWtIdFJJOUk0WGdXSW5IQ3hvMWFTUVNQOGwxejF0dVhNbS1SZ1hkenhFSWMyMkNPa19mQ0hvaWJzQlR3MkxRVHVxYVFyVVpmazNXVkJUYnBDS1N6bDBVUXJQX3lLRmZwckQ4ajU1ZDRTcnZ1OFVzeDh2MURYWWZDQV9ZeGJxZW4tN19XN19pdzNVME5XbGF2UFo1eU9rUklVR1hBcU1qSEtxRl9B?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "Les Echos (FR)",
+   "cat": "brand",
+   "headline": "로레알·에실로룩소티카, 아르마니 지분 10%·2% 확보",
+   "tag": "지분",
+   "detail": {
+    "points": [
+     "Les Echos는 로레알과 에실로룩소티카가 조르조 아르마니 지분을 각각 10%, 2% 확보한다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-17T01:25:19Z",
+   "why": "아르마니 지분 매각의 인수자가 드러나 럭셔리 업계 지형 변화를 볼 수 있어요",
+   "buzz": true,
+   "brief": true
+  },
+  {
+   "id": "gnews-e1c1780b79",
+   "title": "Castel Romano passa a Hines",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQelc0NFRyOHg0SUNobVJNd2NoWUw0NEU1X3NoeEFTa0JiamRXR3lsTTF5MXNZVUVINmxnVmJDWjZmYm1tcTE2T3F0blo3LWo5ZlhFVGY2N1RURFJ4TFhsM3dMckRHVzVaRUlGZTFkQnpOZnh3NHppckNMcm9GUzhfNw?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (IT)",
+   "cat": "retail",
+   "headline": "카스텔 로마노, 하인스로 넘어가",
+   "tag": "매각",
+   "detail": {
+    "points": [
+     "FashionNetwork(이탈리아판)는 카스텔 로마노가 하인스로 넘어간다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-17T01:25:19Z",
+   "why": "유통 시설 소유권 변화를 다룬 소식으로 오프라인 유통 동향 참고가 돼요",
+   "brief": true
+  },
+  {
+   "id": "gnews-7a7fc9361a",
+   "title": "Why 2027 Will Be the Year Small Brands Do Big Things",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeWRPNF9yVXJFeGMtSmRsNElXQ3JRNFE3bzI4d1d5TWNfd09pSFg5aFBTZDY3Z1picWRTV3diR0owVGZyTUp1c1R6cmxOMnVmeUpXR19tRVBTb3N4VzBTQjRETG03QVZRVm85V1p3LXNuNnhWYzZVMDdFSkRzc3hFRzVieWc1NUpCcXM3UUlwb3E3ZVgwWDJVMW85RmJkOFhVLUlsQjlXXzMwcVhXS0l0SnMyaUpNV3JLQkd2VGRJTQ?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "The Business of Fashion",
+   "cat": "market",
+   "headline": "BoF \"2027년은 작은 브랜드가 큰일 내는 해\"",
+   "tag": "전망",
+   "detail": {
+    "points": [
+     "The Business of Fashion은 2027년이 작은 브랜드들이 큰 일을 해내는 해가 될 것이라는 제목의 글을 냈어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-17T01:25:19Z",
+   "why": "중소 브랜드의 내년 기회를 짚은 전망이라 전략 점검에 참고가 돼요",
+   "brief": true
   }
  ]
 }
