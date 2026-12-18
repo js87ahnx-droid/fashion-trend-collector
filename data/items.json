@@ -4725,6 +4725,320 @@
    "collected_at": "2026-12-18T01:29:43Z",
    "why": "명품 수요가 다시 살아날 여지를 보여 줘서 프리미엄 상품 기획에 참고할 만해요.",
    "brief": true
+  },
+  {
+   "id": "kr-fashionn-63552",
+   "title": "F&F, 테일러메이드 인수 포기...5500억 베팅해 1조원 이상 투자수익",
+   "url": "https://www.fashionn.com/board/read_new.php?table=1006&number=63552",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션엔",
+   "cat": "brand",
+   "headline": "F&F, 테일러메이드 인수 포기…1조원 넘는 투자수익 회수",
+   "tag": "인수",
+   "detail": {
+    "points": [
+     "F&F가 테일러메이드를 직접 인수하지 않고 투자금을 회수하기로 했어요.",
+     "2021년 센트로이드 인수 때 5000억원대를 출자했고, 1조원 넘는 수익을 거두게 돼요.",
+     "센트로이드는 테일러메이드 지분 100%를 28억5000만달러에 외국계 컨소시엄에 팔기로 했어요."
+    ],
+    "so_what": [
+     "F&F는 회수한 돈을 신규 브랜드 투자, 글로벌 확장, 주주환원에 쓸 계획이라, 신규 브랜드 소식이 이어질 수 있어요.",
+     "주력 브랜드 성장 둔화와 재무 부담이 포기 배경으로 꼽혀, 대형 인수보다 기존 브랜드 체력 강화에 무게가 실릴 수 있어요."
+    ],
+    "extra": "F&F는 2021년 사모펀드 센트로이드가 테일러메이드를 살 때 전략적투자자로 참여했어요. 올해 1~3분기 누적 매출은 1조4126억원으로 4.0% 늘었지만, 3분기 매출은 4521억원으로 4.7% 줄었어요. 기사에는 출자액이 5580억원과 5500억원으로 함께 나와요.",
+    "figure": null,
+    "terms": [
+     {
+      "term": "전략적투자자(SI)",
+      "meaning": "재무 수익뿐 아니라 사업 협력을 목적으로 투자에 참여하는 회사예요."
+     },
+     {
+      "term": "인수금융",
+      "meaning": "기업을 인수할 때 필요한 자금을 빌리는 대출이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-18T08:12:40Z",
+   "why": "국내 대형 패션사의 해외 인수 전략이 바뀐 것이라, 회수한 자금을 어디에 쓸지 지켜볼 만해요.",
+   "pick": 8,
+   "buzz": true
+  },
+  {
+   "id": "glossy-9b20dfb932",
+   "title": "Luxury Briefing: Jewelry’s rise is putting pressure on luxury fashion’s handbag business",
+   "url": "https://www.glossy.co/fashion/luxury/luxury-briefing-jewelry-watches-luxury-handbags/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Glossy",
+   "cat": "market",
+   "headline": "주얼리·시계 강세, 럭셔리 핸드백은 가격 부담에 압박",
+   "tag": "소비동향",
+   "detail": {
+    "points": [
+     "리슈몽 주얼리 메종은 3분기 자체 성장률 14%, LVMH 패션·가죽은 5% 감소했어요.",
+     "필립스의 2026년 시계 경매·개인 판매 합계는 7억 1,100만 달러로 92% 늘었어요.",
+     "미국 명품 의류 할인 비중은 41%에서 34%로 줄고, 입문용 소품이 젊은 고객을 끌어요."
+    ],
+    "so_what": [
+     "핸드백은 가격 인상 이후 납득할 근거를 찾기 어렵다는 지적이 있어요. 가격 대비 가치를 어떻게 설명할지 점검해 볼 수 있어요.",
+     "샤넬처럼 5~10만 원대가 아닌 입문 가격대 소품으로 젊은 고객을 끌어오는 방식이 할인 대안이 될 수 있어요.",
+     "한정판·컬렉터블 액세서리는 패션과 주얼리 수요를 잇는 시도로 볼 수 있어요. 대표 상품을 키우면 AI 검색 노출에도 도움이 될 수 있어요."
+    ],
+    "extra": "애널리스트 룩 솔카(번스타인)는 주얼리는 승자, 가죽 제품은 패자라고 평가했어요. 유럽 명품 지수(STOXX Luxury 10)도 2025년 초 고점보다 40% 가까이 낮아졌어요. AI 검색 노출 수치는 판매가 아니라 답변에 나온 비중이에요.",
+    "figure": {
+     "type": "compare",
+     "title": "미국 명품 의류 할인 비중",
+     "before": "2025년 41%",
+     "after": "2026년 34%",
+     "before_label": "2025년",
+     "after_label": "2026년"
+    },
+    "terms": [
+     {
+      "term": "유기적 성장",
+      "meaning": "환율·인수합병 영향을 뺀 기존 사업의 실제 매출 성장이에요."
+     },
+     {
+      "term": "sell-through rate",
+      "meaning": "경매에 나온 물건 중 실제로 팔린 비율이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-18T08:12:40Z",
+   "why": "럭셔리 소비가 가방에서 주얼리·시계로 옮겨 가고 있어 잡화 전략을 다시 점검할 때예요.",
+   "pick": 6
+  },
+  {
+   "id": "ktnews-6d2330f7ca",
+   "title": "현대百그룹, 지배구조 개편 마침표…한섬 직속 편입",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=151056",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "brand",
+   "headline": "현대百그룹 지배구조 개편 마무리…한섬, 지주사 직속으로",
+   "tag": "지배구조",
+   "detail": {
+    "points": [
+     "현대백화점그룹이 지배구조 개편을 마무리하며 한섬을 지주사 직속으로 편입해요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "현대지에프홀딩스가 자회사 현대홈쇼핑지주를 흡수합병하기로 18일 공시했어요. 지주회사 체제를 굳히고 배당수익과 재무구조를 개선하려는 전략이에요."
+    }
+   },
+   "collected_at": "2026-12-18T08:12:40Z",
+   "why": "한섬이 지주사 바로 아래로 들어가면서 그룹 안 패션 사업의 위상과 투자 방향이 바뀔 수 있어요.",
+   "brief": true
+  },
+  {
+   "id": "fashionunited_it-e21f3846ab",
+   "title": "Aeffe, il Tribunale di Rimini dichiara illegittimi i licenziamenti di massa",
+   "url": "https://fashionunited.it/news/business/aeffe-il-tribunale-di-rimini-dichiara-illegittimi-i-licenziamenti-di-massa/2026121732583",
+   "source": "feed",
+   "region": "global",
+   "outlet": "FashionUnited (IT)",
+   "cat": "brand",
+   "headline": "伊 법원, 알베르타 페레티 모회사 에페의 집단 해고 '위법' 판결",
+   "tag": "구조조정",
+   "detail": {
+    "points": [
+     "리미니 법원이 에페(Aeffe)의 집단 해고를 위법으로 본 판결을 세 건 내놨어요.",
+     "해고 대상을 고르는 순위 명단에서 약 174명이 비교 대상에서 빠진 점이 문제가 됐어요.",
+     "2015년 이전 입사자 12명은 해고가 취소돼 복직 명령을 받았고, 나머지는 보상 판결을 받았어요."
+    ],
+    "so_what": [
+     "해외 법인을 구조조정할 때 대상자 선발 기준과 비교 범위를 꼼꼼히 설명해야 한다는 사례로 볼 수 있어요.",
+     "에페는 자회사 폴리니와 함께 채무 정리 절차 중이라, 자산 매각 결과에 따라 라이선스·협력 관계에 영향이 있을 수 있어요."
+    ],
+    "extra": "에페는 알베르타 페레티 등을 가진 이탈리아 패션 그룹이에요. 이번 판결은 1심이고, 노조 발표와 언론 보도를 바탕으로 했어요. 회사는 12월 5일 채무 정리 서류 제출 기한을 60일 늘려 달라고 신청했어요. Oxy Capital Italia는 2027년 1월 31일까지 에페 자산 인수 제안을 유지하기로 했어요.",
+    "figure": {
+     "type": "bars",
+     "title": "집단 해고 선발 명단의 빈틈",
+     "unit": "명",
+     "bars": [
+      {
+       "label": "해고 대상(회사 발표)",
+       "value": 540
+      },
+      {
+       "label": "선발 명단 포함",
+       "value": 366
+      },
+      {
+       "label": "비교에서 빠진 인원",
+       "value": 174
+      }
+     ]
+    },
+    "terms": []
+   },
+   "collected_at": "2026-12-18T08:12:40Z",
+   "why": "실적 부진에 따른 구조조정이 법적 문제에 부딪힌 사례라 인력 조정 리스크를 볼 수 있어요.",
+   "pick": 5
+  },
+  {
+   "id": "fashionista-574b8ec175",
+   "title": "How This Indie Skin-Care Brand Is Able to Drop Prices in an Uncertain Market (Best of 2026)",
+   "url": "https://fashionista.com/2026/12/dieux-skin-care-deliverance-price-drop-charlotte-palermino-interview-2",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Fashionista",
+   "cat": "brand",
+   "headline": "인디 스킨케어 듀, 불확실한 시장에서도 가격 내린 이유",
+   "tag": "가격전략",
+   "detail": {
+    "points": [
+     "듀가 베스트셀러 딜리버런스 세럼(30mL)을 $69에서 $62로 영구 인하했어요.",
+     "60mL 점보 사이즈($89)를 새로 냈고, 6월 세포라에 들어갔어요.",
+     "용기는 플라스틱에서 100% 재활용 알루미늄 병으로 바꿨어요."
+    ],
+    "so_what": [
+     "인플레이션과 관세 속에서도 인기 제품은 가격을 내려 신규 고객을 늘리는 전략이 가능하다는 사례로 볼 수 있어요.",
+     "큰 용량을 낱개 두 개보다 싸게 내는 구성은 객단가와 재구매를 함께 노리는 방법이 될 수 있어요."
+    ],
+    "extra": "듀는 원가 구조를 소비자에게 공개해 온 브랜드예요. 공동창업자 샬럿 팔레르미노는 가격을 내려도 이 제품으로 계속 수익을 낼 수 있다고 말했어요. 다만 관세로 타격받은 소규모 브랜드엔 맞지 않을 수 있다고도 했어요.",
+    "figure": {
+     "type": "compare",
+     "title": "딜리버런스 세럼 가격 변화",
+     "before": "30mL 한 병 $69",
+     "after": "30mL 한 병 $62, 60mL 점보 $89 (30mL 두 병보다 $35 저렴)",
+     "before_label": "인하 전",
+     "after_label": "인하 후"
+    },
+    "terms": []
+   },
+   "collected_at": "2026-12-18T08:12:40Z",
+   "why": "가격을 올리는 브랜드가 많은 때에 가격을 내려 팬층과 성장을 나누는 전략을 볼 수 있어요.",
+   "pick": 4
+  },
+  {
+   "id": "ktnews-824f76cf5c",
+   "title": "섬산련, 글로벌 환경규제 대응·순환경제 전환 가속",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=151054",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "material",
+   "headline": "섬산련, SCT 포럼 총회 열고 환경규제·순환경제 지원 강화",
+   "tag": "지속가능",
+   "detail": {
+    "points": [
+     "섬산련이 글로벌 환경규제 대응과 순환경제 전환을 위한 지원을 강화해요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "섬산련이 17일 서울 섬유센터에서 산·학·연 관계자 100여 명이 모인 가운데 2026년 SCT 포럼 총회를 열었어요. 환경규제 대응과 순환경제 전환을 위한 현장 지원을 강화한다고 해요."
+    }
+   },
+   "collected_at": "2026-12-18T08:12:40Z",
+   "why": "EU 등 글로벌 환경규제가 다가오고 있어 업계 단체의 지원 방향을 미리 확인해 둘 만해요.",
+   "brief": true
+  },
+  {
+   "id": "wwd-2eb11cc0f5",
+   "title": "This Former Argentine Professional Skier Wants Skiwear to Look Cool Again",
+   "url": "https://wwd.com/fashion-news/designer-luxury/carolina-blaquier-eiras-ski-goggles-dover-street-market-1239479949/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "WWD",
+   "cat": "brand",
+   "headline": "전 프로 스키선수의 스키웨어 브랜드, DSM 뉴욕서 고글 첫선",
+   "tag": "신생브랜드",
+   "detail": {
+    "points": [
+     "아르헨티나 출신 전 프로 스키선수가 스키웨어를 다시 멋있게 만들겠다며 브랜드를 이끌고 있어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "카롤리나 블라키에 에이라스가 2025년에 만든 브랜드가 새 상품으로 스키 고글을 내놓고, 도버 스트리트 마켓 뉴욕에서 처음 선보여요."
+    }
+   },
+   "collected_at": "2026-12-18T08:12:40Z",
+   "why": "스키웨어를 멋있는 옷으로 바꾸려는 신생 브랜드가 편집숍을 발판으로 커 가는 방식을 볼 수 있어요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-12d5693b9e",
+   "title": "Jeunes et riches : ce qu'ils veulent (vraiment)",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORVRkZVVMYS1TektUNFdXSWhxQjZqQ3JYb25YejNXdk84eml2WkxBVGR4WUVrdm1JSHlqQ3Q3WTFGXzJQRUs5M2FKTUpCTWd6NVIwWG82YWgtZ1MybWZ2VWJORWw0alVwN2tUcUtsa3lBTEdVX0NKemNlS2FNY09wNXgxcDd3b2xhXzRZMlJGTnRvX1k4cFEwV21R?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "Les Echos (FR)",
+   "cat": "market",
+   "headline": "젊은 부자들이 진짜 원하는 것",
+   "tag": "소비자",
+   "detail": {
+    "points": [
+     "Les Echos는 젊은 부자들이 진짜 원하는 것이 무엇인지를 다룬 기사를 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-18T08:12:40Z",
+   "why": "젊은 부유층의 소비 취향은 프리미엄 브랜드 기획에 참고가 됩니다.",
+   "brief": true
+  },
+  {
+   "id": "gnews-c76c3401ce",
+   "title": "Moda, le emissioni di Co2 equivalente superano il miliardo di tonnellate",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUmRSN2NxdGtFdU43V29XMU82aFh3bGU5S21tRncyRHNOdDZYckxNZ3NJZGcySVBLWk8tZ0xjWTFNN29uQWQ4dVVqamNDbW1QWGJmR3BqaWFJX0l0Tmo4alJHUzJqcVo5ODZaOEdEem5SaDlVbHk4V0JVSVZVUnBUNmY4QlYxejFWODVNMWZxb3FnNjFmVkZMZFdMSXpjYnRXTzhZX212RU9NTk5KSUN0LVJiZVByNTdORkYw?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (IT)",
+   "cat": "material",
+   "headline": "패션 산업 탄소 배출, CO2 환산 10억톤 넘어",
+   "tag": "탄소배출",
+   "detail": {
+    "points": [
+     "FashionNetwork 이탈리아판은 패션 산업의 CO2 환산 배출량이 10억 톤을 넘어섰다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-18T08:12:40Z",
+   "why": "탄소 배출 규모가 커지면서 환경 규제와 공급망 감축 요구가 거세질 수 있어요.",
+   "brief": true
+  },
+  {
+   "id": "vogue-0d47e94652",
+   "title": "Are Hotels the New Brand Showrooms?",
+   "url": "https://www.vogue.com/article/are-hotels-the-new-brand-showrooms",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Vogue Business",
+   "cat": "retail",
+   "headline": "호텔이 새로운 브랜드 쇼룸이 되나",
+   "tag": "공간마케팅",
+   "detail": {
+    "points": [
+     "Vogue Business는 호텔이 패션 브랜드의 새로운 쇼룸 역할을 하는지 짚어 봤다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "캐시미어 미니바, 객실 안 진동 운동기구 등 브랜드가 투숙 경험에 들어가는 독창적인 방식이 늘고 있어요. 호텔과 손잡은 새로운 체험 마케팅 시대가 열리고 있다는 내용이에요."
+    }
+   },
+   "collected_at": "2026-12-18T08:12:40Z",
+   "why": "호텔 객실 속 브랜드 체험이 늘어나 오프라인 접점을 다양하게 만들 아이디어가 됩니다.",
+   "brief": true
   }
  ]
 }
