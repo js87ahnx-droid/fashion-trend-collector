@@ -2,239 +2,6 @@
  "schema": 2,
  "items": [
   {
-   "id": "ktnews-3ed9f673a4",
-   "title": "아디다스코리아 차등 공급 ‘제재’…유통 관행에 제동 걸렸다",
-   "url": "https://www.ktnews.com/news/articleView.html?idxno=150852",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "한국섬유신문",
-   "cat": "retail",
-   "headline": "공정위, 아디다스코리아 대리점 상품 공급 제한에 과징금 2억5500만원",
-   "tag": "공정위",
-   "detail": {
-    "points": [
-     "아디다스코리아는 상권·매출·면적에 따라 대리점 등급을 나누고 상품 주문을 제한했어요.",
-     "공정위는 12월 10일 대리점법 위반으로 시정명령과 과징금 2억5500만원을 부과하기로 했어요.",
-     "본사의 우월한 지위로 합리적 이유 없이 공급을 제한하고 영업상 불이익을 줬다고 판단했어요."
-    ],
-    "so_what": [
-     "대리점에 등급을 매겨 물량을 차등 배정할 때는 합리적인 기준과 근거가 필요할 수 있어요.",
-     "유통 효율화가 목적이어도 대리점의 상품 선택권을 침해하면 제재받을 수 있어요. 영업·MD 쪽 운영 기준을 점검해볼 만해요."
-    ],
-    "extra": "대리점거래의 공정화에 관한 법률은 본사가 우월한 지위를 이용해 대리점에 부당한 불이익을 주는 일을 막는 법이에요. 이번 결정은 본사의 유통 효율화 전략에도 독립 사업자인 대리점의 자율성을 존중해야 한다는 점을 보여줘요.",
-    "figure": null,
-    "terms": [
-     {
-      "term": "시정명령",
-      "meaning": "위반 행위를 멈추고 바로잡으라고 행정기관이 내리는 명령이에요."
-     },
-     {
-      "term": "과징금",
-      "meaning": "법을 어긴 기업에 부과하는 금전적 제재예요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-10T22:53:33Z",
-   "why": "대리점 등급제로 주문을 제한하는 관행에 제동이 걸려 대리점을 둔 브랜드는 꼭 점검해야 해요",
-   "pick": 8
-  },
-  {
-   "id": "pambianco-3ed5ef3815",
-   "title": "Lululemon in calo nel Q3 (-9%). E annuncia l’addio al segmento footwear",
-   "url": "https://www.pambianconews.com/2026/12/10/lululemon-in-calo-nel-q3-9-e-annuncia-laddio-al-segmento-footwear-503110/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Pambianco (IT)",
-   "cat": "brand",
-   "headline": "룰루레몬 3분기 매출 감소·연간 전망 하향, 신발 사업 철수",
-   "tag": "실적",
-   "detail": {
-    "points": [
-     "룰루레몬이 11월 1일에 끝난 3분기에 순매출 23.4억 달러를 기록했고, 매출은 줄었어요.",
-     "회사는 이번 회계연도 실적 전망을 이전보다 낮췄어요.",
-     "신발 사업에서 곧 빠진다고 예고했고, 2027년 상반기부터 시작될 예정이에요."
-    ],
-    "so_what": [
-     "애슬레저 대표 브랜드도 매출이 줄고 있어요. 국내 요가·애슬레저 시장의 경쟁과 수요 변화를 다시 살펴볼 수 있어요.",
-     "신발을 접는 결정은 의류 중심으로 힘을 모으려는 뜻일 수 있어요. 신발 확장 계획이 있다면 투자 규모를 다시 따져볼 수 있어요."
-    ],
-    "extra": "수집된 본문이 짧아 지역별 실적, 이익, 철수 이유는 확인하지 못했어요. 제목에 나온 9% 감소가 무엇의 수치인지도 본문만으로는 알 수 없어서 적지 않았어요.",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-10T22:53:33Z",
-   "why": "애슬레저 1위 브랜드가 신발을 접고 몸집을 줄이는 건 스포츠 카테고리 전략에 참고가 돼요",
-   "pick": 6,
-   "buzz": true
-  },
-  {
-   "id": "ktnews-ad5e686399",
-   "title": "MZ세대 의류 소비 불만 늘었다…지속가능성 소비는 반등",
-   "url": "https://www.ktnews.com/news/articleView.html?idxno=150851",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "한국섬유신문",
-   "cat": "market",
-   "headline": "소비자원 \"청년층 의류 소비 불만 늘고 지속가능 소비 반등\"",
-   "tag": "소비조사",
-   "detail": {
-    "points": [
-     "한국소비자원이 10일 소비생활 변화를 분석한 '소비자&시장 트렌드'를 냈어요.",
-     "청년층이 의류를 사며 문제를 겪었다는 비율이 이전보다 높아졌어요.",
-     "내려가던 지속가능소비 실천 수준이 다시 올랐어요."
-    ],
-    "so_what": [
-     "온라인 플랫폼의 거래 책임과 정보 공개를 요구하는 목소리가 커져, 온라인 판매 때 상품 정보와 책임 안내를 점검할 필요가 있을 수 있어요.",
-     "품질관리, 유통 신뢰도, 제품 수명을 늘리는 서비스가 주요 경영 과제로 거론돼요. 수선·리세일 같은 서비스를 검토할 수 있어요."
-    ],
-    "extra": "이 보고서는 소비생활지표, 소비자시장평가지표, 소비자역량지수 등 3대 소비자정책지표를 바탕으로 했어요. 확인된 본문이 일부라 구체적인 수치와 세대별 비교는 담지 못했어요.",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-10T22:53:33Z",
-   "why": "품질 관리와 플랫폼 정보 투명성에 대한 요구가 커져 상품·유통 전략을 다시 점검할 때예요",
-   "pick": 6
-  },
-  {
-   "id": "kr-fashionn-63447",
-   "title": "헬리녹스, 글로벌에서 일냈다! 올해 글로벌 기어 매출 두 자릿수 성장 700억원대 전망",
-   "url": "https://www.fashionn.com/board/read_new.php?table=1003&number=63447",
-   "source": "krsite",
-   "region": "kr",
-   "outlet": "패션엔",
-   "cat": "brand",
-   "headline": "헬리녹스, 올해 기어 매출 두 자릿수 성장…700억대 전망",
-   "tag": "실적",
-   "detail": {
-    "points": [
-     "헬리녹스 기어 사업의 올해 11월까지 누적 매출은 666억원으로, 지난 두 해 연간 매출을 넘었어요.",
-     "연간 매출은 700억원대, 전년 대비 두 자릿수 성장이 예상돼요.",
-     "국내 매출은 254억원으로 전년 동기보다 17.6% 늘었어요."
-    ],
-    "so_what": [
-     "나이키 ACG 같은 협업 제품이 출시 당일 완판돼, 협업이 신규 고객과 화제를 만드는 데 도움이 될 수 있어요.",
-     "아울렛 체험 매장과 코스트코 입점은 아웃도어 매장을 찾지 않는 고객까지 넓히는 방법이 될 수 있어요.",
-     "행사에 쓴 의자를 한정판으로 되파는 방식은 마케팅 비용을 상품 기회로 바꾸는 사례로 볼 수 있어요."
-    ],
-    "extra": "헬리녹스는 경량 캠핑 체어로 알려진 브랜드예요. 올해는 7월 파리 루브르 야외 영화제에 두 번째로 참여했고, 백팩·파우치 등 14종의 트래블 라인으로 여행·일상 영역도 넓혔어요.",
-    "figure": {
-     "type": "bars",
-     "title": "헬리녹스 기어 사업 매출",
-     "unit": "억원",
-     "bars": [
-      {
-       "label": "2024년 연간",
-       "value": 662
-      },
-      {
-       "label": "2025년 연간",
-       "value": 630
-      },
-      {
-       "label": "2026년 1~11월",
-       "value": 666
-      }
-     ]
-    },
-    "terms": []
-   },
-   "collected_at": "2026-12-10T22:53:33Z",
-   "why": "국내 브랜드가 협업과 화제성으로 해외에서 크는 성공 사례예요",
-   "pick": 5
-  },
-  {
-   "id": "gnews-f20ad0dc46",
-   "title": "Another Day, Another Fashion Event",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcjA0STlwcXB6Zlo0TDFPQ2tTTmU2SXI5MHlGQmNQbS0xdlZnNlhsbGtQcDN0cm9scWJOVmlqV3p3eklNTmtmcHZDd1E2LUNUaHRNeU5lbnhKbFItWk1zYXd6MlQ1eVZ2c29RWDVpYUlzMmhqZnZxek9yUkkxTHNwU1E0YW5vZEZkWTd5bVlZSlRXbU9k?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "The Business of Fashion",
-   "cat": "market",
-   "headline": "끝없이 이어지는 패션 행사, BoF가 짚었다",
-   "tag": "행사",
-   "detail": {
-    "points": [
-     "The Business of Fashion은 \"Another Day, Another Fashion Event\"라는 제목의 기사를 냈어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-10T22:53:33Z",
-   "why": "패션 행사가 넘쳐나는 현상을 다룬 글이라 행사 마케팅 담당자가 볼 만해요",
-   "brief": true
-  },
-  {
-   "id": "gnews-7406edea48",
-   "title": "Frasers Group: les acquisitions dopent le chiffre d'affaires",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOFdaY3dfNWxCTXJOY292a01NS3prdXI2dTRmaE9wZElIckJtSHVuWGZnMjRzdmhkMWZzSFF1TTB0VXNZMnRNQzNQZzM1c2phSks2N01HVHh0M09YXzNMR3UzNnE3QlE3VFdyeWxFdXRXMUxEUlhicXJ3QURLckZ5b05XbVpnNWVVdnFKZm1FVHBoc21MYlBCYlAzSlp4NUpQeG4tcERxWi1VZ2M?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (FR)",
-   "cat": "brand",
-   "headline": "프레이저스 그룹, 인수 효과로 매출 늘어",
-   "tag": "실적",
-   "detail": {
-    "points": [
-     "FashionNetwork 프랑스판은 프레이저스 그룹의 매출이 인수에 힘입어 늘었다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-10T22:53:33Z",
-   "why": "인수로 덩치를 키우는 영국 유통 그룹의 성과를 확인할 수 있어요",
-   "brief": true
-  },
-  {
-   "id": "gnews-921063eddd",
-   "title": "Pinko debutta nel mondo dei profumi con Allegrini",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaEowVk1VRGhtbUU4VHF2YXIzOUM1MDh1eDdYNlY3MHQtVEFMX3drVDdTdHlIYXJ5MUxpM0x6MUJaY2lRb1QwTGFZNDJSNmYybUdIeURYaldWU3ozR2hMVVBsazNkUF9hcUhGVlBSMEk0NndBdDNrXzlhalQ2QjNzbEJYN3A1ZVJmX2w4aWd1dWJwWkd1SFFNYy1rWFVmUQ?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (IT)",
-   "cat": "brand",
-   "headline": "핀코, 알레그리니와 손잡고 향수 사업 진출",
-   "tag": "향수",
-   "detail": {
-    "points": [
-     "핀코가 알레그리니와 함께 향수 시장에 첫발을 내디뎠어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-10T22:53:33Z",
-   "why": "패션 브랜드가 향수로 사업을 넓히는 흐름을 보여주는 사례예요",
-   "brief": true
-  },
-  {
-   "id": "gnews-5e80fc1e65",
-   "title": "美 사이버 위크 쇼핑객 약 2억2,000만 명",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84M05haEFWaTRIU1k0OGFGLW9hVUJZN3NCU1lYNDhnNURLSG5QQW0ydnp6WHJFa2ZOaVFMTC1mZ204ZExwT1VwVS13dklleE1aYnY0Q2lRbFVtN2ZuVF9kVjIzeE01QjRnUndONWJoSk5tcF9LUWc?oc=5",
-   "source": "gnews",
-   "region": "kr",
-   "outlet": "어패럴뉴스",
-   "cat": "market",
-   "headline": "미국 사이버 위크 쇼핑객 약 2억2000만 명",
-   "tag": "소비",
-   "detail": {
-    "points": [
-     "미국 사이버 위크 기간 쇼핑객이 약 2억2,000만 명이라는 내용이에요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-10T22:53:33Z",
-   "why": "미국 연말 소비 규모를 가늠할 수 있어 미국에 수출하거나 진출하려는 회사가 참고할 만해요",
-   "brief": true
-  },
-  {
    "id": "ktnews-4bbd97dc51",
    "title": "EU, 모피 전면 금지 결국 보류했다…2033년 자율 퇴출 제안",
    "url": "https://www.ktnews.com/news/articleView.html?idxno=150887",
@@ -4673,6 +4440,290 @@
    },
    "collected_at": "2026-12-17T22:02:20Z",
    "why": "프랑스에서 가죽 잡화 생산 기반을 넓히는 움직임이에요. 소싱 흐름을 살필 때 참고하세요.",
+   "brief": true
+  },
+  {
+   "id": "pambianco-ae21f5a818",
+   "title": "I marchi asiatici si impongono nel retail europeo: così cambia il risiko dei negozi",
+   "url": "https://www.pambianconews.com/2026/12/17/i-marchi-asiatici-si-impongono-nel-retail-europeo-cosi-cambia-il-risiko-dei-negozi-503230/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Pambianco (IT)",
+   "cat": "retail",
+   "headline": "아시아 브랜드, 유럽 주요 상권 매장 잇따라 차지",
+   "tag": "해외진출",
+   "detail": {
+    "points": [
+     "아시아 브랜드들이 유럽 주요 상권에서 매장을 빠르게 늘리고 있어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "오랫동안 서구 기업이 아시아로 나갔지만, 이제는 아시아의 새 브랜드들이 유럽 주요 상권으로 들어오고 있어요.",
+     "body": "중국 Li-Ning·Anta·Bosideng·Xtep은 2019~2023년 연평균 13% 성장했지만 최근 5%로 둔화해 해외로 눈을 돌렸어요. Miniso는 2027년 3월 런던 옥스퍼드 스트리트의 HMV 자리(1,700㎡ 이상)에 들어와요. Uniqlo는 2026년 8월 마감 회계연도에 유럽 95개 매장, 매출 5,126억 엔(+38.7%)을 냈어요."
+    }
+   },
+   "collected_at": "2026-12-18T01:29:43Z",
+   "why": "아시아 브랜드가 유럽 핵심 상권에 들어가고 있어 K패션의 유럽 진출 전략에 바로 참고할 만해요.",
+   "brief": true
+  },
+  {
+   "id": "kr-fashionbiz-231982",
+   "title": "한국섬유개발연구원, AI 기반 제조 소싱 플랫폼 ‘FAMP’ 구축",
+   "url": "https://fashionbiz.co.kr/article/231982",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션비즈",
+   "cat": "material",
+   "headline": "섬유개발연구원, 대구 패션제조 소싱 플랫폼 FAMP 구축",
+   "tag": "소싱",
+   "detail": {
+    "points": [
+     "한국섬유개발연구원이 대구시 지원으로 제조 기업 검색·매칭 플랫폼 FAMP를 만들었어요.",
+     "대구·경북 봉제 등 제조 기업 558개사의 위치, 품목, 설비, 공정, 기술 정보를 담았어요.",
+     "지금은 정보 검색과 코디네이터 매칭 단계이고, AI 추천은 이후 고도화 계획이에요."
+    ],
+    "so_what": [
+     "대구·경북에서 봉제 공장을 찾는 MD·생산 담당자는 지역·품목·공정별로 후보를 좁혀 볼 수 있어요.",
+     "소량 다품종 생산처를 찾을 때 코디네이터 매칭과 소싱 가이드북을 참고할 수 있어요.",
+     "AI 추천과 실시간 단가·납기 반영은 아직 계획 단계라 당장 쓰기엔 이르다고 볼 수 있어요."
+    ],
+    "extra": "대구는 소재부터 봉제, 완제품까지 제조 기반이 모여 있어요. 하지만 소규모 업체가 많아 홍보와 거래처 확보가 어려웠어요. 이번 플랫폼은 그 문제를 풀려는 시도예요.",
+    "figure": {
+     "type": "flow",
+     "title": "FAMP 단계별 계획",
+     "steps": [
+      "1단계 정보 디지털화",
+      "2단계 AI 추천 고도화",
+      "3단계 전국·해외 확장"
+     ]
+    },
+    "terms": []
+   },
+   "collected_at": "2026-12-18T01:29:43Z",
+   "why": "국내 생산처를 AI로 연결해 주는 공공 플랫폼이라 생산처를 찾는 브랜드가 써 볼 만해요.",
+   "pick": 5
+  },
+  {
+   "id": "wwd-8c85f18568",
+   "title": "Brands Extend Bangladesh Safety Pact, But Pressure On Worker Rights Persists",
+   "url": "https://wwd.com/sourcing-journal/sustainability/bangladesh-accord-grievance-mechanism-human-rights-watch-1239504735/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "WWD",
+   "cat": "material",
+   "headline": "브랜드들 방글라데시 안전협약 연장…노동권 압박은 여전",
+   "tag": "공급망",
+   "detail": {
+    "points": [
+     "브랜드들이 방글라데시 안전협약을 연장했지만, 노동자 권리를 둘러싼 압박은 계속되고 있어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "휴먼라이츠워치는 확대된 고충 처리 제도를 환영하지만, 보복 문제와 임금을 눌러온 단가 압박까지 풀지는 못한다고 봤어요."
+    }
+   },
+   "collected_at": "2026-12-18T01:29:43Z",
+   "why": "방글라데시에서 생산하는 회사라면 납품 단가와 노동권 요구가 커지는 상황을 챙겨야 해요.",
+   "brief": true
+  },
+  {
+   "id": "fashionista-8f3495f918",
+   "title": "Must Read: P&G Beauty Acquires Drmtlgy, Brunello Cucinelli Faces Cyber Attack",
+   "url": "https://fashionista.com/2026/12/p-g-beauty-drmtlgy-acquisition",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Fashionista",
+   "cat": "brand",
+   "headline": "P&G 뷰티, 드엠톨로지 인수 추진…쿠치넬리 해킹 피해",
+   "tag": "인수",
+   "detail": {
+    "points": [
+     "P&G 뷰티가 스킨케어 브랜드 Drmtlgy를 인수하겠다고 발표했어요.",
+     "Brunello Cucinelli가 사이버 공격을 받았지만 매장과 시스템은 정상 운영 중이라고 밝혔어요.",
+     "Dr. Joyce F. Brown이 FIT 명예 총장에 임명됐어요. 27년간 6대 총장을 지냈어요."
+    ],
+    "so_what": [
+     "대기업이 전문 스킨케어 브랜드를 사들이는 흐름이 보여요. 창업자는 계속 경영하고 연구개발 지원을 받는 구조라서, 브랜드 제휴나 인수를 볼 때 참고할 수 있어요.",
+     "쿠치넬리는 영업에 지장이 없다고 했지만, 해커 측은 데이터 탈취를 주장했어요. 우리도 고객·거래처 데이터 보안을 점검해 볼 수 있어요."
+    ],
+    "extra": "P&G 인수의 거래 조건은 공개되지 않았어요. 아직 인수를 하겠다는 발표 단계예요. 쿠치넬리 사건은 현재 기술 조사가 진행 중이에요. 기사에는 이 밖에 캐시미어 가격 하락의 부작용, 미국 대마(THC) 규제 소식도 짧게 실렸어요.",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-18T01:29:43Z",
+   "why": "생활용품 대기업이 뷰티 브랜드를 계속 사들이고 있어 뷰티 M&A 흐름을 읽을 수 있어요.",
+   "pick": 4
+  },
+  {
+   "id": "kr-fashionn-63550",
+   "title": "르꼬끄 스포르티브, 2027년 신학기 한 달 앞당겨! 신학기 컬렉션 및 캠페인 전개",
+   "url": "https://www.fashionn.com/board/read_new.php?table=1006&number=63550",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션엔",
+   "cat": "market",
+   "headline": "르꼬끄 스포르티브, 따뜻한 겨울 전망에 신학기 캠페인 한 달 앞당겨",
+   "tag": "출시전략",
+   "detail": {
+    "points": [
+     "르꼬끄 스포르티브가 2027 신학기 캠페인을 전년보다 약 한 달 일찍 시작했어요.",
+     "강한 엘니뇨로 따뜻하고 기온 변동이 큰 겨울이 예상된다는 전망이 배경이에요.",
+     "백팩·아우터·스니커즈 3종을 내놓고, 모델 킥플립과 화보를 공개했어요."
+    ],
+    "so_what": [
+     "날씨 전망에 맞춰 신학기 출시 시점을 당기는 흐름이 나올 수 있어요. 우리 아동·스포츠 라인의 투입 일정도 점검해 볼 만해요.",
+     "겨울부터 봄까지 입는 간절기 아우터가 신학기 수요와 겨울 수요를 함께 노리는 상품이 될 수 있어요."
+    ],
+    "extra": "르꼬끄 스포르티브는 데상트코리아가 전개하는 브랜드예요. 캠페인명은 'Ready, Set, KICK!'이고, 백팩·아우터·스니커즈를 각각 Ready·Set·Kick에 연결했어요.",
+    "figure": {
+     "type": "flow",
+     "title": "캠페인 구성",
+     "steps": [
+      "Ready: 백팩",
+      "Set: 아우터",
+      "Kick: 스니커즈"
+     ]
+    },
+    "terms": [
+     {
+      "term": "엘니뇨",
+      "meaning": "바다 수온이 오르면서 세계 날씨에 영향을 주는 현상이에요."
+     },
+     {
+      "term": "간절기",
+      "meaning": "계절이 바뀌는 환절기 시기를 말해요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-18T01:29:43Z",
+   "why": "따뜻한 겨울 때문에 시즌 출시 일정을 다시 짜는 흐름이라 상품 계획에 바로 참고할 만해요.",
+   "pick": 4
+  },
+  {
+   "id": "ktnews-79839a4b92",
+   "title": "유니클로, 대구서 홀리데이 수선 워크숍",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=151037",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "market",
+   "headline": "유니클로, 대구 동성로점서 재니들과 옷 수선 워크숍",
+   "tag": "순환패션",
+   "detail": {
+    "points": [
+     "유니클로가 대구에서 홀리데이를 주제로 한 옷 수선 워크숍을 열었어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "12월 16~18일 대구 동성로점 리유니클로 스튜디오에서 순환 패션 플랫폼 재니들과 수선 워크숍을 해요. 니들 펠팅, 다닝, 사시코 기법으로 기존 옷을 새롭게 꾸며요."
+    }
+   },
+   "collected_at": "2026-12-18T01:29:43Z",
+   "why": "수선·업사이클 체험으로 매장에 손님을 모으는 사례라 친환경 마케팅을 기획할 때 참고할 만해요.",
+   "brief": true
+  },
+  {
+   "id": "vogue-7b25a340a4",
+   "title": "For Sustainable Fashion, 2026 Was a Year of Contradictions",
+   "url": "https://www.vogue.com/article/for-sustainable-fashion-2026-was-a-year-of-contradictions",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Vogue Business",
+   "cat": "material",
+   "headline": "지속가능 패션, 2026년은 진전과 후퇴가 뒤섞인 해",
+   "tag": "지속가능",
+   "detail": {
+    "points": [
+     "Vogue Business는 2026년 지속가능 패션이 진전과 모순이 함께한 한 해였다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "지속가능성 전략은 더 성숙해졌고, 탄소 감축 투자와 순환(재활용·재사용) 기반 시설도 늘었어요. 하지만 배출량은 계속 늘었고, 패스트패션이 시장을 장악했으며, 노동자는 소외됐어요."
+    }
+   },
+   "collected_at": "2026-12-18T01:29:43Z",
+   "why": "탈탄소·순환 투자는 늘었지만 배출량은 오히려 늘었어요. ESG 전략을 점검할 때 참고할 만합니다.",
+   "brief": true
+  },
+  {
+   "id": "gnews-eba0e1e1dd",
+   "title": "Fashion’s Next Wave of Challenger Brands Is Coming From China",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdS1XUXNGTjYwRFRQTVVMMVA5WEZ1Um5ZR3BIazhIOXp6LUh2VFE0NHpRWWtpNkw4U3g4V1R4SnJJN1RfNHB4TmhGeWt1eFNhT045RTNxNVZmR0hyRXB1TU8ycVdBZFcwempHcG8yYkNwV1NhOV9SbExPdGwzQ3dDbzFHTnNWWFVwZVJYMEkwUUd1Q0VITXRlalY4ODNfblZ3dTV4N0xpS2VHUHJRNHA3dWFLMVdiQ3QzRkUwZkttVFM?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "The Business of Fashion",
+   "cat": "market",
+   "headline": "패션 도전자 브랜드의 다음 물결은 중국에서 온다",
+   "tag": "중국브랜드",
+   "detail": {
+    "points": [
+     "The Business of Fashion은 패션 업계의 다음 도전자 브랜드 물결이 중국에서 나오고 있다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-18T01:29:43Z",
+   "why": "해외에서 중국 신흥 브랜드와 부딪히게 될 수 있어 흐름을 알아 둘 만해요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-8edecad27d",
+   "title": "Yves Salomon: comment le label parisien veut charmer le marché chinois ?",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSVQtbnZpaE1JSDgzMnBSUEgxM0o0eXhBckIxVUpJUklsdktUSWtKTVNKeUdJamlQSFlCVmNtTEQ1em93VndsUXp4Q2pyVjdsc3ktMndOeDdleTJzMmpiYjJXcWFLV0k0dXRKeVJaMmx4Z3cxaWJaVFhpZHlfcHlQNC1JS0MwYUl0YTJOVzFKSFZSYkhkYk1mQkJfbkl2TFhYeFR1VlRkekdtUnpZb2lPNFlkbEw0NWJrcnc?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (FR)",
+   "cat": "brand",
+   "headline": "파리 브랜드 이브 살로몬, 중국 시장 공략 나서",
+   "tag": "해외진출",
+   "detail": {
+    "points": [
+     "FashionNetwork 프랑스판은 파리 브랜드 이브 살로몬이 중국 시장 고객을 사로잡을 방법을 다뤘다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-18T01:29:43Z",
+   "why": "유럽 브랜드가 중국을 어떻게 공략하는지 보면 아시아 진출 전략에 참고가 돼요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-175adca188",
+   "title": "10명 중 9명 '여건 되면 명품 브랜드 다시 찾겠다'",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NbGhtbmE1SVVvdFpPR1BNZmMzSDRSQnBxdVljV0E0TkhvY2VVQjJET3FiZ18zbm9BSUN1NU1OQThhd3BGbGdaUTdUUUI5Z2UtZUg2VWNuX0RjRDFVeDZaTWF4M2FFdkNKV3RhZ1dVdzVQWUl3dkE?oc=5",
+   "source": "gnews",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "market",
+   "headline": "소비자 10명 중 9명 \"형편 되면 명품 다시 산다\"",
+   "tag": "소비조사",
+   "detail": {
+    "points": [
+     "어패럴뉴스는 소비자 10명 중 9명이 여건이 되면 명품 브랜드를 다시 찾겠다고 답했다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-18T01:29:43Z",
+   "why": "명품 수요가 다시 살아날 여지를 보여 줘서 프리미엄 상품 기획에 참고할 만해요.",
    "brief": true
   }
  ]
