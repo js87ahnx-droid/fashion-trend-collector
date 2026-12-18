@@ -2,275 +2,6 @@
  "schema": 2,
  "items": [
   {
-   "id": "ktnews-4bbd97dc51",
-   "title": "EU, 모피 전면 금지 결국 보류했다…2033년 자율 퇴출 제안",
-   "url": "https://www.ktnews.com/news/articleView.html?idxno=150887",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "한국섬유신문",
-   "cat": "material",
-   "headline": "EU, 모피 전면 금지 보류…2033년 말까지 자율 퇴출 제안",
-   "tag": "규제",
-   "detail": {
-    "points": [
-     "EU 집행위원회가 12월 9일 시민발의안 '퍼 프리 유럽'의 후속 정책을 발표했어요.",
-     "모피용 동물 사육을 2033년 말까지 업계가 스스로 접도록 촉구했어요.",
-     "EU 차원의 전면 금지 입법은 보류됐어요."
-    ],
-    "so_what": [
-     "유럽 모피 사육이 줄어들 전망이라, 모피 소재를 쓰는 상품은 장기적으로 조달 불확실성을 점검해 볼 수 있어요.",
-     "전면 금지는 아니어도 동물복지 기준이 강해지는 흐름이라, 모피 대체 소재 기획을 미리 검토할 수 있어요."
-    ],
-    "extra": "'퍼 프리 유럽'은 모피 사육 금지를 요구한 유럽 시민 서명 운동이에요. 집행위는 기존 사육시설을 개선하는 것만으로는 동물복지 문제를 풀기 어렵다고 본 것으로 전해져요. 회원국에는 시설 폐쇄, 업종 전환, 노동자 재교육 등을 지원하라고 권고한 것으로 보여요. 수집된 본문이 일부라 세부 내용은 원문 확인이 필요해요.",
-    "figure": {
-     "type": "flow",
-     "title": "EU 모피 정책 흐름",
-     "steps": [
-      "시민발의안 제기",
-      "12/9 후속 정책",
-      "전면 금지 보류",
-      "2033년 말 자율 퇴출"
-     ]
-    },
-    "terms": []
-   },
-   "collected_at": "2026-12-11T15:01:21Z",
-   "why": "유럽 모피 산업이 줄어들 수밖에 없어 퍼 소재 소싱과 대체 소재 계획을 다시 볼 때예요.",
-   "pick": 6
-  },
-  {
-   "id": "kr-fashionn-63463",
-   "title": "팬톤, 2027 올해의 컬러! 평온함과 활력 ‘아쿠아 스플래시’ 선정",
-   "url": "https://www.fashionn.com/board/read_new.php?table=1006&number=63463",
-   "source": "krsite",
-   "region": "kr",
-   "outlet": "패션엔",
-   "cat": "market",
-   "headline": "팬톤 2027 올해의 컬러는 블루그린 '아쿠아 스플래시'",
-   "tag": "트렌드",
-   "detail": {
-    "points": [
-     "팬톤이 2027 올해의 컬러로 PANTONE 14-4812 아쿠아 스플래시를 골랐어요.",
-     "블루의 평온함에 그린의 치유·조화를 더한, 물에서 따온 블루그린 색이에요.",
-     "변화 속 유연성, 회복과 재충전, 지속가능성의 메시지를 담았어요."
-    ],
-    "so_what": [
-     "패션에서는 개성과 자유로운 자기표현의 색으로 제안돼, 2027년 컬러 기획 때 참고할 수 있어요.",
-     "뷰티·인테리어·패키지 등 여러 분야로 제안된 색이라, 협업이나 마케팅 컬러 테마로 쓸 수 있어요.",
-     "해양 자원 재활용과 생태계 보호 메시지가 담겨, 친환경 콘셉트 캠페인과 엮어 볼 수 있어요."
-    ],
-    "extra": "팬톤은 매년 올해의 컬러를 발표하고, 업계가 이를 트렌드 참고로 삼아요. 론칭 행사는 마이애미, 상하이, 서울, 뭄바이 4곳에서 열려요. 서울 행사는 12월 11일 JW 메리어트 동대문 스퀘어 서울에서 진행돼요.",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-11T15:01:21Z",
-   "why": "내년 컬러 기획과 마케팅 비주얼 방향을 정할 때 기준으로 삼기 좋은 발표입니다.",
-   "pick": 6
-  },
-  {
-   "id": "fashionunited_it-5f92e69c3f",
-   "title": "Tendam (Cortefiel) acquisisce il 65% di Silbon",
-   "url": "https://fashionunited.it/news/business/tendam-cortefiel-acquisisce-il-65-di-silbon/2026121032487",
-   "source": "feed",
-   "region": "global",
-   "outlet": "FashionUnited (IT)",
-   "cat": "brand",
-   "headline": "코르테필 모회사 텐담, 스페인 실본 지분 65% 인수 합의",
-   "tag": "인수",
-   "detail": {
-    "points": [
-     "텐담이 코르도바 기반 패션 브랜드 실본의 지분 65% 인수에 합의했어요.",
-     "금액은 공개되지 않았고, 규제 승인을 거쳐 2027년 1분기 완료가 목표예요.",
-     "실본은 매출 8,900만 유로에 매장 약 150개이고, 창업자 CEO가 계속 이끌어요."
-    ],
-    "so_what": [
-     "텐담이 새 대주주 아래에서 인수로 몸집을 키우는 전략을 시작했어요. 다른 중견 브랜드 인수도 이어질 수 있어요.",
-     "인수 뒤에도 실본이 브랜드 정체성과 독립 운영을 유지한다고 해요. 색이 뚜렷한 브랜드가 인수 대상이 될 수 있어요."
-    ],
-    "extra": "텐담은 2025년 7월 말 아랍에미리트의 2PointZero(구 Multiply Group)가 최대주주가 된 뒤 새 성장 전략을 추진해요. 이번이 그 전략의 첫 인수예요. 2PointZero가 키우는 수직 계열 리테일 부문 강화도 목표예요. 텐담의 2025 회계연도 순매출은 14억 6,730만 유로였어요.",
-    "figure": null,
-    "terms": [
-     {
-      "term": "수직 계열 리테일",
-      "meaning": "기획·생산부터 유통·판매까지 한 그룹이 직접 맡는 소매 사업 방식이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-11T15:01:21Z",
-   "why": "유럽 중가 패션 그룹이 인수로 브랜드를 늘리는 흐름이라 포트폴리오 전략에 참고가 됩니다.",
-   "pick": 5
-  },
-  {
-   "id": "glossy-5cc687d4c0",
-   "title": "Luxury Briefing: Luxury fashion’s new buyers are betting on a market in crisis",
-   "url": "https://www.glossy.co/fashion/luxury/luxury-briefing-luxury-fashion-new-owners-frasers-marc-jacobs/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Glossy",
-   "cat": "brand",
-   "headline": "럭셔리 불황 속 리테일러·라이선스사가 브랜드 인수 확대",
-   "tag": "인수",
-   "detail": {
-    "points": [
-     "Frasers Group이 Harvey Nichols를 £43.3 million에 인수하고 Hugo Boss 지분을 50.08%로 늘렸어요.",
-     "G-III와 WHP Global은 LVMH에서 Marc Jacobs를 인수해 50대50 합작사로 운영해요.",
-     "Kering은 Willy Chavarria 등에 소수 지분 투자를 이어가며 주얼리 확장도 노려요."
-    ],
-    "so_what": [
-     "불황기엔 리테일러와 라이선스 전문사가 새 주인이 될 수 있어요. 브랜드 운영 방식이 도매·라이선스 중심으로 바뀔 수 있어요.",
-     "유통 확대와 할인은 브랜드 희소성을 떨어뜨릴 수 있어요. 상위 고객의 반응을 살피는 게 중요할 수 있어요.",
-     "중산층이 더 저렴한 쪽으로 옮겨 가는 만큼 접근 가능한 가격대 라인의 기회가 커질 수 있어요."
-    ],
-    "extra": "사모펀드는 기존 패션 투자 회수에 어려움을 겪고 있고, 국부펀드도 더 신중해졌다고 해요. 이 빈틈을 리테일러와 브랜드 관리사가 채우고 있어요. 다만 Frasers의 럭셔리 부문 영업이익은 40.4% 줄었어요.",
-    "figure": {
-     "type": "compare",
-     "title": "Marc Jacobs 새 운영 구조",
-     "before": "LVMH가 브랜드를 직접 소유하고 운영",
-     "after": "G-III·WHP 50대50 합작사가 소유, G-III가 판매 운영",
-     "before_label": "인수 전",
-     "after_label": "인수 후"
-    },
-    "terms": [
-     {
-      "term": "라이선스",
-      "meaning": "브랜드 이름을 쓰고 제품을 만들어 팔 권리를 계약으로 주는 방식이에요."
-     },
-     {
-      "term": "합작사(JV)",
-      "meaning": "두 회사가 함께 지분을 갖고 세운 회사예요."
-     },
-     {
-      "term": "소수 지분 투자",
-      "meaning": "경영권 없이 일부 지분만 사는 투자예요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-11T15:01:21Z",
-   "why": "불황에 브랜드를 사들이는 흐름이라 라이선스·인수 전략을 세울 때 참고가 됩니다.",
-   "pick": 5
-  },
-  {
-   "id": "glossy-c47a809d84",
-   "title": "Lola Blankets have made $300 blankets into a coveted accessory. But are they worth it?",
-   "url": "https://www.glossy.co/pop/lola-blankets-have-made-300-blankets-into-a-coveted-accessory-but-are-they-worth-it/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Glossy",
-   "cat": "market",
-   "headline": "롤라 블랭킷, 스탠리컵처럼 '갖고 싶은 담요'가 되다",
-   "tag": "소비트렌드",
-   "detail": {
-    "points": [
-     "롤라 블랭킷은 125~425달러 담요를 명품 가방처럼 갖고 싶은 물건으로 만들었어요.",
-     "셀레나 고메즈의 Rare Beauty와 한정 협업을 냈고, 파우치를 블러시·향수와 묶어 팔아요.",
-     "2025년에 100만 장 넘게 팔렸고, 주 고객은 25~50세 여성이에요."
-    ],
-    "so_what": [
-     "일상 소품도 셀럽 노출과 협업이 더해지면 상징템이 될 수 있어요. 폴리에스터 소재인데도 높은 가격이 통했다는 점이 눈에 띄어요.",
-     "뷰티 브랜드와 리빙 소품을 묶은 한정 번들은 협업 기획에 참고할 만해요.",
-     "Pinterest가 2027년 흐름으로 꼽은 '집에서의 편안함'은 홈·라운지 상품 기획에 단서가 될 수 있어요."
-    ],
-    "extra": "롤라는 2021년 형제가 만든 브랜드로 Nordstrom, Bloomingdale's에서 팔아요. 뉴욕 양키스 공식 담요 파트너이고, 2026년 9월 뉴욕패션위크에서는 담요를 스톨처럼 보여 줬어요. 다만 2025년 Wirecutter 리뷰는 세탁 후 부드러움이 줄었다고 평가했어요.",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-11T15:01:21Z",
-   "why": "생활용품을 프리미엄 상징템으로 만든 사례라 굿즈·라이프스타일 기획에 참고할 만합니다.",
-   "pick": 4
-  },
-  {
-   "id": "vogue-d9f4e51e7b",
-   "title": "Beauty Dealmakers Are Done Overpaying For Hype. What’s Next?",
-   "url": "https://www.vogue.com/article/beauty-dealmakers-are-done-overpaying-for-hype-whats-next",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Vogue Business",
-   "cat": "brand",
-   "headline": "뷰티 M&A, 2026년 둔화…'화제성 프리미엄' 시대 끝나",
-   "tag": "투자",
-   "detail": {
-    "points": [
-     "Vogue Business는 뷰티 업계 인수합병이 화제성만 보고 비싸게 값을 쳐주던 시대가 끝났다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-11T15:01:21Z",
-   "why": "뷰티 브랜드를 사고팔 때 기준이 바뀌고 있어 투자 유치나 매각 전략에 참고가 됩니다.",
-   "brief": true
-  },
-  {
-   "id": "gnews-ef9133ad21",
-   "title": "How ‘Girlification’ Took Over Sportswear",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRC1LTmltcktUX3prQ1lLUDNtaUFNWU5iVFBpa3k1UW13ZS1LUExmVHR5QmlVWkZsN2RxZmZQZXdCSldFYXVWcFNneDExSEllang1Y0FBTUxwZUl0Y29IdlYzaU9tSjdvNmxGQnpPb0l6V3FTdGJOaU5hTFRpV0RZVlpueHhlMERsOUt1TXBIYWo2VTNjTFU0TFlUb0hOanVhMm8xYkVpbm80RVZDZThNQ1ZJYm81SGUzLWQ5Z0V3?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "The Business of Fashion",
-   "cat": "market",
-   "headline": "스포츠웨어를 휩쓴 '걸리피케이션' 트렌드",
-   "tag": "트렌드",
-   "detail": {
-    "points": [
-     "The Business of Fashion은 '걸리피케이션'이 스포츠웨어를 휩쓸었다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-11T15:01:21Z",
-   "why": "스포츠웨어가 여성 소비자 쪽으로 옮겨 가는 흐름이라 애슬레저 기획에 참고가 돼요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-1a588551dc",
-   "title": "Goyard passe en tête du classement Rebag 2026, devant Hermès",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYmlVR0NXNmpBTFNTRmpJU1ZSVWRmUFRZRjYwcjdVUWtsbnlRZWhuOTE4RTlTT3dsd0VMQVlZRlFsRS0tcEx3ZnM4enlWdUl1Y1o4VHBhLXFUMy1PTS1Fc1ZNMGMzdVgyZVV1dmhfRXpkQ0ZGTGViZHJIM3d1cF9acGZ4UkZZT3c1Y0s4bUR5MTdJU25ELUJ0ME9tUDd5emI1ZzUzdmo5UkNFTzg?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (FR)",
-   "cat": "market",
-   "headline": "고야드, 리백 2026 순위서 에르메스 제치고 1위",
-   "tag": "리세일",
-   "detail": {
-    "points": [
-     "FashionNetwork는 고야드가 리백 2026 순위에서 에르메스를 제치고 1위에 올랐다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-11T15:01:21Z",
-   "why": "중고 시장에서 가치가 높게 매겨지는 브랜드 흐름을 엿볼 수 있어요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-60845988e2",
-   "title": "더네이쳐홀딩스, 20억 원 규모 자사주 매입",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vWEgyZV9RRWlYNjRSblUxTy1yYVdKX1dLV2pRenluZHJuOXE1eXhlelF2U1R3OFUxMkdBYXR2bFJXLXI3b0g4SXYwaW9CVU9EMHFRcEJhMG1NS1NpVElsN0pPU3JTOFAtSXdEVjRjT3VlN1BDTHc?oc=5",
-   "source": "gnews",
-   "region": "kr",
-   "outlet": "어패럴뉴스",
-   "cat": "brand",
-   "headline": "더네이쳐홀딩스, 20억 원 규모 자사주 매입",
-   "tag": "자사주",
-   "detail": {
-    "points": [
-     "어패럴뉴스는 더네이쳐홀딩스가 20억 원 규모의 자사주를 매입한다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-11T15:01:21Z",
-   "why": "상장 패션 기업이 주가를 관리하는 움직임이라 업계 재무 흐름을 볼 수 있어요.",
-   "brief": true
-  },
-  {
    "id": "kr-fashionbiz-231825",
    "title": "디자이노블, 포스텍 근전도 동작 인식 기술 이전받아… 피지컬 AI 기반 봉제 자동화 공동개발",
    "url": "https://fashionbiz.co.kr/article/231825",
@@ -3492,7 +3223,9 @@
    "collected_at": "2026-12-17T01:25:19Z",
    "why": "아르마니 지분 매각의 인수자가 드러나 럭셔리 업계 지형 변화를 볼 수 있어요",
    "buzz": true,
-   "brief": true
+   "brief": true,
+   "superseded_by": "kr-fashionbiz-231995",
+   "superseded_at": "2026-12-18T20:30:55Z"
   },
   {
    "id": "gnews-e1c1780b79",
@@ -5305,6 +5038,333 @@
    },
    "collected_at": "2026-12-18T15:00:03Z",
    "why": "Z세대 사이에서 뜨는 트렌드와 크리에이터를 마케팅에 참고할 수 있어요",
+   "brief": true
+  },
+  {
+   "id": "kr-fashionbiz-231995",
+   "title": "아르마니 지분 15% 매각… 로레알·에실로룩소티카 주주로",
+   "url": "https://fashionbiz.co.kr/article/231995",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션비즈",
+   "cat": "brand",
+   "headline": "아르마니 지분 15% 매각…로레알·에실로룩소티카 주주로",
+   "tag": "지분매각",
+   "detail": {
+    "points": [
+     "조르지오아르마니재단이 그룹 지분 15% 매각을 12월 16일(현지시간) 발표했어요.",
+     "인수자는 로레알 10%, 에실로룩소티카 2%, 아르마니 상속인들 3%예요.",
+     "재단과 상속인들은 과반 지분을 유지하고, 거래는 2027년 1분기 초 마무리될 예정이에요."
+    ],
+    "so_what": [
+     "아르마니는 독립 경영을 유지하되 뷰티·아이웨어 파트너가 주주로 올라서, 앞으로 관련 사업 협업이 더 단단해질 수 있어요.",
+     "로레알이 이사회 의석을 갖게 되어 뷰티 등 카테고리 확장 방향에 영향을 줄 수 있어요."
+    ],
+    "extra": "매각은 창립자 조르지오 아르마니의 유언에 따른 결정이에요. 로레알은 1988년부터, 에실로룩소티카는 약 40년간 아르마니와 협력해 왔어요. 매각 금액은 공개되지 않았어요.",
+    "figure": {
+     "type": "bars",
+     "title": "아르마니그룹 지분 15% 인수자별 몫",
+     "unit": "%",
+     "bars": [
+      {
+       "label": "로레알",
+       "value": 10
+      },
+      {
+       "label": "아르마니 상속인들",
+       "value": 3
+      },
+      {
+       "label": "에실로룩소티카",
+       "value": 2
+      }
+     ]
+    },
+    "terms": [
+     {
+      "term": "에실로룩소티카",
+      "meaning": "안경 제조·유통 세계 1위 기업으로, 아르마니 안경 사업을 함께해 왔어요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-18T20:30:55Z",
+   "why": "아르마니 창업자 사후 지배구조가 바뀌는 큰 소식이라 럭셔리 업계 판도를 볼 때 꼭 봐야 해요.",
+   "pick": 7,
+   "buzz": true,
+   "replaces": "gnews-0cf5af89ef"
+  },
+  {
+   "id": "fashionunited_it-b8a2dafbbf",
+   "title": "Legge Ue sull'economia circolare: cosa significa la nuova bozza per l'industria tessile e della moda",
+   "url": "https://fashionunited.it/news/business/legge-ue-sulleconomia-circolare-cosa-significa-la-nuova-bozza-per-lindustria-tessile-e-della-moda/2026121732580",
+   "source": "feed",
+   "region": "global",
+   "outlet": "FashionUnited (IT)",
+   "cat": "material",
+   "headline": "EU 순환경제법 초안 공개…섬유·신발도 EPR 대상",
+   "tag": "규제",
+   "detail": {
+    "points": [
+     "유럽위원회가 2026년 12월 15일 순환경제법(Cea) 제안을 내놨어요.",
+     "섬유·신발은 EPR 대상에 명시되고, 분담금이 내구성·수리성·재활용 비율에 연동돼요.",
+     "EU 내 대리인 의무는 없애고, 한 번에 등록·신고하는 디지털 창구를 만들어요."
+    ],
+    "so_what": [
+     "EU로 수출하거나 해외직배송하는 브랜드는 재활용 소재 비율과 내구성에 따라 분담금이 달라질 수 있어, 소재·설계 기획에 영향을 줄 수 있어요.",
+     "EU 밖에서 소비자에게 직접 파는 업체는 EU 내 대리인을 지정해야 해요. 역직구 채널 운영 시 점검이 필요할 수 있어요.",
+     "기준치와 분담금 산정 방식은 아직 미정이고 의회·이사회 심의가 남아 있어요. 확정 전까지 동향을 지켜볼 필요가 있어요."
+    ],
+    "extra": "EPR은 제품을 낸 기업이 폐기·재활용 비용까지 책임지는 제도예요. 이번 안은 회원국마다 달랐던 등록·신고 절차를 EU 공통 틀로 묶으려는 시도예요. 업계에서는 비영리 원칙과 중고품 이중 부과 문제를 두고 의견이 갈려요.",
+    "figure": {
+     "type": "flow",
+     "title": "EPR 분담금 구조",
+     "steps": [
+      "제품 출시",
+      "PRO에 의무 위탁",
+      "분담금 산정",
+      "재활용 소재 많으면 인하"
+     ]
+    },
+    "terms": [
+     {
+      "term": "EPR",
+      "meaning": "제품을 낸 기업이 폐기·재활용 비용까지 책임지는 생산자책임재활용 제도예요."
+     },
+     {
+      "term": "PRO",
+      "meaning": "기업을 대신해 EPR 의무를 맡아 처리하는 생산자책임조직이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-18T20:30:55Z",
+   "why": "재생 원료 시장과 섬유 재활용 규칙이 바뀌는 내용이라 유럽에 수출하는 회사는 미리 대비해야 해요.",
+   "pick": 6
+  },
+  {
+   "id": "ktnews-42611760f6",
+   "title": "젠틀몬스터, AI 아이웨어 오프라인 공략 가속",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=151051",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "retail",
+   "headline": "젠틀몬스터, 스타필드 하남점 새 단장…AI 아이웨어 현장 선결제",
+   "tag": "매장",
+   "detail": {
+    "points": [
+     "젠틀몬스터가 AI 아이웨어를 직접 체험하고 살 수 있는 오프라인 매장을 넓혀요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "젠틀몬스터가 18일 스타필드 하남점을 새로 열었어요. 새 브랜드 디자인을 처음 적용했고, 인텔리전트 아이웨어를 체험하고 상담받는 전용 공간을 뒀어요. 19일부터는 매장에서 선결제도 받아요."
+    }
+   },
+   "collected_at": "2026-12-18T20:30:55Z",
+   "why": "스마트 안경 같은 기술 제품을 매장에서 체험부터 결제까지 잇는 방식이라 오프라인 매장을 기획할 때 참고할 만해요.",
+   "brief": true
+  },
+  {
+   "id": "fashionista-8a980a24da",
+   "title": "Must Read: Good American Must Pay $9 Million to Fired Employee, Gap Inc. Cuts 124 Jobs",
+   "url": "https://fashionista.com/2026/12/good-american-9-million-fired-employee-lawsuit",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Fashionista",
+   "cat": "brand",
+   "headline": "굿아메리칸, 해고 직원에 900만달러 배상…갭은 124명 감원",
+   "tag": "구조조정",
+   "detail": {
+    "points": [
+     "캘리포니아 배심원단이 굿아메리칸에 부당해고 직원에게 900만달러를 지급하라고 판결했어요.",
+     "갭은 샌프란시스코 본사 인력 124명을 1월 12일부로 감원해요. MD·디자인 직군도 포함돼요.",
+     "나이키 2분기 매출은 11% 줄어 110억달러, 순이익은 31% 줄어 5억 4,300만달러였어요."
+    ],
+    "so_what": [
+     "직원이 치료 중일 때 근무 조정을 요청한 뒤 해고되면 법적 분쟁으로 번질 수 있어요. 인사·감원 절차와 기록을 다시 점검해 볼 수 있어요.",
+     "갭 감원은 머천다이징·디자인·상품기획 직군까지 닿았어요. 부진한 실적 뒤 조직 개편이 이런 직군에도 미칠 수 있다는 신호로 볼 수 있어요."
+    ],
+    "extra": "굿아메리칸은 항소하겠다고 밝혔고, 법정에서는 전사적으로 이뤄진 일반적인 경영상 감원이었다고 주장했어요. 같은 글에서 나이키는 이번 회계연도 매출이 한 자릿수 후반대로 줄 것이라는 전망을 유지했어요.",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-18T20:30:55Z",
+   "why": "미국 패션 기업의 감원과 노무 소송 비용을 보여 줘서 인력 운영 리스크를 점검할 때 참고할 만해요.",
+   "pick": 4
+  },
+  {
+   "id": "ktnews-32dddcc28d",
+   "title": "[현장]밀로아카이브, 안국서 패션과 F&B의 경계를 허물다",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=151057",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "retail",
+   "headline": "하우스바이하우스, 안국에 브랜드 3개·카페 결합 매장 열어",
+   "tag": "복합매장",
+   "detail": {
+    "points": [
+     "밀로아카이브가 서울 안국에서 패션과 F&B(식음료)를 합친 공간을 선보였어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "하우스바이하우스가 서울 안국에 패션 브랜드 3개와 새 카페 브랜드를 모은 복합 공간을 만들었어요. 18일 프레스데이를 열었고, 19일 정식 개점해요."
+    }
+   },
+   "collected_at": "2026-12-18T20:30:55Z",
+   "why": "여러 브랜드와 F&B를 한 건물에 모은 국내 매장 사례라 오프라인 공간을 기획할 때 참고할 만해요.",
+   "brief": true
+  },
+  {
+   "id": "fashionunited_it-60d00da81a",
+   "title": "Vintage: il sogno che la moda contemporanea ha smarrito",
+   "url": "https://fashionunited.it/news/moda/vintage-il-sogno-che-la-moda-contemporanea-ha-smarrito/2026121732578",
+   "source": "feed",
+   "region": "global",
+   "outlet": "FashionUnited (IT)",
+   "cat": "people",
+   "headline": "빈티지 호황, 언세인 프랙티스 \"킬로 판매로 2027년 유럽 확장\"",
+   "tag": "인터뷰",
+   "detail": {
+    "points": [
+     "명품 가격이 크게 오르면서, 이야기가 있는 빈티지를 찾는 수요가 커졌어요.",
+     "언세인 프랙티스는 빈티지를 무게(kg)로 파는 행사로 2023년 이후 매출을 두 배로 키웠어요.",
+     "2027년 3~11월 스위스·오스트리아·독일로 행사 포맷을 수출할 계획이에요."
+    ],
+    "so_what": [
+     "명품 가격 부담으로 '역사가 있는 옷'을 찾는 수요가 커졌어요. 아카이브나 리페어 같은 이야기형 기획을 검토해 볼 수 있어요.",
+     "빈티지 소비가 오프라인 매장에서 개인 간 거래 플랫폼으로 옮겨가고 있어요. 중고·리세일 채널 전략에 참고할 수 있어요.",
+     "행사와 문화 프로그램이 성장의 중심이에요. 팝업에 음악·토크를 묶는 방식을 참고할 수 있어요."
+    ],
+    "extra": "언세인 프랙티스의 Andrea Maffei는 2020년 Velvet for Philosophers를 세웠어요. 2025년 매출은 100만 유로 미만이에요. 아직 작은 규모지만 빠르게 크고 있어요.",
+    "figure": {
+     "type": "bars",
+     "title": "언세인 빈티지 킬로 판매 구조",
+     "unit": "유로/kg",
+     "bars": [
+      {
+       "label": "최저 가격대",
+       "value": 30
+      },
+      {
+       "label": "최고 가격대",
+       "value": 120
+      }
+     ]
+    },
+    "terms": [
+     {
+      "term": "업사이클링",
+      "meaning": "안 쓰는 옷이나 소재를 새 제품으로 다시 만드는 일이에요."
+     },
+     {
+      "term": "아카이브",
+      "meaning": "브랜드가 보관한 과거 컬렉션과 자료예요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-18T20:30:55Z",
+   "why": "중고·빈티지 수요가 커지는 이유를 운영자 시각으로 들을 수 있어 리세일 전략에 도움이 돼요.",
+   "pick": 3
+  },
+  {
+   "id": "sole24ore-9d04d8208b",
+   "title": "Cento milioni per le pmi: domande dal 28 gennaio. La manovra rinnova il credito design",
+   "url": "https://www.ilsole24ore.com/art/cento-milioni-le-pmi-domande-28-gennaio-manovra-rinnova-credito-design-AJo2nMqC",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Il Sole 24 Ore (IT)",
+   "cat": "material",
+   "headline": "伊 패션 중소기업 지원 1억 규모, 1월 28일부터 신청",
+   "tag": "정책",
+   "detail": {
+    "points": [
+     "Il Sole 24 Ore는 중소기업 지원금 1억 규모의 신청이 1월 28일부터이고, 예산안이 디자인 지원 혜택을 이어간다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "3월 중소기업 연간법으로 마련한 자금은 패션 공급망 소기업의 투자를 돕는 데 쓰여요. 2027년 예산법에는 심미·디자인 구상 세액공제(10%)용 5천만이 잡혔어요."
+    }
+   },
+   "collected_at": "2026-12-18T20:30:55Z",
+   "why": "이탈리아 패션 공급망을 정부가 지원하는 흐름이라 현지 소싱처의 상황을 읽는 데 참고가 돼요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-3a1cca4093",
+   "title": "Canada Goose’s Lessons for a Seasonless Market",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdmhmdkJTMXFLZzVzTzZFcFY1UUFCM0VDVVFia0R5cjB2T1FwQ3gwQWI5QWczUHZ1MEVBd1lhTHVhVnJJUnhFYTJrRml6OEotbnJ6a2JwMzN2YnJnejZXQ0lUcmUtOTdLMkZlSUNIZG1mWl9xbU8tNnEtZ004SnVSY1Y4cHA0RnVySTdfcHRXc2pkZmswTkl0ZXVTamJEWE1yZnNhNUd2WUZHVmx1MmVELUo4XzVCRXhu?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "The Business of Fashion",
+   "cat": "market",
+   "headline": "계절 구분이 흐려진 시장, 캐나다구스에서 배울 점",
+   "tag": "시즌리스",
+   "detail": {
+    "points": [
+     "The Business of Fashion은 계절 구분이 흐려진 시장에서 캐나다구스의 사례가 주는 교훈을 다뤘다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-18T20:30:55Z",
+   "why": "따뜻한 겨울로 아우터 시즌이 흔들리는 지금, 계절을 타는 브랜드가 어떻게 대응할지 생각해 볼 수 있어요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-b68128b631",
+   "title": "Primark France: la CFDT suspend son appel à la grève nationale",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV0lYcFJqa3hROG5JNmRMamJSQmp6VGhEVURhTkVDXzdGLVNES0ZnMjllUmhOMGotQnZjNWs2SzhPLW50U2phZ1NrV2ZOeVJETEJoNUl1Z3pwczMxcnlwNmhYNF9vLUloZ25rWXpxR0FCLXJWeW5HUzZGckFGOUNTUzA3eHAtSGRvdHg1dHZkd205dUFsZDhwU1Qwczlzb0N0NzRVWEZzcnV1UXdiYmc?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (FR)",
+   "cat": "brand",
+   "headline": "프라이마크 프랑스, 노조 CFDT 전국 파업 요구 보류",
+   "tag": "노사",
+   "detail": {
+    "points": [
+     "FashionNetwork 프랑스판은 프라이마크 프랑스에서 노조 CFDT가 전국 파업 요구를 보류했다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-18T20:30:55Z",
+   "why": "앞서 시작된 대형 SPA 파업의 후속 소식이라 해외 매장 운영 리스크를 파악하는 데 참고가 돼요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-42e47777d2",
+   "title": "L'institution BHV en liquidation judiciaire selon son exploitant",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObzR3NXVUeW0xejFzeHR5dnljcHJ0Yk03YlBqNUNjbU9JR2JSOGlybjdfWjNpZm9JamxqaEYwbmNlQTZucGlOTzVEU3FmSnUzRnNuRXhubkd0ODgyLWFXb1YxdFZIU0dGaUJtUzNOWmVMcXBUNWQ3ZC1JU1dSTGVrV1puRGhfbzJqa3Q4R2hSSFlITkhpc0sxZU9tZU8teERsZGhhSDhqbDlqMkc0SGdfc0FrYnNWMHI1WHlCV2p0VkNrdw?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "Les Echos (FR)",
+   "cat": "retail",
+   "headline": "파리 BHV 백화점, 운영사 \"법원 청산 절차 들어가\"",
+   "tag": "백화점",
+   "detail": {
+    "points": [
+     "Les Echos(프랑스)는 파리 BHV 백화점이 운영사 설명대로 법원 청산 절차에 들어갔다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-18T20:30:55Z",
+   "why": "파리의 대표 백화점이 청산된다는 소식이라 유럽 오프라인 유통이 얼마나 어려운지 보여 줘요.",
    "brief": true
   }
  ]
