@@ -2,204 +2,6 @@
  "schema": 2,
  "items": [
   {
-   "id": "kr-fashionbiz-231825",
-   "title": "디자이노블, 포스텍 근전도 동작 인식 기술 이전받아… 피지컬 AI 기반 봉제 자동화 공동개발",
-   "url": "https://fashionbiz.co.kr/article/231825",
-   "source": "krsite",
-   "region": "kr",
-   "outlet": "패션비즈",
-   "cat": "material",
-   "headline": "디자이노블, 포스텍 기술로 봉제 자동화 AI 공동개발",
-   "tag": "봉제자동화",
-   "detail": {
-    "points": [
-     "디자이노블이 포스텍 김기훈 교수팀의 근전도 기반 동작 인식 기술을 이전받았어요.",
-     "숙련자의 손동작과 힘 쓰는 방식을 학습해 원단 집기부터 재봉까지 자동화를 추진해요.",
-     "2028년까지 소프트 그리퍼 로봇 기술과 숙련자 작업 학습 데이터를 만든다는 계획이에요."
-    ],
-    "so_what": [
-     "OEM·ODM 생산처의 숙련 인력 부족과 인건비 부담을 로봇으로 덜려는 시도라, 생산 파트너 선정 기준에 영향을 줄 수 있어요.",
-     "다품종 생산 대응이 목표라서 품질 편차를 줄이는 데 도움이 될 수 있어요. 다만 현장 실증 전이라 지켜봐야 해요."
-    ],
-    "extra": "과학기술정보통신부와 연구개발특구진흥재단의 'AI글로벌빅테크 육성사업'으로 추진돼요. 기술이전 계약은 지난 7월에 맺었고, 장기 목표는 의류 제조 무인공장이에요. 호텔 침구 정리나 물류센터 분류 같은 다른 산업으로의 확장도 검토해요.",
-    "figure": {
-     "type": "flow",
-     "title": "자동화를 추진하는 봉제 공정",
-     "steps": [
-      "원단 취급",
-      "원단 집기",
-      "정렬",
-      "재봉"
-     ]
-    },
-    "terms": [
-     {
-      "term": "근전도",
-      "meaning": "근육이 움직일 때 나오는 전기 신호를 피부에서 재는 방식이에요."
-     },
-     {
-      "term": "피지컬 AI",
-      "meaning": "AI가 로봇 같은 실물 장치를 움직여 실제 작업을 하는 기술이에요."
-     },
-     {
-      "term": "소프트 그리퍼",
-      "meaning": "원단처럼 부드러운 소재를 상하지 않게 집는 유연한 로봇 손이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-12T08:13:16Z",
-   "why": "봉제 인력이 모자란 상황에서 AI 자동화가 생산 방식을 바꿀 수 있어 지켜볼 만해요.",
-   "pick": 5
-  },
-  {
-   "id": "glossy-4a3ae710cd",
-   "title": "What Grand Theft Auto VI’s sexy Miami clothes say about the fashion trends today",
-   "url": "https://www.glossy.co/podcasts/what-grand-theft-auto-vis-sexy-miami-clothes-say-about-the-fashion-trends-today/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Glossy",
-   "cat": "market",
-   "headline": "GTA6 마이애미 패션이 보여 주는 '섹시의 귀환'",
-   "tag": "트렌드",
-   "detail": {
-    "points": [
-     "GTA VI가 11월 말 출시돼 첫날 약 40억 달러어치가 팔렸다고 전해져요.",
-     "팬들이 게임 속 마이애미풍 의상에 열광하고, 인플루언서가 현실에서 따라 입어요.",
-     "편집장 Jill Manoff는 조용한 럭셔리 대신 섹시한 스타일이 돌아왔다고 봐요."
-    ],
-    "so_what": [
-     "게임 속 룩이 실제 스타일링으로 이어지고 있어요. 게임 콜라보나 게임 룩 콘텐츠를 마케팅 소재로 검토할 수 있어요.",
-     "화려하고 몸에 붙는 레트로·스포츠·클럽웨어 수요가 커질 수 있어요. 다음 시즌 기획에서 참고할 수 있어요."
-    ],
-    "extra": "Glossy 팟캐스트에서 기자 Danny Parisi, Zofia Zwieglinska와 편집장 Jill Manoff가 이 현상을 논의했어요. 팬들이 룩을 공유하는 GTAFits 사이트에는 마이애미 비치풍, 레트로 스타일이 많아요. Manoff가 이미지 검색을 해 보니 Revolve, Fashion Nova, Retrofête 같은 브랜드 룩과 비슷했어요.",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-12T08:13:16Z",
-   "why": "게임 속 의상이 화제가 되는 이유를 보면 젊은 층의 스타일 흐름을 읽을 수 있어요.",
-   "pick": 3
-  },
-  {
-   "id": "kr-eyesmag-165799",
-   "title": "팀버랜드 x 데님 티어스, 첫 협업 컬렉션 출시",
-   "url": "https://www.eyesmag.com/posts/165799/timberland-denim-tears-first-collab",
-   "source": "krsite",
-   "region": "kr",
-   "outlet": "아이즈매거진",
-   "cat": "market",
-   "headline": "팀버랜드×데님 티어스 첫 협업…국내 5종 출시",
-   "tag": "협업",
-   "detail": {
-    "points": [
-     "팀버랜드와 데님 티어스가 처음으로 협업 컬렉션을 냈어요.",
-     "국내에는 부츠 2종과 의류 3종(데님 재킷·팬츠, 램스킨 레더 재킷)이 나와요.",
-     "2026년 12월 12일부터 스타필드 코엑스몰 매장과 공식 홈페이지에서 팔아요."
-    ],
-    "so_what": [
-     "창립자의 어린 시절 기억 같은 개인 이야기를 중심에 둔 협업 방식이 통할 수 있어요.",
-     "국내 판매처를 매장 한 곳과 공식몰로 좁힌 점은 한정 물량 운영일 수 있어요."
-    ],
-    "extra": "데님 티어스는 트레메인 에모리가 만든 브랜드예요. 이번 컬렉션은 그가 뉴욕 퀸즈에서 팀버랜드 부츠를 신던 기억에서 출발했어요. 캠페인에는 뉴욕 출신 래퍼 제이다키스 등이 참여했어요. 기사에 가격은 나와 있지 않아요.",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-12T08:13:16Z",
-   "why": "헤리티지 브랜드가 스트리트 디자이너와 손잡는 협업 방식을 참고할 수 있어요.",
-   "pick": 3
-  },
-  {
-   "id": "pambianco-8aabe67adb",
-   "title": "Il Governo rifinanzia il credito d’imposta per il design. Capasa (Cnmi): “Risposta importante”",
-   "url": "https://www.pambianconews.com/2026/12/11/il-governo-rifinanzia-il-credito-dimposta-per-il-design-capasa-cnmi-risposta-importante-503187/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Pambianco (IT)",
-   "cat": "material",
-   "headline": "이탈리아 정부, 디자인 세액공제 2027년 5천만유로 재편성 추진",
-   "tag": "정책",
-   "detail": {
-    "points": [
-     "이탈리아 정부가 예산법 개정안을 내고 디자인·미적 기획 활동 세액공제를 2027년에도 이어가기로 했어요.",
-     "2027년 재원은 5천만 유로로, 2026년 6천만 유로보다 1천만 유로 줄었어요.",
-     "공제율은 인정 비용의 10%로 그대로예요."
-    ],
-    "so_what": [
-     "이탈리아에서 디자인·개발을 하거나 이탈리아 업체와 협업하는 곳은 2027년에도 지원이 이어질 수 있다는 점을 눈여겨볼 만해요."
-    ],
-    "extra": "원문 전체를 읽지 못해 본문 일부만 확인했어요. 개정안이 제출된 단계라 국회 통과 여부와 세부 조건은 따로 확인이 필요해요. 제목에 따르면 이탈리아 패션협회(CNMI) 회장 카파사는 이번 조치를 중요한 응답이라고 평가했어요.",
-    "figure": {
-     "type": "bars",
-     "title": "디자인 세액공제 재원",
-     "unit": "백만 유로",
-     "bars": [
-      {
-       "label": "2026년",
-       "value": 60
-      },
-      {
-       "label": "2027년",
-       "value": 50
-      }
-     ]
-    },
-    "terms": [
-     {
-      "term": "세액공제",
-      "meaning": "정해진 비용을 쓰면 낼 세금에서 일정 비율을 깎아 주는 제도예요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-12T08:13:16Z",
-   "why": "이탈리아 정부가 디자인 개발을 어떻게 지원하는지 보여 줘 국내 정책 논의에 참고가 돼요.",
-   "pick": 3
-  },
-  {
-   "id": "gnews-bff190aa3f",
-   "title": "How Coach Connects With Gen Z",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTXlHbHYzeDk4SkJxMk5JRmtzeEM2RHJndHMyQU5xMEhKTTNNLUV2WHBXcUFaQ1FwcW5pX3BmVi1kdzgzTTVTQkkyLWJVQ3gtRmxFcW9wWElsTDhqR0tENWN0bmIyRVlJVkk0QWh5bXRqOXVMaXhZc05ialVfZjNWZTZPdzI5djVsU1FGX25yNTBfNFhSbTEtOGM1RXB6emo1cG1CX3F4QnBYSkhOZXowTDgwUDZZTUE?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "The Business of Fashion",
-   "cat": "market",
-   "headline": "코치는 Z세대와 어떻게 통하나",
-   "tag": "Z세대",
-   "detail": {
-    "points": [
-     "The Business of Fashion은 코치가 Z세대와 어떻게 소통하는지를 다뤘다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-12T08:13:16Z",
-   "why": "Z세대를 겨냥하는 브랜드의 마케팅 방향을 잡을 때 참고할 수 있어요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-869d741314",
-   "title": "The Key to Winning Over Gen Z in 2027: ‘Little Luxuries’",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeUI4UG4yV09sSG9paXlmaWU2RjhnUnJndTc3ay1DUkw0cWExNjFUNWx5WXNPY3QxNFhwdWgyY19wbnhfRVBZT1VibHZic0Z6WmhIdkp0a0JPR2lpT2RWZXdEMmI1RVJIV3pBZ295Yi1jYjAxVlpxRWxFdURhU05SZkw5X3VZQXFqeVE2eXZ2Q3dxX2prblllNVpMSmNTT1RXVEZsSWE5c1N4Y3FTVjNKb3dn?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "The Business of Fashion",
-   "cat": "market",
-   "headline": "2027년 Z세대 공략의 핵심은 '작은 사치'",
-   "tag": "소비트렌드",
-   "detail": {
-    "points": [
-     "The Business of Fashion은 2027년 Z세대를 사로잡는 열쇠가 '작은 사치(Little Luxuries)'라고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-12T08:13:16Z",
-   "why": "Z세대의 작은 사치 소비는 내년 상품·가격 기획에 참고가 돼요.",
-   "brief": true
-  },
-  {
    "id": "kr-fashionbiz-231802",
    "title": "[해외리포트] 디지털 제품 여권(DPP) 발표 눈앞··· 패션업계 챌린지는?",
    "url": "https://fashionbiz.co.kr/article/231802",
@@ -5300,7 +5102,9 @@
    },
    "collected_at": "2026-12-18T20:30:55Z",
    "why": "이탈리아 패션 공급망을 정부가 지원하는 흐름이라 현지 소싱처의 상황을 읽는 데 참고가 돼요.",
-   "brief": true
+   "brief": true,
+   "superseded_by": "fashionunited_it-a0205969e4",
+   "superseded_at": "2026-12-19T14:08:13Z"
   },
   {
    "id": "gnews-3a1cca4093",
@@ -5980,6 +5784,299 @@
    },
    "collected_at": "2026-12-19T07:52:21Z",
    "why": "해외 라이프스타일 매체의 편집 책임자 변화를 알아둘 만해요.",
+   "brief": true
+  },
+  {
+   "id": "hypebeast-65d39f0d71",
+   "title": "Inside Arc’teryx’s Snow Hub in Niseko, Japan",
+   "url": "https://hypebeast.com/2026/12/arcteryx-snow-hub-niseko-japan-rebird-customization-pop-up",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Hypebeast",
+   "cat": "retail",
+   "headline": "아크테릭스, 日 니세코에 리버드 커스텀·장비 체험 스노우 허브",
+   "tag": "팝업",
+   "detail": {
+    "points": [
+     "아크테릭스가 12월 19일 홋카이도 니세코에 스노우 허브 팝업을 열었어요.",
+     "ReBIRD 카운터에서 가져온 자켓이나 새 제품에 작가 디자인 6종을 열 압착해 줘요.",
+     "니세코 한정 긴팔 티(¥13,200)와 사케 잔(¥6,600)을 팔고, 2027년 2월 28일까지 열어요."
+    ],
+    "so_what": [
+     "제품을 눈 위에서 써 보게 한 뒤 구매로 잇는 방식이라, 고가 아우터의 체험형 매장 기획에 참고할 수 있어요.",
+     "이미 가진 옷에 디자인을 더해 주는 서비스는 신제품 판매 말고도 브랜드 팬을 붙잡는 방법이 될 수 있어요.",
+     "지역 소재와 현지 양조장 협업을 넣은 한정 상품은 관광지 팝업의 차별점이 될 수 있어요."
+    ],
+    "extra": "팝업은 홋카이도 구치안의 히라후 마을에 있어요. 운영 시간은 오후 1~7시이고, 날씨에 따라 달라질 수 있어요. 가격은 세금 포함이에요. 일본 작가 아라타 후나야마가 디자인을 맡았어요.",
+    "figure": null,
+    "terms": [
+     {
+      "term": "ReBIRD",
+      "meaning": "아크테릭스의 수선·재활용·재판매 프로그램 이름이에요."
+     },
+     {
+      "term": "Gear Library",
+      "meaning": "제품을 빌려 눈 위에서 써 보게 하는 체험 코너예요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-19T14:08:13Z",
+   "why": "장비 대여·수선 커스텀을 결합한 체험형 시즌 팝업 사례로 참고할 만해요",
+   "pick": 4
+  },
+  {
+   "id": "ktnews-e751d726cb",
+   "title": "락피쉬웨더웨어, 글로벌 영토 확장…BI 쇄신나서",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=151049",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "brand",
+   "headline": "에이유브랜즈 락피쉬웨더웨어, 해외 확대 앞두고 로고 교체",
+   "tag": "BI",
+   "detail": {
+    "points": [
+     "락피쉬웨더웨어가 글로벌 시장 확대에 맞춰 브랜드 이미지(BI)를 새롭게 다듬어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "영국 헤리티지 브랜드 락피쉬웨더웨어가 17일 새 로고를 공개했어요. 해외 진출과 유통망 확대에 맞춰 브랜드 이미지를 다시 세운다고 해요."
+    }
+   },
+   "collected_at": "2026-12-19T14:08:13Z",
+   "why": "국내 브랜드가 해외 진출에 맞춰 정체성을 재정비하는 사례예요",
+   "brief": true
+  },
+  {
+   "id": "kr-fashionbiz-231990",
+   "title": "노르웨이 브랜드 UBR(우버), 현대백화점 압구정본점에서 윈터 스토어 오픈",
+   "url": "https://fashionbiz.co.kr/article/231990",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션비즈",
+   "cat": "retail",
+   "headline": "노르웨이 아우터 UBR, 현대百 압구정본점에 윈터 스토어",
+   "tag": "팝업",
+   "detail": {
+    "points": [
+     "UBR이 12월 18일 현대백화점 압구정본점 3층에 '2026 UBR 윈터 스토어'를 열어요.",
+     "시그니처 제품과 올겨울 신제품, 사빌(SAVILE) 라인을 선보여요.",
+     "대표 파카 가격은 10년간 158만 원에서 206만 원으로 30.4% 올랐어요."
+    ],
+    "so_what": [
+     "가격을 크게 올리지 않고 소재·만듦새로 값을 설명하는 방식이 프리미엄 아우터의 한 전략으로 보일 수 있어요.",
+     "백화점 안에 겨울 시즌 한정 매장을 여는 방식은 아우터 브랜드가 고객과 만나는 접점을 넓히는 데 쓸 수 있어요."
+    ],
+    "extra": "UBR은 노르웨이 테크니컬 럭셔리 아우터 브랜드예요. 국내에서는 신세계백화점 강남점 분더샵에서 판매를 시작해 12년째 고객을 만나고 있어요. 현대백화점 판교점과 신세계백화점 본점에서도 매장을 운영해요.",
+    "figure": {
+     "type": "compare",
+     "title": "대표 파카 국내 가격 변화",
+     "before": "10년 전 158만 원",
+     "after": "현재 206만 원 (10년간 30.4% 인상)",
+     "before_label": "10년 전",
+     "after_label": "현재"
+    },
+    "terms": [
+     {
+      "term": "테크니컬 아우터",
+      "meaning": "방수·보온 같은 기능성을 앞세워 만든 겉옷이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-19T14:08:13Z",
+   "why": "해외 테크니컬 아우터 브랜드의 국내 백화점 진입 흐름을 볼 수 있어요",
+   "pick": 3
+  },
+  {
+   "id": "fashionista-f0fee457ac",
+   "title": "The 22 Best Fashion Ad Campaigns of 2026",
+   "url": "https://fashionista.com/2026/12/best-fashion-ad-campaigns-2026",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Fashionista",
+   "cat": "market",
+   "headline": "패셔니스타가 꼽은 2026 베스트 패션 광고 캠페인 22선",
+   "tag": "캠페인",
+   "detail": {
+    "points": [
+     "패션 매체 패셔니스타가 2026년 인상 깊었던 패션 광고 캠페인 22개를 골랐어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "유명인을 내세운 캠페인, 패션 역사를 기념한 캠페인, 이야기를 색다르게 푼 캠페인이 눈에 띄었다고 해요.",
+     "body": "리아나는 생후 14개월 딸과 레이디 디올 캠페인에 나왔어요. 발렌시아가는 니콜 리치, 구찌는 머라이어 캐리를 기용했어요. 마크 제이콥스는 코믹한 홀리데이 영상, 갭은 춤을 담은 데님 캠페인을 선보였어요. 프라다는 AI 대신 손으로 그린 일러스트를 썼어요."
+    }
+   },
+   "collected_at": "2026-12-19T14:08:13Z",
+   "why": "올해 눈에 띈 캠페인을 한눈에 보며 내년 마케팅 기획에 참고할 수 있어요",
+   "brief": true
+  },
+  {
+   "id": "fashionunited_it-a0205969e4",
+   "title": "Dal 28 gennaio al via le domande per accedere ai 100 milioni a sostegno delle pmi della moda",
+   "url": "https://fashionunited.it/news/moda/dal-28-gennaio-al-via-le-domande-per-accedere-ai-100-milioni-a-sostegno-delle-pmi-della-moda/2026121832593",
+   "source": "feed",
+   "region": "global",
+   "outlet": "FashionUnited (IT)",
+   "cat": "material",
+   "headline": "이탈리아, 패션 중소기업 지원 1억유로…2027년 1월 28일 신청",
+   "tag": "정책",
+   "detail": {
+    "points": [
+     "이탈리아 기업·메이드인이탈리아부가 패션 공급망 중소기업에 1억 유로를 지원해요.",
+     "2027년 1월 28일 12시부터 4월 1일 12시까지 Invitalia 플랫폼으로 신청해요.",
+     "100만~2,000만 유로 규모 사업의 적격 비용 최대 75%를 지원하고, 갚지 않아도 되는 지원금이 중심이에요."
+    ],
+    "so_what": [
+     "이탈리아에 생산 거점이 있거나 이탈리아 협력사와 일하는 곳은 협력사가 이 지원을 받는지 살펴볼 수 있어요.",
+     "이탈리아·유럽산 반제품 사용과 공급망 추적성을 높게 보는 제도라 소재·부자재 조달 흐름에 영향이 있을 수 있어요."
+    ],
+    "extra": "이 제도는 2026년 3월 11일 법률 제34호(중소기업 연간법)에 근거하고, 세부 요건은 2026년 8월 6일 장관령이 정해요. 신청은 순위표 순서로 심사하며 재원이 소진되면 끝나요.",
+    "figure": {
+     "type": "bars",
+     "title": "재원 배정 비율",
+     "unit": "%",
+     "bars": [
+      {
+       "label": "남부 8개 지역 사업",
+       "value": 40
+      },
+      {
+       "label": "영세·소기업",
+       "value": 25
+      }
+     ]
+    },
+    "terms": []
+   },
+   "collected_at": "2026-12-19T14:08:13Z",
+   "why": "이탈리아 생산 공급망을 정부가 어떻게 지원하는지 소싱 관점에서 볼 만해요",
+   "pick": 3,
+   "buzz": true,
+   "replaces": "sole24ore-9d04d8208b"
+  },
+  {
+   "id": "wwd-17003a480b",
+   "title": "CEO Talks with Bianca Anghelina of Aily Labs",
+   "url": "https://wwd.com/video/ceo-talks-with-bianca-anghelina-of-aily-labs/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "WWD",
+   "cat": "people",
+   "headline": "AI 기업 에일리랩스 CEO 비앙카 앙겔리나 인터뷰",
+   "tag": "인터뷰",
+   "detail": {
+    "points": [
+     "WWD가 에일리랩스(Aily Labs)의 CEO 비앙카 앙겔리나와 나눈 대담 영상을 냈어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-19T14:08:13Z",
+   "why": "AI 기반 의사결정 도구가 기업 경영에 어떻게 쓰이는지 엿볼 수 있어요",
+   "brief": true
+  },
+  {
+   "id": "wwd-3c11919d22",
+   "title": "Signet’s CFO Joan Hilson Leaving to Pursue Role Outside Jewelry",
+   "url": "https://wwd.com/business-news/retail/signets-cfo-and-coo-joan-hilson-leaving-the-company-1239506441/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "WWD",
+   "cat": "brand",
+   "headline": "美 최대 주얼리 유통사 시그넷, CFO 조앤 힐슨 퇴임",
+   "tag": "인사",
+   "detail": {
+    "points": [
+     "시그넷의 CFO 조앤 힐슨이 주얼리 업계 밖의 새 역할을 맡기 위해 회사를 떠나요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "힐슨은 미국 최대 주얼리 유통사인 시그넷에서 약 8년 가까이 일하며 운영과 재무 체질을 강화하는 데 기여했어요."
+    }
+   },
+   "collected_at": "2026-12-19T14:08:13Z",
+   "why": "주얼리 유통 대기업의 재무 수장 교체라 업계 경영 변화를 짚어볼 만해요",
+   "brief": true
+  },
+  {
+   "id": "gnews-ac2a410a5d",
+   "title": "Lalique Group cede il marchio svizzero di solari Ultrasun alla società d’investimento Archimed",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUEF0Wmp5TnBnNVNVdGdkeV9Ec3ZtMkZXT2xvRkNFTGIyLWNGNG1tVFdadW8tZmFRWUxTQzRGLVExTlhkYmdkQUZBSHFyZmpId3VuRmhuMktXaVc5N1pDR0xPc2xDYjJkbVRLY19VWU5uOW5JalkwVWVOV0lpSHdJRHp4dFZfUnBqbW1DWVNuTGVLRF9aQndQcHB2NFVEZWhSNVdPbkJTREs3X0ZncWVtbFhHdkFqSGgxYnhNREVWNy00MXo1UzlDcHZlYjBMM2h5ZEtKRW5oWU1Fdw?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (IT)",
+   "cat": "brand",
+   "headline": "라리크 그룹, 스위스 선케어 울트라선을 아르키메드에 매각",
+   "tag": "매각",
+   "detail": {
+    "points": [
+     "FashionNetwork 이탈리아판은 라리크 그룹이 스위스 선케어 브랜드 울트라선을 투자회사 아르키메드에 넘긴다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-19T14:08:13Z",
+   "why": "럭셔리 그룹의 비핵심 뷰티 브랜드 정리 흐름을 보여줘요",
+   "brief": true
+  },
+  {
+   "id": "gnews-eb18e204f5",
+   "title": "탑텐키즈, 방송인 문지애와 겨울 내의 ‘온에어’ 콘텐츠 공개",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeFJuMVA5RDVqYldSMlhaNC1jOWRfTzlkeUI4WUhCRTlFSnhaa2c3bHBWZHNBTXk0MmNramdLbHgzY3VvUG92SzNobVNlck16SU5Cb3I5YmxaekdiVHNieFpXNDJ2akRHOTk1cVk3Q0gwTDhHcmpXbG1GOFlzbWVCamlObnFlNjRCZWdvQnhJbFZwM256XzgxUmVocWhFQQ?oc=5",
+   "source": "gnews",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "market",
+   "headline": "탑텐키즈, 방송인 문지애와 겨울 내의 콘텐츠 공개",
+   "tag": "콘텐츠",
+   "detail": {
+    "points": [
+     "어패럴뉴스는 탑텐키즈가 방송인 문지애와 함께 겨울 내의 '온에어' 콘텐츠를 공개했다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-19T14:08:13Z",
+   "why": "아동복 브랜드의 셀럽 활용 콘텐츠 마케팅 사례예요",
+   "brief": true
+  },
+  {
+   "id": "gnews-2ee2ec788b",
+   "title": "Helena by Camilla Elena Signore apre la prima boutique e amplia la diffusione worldwide",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNc2I4TktvZzlSN0dKekZIcU4zRm1WUGpKVkQtSjBmdjZfaXg2OFhoTTRnNUl3d1AwNWY2T3BjQUw5cU01ZkE4SHdoaXZ6amM5U2FFMlF1b3ZRVUl1YjIzVFdwOWZybU1aU3lBLThpaWhJZjZhNTNaT0V4RVhmWjBReEVMaEo5cGthdEEyWXRybEhNby0tZXJkM3E1OUViQkhudEdncWEtV1Qxc0ZwR1k0ald1OVA3azF5Uy0xTHpsaFF3ai1lVFZoekxodzJXdDlD?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (IT)",
+   "cat": "retail",
+   "headline": "헬레나 바이 카밀라 엘레나 시뇨레, 첫 부티크 열고 해외 유통 확대",
+   "tag": "매장",
+   "detail": {
+    "points": [
+     "FashionNetwork 이탈리아판은 헬레나 바이 카밀라 엘레나 시뇨레가 첫 부티크를 열고 전 세계 유통을 넓힌다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-19T14:08:13Z",
+   "why": "신진 브랜드의 첫 매장 개설과 해외 유통 확대 흐름을 볼 수 있어요",
    "brief": true
   }
  ]
