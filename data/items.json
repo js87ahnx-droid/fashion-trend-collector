@@ -6340,6 +6340,207 @@
    "collected_at": "2026-12-19T18:24:10Z",
    "why": "국내 대형 패션사가 AI 전담 임원을 두면서, 업계의 AI 도입 경쟁을 가늠할 수 있어요.",
    "brief": true
+  },
+  {
+   "id": "fashionunited_it-b6fdc16964",
+   "title": "Alohas apre le sue porte a Roma e chiude il 2026 con quindici negozi in dieci Paesi",
+   "url": "https://fashionunited.it/news/retail/alohas-apre-le-sue-porte-a-roma-e-chiude-il-2026-con-quindici-negozi-in-dieci-paesi/2026121832586",
+   "source": "feed",
+   "region": "global",
+   "outlet": "FashionUnited (IT)",
+   "cat": "retail",
+   "headline": "알로하스, 로마 매장 열고 2026년 10개국 15개 매장으로 마감",
+   "tag": "매장",
+   "detail": {
+    "points": [
+     "알로하스가 12월 17일 로마 via Frattina 30번지에 로마 1호점을 열었어요.",
+     "이탈리아에서는 2025년 2월 밀라노에 이은 두 번째 매장이에요.",
+     "올해 영구 매장 7곳과 장기 팝업 1곳을 열어 10개국 15개 매장이 됐어요."
+    ],
+    "so_what": [
+     "온라인 중심 브랜드가 쇼룸형 매장으로 오프라인에 진출하는 사례로 참고할 수 있어요.",
+     "매장에서는 제한된 상품만 두고 착용 체험 뒤 배송하는 방식이라, 재고 부담을 줄이는 매장 운영 모델로 볼 수 있어요."
+    ],
+    "extra": "알로하스는 알레한드로 포라스가 이끄는 스페인 신발 브랜드로, 2026년에 창립 10주년을 맞았어요. 신규 진출국은 오스트리아, 독일, 벨기에이고, 미국·프랑스·이탈리아에서는 매장을 늘렸어요. 로마 매장 인근 거리에는 Sandro, Max Mara 등이 있어요.",
+    "figure": {
+     "type": "flow",
+     "title": "알로하스 2026년 주요 오픈",
+     "steps": [
+      "5월 뉴욕",
+      "8월 빈",
+      "9월 파리·SF",
+      "10월 베를린",
+      "12월 앤트워프·로마"
+     ]
+    },
+    "terms": [
+     {
+      "term": "온디맨드",
+      "meaning": "주문을 받은 뒤 만들거나 보내는 방식으로, 재고를 적게 두는 운영이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-19T23:00:16Z",
+   "why": "스페인 D2C 신발 브랜드가 오프라인 매장을 빠르게 늘리는 사례라, 해외 매장 확장 전략을 짤 때 참고할 만해요",
+   "pick": 3
+  },
+  {
+   "id": "wwd-eddd191886",
+   "title": "Veronica Beard Alerts Customers to Data Security Incident Involving Yotpo Service Provider",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/veronica-beard-alerts-customers-data-security-incident-yotpo-service-provider-1239506825/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "WWD",
+   "cat": "brand",
+   "headline": "베로니카 비어드, 외부 업체 욧포 통해 고객정보 유출 알려",
+   "tag": "보안",
+   "detail": {
+    "points": [
+     "베로니카 비어드가 외부 서비스 업체 욧포와 관련된 데이터 보안 사고를 고객에게 알렸어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "결제 정보와 비밀번호는 유출되지 않았다고 브랜드가 밝혔어요. 다만 피싱 시도에 주의하라고 고객에게 당부했어요."
+    }
+   },
+   "collected_at": "2026-12-19T23:00:16Z",
+   "why": "리뷰·마케팅 외부 솔루션을 통한 유출이라, 외부 서비스를 쓰는 국내 브랜드도 점검해 볼 일이에요",
+   "brief": true
+  },
+  {
+   "id": "ktnews-b93c2b4c23",
+   "title": "아모레퍼시픽, ‘제1회 반기문글로벌환경상’ 대기업 부문 대상",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=151042",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "material",
+   "headline": "아모레퍼시픽, 재생전력 전환 성과로 반기문글로벌환경상 대상",
+   "tag": "ESG",
+   "detail": {
+    "points": [
+     "아모레퍼시픽이 제1회 반기문글로벌환경상에서 대기업 부문 대상을 받았어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "17일 서울 한국프레스센터 시상식에서 받았어요. 국내외 사업장의 재생전력 전환과 개발도상국 기후·환경 문제 해결 투자가 인정받았어요."
+    }
+   },
+   "collected_at": "2026-12-19T23:00:16Z",
+   "why": "재생전력 전환과 개도국 환경 투자가 평가받은 사례라, ESG 전략을 짤 때 참고할 만해요",
+   "brief": true
+  },
+  {
+   "id": "kr-fashionbiz-231987",
+   "title": "아야즈앤세이 팝업",
+   "url": "https://fashionbiz.co.kr/article/231987",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션비즈",
+   "cat": "retail",
+   "headline": "아야즈앤세이, 12월 19~20일 마포서 첫 오프라인 팝업",
+   "tag": "팝업",
+   "detail": {
+    "points": [
+     "아야즈앤세이가 12월 19~20일 이틀간 서울 마포구(홍대 일대)에서 팝업을 열어요.",
+     "온라인으로 선보이던 브랜드의 첫 오프라인 팝업스토어예요.",
+     "2026 겨울 신제품은 10%, 전 제품은 최대 70% 할인해 판매해요."
+    ],
+    "so_what": [
+     "온라인 중심 브랜드가 팝업으로 소비자에게 실물을 보여주는 흐름의 한 사례일 수 있어요.",
+     "샘플·B급·리퍼브를 균일가 세일로 푸는 방식은 재고를 정리하면서 고객을 모으는 수단으로 참고할 수 있어요."
+    ],
+    "extra": "토요일은 자정까지 운영 시간을 늘려요. 무신사 브랜드 숍 '좋아요'를 누르면 추가 5% 할인도 있어요. 사은품과 SNS 인증 이벤트도 함께 열려요.",
+    "figure": null,
+    "terms": [
+     {
+      "term": "리퍼브",
+      "meaning": "가벼운 흠이 있거나 반품된 제품을 손봐 싸게 파는 상품이에요."
+     },
+     {
+      "term": "아카이브 세일",
+      "meaning": "지난 시즌 제품과 샘플을 모아 싸게 파는 행사예요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-19T23:00:16Z",
+   "why": "온라인 브랜드의 첫 오프라인 시험 사례로, 신진 브랜드의 팝업 활용 흐름을 볼 수 있어요",
+   "pick": 1
+  },
+  {
+   "id": "gnews-ebb8777111",
+   "title": "데상트골프 X 마세라티, 협업 골프 컬렉션 출시",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Oa21DeXpsOWJCOUNSUmV4Y3JmNElmMzlrWEJobGtIRUw0LW80MzNwbUJtVjVMZURvMnQ1cU1NZ25iNGkzdjNLUHVfMXo1UzBwUjZIVEd3QTFoaG1QMHVXQTNMcjBsNHZkS29lWGtkdVUtR0lRTnc?oc=5",
+   "source": "gnews",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "market",
+   "headline": "데상트골프, 마세라티와 협업 골프 컬렉션 출시",
+   "tag": "협업",
+   "detail": {
+    "points": [
+     "어패럴뉴스는 데상트골프가 마세라티와 손잡고 협업 골프 컬렉션을 내놓았다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-19T23:00:16Z",
+   "why": "골프웨어와 자동차 브랜드의 협업 사례라, 골프 시장 차별화 전략에 참고할 만해요",
+   "brief": true
+  },
+  {
+   "id": "gnews-fec67f4447",
+   "title": "Berlino come palcoscenico: dal 29 gennaio al 1° febbraio 2027, la Fashion Week permetterà di vivere la moda in tutta la città",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZnNEcmlvdGx1VUpNLWhQQzNSeGNUejBFWEo4eVllSVFWTjBETi1Xd1Q3Z2xvd2pDRlgwekpLX1JSYVY0NWh6NVRkb0VOZHJvNXVvNFVWZl9xWUw1RXYwbm1CTEI0SzQ1Y2ViQjBMQnpLZXQ4bnRTX1NJM05EX3VuaGtvQVRVSTB1WDV0UXJGYzNvd29Tbm5oZU84YjIyRDRmdk1tRXVIVTlESmZsdHpDZVFReGpESjFNVkZ4NVphcHRReEFFX1BXREpycGZ0YzFQOFRTeTZKcGgwRHpWWm5qMElQRmNFeU1yaDJlSmN6X1ZiY3l2d194SWFxeWQwaGs?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (IT)",
+   "cat": "market",
+   "headline": "베를린 패션위크, 2027년 1월 29일~2월 1일 도시 전역서 열려",
+   "tag": "패션위크",
+   "detail": {
+    "points": [
+     "FashionNetwork 이탈리아판은 베를린 패션위크가 2027년 1월 29일부터 2월 1일까지 열리고, 도시 전체에서 패션을 즐기는 방식이 된다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-19T23:00:16Z",
+   "why": "2027년 상반기 해외 패션위크 일정을 미리 챙겨 출장·전시 계획을 세우는 데 도움이 돼요",
+   "brief": true
+  },
+  {
+   "id": "gnews-1c76f6db21",
+   "title": "삼성물산 패션, 2027년 임원 승진 인사",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iQWNONHRScThVMDV4ZzFRYVpzVU5PX2U4THVtZFBaUElpYjlKUm1CR1RUelZVTUpza0d5YTdSelBJWEdwYkxsQzloMGlyWDRBUHZzODBJU0dPdjZ5aWlRUV9XX0FpOTY0RzVNZF9SQTNYdXgyX0E?oc=5",
+   "source": "gnews",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "brand",
+   "headline": "삼성물산 패션, 2027년 임원 승진 인사",
+   "tag": "인사",
+   "detail": {
+    "points": [
+     "어패럴뉴스는 삼성물산 패션이 2027년 임원 승진 인사를 냈다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-19T23:00:16Z",
+   "why": "국내 최대 패션 기업의 임원 인사라, 내년 조직·사업 방향을 가늠해 볼 수 있어요",
+   "brief": true
   }
  ]
 }
