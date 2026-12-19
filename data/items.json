@@ -3913,7 +3913,9 @@
    "collected_at": "2026-12-17T22:02:20Z",
    "why": "스포츠웨어 1위의 부진이 길어지고 있어요. 국내 스포츠·아웃도어 유통과 가격 전략에 영향을 줄 수 있습니다.",
    "buzz": true,
-   "brief": true
+   "brief": true,
+   "superseded_by": "hypebeast-8758b294ae",
+   "superseded_at": "2026-12-19T07:52:21Z"
   },
   {
    "id": "ktnews-c5ef183ba8",
@@ -4566,7 +4568,9 @@
    },
    "collected_at": "2026-12-18T08:12:40Z",
    "why": "한섬이 지주사 바로 아래로 들어가면서 그룹 안 패션 사업의 위상과 투자 방향이 바뀔 수 있어요.",
-   "brief": true
+   "brief": true,
+   "superseded_by": "kr-fashionbiz-231991",
+   "superseded_at": "2026-12-19T07:52:21Z"
   },
   {
    "id": "fashionunited_it-e21f3846ab",
@@ -5640,6 +5644,342 @@
    },
    "collected_at": "2026-12-19T01:16:29Z",
    "why": "유럽 주요 시장의 연말 소비 분위기를 가늠해 볼 수 있는 지표예요.",
+   "brief": true
+  },
+  {
+   "id": "hypebeast-8758b294ae",
+   "title": "Nike Reportedly Plans Hiring Freeze as Sales Fall 11%",
+   "url": "https://hypebeast.com/2026/12/nike-hiring-freeze-travel-cuts-fiscal-2027-sales-report",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Hypebeast",
+   "cat": "brand",
+   "headline": "나이키, 분기 매출 11% 감소…내년 5월까지 채용 동결 보도",
+   "tag": "실적",
+   "detail": {
+    "points": [
+     "나이키가 핵심 직무를 뺀 대부분의 채용을 2027년 5월까지 멈추고 출장도 줄인다고 해요.",
+     "9~11월 분기 매출은 110억 달러로 1년 전보다 11% 줄었어요.",
+     "CFO는 앞으로 12개월간 매출이 40억 달러 줄 수 있다고 직원들에게 말했어요."
+    ],
+    "so_what": [
+     "나이키가 시장에서 힘을 잃는 동안 경쟁사가 그 몫을 가져간다고 보고 있어요. 경쟁 브랜드엔 기회일 수 있지만 나이키도 반격에 나설 수 있어요.",
+     "나이키 도매 매출이 12% 줄었어요. 나이키 제품을 파는 유통·편집숍은 물량과 조건 변화에 대비해야 할 수 있어요."
+    ],
+    "extra": "나이키 회계연도는 2027년 5월에 끝나요. 이번 내용은 블룸버그 보도를 BoF와 하입비스트가 전한 것으로, 회사가 직접 공식 발표한 것은 아니에요. 나이키는 회복의 우선순위로 스포츠웨어, 조던 브랜드, 중화권 사업을 꼽았어요.",
+    "figure": {
+     "type": "bars",
+     "title": "나이키 9~11월 분기 채널별 매출",
+     "unit": "십억 달러",
+     "bars": [
+      {
+       "label": "도매(나이키 브랜드, -12%)",
+       "value": 6.6
+      },
+      {
+       "label": "나이키 다이렉트(-9%)",
+       "value": 4.2
+      }
+     ]
+    },
+    "terms": [
+     {
+      "term": "나이키 다이렉트",
+      "meaning": "나이키 직영 매장과 온라인몰 등 직접 판매 채널이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-19T07:52:21Z",
+   "why": "글로벌 1위 스포츠 브랜드의 비용 긴축은 국내 스포츠 시장 전략에도 신호가 됩니다.",
+   "pick": 8,
+   "buzz": true,
+   "replaces": "wwd-3a17fa558b"
+  },
+  {
+   "id": "kr-fashionbiz-231991",
+   "title": "현대지에프홀딩스, 홈쇼핑지주 흡수합병... 한섬 등 자회사로 편입",
+   "url": "https://fashionbiz.co.kr/article/231991",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션비즈",
+   "cat": "brand",
+   "headline": "현대지에프홀딩스, 홈쇼핑지주 흡수합병…한섬 등 자회사 편입",
+   "tag": "지배구조",
+   "detail": {
+    "points": [
+     "현대지에프홀딩스가 자회사 현대홈쇼핑지주를 흡수합병한다고 18일 공시했어요.",
+     "신주 없이 합병비율 1대 0으로 진행하고, 완료 예정일은 2027년 2월 23일이에요.",
+     "한섬·현대퓨처넷·현대L&C는 현대지에프홀딩스의 직접 자회사가 돼요."
+    ],
+    "so_what": [
+     "한섬이 지주사 바로 아래로 들어오면서 배당 확대 압박이 커질 수 있어요. 한섬의 배당과 투자 계획을 눈여겨볼 만해요.",
+     "지주사가 한섬과 현대퓨처넷을 직접 거느리게 돼 향후 M&A 추진이 쉬워질 수 있어요. 패션 사업 확장 움직임을 지켜볼 수 있어요."
+    ],
+    "extra": "현대홈쇼핑지주는 현대홈쇼핑의 투자부문을 인적분할해 만든 회사로, 지주사가 지분 100%를 갖고 있어요. 합병 후 현대홈쇼핑은 중간지주 역할을 벗고 홈쇼핑 본업에 집중해요. 지주사는 내년 배당수익이 약 1,000억원에 가까울 것으로 봐요.",
+    "figure": {
+     "type": "flow",
+     "title": "합병 후 구조 변화",
+     "steps": [
+      "18일 합병 공시",
+      "현대홈쇼핑지주 해산",
+      "한섬 등 직접 편입",
+      "2027.2.23 완료"
+     ]
+    },
+    "terms": [
+     {
+      "term": "흡수합병",
+      "meaning": "한 회사가 다른 회사를 합쳐 하나로 만들고, 합쳐진 회사는 없어지는 방식이에요."
+     },
+     {
+      "term": "무증자 합병",
+      "meaning": "새 주식을 발행하지 않고 하는 합병이에요."
+     },
+     {
+      "term": "소규모합병",
+      "meaning": "규모가 작아 주주총회 없이 이사회 승인으로 끝내는 합병이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-19T07:52:21Z",
+   "why": "한섬이 지주사 직속이 되며 현대百그룹 패션 사업 의사결정 구조가 바뀝니다.",
+   "pick": 7,
+   "buzz": true,
+   "replaces": "ktnews-6d2330f7ca"
+  },
+  {
+   "id": "kr-eyesmag-165827",
+   "title": "킴 카다시안의 스킴스, 잠실 매장 오픈한다",
+   "url": "https://www.eyesmag.com/posts/165827/skims-jamsil-store-open",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "아이즈매거진",
+   "cat": "retail",
+   "headline": "킴 카다시안의 스킴스, 12월 23일 잠실에 매장 연다",
+   "tag": "매장",
+   "detail": {
+    "points": [
+     "스킴스가 12월 23일 잠실에 국내 매장을 엽니다.",
+     "매장은 롯데백화점 에비뉴엘 잠실점 지하 1층에 들어서요.",
+     "쉐이프웨어, 언더웨어, 라운지웨어를 직접 입어 보고 살 수 있어요."
+    ],
+    "so_what": [
+     "국내 소비자가 소재와 핏, 색 차이를 직접 확인할 수 있게 돼요. 이너웨어·라운지웨어 쪽에서 비교 대상이 될 수 있어요.",
+     "폭넓은 사이즈와 다양한 피부 톤 색상을 내세우는 브랜드라, 사이즈·컬러 구성 기획에 참고할 수 있어요."
+    ],
+    "extra": "스킴스는 2019년 킴 카다시안과 옌스 그레데가 만들었어요. 모든 체형을 위한 옷이라는 철학으로 해외 언더웨어 시장에서 자리를 잡았어요. 매장 규모와 운영 방식은 기사에 나오지 않았어요.",
+    "figure": null,
+    "terms": [
+     {
+      "term": "쉐이프웨어",
+      "meaning": "몸의 곡선을 잡아 주도록 만든 보정 속옷이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-19T07:52:21Z",
+   "why": "화제의 글로벌 이너웨어 브랜드 국내 매장 진출로 속옷·애슬레저 경쟁이 커질 수 있어요.",
+   "pick": 6
+  },
+  {
+   "id": "wwd-d4d874487c",
+   "title": "Trade Court Rules That Government Must Pay Back IEEPA Refunds in Class Action Suit",
+   "url": "https://wwd.com/sourcing-journal/trade/trade-court-cit-trump-tariff-refunds-class-action-suit-1239506433/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "WWD",
+   "cat": "material",
+   "headline": "美 무역법원, 소송 안 낸 수입업체에도 IEEPA 관세 환급 판결",
+   "tag": "관세",
+   "detail": {
+    "points": [
+     "美 무역법원이 집단소송에서 정부가 IEEPA 관세를 환급해야 한다고 판결했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "트럼프 행정부의 IEEPA 관세를 냈지만 직접 소송은 내지 않은 수입업체도 환급을 받아야 한다고 판사가 밝혔어요."
+    }
+   },
+   "collected_at": "2026-12-19T07:52:21Z",
+   "why": "미국에 수출·수입하는 패션 기업의 관세 환급 가능성과 직결되는 판결이에요.",
+   "brief": true
+  },
+  {
+   "id": "kr-fashionbiz-231996",
+   "title": "[현장] 화이트타월, 성수 첫 팝업스토어 오픈… 오프라인 접점 확대",
+   "url": "https://fashionbiz.co.kr/article/231996",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션비즈",
+   "cat": "retail",
+   "headline": "옴니버스센트럴 바디케어 '화이트타월', 성수에 첫 팝업",
+   "tag": "팝업",
+   "detail": {
+    "points": [
+     "화이트타월이 서울 성수동에서 첫 오프라인 팝업을 12월 18~20일 3일간 열었어요.",
+     "주제는 '쉼(PAUSE)'이고, 신규 비타 글로우 바디케어 라인을 처음 선보였어요.",
+     "체험·SNS 이벤트·럭키드로우와 할인, 1+1, 선물용 기프트 박스를 함께 운영했어요."
+    ],
+    "so_what": [
+     "온라인 중심 브랜드가 성수 팝업으로 고객이 직접 써 보는 자리를 만드는 흐름이에요. 신규 브랜드의 첫 접점 전략에 참고할 수 있어요.",
+     "자사몰·카카오톡 선물하기·무신사로 파는 브랜드가 연말 선물 수요를 팝업과 기프트 박스로 잡으려 한 점은 시즌 기획에 참고할 수 있어요."
+    ],
+    "extra": "옴니버스센트럴은 색조 브랜드 누그레이, 스킨케어 브랜드 졸리아우어도 운영해요. 화이트타월은 이번 팝업을 해외 진출 준비의 하나로 보고, 일본 팝업을 계획하고 중동 진출도 검토 중이에요.",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-19T07:52:21Z",
+   "why": "온라인 브랜드가 성수 팝업으로 오프라인 접점을 넓히는 흐름을 보여 줘요.",
+   "pick": 3
+  },
+  {
+   "id": "pambianco-66c9034ba2",
+   "title": "rino petino apre nel cuore di Bari la prima Adidas Brand House del Sud Italia",
+   "url": "https://www.pambianconews.com/2026/12/17/rino-petino-apre-a-bari-la-prima-adidas-brand-house-del-sud-italia-503569/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Pambianco (IT)",
+   "cat": "retail",
+   "headline": "리노 페티노, 바리에 남이탈리아 첫 아디다스 브랜드하우스 열어",
+   "tag": "매장",
+   "detail": {
+    "points": [
+     "이탈리아 리노 페티노가 바리 스파라노 거리에 아디다스 브랜드하우스를 열었어요.",
+     "남이탈리아에서 아디다스의 새 리테일 콘셉트를 적용한 첫 매장이에요.",
+     "스포츠·레저 상품을 함께 팔고, 바리 전용 그래픽을 넣는 맞춤 제작 공간도 있어요."
+    ],
+    "so_what": [
+     "브랜드 본사는 관광객이 많은 상권의 매장을 홍보 쇼케이스로 보고 투자하는 흐름이 있을 수 있어요.",
+     "도시 전용 디자인을 넣은 맞춤 제작은 매장에서만 살 수 있는 상품으로 방문 이유를 만드는 방법이 될 수 있어요."
+    ],
+    "extra": "리노 페티노는 2025년 8월부터 Euronext Growth Milan에 상장한 푸유아 지역 기업이에요. 현재 35개 매장망에 Carpisa 9개, Yamamay 9개, Mango 8개를 열었고 아디다스 매장 3곳은 새 배치로 단장했어요. 2027년에는 영업 총괄 책임자(CSO)를 새로 들이고, 도매 사업을 더 키울 계획이에요.",
+    "figure": null,
+    "terms": [
+     {
+      "term": "Euronext Growth Mila",
+      "meaning": "밀라노 증권시장에서 중소·성장 기업이 주로 상장하는 시장이에요."
+     },
+     {
+      "term": "도매(홀세일)",
+      "meaning": "브랜드나 업체가 다른 매장에 물건을 넘겨 파는 방식이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-19T07:52:21Z",
+   "why": "아디다스의 새 매장 콘셉트를 현지 파트너와 확산하는 방식을 볼 수 있어요.",
+   "pick": 3
+  },
+  {
+   "id": "fashionunited_it-6418b08adf",
+   "title": "Paris fashion week uomo gennaio 2027: più sfilate, meno presentazioni",
+   "url": "https://fashionunited.it/news/moda/paris-fashion-week-uomo-gennaio-2027-piu-sfilate-meno-presentazioni/2026121832597",
+   "source": "feed",
+   "region": "global",
+   "outlet": "FashionUnited (IT)",
+   "cat": "market",
+   "headline": "파리 남성복 패션위크 2027년 1월 잠정 일정…쇼 39개·프레젠테이션 29개",
+   "tag": "패션위크",
+   "detail": {
+    "points": [
+     "프랑스 오트쿠튀르·패션연맹이 2027 F/W 파리 남성복 위크 잠정 일정을 공개했어요.",
+     "1월 19~24일 열리며 쇼는 지난 6월보다 6개 늘고 프레젠테이션은 8개 줄었어요.",
+     "경영난을 겪는 독립 브랜드 여럿이 빠졌고, 에르메스 첫 그레이스 웨일스 보너 쇼가 주목돼요."
+    ],
+    "so_what": [
+     "쇼 중심으로 돌아가는 흐름이라, 소규모 브랜드는 쇼 대신 프레젠테이션을 고를 때 비용 부담이 더 커질 수 있어요.",
+     "독립 브랜드의 불참이 재무 악화와 이어진다는 보도라, 해외 거래처의 재무 상태를 살필 필요가 있을 수 있어요."
+    ],
+    "extra": "일정은 잠정안이에요. 원문은 올 1월보다 쇼가 4개 늘고 프레젠테이션이 2개 줄었다고 전해요. 참가 68개 브랜드 중 프랑스 브랜드는 18개(26.5%)예요.",
+    "figure": {
+     "type": "bars",
+     "title": "2027 F/W 파리 남성복 위크 잠정 일정",
+     "unit": "개",
+     "bars": [
+      {
+       "label": "쇼",
+       "value": 39
+      },
+      {
+       "label": "프레젠테이션",
+       "value": 29
+      }
+     ]
+    },
+    "terms": []
+   },
+   "collected_at": "2026-12-19T07:52:21Z",
+   "why": "해외 남성복 시즌 일정과 쇼 형식 변화를 미리 파악할 수 있어요.",
+   "pick": 3
+  },
+  {
+   "id": "gnews-950301b7db",
+   "title": "Lunetterie italienne: la filière mise la diversification de ses exportations face aux incertitudes douanières",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdzFNVmh2Z3dfSElmcGcxMXk1aHZpc3BYZ0NPRGEtcXdwVjV2T0hzWXZPUS1WUkh4QjhZSHRLLURhb3h2bzNJMUZyc1NnMEJhTXl2MzdSSE5OQ3ExZjlocUwtRjlzdWFNWVl0VlFNQ2JhbjQzYzZiaEVhdVFVOUFJZHJOSGxta3lLdTdPMlpMbDFKSk1EZjJyOEFrOVNpajY0VVZaRmxnRkZHWHNPQ1hFSzJsZmZnbzhsTDFmMnNLLXFlcGk2WXRaVG5MTmhHc3VNTnpZdDZScGhzQkJFV2RWNUhDQ2tGcEdPcEhnXw?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (FR)",
+   "cat": "material",
+   "headline": "이탈리아 안경업계, 관세 불확실성에 수출처 다변화",
+   "tag": "관세",
+   "detail": {
+    "points": [
+     "FashionNetwork 프랑스판은 이탈리아 안경업계가 관세 불확실성에 맞서 수출처를 다변화하는 데 힘쓰고 있다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-19T07:52:21Z",
+   "why": "관세 리스크에 수출 시장을 넓히는 대응 방식을 참고할 수 있어요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-1619b507e9",
+   "title": "L'export di orologi svizzeri continua la sua crescita a novembre",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOXVzZ3FCZFVzbEJvbFp5eGpzR0RZOV9zbnh3MHlUM0FwT1pQUk9QTk5ES1EyVmttWG93WE5YZEx6Wi12MnZ3QTg5eVZSNTRDa3kxd0huMFJoSFg4TzVGMWhsTU50b2xhaE5ZWGFsaHdnVVp2WkxzNjJXblNtS2FtdTc1LU9TQ0hrcFpNVVJQd3daQ2w3TWg4eEdfUWUtYWx4NFVTX1hQbzBYaFBVRHBMVDZR?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (IT)",
+   "cat": "market",
+   "headline": "스위스 시계 수출, 11월에도 증가세 이어가",
+   "tag": "수출",
+   "detail": {
+    "points": [
+     "FashionNetwork 이탈리아판은 스위스 시계 수출이 11월에도 성장세를 이어갔다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-19T07:52:21Z",
+   "why": "시계 등 하드 럭셔리 수요 흐름을 가늠할 수 있는 지표예요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-fb7bafa575",
+   "title": "The Good Life nomme Stéphane Bréhier à la tête de sa rédaction",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNajZJOG9qb1ZKdW4wYnRfQ281U2lXMVRVbTFOWm9pS3luRW5GYjFfVHV5OXJLMmVsa1RsSGlXbzRMWE92WWZoUmpaT2FBck5zZEdOWDdaS3N2OWpiTnByems4WkhuZ3VKNlZtSlBveEZmcDc3R0VSR1JzN2ZUY013ejBrYjk0MEU0RjFIRGhvd2ZEVTN5TDVQajJjNFpNWk5vbHltOFFNQnpZY05vVkc4?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (FR)",
+   "cat": "people",
+   "headline": "더 굿 라이프, 스테판 브레이에를 편집 총괄에 선임",
+   "tag": "인사",
+   "detail": {
+    "points": [
+     "FashionNetwork(FR)는 The Good Life가 Stéphane Bréhier를 편집팀 수장으로 임명했다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-19T07:52:21Z",
+   "why": "해외 라이프스타일 매체의 편집 책임자 변화를 알아둘 만해요.",
    "brief": true
   }
  ]
