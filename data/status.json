@@ -1,20 +1,20 @@
 {
- "last_run": "2026-12-18T20:30:55Z",
+ "last_run": "2026-12-19T01:16:29Z",
  "sources": {
   "feeds": {
-   "fetched": 38,
+   "fetched": 30,
    "outlets": {
     "WWD": {
      "fetched": 5
     },
     "Glossy": {
-     "fetched": 3
+     "fetched": 1
     },
     "Fashionista": {
      "fetched": 5
     },
     "Vogue Business": {
-     "fetched": 3,
+     "fetched": 0,
      "before_filter": 25
     },
     "Pambianco (IT)": {
@@ -22,20 +22,20 @@
     },
     "FashionUnited (IT)": {
      "fetched": 5,
-     "before_filter": 7
+     "before_filter": 20
     },
     "Il Sole 24 Ore (IT)": {
-     "fetched": 1
+     "fetched": 0
     },
     "Hypebeast": {
-     "fetched": 4,
-     "before_filter": 17
+     "fetched": 3,
+     "before_filter": 16
     },
     "한국섬유신문": {
      "fetched": 8
     },
     "보그코리아": {
-     "fetched": 1,
+     "fetched": 0,
      "before_filter": 8
     },
     "W코리아": {
@@ -44,7 +44,7 @@
     },
     "바자코리아": {
      "fetched": 0,
-     "before_filter": 14
+     "before_filter": 10
     }
    },
    "kept": 6
@@ -60,10 +60,10 @@
     },
     "아이즈매거진": {
      "fetched": 0,
-     "before_filter": 7
+     "before_filter": 6
     }
    },
-   "kept": 1
+   "kept": 0
   },
   "gnews": {
    "fetched": 23,
@@ -84,18 +84,18 @@
      "fetched": 6
     }
    },
-   "kept": 3
+   "kept": 4
   }
  },
  "run": {
-  "candidates": 67,
-  "ad_filtered": 67,
+  "candidates": 59,
+  "ad_filtered": 59,
   "new": 25,
-  "labeled": 18,
-  "deferred": 8,
+  "labeled": 17,
+  "deferred": 7,
   "added": 10,
-  "total": 168,
-  "skip_memory": 219,
+  "total": 178,
+  "skip_memory": 218,
   "usage": {
    "classify_calls": 1,
    "detail_items": 10,
@@ -103,28 +103,18 @@
    "web_fetches": 0,
    "by_model": {
     "claude-opus-5-5": {
-     "input_tokens": 15445,
-     "output_tokens": 5870
+     "input_tokens": 15297,
+     "output_tokens": 4901
     },
     "claude-sonnet-5-5": {
-     "input_tokens": 82026,
-     "output_tokens": 9556
+     "input_tokens": 71610,
+     "output_tokens": 8651
     }
    },
-   "cost_usd": 0.5053
+   "cost_usd": 0.4563
   }
  },
  "detail_calls": [
-  "2026-12-17T22:02:20Z",
-  "2026-12-17T22:02:20Z",
-  "2026-12-17T22:02:20Z",
-  "2026-12-17T22:02:20Z",
-  "2026-12-17T22:02:20Z",
-  "2026-12-17T22:02:20Z",
-  "2026-12-17T22:02:20Z",
-  "2026-12-17T22:02:20Z",
-  "2026-12-17T22:02:20Z",
-  "2026-12-17T22:02:20Z",
   "2026-12-18T01:29:43Z",
   "2026-12-18T01:29:43Z",
   "2026-12-18T01:29:43Z",
@@ -164,29 +154,19 @@
   "2026-12-18T20:30:55Z",
   "2026-12-18T20:30:55Z",
   "2026-12-18T20:30:55Z",
-  "2026-12-18T20:30:55Z"
+  "2026-12-18T20:30:55Z",
+  "2026-12-19T01:16:29Z",
+  "2026-12-19T01:16:29Z",
+  "2026-12-19T01:16:29Z",
+  "2026-12-19T01:16:29Z",
+  "2026-12-19T01:16:29Z",
+  "2026-12-19T01:16:29Z",
+  "2026-12-19T01:16:29Z",
+  "2026-12-19T01:16:29Z",
+  "2026-12-19T01:16:29Z",
+  "2026-12-19T01:16:29Z"
  ],
  "usage_24h": [
-  {
-   "at": "2026-12-17T22:02:20Z",
-   "usage": {
-    "classify_calls": 1,
-    "detail_items": 10,
-    "api_requests": 11,
-    "web_fetches": 0,
-    "by_model": {
-     "claude-opus-5-5": {
-      "input_tokens": 14101,
-      "output_tokens": 5170
-     },
-     "claude-sonnet-5-5": {
-      "input_tokens": 69480,
-      "output_tokens": 8520
-     }
-    },
-    "cost_usd": 0.4482
-   }
-  },
   {
    "at": "2026-12-18T01:29:43Z",
    "usage": {
@@ -265,6 +245,26 @@
      }
     },
     "cost_usd": 0.5053
+   }
+  },
+  {
+   "at": "2026-12-19T01:16:29Z",
+   "usage": {
+    "classify_calls": 1,
+    "detail_items": 10,
+    "api_requests": 11,
+    "web_fetches": 0,
+    "by_model": {
+     "claude-opus-5-5": {
+      "input_tokens": 15297,
+      "output_tokens": 4901
+     },
+     "claude-sonnet-5-5": {
+      "input_tokens": 71610,
+      "output_tokens": 8651
+     }
+    },
+    "cost_usd": 0.4563
    }
   }
  ]
