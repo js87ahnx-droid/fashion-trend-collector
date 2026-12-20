@@ -2,282 +2,6 @@
  "schema": 2,
  "items": [
   {
-   "id": "kr-fashionbiz-231802",
-   "title": "[해외리포트] 디지털 제품 여권(DPP) 발표 눈앞··· 패션업계 챌린지는?",
-   "url": "https://fashionbiz.co.kr/article/231802",
-   "source": "krsite",
-   "region": "kr",
-   "outlet": "패션비즈",
-   "cat": "material",
-   "headline": "EU 디지털 제품 여권, 섬유·의류는 2027년 채택 목표",
-   "tag": "규제",
-   "detail": {
-    "points": [
-     "EU가 에코디자인 규정(ESPR)으로 제품 이력을 디지털로 남기는 DPP를 세계 최초로 법제화했어요.",
-     "배터리는 2027년 2월, 섬유·의류는 2027년 4분기 채택이 목표이고 세부 요건은 따로 정해져요.",
-     "공급망 파악, 데이터 신뢰성, 라벨 내구성, 중소 브랜드 비용 부담이 패션업계의 큰 과제예요."
-    ],
-    "so_what": [
-     "EU로 수출하거나 EU 바이어와 거래하는 회사는 소재·공급업체 데이터를 미리 정리해 두는 편이 좋을 수 있어요.",
-     "원단을 바꾸면 사양서와 증빙 서류까지 함께 고쳐야 해서, 기획·MD 단계의 정보 관리 체계가 중요해질 수 있어요.",
-     "QR이나 NFC 같은 태그는 세탁을 견뎌야 해서, 부자재 선택과 원가에 영향을 줄 수 있어요."
-    ],
-    "extra": "DPP는 원자재, 성분, 원산지, 수선, 재활용 정보를 담은 제품의 전자 이력서예요. 소비자는 제품 코드를 스캔해 정보를 볼 수 있어요. 2030년에는 EU 시장에 나오는 모든 제품으로 대상이 넓어질 예정이에요.",
-    "figure": {
-     "type": "flow",
-     "title": "DPP 적용 일정",
-     "steps": [
-      "2027.2 배터리 의무",
-      "2027 4분기 섬유 채택",
-      "2030 전 제품 대상"
-     ]
-    },
-    "terms": [
-     {
-      "term": "ESPR",
-      "meaning": "EU가 제품을 오래 쓰고 재활용하기 쉽게 만들도록 정한 에코디자인 규정이에요."
-     },
-     {
-      "term": "BOM",
-      "meaning": "제품 하나를 만드는 데 드는 원단·부자재 목록이에요."
-     },
-     {
-      "term": "SKU",
-      "meaning": "색상·사이즈까지 구분한 재고 관리 단위예요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-13T00:07:51Z",
-   "why": "EU 수출 브랜드는 제품 이력 데이터 관리를 미리 준비해야 해서 지금 확인할 필요가 있어요",
-   "pick": 7
-  },
-  {
-   "id": "pambianco-722ce6fdac",
-   "title": "Manteco riporta a valle il Panno Casentino. Investiti 8 milioni di euro",
-   "url": "https://www.pambianconews.com/2026/12/11/manteco-riporta-a-valle-il-panno-casentino-investiti-8-milioni-503181/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Pambianco (IT)",
-   "cat": "material",
-   "headline": "만테코, 카센티노 원단 전 공정 현지로 복귀…800만유로 투자",
-   "tag": "소싱",
-   "detail": {
-    "points": [
-     "토스카나 모직 업체 만테코가 2023년부터 약 800만유로를 투자했어요.",
-     "파노 카센티노 원단의 전 생산 공정을 카센티노 계곡으로 다시 모으기로 했어요.",
-     "생물다양성 보호와 지역 공동체 지원을 위한 새 활동도 시작해요."
-    ],
-    "so_what": [
-     "이탈리아 현지 생산과 지역 스토리를 앞세운 소재가 늘 수 있어요. 소재 소싱 때 원산지 이야기를 살펴볼 만해요."
-    ],
-    "extra": "원문 본문은 열리지 않아 요약 일부만 확인했어요. 세부 공정과 투자 내역은 확인하지 못했어요. 파노 카센티노는 토스카나 카센티노 지역의 전통 모직 원단이에요.",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-13T00:07:51Z",
-   "why": "이탈리아 원단사의 생산 현지화와 공급망 투자 흐름을 보여 줘 원단 소싱 판단에 참고할 만해요",
-   "pick": 5,
-   "buzz": true
-  },
-  {
-   "id": "ktnews-973649d852",
-   "title": "해브어웨일, 성수 넘어 더현대…성장 보폭 확대",
-   "url": "https://www.ktnews.com/news/articleView.html?idxno=150883",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "한국섬유신문",
-   "cat": "retail",
-   "headline": "위비스 해브어웨일, 더현대 서울 팝업으로 오프라인 확대",
-   "tag": "팝업",
-   "detail": {
-    "points": [
-     "위비스가 전개하는 해브어웨일이 온라인 경쟁력을 바탕으로 오프라인으로 넓혀가고 있어요.",
-     "12월 3일부터 9일까지 7일간 더현대 서울에서 팝업스토어를 열었어요.",
-     "2024년 서울에서 시작한 스몰 브랜드로, 가방·모자 같은 일상 아이템을 내놓아요."
-    ],
-    "so_what": [
-     "온라인에서 자리 잡은 신생 브랜드가 대형 백화점 팝업으로 고객과 직접 만나는 흐름을 볼 수 있어요.",
-     "국내외 고객이 함께 찾는 더현대 서울 같은 곳이 신진 브랜드의 시험 무대가 될 수 있어요."
-    ],
-    "extra": "원문 전체를 열지 못해 수집된 본문 범위만 정리했어요. 팝업 성과나 매출, 성수 매장 관련 내용은 확인하지 못했어요.",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-13T00:07:51Z",
-   "why": "온라인 출발 스몰 브랜드가 팝업으로 오프라인에 자리 잡는 경로를 볼 수 있어요",
-   "pick": 4,
-   "buzz": true
-  },
-  {
-   "id": "fashionunited_it-2c4084b974",
-   "title": "Boggi Milano vestirà la Fifa ai Mondiali femminili del 2027 in Brasile",
-   "url": "https://fashionunited.it/news/moda/boggi-milano-vestira-la-fifa-ai-mondiali-femminili-del-2027-in-brasile/2026121132499",
-   "source": "feed",
-   "region": "global",
-   "outlet": "FashionUnited (IT)",
-   "cat": "market",
-   "headline": "보기 밀라노, 2027 FIFA 여자 월드컵 공식 정장 맡는다",
-   "tag": "스폰서십",
-   "detail": {
-    "points": [
-     "보기 밀라노가 2027년 6~7월 브라질 FIFA 여자 월드컵의 공식 정장을 공급해요.",
-     "FIFA 운영 인력과 이사회의 남녀 정장 전체를 맡는 계약이에요.",
-     "대회 시작에 맞춰 캡슐 컬렉션도 내놓고 직영점, FIFA 스토어, 해외 리테일러에서 팔아요."
-    ],
-    "so_what": [
-     "스포츠 대회 공식 파트너로 정장 공급과 상품 판매를 함께 하는 방식은 국내 브랜드의 라이선스 협업에도 참고할 수 있어요.",
-     "FIFA는 패션 브랜드 제휴로 대회 이미지와 소비자 접점을 넓히려 해요. 스포츠 연계 마케팅 기회로 볼 수 있어요."
-    ],
-    "extra": "이번 건은 2025년에 맺은 4년짜리 계약의 일부예요. 보기 밀라노는 FIFA의 공식 정장 공급사이자 공식 라이선스 사업자로 활동해요. 현재 74개국 이상에서 매장 320개를 운영해요.",
-    "figure": {
-     "type": "flow",
-     "title": "보기 밀라노와 FIFA 계약 구조",
-     "steps": [
-      "2025 4년 계약",
-      "공식 정장 공급",
-      "캡슐 컬렉션 제작",
-      "대회 개막 판매"
-     ]
-    },
-    "terms": [
-     {
-      "term": "캡슐 컬렉션",
-      "meaning": "적은 품목으로 짧게 내놓는 한정 컬렉션이에요."
-     },
-     {
-      "term": "라이선시",
-      "meaning": "브랜드나 단체의 이름을 쓰고 상품을 만들어 팔 권리를 가진 회사예요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-13T00:07:51Z",
-   "why": "스포츠 빅이벤트 공식 의류 계약이 남성복 브랜드 인지도를 높이는 방식으로 참고할 만해요",
-   "pick": 3
-  },
-  {
-   "id": "pambianco-543cc75667",
-   "title": "Andrea Rosso nominato vicepresidente del consorzio Re.Crea",
-   "url": "https://www.pambianconews.com/2026/12/11/andrea-rosso-nominato-vicepresidente-del-consorzio-re-crea-503174/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Pambianco (IT)",
-   "cat": "material",
-   "headline": "OTB 안드레아 로소, Re.Crea 컨소시엄 부회장 선임",
-   "tag": "순환경제",
-   "detail": {
-    "points": [
-     "안드레아 로소가 Re.Crea 컨소시엄의 새 부회장이 됐어요.",
-     "그는 2025년부터 OTB 그룹의 지속가능성 앰배서더를 맡고 있어요.",
-     "OTB에서 지속가능성 전략 실행 지원, 교육, 소재·가공 혁신 프로젝트를 담당해요."
-    ],
-    "so_what": [],
-    "extra": "원문 접속이 막혀 일부만 확인했어요. Re.Crea의 성격과 선임 시점의 세부 내용은 확인하지 못해 적지 않았어요. OTB는 디젤, 메종 마르지엘라 등을 거느린 이탈리아 그룹이에요.",
-    "figure": null,
-    "terms": [
-     {
-      "term": "컨소시엄",
-      "meaning": "여러 기업이나 기관이 공동 목적을 위해 만든 협력 단체예요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-13T00:07:51Z",
-   "why": "유럽 패션 재활용 컨소시엄 체계가 국내 폐의류 논의에 참고가 돼요",
-   "pick": 2,
-   "buzz": true
-  },
-  {
-   "id": "wkorea-33b2d2f50e",
-   "title": "패션이 문학을 읽는 방식",
-   "url": "https://www.wkorea.com/2026/12/13/%ed%8c%a8%ec%85%98%ec%9d%b4-%eb%ac%b8%ed%95%99%ec%9d%84-%ec%9d%bd%eb%8a%94-%eb%b0%a9%ec%8b%9d/",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "W코리아",
-   "cat": "market",
-   "headline": "발렌티노 등 패션 브랜드, 문학과 손잡는 사례 늘어",
-   "tag": "트렌드",
-   "detail": {
-    "points": [
-     "W코리아는 패션이 문학과 맺는 관계가 한층 풍성해지고 있다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-13T00:07:51Z",
-   "why": "책·문학을 활용한 브랜드 커뮤니케이션 흐름을 참고할 수 있어요",
-   "brief": true
-  },
-  {
-   "id": "gnews-1a540409f1",
-   "title": "Les ventes de Rent the Runway progressent de 7%, l'entreprise nomme un nouveau directeur technique",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVjYtNW9BM0ItQVF3UVlCb21LdDdrMG5NdTdpTVhkQXkxaHd3OHdsaXhuOXAwYS0zRDFWYVBmVURqamI5cVZKZkl6OEIzSEJ4bEo4M1lNbDhwSEtYeVFRdXdMd2xGSXRjYWsxOEpRYlllU0JCRjZRU29rbFluT2UyeDQyNzItcld5cUxGZVpvUmVQM2JFVnJQYjlyY0gydFk4X29vT3ZsNXFkN0otR1NKWnl2QzNzZWtZd3REbXc2NDFBRU92MFlETm1qNU1UdFczZ3BaZ05USzkzNkVr?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (FR)",
-   "cat": "brand",
-   "headline": "렌트 더 런웨이 매출 7% 늘고 새 CTO 선임",
-   "tag": "실적",
-   "detail": {
-    "points": [
-     "Rent the Runway의 매출이 7% 늘었고, 회사가 새 최고기술책임자(CTO)를 선임했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-13T00:07:51Z",
-   "why": "의류 렌털 사업 모델의 성장세를 확인할 수 있어요",
-   "brief": true
-  },
-  {
-   "id": "gnews-a01c3a8ba5",
-   "title": "Ferragamo punta sull’alta profumeria con Interparfums e celebra 20 anni negli orologi con Timex",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWFI3SUN1aDFxNDNKenFNb1hEdXd0Y2prQ1owZEVjcGlISFlSNVhrc3dXN2VJdVZFSU1acDc3VVBVOHZmZnliUW9Jc2FMQk51MTFVUGtLek9aY3h1OWJKTmVrdkVpNDRtVjNhODJkLVFOSXk0a0JYM1dKT0dqMHc0Nng4cEZudll6SEhkY0ZtV1F4VmtsTG5NYjRTU1d4aGtMUi0tNVl2VHdOSHdvZGR6eE0tcDg2ak14UzRGUzRCSjk1ZFRmcS1WaEYxM3RqREZ1ZTliWl9GSjVpM2s?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (IT)",
-   "cat": "brand",
-   "headline": "페라가모, 인터파르팡과 하이엔드 향수 강화…타이멕스와 시계 20년",
-   "tag": "라이선스",
-   "detail": {
-    "points": [
-     "FashionNetwork 이탈리아판은 페라가모가 인터파르팡과 고급 향수에 힘을 싣고, 타이멕스와 시계 20년을 기념한다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-13T00:07:51Z",
-   "why": "명품 브랜드의 향수·시계 라이선스 확장 전략을 참고할 수 있어요",
-   "brief": true
-  },
-  {
-   "id": "gnews-a4316f359c",
-   "title": "‘아스티에 드 빌라트’, 신세계백화점 강남점 오픈",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aVTBnaEtFZFZLSmoyWXdGUVpBUDVnTFhOZjJyNmZQczB0ZGVyem1tdktVQjI4S3JGb2FabWJudm1qdnVYMjJuSkUtRHUzd245SWRZZThyaGRNR0dZaXgzRHRuUmN6SnlwRW82VWlvVkJQNVJwT3c?oc=5",
-   "source": "gnews",
-   "region": "kr",
-   "outlet": "어패럴뉴스",
-   "cat": "retail",
-   "headline": "아스티에 드 빌라트, 신세계백화점 강남점 매장 연다",
-   "tag": "입점",
-   "detail": {
-    "points": [
-     "어패럴뉴스는 아스티에 드 빌라트가 신세계백화점 강남점에 문을 열었다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-13T00:07:51Z",
-   "why": "백화점이 리빙·라이프스타일 수입 브랜드를 늘리는 흐름을 볼 수 있어요",
-   "brief": true
-  },
-  {
    "id": "hypebeast-4b7b3bd749",
    "title": "Willo Perron Designs sacai's Relocated LANDMARK Store in Hong Kong",
    "url": "https://hypebeast.com/2026/12/willo-perron-designs-sacai-relocated-landmark-store-hong-kong",
@@ -6540,6 +6264,55 @@
    },
    "collected_at": "2026-12-19T23:00:16Z",
    "why": "국내 최대 패션 기업의 임원 인사라, 내년 조직·사업 방향을 가늠해 볼 수 있어요",
+   "brief": true
+  },
+  {
+   "id": "wwd-14e04cee5d",
+   "title": "Debi Mazar Fronts Taller Marmo’s Holiday Campaign",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/debi-mazar-taller-marmos-holiday-pre-spring-campaign-1239505694/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "WWD",
+   "cat": "market",
+   "headline": "탈레르 마르모, 배우 데비 마자르 앞세워 2027 프리스프링 캠페인",
+   "tag": "캠페인",
+   "detail": {
+    "points": [
+     "탈레르 마르모가 배우 데비 마자르를 모델로 내세운 홀리데이 캠페인을 공개했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "배우 데비 마자르가 화려하고 축제 분위기를 내세우는 탈레르 마르모의 2027 프리스프링 캠페인에 등장해요."
+    }
+   },
+   "collected_at": "2026-12-20T04:56:53Z",
+   "why": "중소 럭셔리 브랜드가 중견 배우를 모델로 쓰는 사례로, 연말 시즌 모델 발탁 전략을 짤 때 참고할 만해요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-c67576cb94",
+   "title": "인터파크, 3분기 매출 8,021억∙∙∙영업적자폭 감소",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WVVE4czRnR0t6TDZMSmtnaEk4SlJ6Q0JsTlFqVFk0alNBLWg2TkJncktqbzM3V29zbThPOWt6VWoyRjEySmNYNGpDM0xUcHFNamxjR2ZjU2R2WVJkSkN2T1FybXFBd3c0UG9iNG9fTUVISVpXeUE?oc=5",
+   "source": "gnews",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "brand",
+   "headline": "인터파크, 3분기 매출 8,021억…영업적자 폭 줄여",
+   "tag": "실적",
+   "detail": {
+    "points": [
+     "어패럴뉴스는 인터파크가 3분기 매출 8,021억을 냈고 영업적자 폭이 줄었다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-20T04:56:53Z",
+   "why": "커머스 플랫폼의 수익성 흐름을 보여 줘서 온라인 유통 채널 전략을 짤 때 참고할 수 있어요.",
    "brief": true
   }
  ]
