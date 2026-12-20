@@ -1847,7 +1847,9 @@
    },
    "collected_at": "2026-12-16T19:55:19Z",
    "why": "SPA와 럭셔리의 힘의 균형이 바뀌는 흐름을 보여 주는 소식이에요",
-   "brief": true
+   "brief": true,
+   "superseded_by": "fashionunited_it-e499523560",
+   "superseded_at": "2026-12-20T21:34:34Z"
   },
   {
    "id": "gnews-b01646ea89",
@@ -6526,6 +6528,205 @@
    },
    "collected_at": "2026-12-20T17:19:48Z",
    "why": "뷰티 브랜드가 약국이라는 새 판매 채널로 넓혀 가는 흐름을 볼 수 있어요.",
+   "brief": true
+  },
+  {
+   "id": "fashionunited_it-e499523560",
+   "title": "Inditex supera LVMH per valore di mercato con metà dei ricavi",
+   "url": "https://fashionunited.it/news/business/inditex-supera-lvmh-per-valore-di-mercato-con-la-meta-del-fatturato/2026122032599",
+   "source": "feed",
+   "region": "global",
+   "outlet": "FashionUnited (IT)",
+   "cat": "brand",
+   "headline": "인디텍스, 매출 절반으로 LVMH 시가총액 앞질러",
+   "tag": "시가총액",
+   "detail": {
+    "points": [
+     "12월 18일 종가 기준 인디텍스 시총이 196.56B달러로 LVMH 193.11B달러를 넘었어요.",
+     "LVMH 매출은 80.81B유로로 인디텍스 39.86B유로의 두 배 이상이에요.",
+     "LVMH 주가는 올해 42.9% 내렸고, 인디텍스 주가는 5% 올랐어요."
+    ],
+    "so_what": [
+     "명품은 중국 수요 둔화로 흔들린 반면 가성비·운영 효율을 갖춘 업체가 시장에서 높게 평가받는다고 볼 수 있어요.",
+     "인디텍스는 올해 1~9월 매출이 8.4% 늘어 성장세가 뚜렷해요. 규모와 속도를 앞세운 SPA 전략의 힘을 다시 확인할 수 있어요."
+    ],
+    "extra": "LVMH의 순이익은 여전히 인디텍스보다 75% 많아요. 다만 최근 회계연도 순이익은 인디텍스가 6% 늘고 LVMH가 13% 줄었어요. 인디텍스가 LVMH보다 높게 평가된 것은 2017년 4월 이후 처음이에요.",
+    "figure": {
+     "type": "bars",
+     "title": "시가총액 (2026.12.18 종가)",
+     "unit": "십억 달러",
+     "bars": [
+      {
+       "label": "인디텍스",
+       "value": 196.56
+      },
+      {
+       "label": "LVMH",
+       "value": 193.11
+      },
+      {
+       "label": "TJX",
+       "value": 153.2
+      },
+      {
+       "label": "Fast Retailing",
+       "value": 145.1
+      },
+      {
+       "label": "에르메스",
+       "value": 130.9
+      }
+     ]
+    },
+    "terms": [
+     {
+      "term": "시가총액",
+      "meaning": "주가에 발행 주식 수를 곱한, 시장이 매긴 회사의 전체 가치예요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-20T21:34:34Z",
+   "why": "패스트패션이 럭셔리보다 높게 평가받는 흐름이라 사업 방향을 잡을 때 참고할 만해요",
+   "pick": 7,
+   "buzz": true,
+   "replaces": "gnews-e9752ea8a7"
+  },
+  {
+   "id": "gnews-5965ffb348",
+   "title": "Commerce : un dernier samedi avant Noël noir",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTFI3OFU0cXNsRmxEVnVrbWtwb25FS3ZsVG91SVB0UUl0dDJaaDlxeHVZQi1iMzcxamVkYU90RU1tZW5FUHN3d21hdmNSMEJCN3d3b3NqQnlSREoxekRyUlNBbWZXbTZzUHM3dFRPcjg3R1QyQXl2RlBSamFWem5tbGlCOVRTbzFTcllTQkxDcWhjSkJF?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (FR)",
+   "cat": "retail",
+   "headline": "프랑스 유통, 성탄 전 마지막 토요일 암울",
+   "tag": "연말상권",
+   "detail": {
+    "points": [
+     "FashionNetwork(FR)는 성탄절 전 마지막 토요일, 프랑스 상업 분위기가 어두웠다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-20T21:34:34Z",
+   "why": "유럽 연말 오프라인 소비가 얼마나 약한지 보여 주는 신호라 살펴볼 만해요",
+   "brief": true
+  },
+  {
+   "id": "gnews-bf9c0f461c",
+   "title": "Réorganisation de LVMH: des dérogations obtenues auprès de l'AMF",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSlFzYWI5aTdzT0FXMjYtZUJwb3dZZHViNlRWOVdUZjFnVklVd1Z2RnRLUHZFb3hRS2ZKYmVJOW5Oak5VRHdGV3RLQTl0aDhUVlRVSk9QRmZDZFdXTU9wZXFwVTlQNTM3MERnQ0RXNFZCcXcyNmZwT3N2R0NNX1NtbTFCX3phdnZaeWc2aWUxdVdpZ01lb3hzS0gtMVlTZUpaYnR4MHdtWG1aVnBXOFBVdA?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (FR)",
+   "cat": "brand",
+   "headline": "LVMH 조직 개편, 프랑스 금융당국 예외 승인",
+   "tag": "지배구조",
+   "detail": {
+    "points": [
+     "FashionNetwork(프랑스판)는 LVMH가 조직 개편과 관련해 프랑스 금융시장청(AMF)으로부터 예외(면제) 승인을 받았다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-20T21:34:34Z",
+   "why": "세계 최대 럭셔리 그룹의 구조 변화라 글로벌 럭셔리 판도를 볼 때 참고할 만해요",
+   "brief": true
+  },
+  {
+   "id": "gnews-cb8767e9fd",
+   "title": "한성에프아이, 내년에도 공격적인 사업 확장",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SMjJoNm4zT2F2ellkcFpnMmxGcUt1RmZmQTc1R2NuTEtpX28xV05RdlF3M0JpOHVMTnNVMlowN0RVVDdCbDNBeEFCVmlpRzg3dm5iYVpxc19wS2xhOXU3Z0JxdExNdw?oc=5",
+   "source": "gnews",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "brand",
+   "headline": "한성에프아이, 내년에도 공격적으로 사업 넓힌다",
+   "tag": "사업전략",
+   "detail": {
+    "points": [
+     "어패럴뉴스는 한성에프아이가 내년에도 공격적으로 사업을 확장한다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-20T21:34:34Z",
+   "why": "국내 중견 패션사의 내년 확장 계획이라 경쟁사 동향으로 볼 만해요",
+   "brief": true
+  },
+  {
+   "id": "gnews-dcdf238ae3",
+   "title": "겨울 아우터 판매 부진…캐주얼은 경량 아우터로 '선방'",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtRDRBM1V3VW52bnR5MlVHdl9CSTkzdGlfdnc5ZXduZDlDQjdRWXZSY1JGbUZVZFNaVXA4OEFOU3N6M1hQTzFJMUtqdEY0VHM1bVdsNmplQVZlRklYN1I5NDVTRWlNaWxHQlRqVDhnQW43UEQxTUE?oc=5",
+   "source": "gnews",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "market",
+   "headline": "겨울 아우터 판매 부진…캐주얼은 경량 아우터로 선방",
+   "tag": "판매동향",
+   "detail": {
+    "points": [
+     "어패럴뉴스는 겨울 아우터 판매가 부진한 가운데 캐주얼 부문은 경량 아우터로 선방했다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-20T21:34:34Z",
+   "why": "이번 겨울 아우터가 얼마나 팔리는지 보여 줘서 물량·리오더 판단에 바로 쓸 수 있어요",
+   "brief": true
+  },
+  {
+   "id": "gnews-537eb164be",
+   "title": "피플발란스, 펨테크 언더웨어 '스란' 런칭",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRkllVVpoWlZ3VEZRMkpLcGM4WGpOWTRSaHFKeGQ1ZVNrT1BoWkZBM2J5M3V2RHVnLU4wNVE5eHZxLXJGTFdGdndLR1hyZ1gwNXNza2NmU2wyVlRDODhzb0V4eVFYb1BmSXdtLXFFREdfNFVsc0pvd2R6ckVNQmlXcnQxUHA1ZmRuLVFrYWhBS1YwUzFuTzEtYXRCWW1Fdw?oc=5",
+   "source": "gnews",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "brand",
+   "headline": "피플발란스, 펨테크 언더웨어 '스란' 런칭",
+   "tag": "론칭",
+   "detail": {
+    "points": [
+     "어패럴뉴스는 피플발란스가 펨테크 언더웨어 '스란'을 런칭했다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-20T21:34:34Z",
+   "why": "펨테크 언더웨어라는 새 영역에 국내 브랜드가 들어와 이너웨어 기획에 참고할 만해요",
+   "brief": true
+  },
+  {
+   "id": "gnews-cdc5c22c7b",
+   "title": "네이버, 패션 전용 물류센터 가동…타 플랫폼 주문도 '네이버 물류'로",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FMDR4ZU5pTldpcU52YVdUQUNJMVB4TzQ4M2NMcVZQUDNabTlBdFlVb1MwZ2hJQkxLTU9SMTRaOTZvUjJ1a0o2SE9lRU1aVG0tVzVrcG0xZjB4d2F0WVR1cmRvYTYzTWs1aGd4eENtOG5pSHdSdlE?oc=5",
+   "source": "gnews",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "retail",
+   "headline": "네이버, 패션 전용 물류센터 가동…다른 플랫폼 주문도 처리",
+   "tag": "물류",
+   "detail": {
+    "points": [
+     "어패럴뉴스는 네이버가 패션 전용 물류센터를 가동했고, 다른 플랫폼 주문도 '네이버 물류'로 처리한다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-20T21:34:34Z",
+   "why": "패션 브랜드가 쓸 수 있는 물류 선택지가 늘어 온라인 배송 전략을 다시 볼 만해요",
    "brief": true
   }
  ]
