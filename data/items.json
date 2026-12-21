@@ -2,300 +2,6 @@
  "schema": 2,
  "items": [
   {
-   "id": "wwd-71374e4e5b",
-   "title": "Holiday Shoppers Are Spending—Just Not Where Brands Expect",
-   "url": "https://wwd.com/sourcing-journal/industry-news/ccia-shoppers-are-spending-just-not-where-brands-expect-1239492021/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "WWD",
-   "cat": "market",
-   "headline": "연말 쇼핑객, 지출은 이어가지만 브랜드 충성도는 약해져",
-   "tag": "소비동향",
-   "detail": {
-    "points": [
-     "물가에 지친 소비자가 특정 매장·브랜드에 대한 충성도를 내려놓고 있어요.",
-     "오프라인 매장과 온라인을 오가며 가격을 비교하는 쇼핑이 늘고 있어요.",
-     "중고·리세일 플랫폼으로 몰리는 소비자도 늘고 있어요."
-    ],
-    "so_what": [
-     "연말에도 소비는 이어지지만 단골 기대는 위험할 수 있어요. 가격 비교 환경에서 선택받을 이유를 점검해 볼 만해요.",
-     "오프라인·온라인 가격과 프로모션이 어긋나지 않는지 살펴볼 필요가 있어요.",
-     "중고·리세일이 경쟁 상대가 될 수 있어서 자체 리세일 같은 대응도 검토해 볼 수 있어요."
-    ],
-    "extra": "원문 전문은 유료 접근 제한으로 읽지 못했어요. 수집된 요약만 바탕으로 정리해서 구체적인 수치와 조사 기관은 확인하지 못했어요.",
-    "figure": null,
-    "terms": [
-     {
-      "term": "리세일",
-      "meaning": "한번 쓴 상품을 다시 되파는 중고 거래를 말해요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-14T13:53:36Z",
-   "why": "매장·온라인 가격 비교와 중고 플랫폼 이동이 뚜렷해 연말·시즌 가격 전략에 참고가 돼요",
-   "pick": 6
-  },
-  {
-   "id": "pambianco-7f1695ea71",
-   "title": "Moda italiana ancora in calo a 91,2 miliardi (-1,8%), ma argina il segno meno. Export fermo",
-   "url": "https://www.pambianconews.com/2026/12/14/moda-italiana-ancora-in-calo-a-912-miliardi-18-ma-argina-il-segno-meno-export-fermo-503269/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Pambianco (IT)",
-   "cat": "market",
-   "headline": "이탈리아 패션산업 올해 매출 912억유로 전망…1.8% 감소",
-   "tag": "산업동향",
-   "detail": {
-    "points": [
-     "이탈리아 패션산업의 2026년 매출이 912억유로로 마감할 전망이에요.",
-     "2025년 929억유로보다 1.8% 줄어드는 수준이에요.",
-     "이탈리아 패션협회(CNMI)가 밀라노 패션위크 기자회견에서 전망을 밝혔어요."
-    ],
-    "so_what": [
-     "이탈리아 패션 시장이 약세라, 이탈리아 소싱·협업 브랜드의 가격이나 물량 협상에 영향이 있을 수 있어요."
-    ],
-    "extra": "기사 제목은 감소세가 이어지지만 낙폭은 제한적이고 수출은 정체라고 전해요. 본문을 전부 읽지 못해 수출·고용 등 세부 수치는 확인하지 못했어요.",
-    "figure": {
-     "type": "bars",
-     "title": "이탈리아 패션산업 매출",
-     "unit": "십억유로",
-     "bars": [
-      {
-       "label": "2025년",
-       "value": 92.9
-      },
-      {
-       "label": "2026년(전망)",
-       "value": 91.2
-      }
-     ]
-    },
-    "terms": []
-   },
-   "collected_at": "2026-12-14T13:53:36Z",
-   "why": "럭셔리 생산 거점 이탈리아의 역성장은 글로벌 명품 경기와 소싱 환경을 보여 주는 지표예요",
-   "pick": 6,
-   "buzz": true
-  },
-  {
-   "id": "glossy-327b45105c",
-   "title": "Glossy 50 2026: The people who shaped fashion and beauty this year",
-   "url": "https://www.glossy.co/announcement/glossy-50-2026-the-people-who-shaped-fashion-and-beauty-this-year/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Glossy",
-   "cat": "people",
-   "headline": "글로시 50 2026: 10주년, 패션·뷰티 영향력 인물 선정",
-   "tag": "인물",
-   "detail": {
-    "points": [
-     "글로시가 10주년을 맞아 2026년 '글로시 50' 명단을 발표했어요.",
-     "인물은 13개 주제로 나뉘고, 향수·액티브웨어·Z세대·럭셔리 등이 들어가요.",
-     "소비자 안목 상승, 소셜커머스 확산, AI, 크리에이터 마케팅 변화가 공통 흐름이에요."
-    ],
-    "so_what": [
-     "향수, 액티브웨어, Z세대처럼 올해 주목받은 분야를 우리 브랜드 기획과 비교해 볼 수 있어요.",
-     "소셜커머스와 크리에이터 마케팅이 달라지는 흐름은 마케팅 예산과 채널 전략을 점검할 근거가 될 수 있어요."
-    ],
-    "extra": "글로시는 패션·뷰티 업계 전문 매체예요. 이번 글은 소개 페이지라서 선정된 개별 인물 이름은 담겨 있지 않고, 각 주제별 페이지에서 확인할 수 있어요.",
-    "figure": null,
-    "terms": [
-     {
-      "term": "소셜커머스",
-      "meaning": "SNS 안에서 상품을 보고 바로 사는 방식의 쇼핑이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-14T13:53:36Z",
-   "why": "올해 브랜드 마케팅과 럭셔리 흐름을 이끈 인물을 한눈에 볼 수 있어 내년 기획에 참고가 돼요",
-   "pick": 4
-  },
-  {
-   "id": "kr-fashionn-63480",
-   "title": "베이프, 블랙핑크 리사의 ‘Alter Ego’ 세계관 스트릿으로! 협업 캡슐 컬렉션 전개",
-   "url": "https://www.fashionn.com/board/read_new.php?table=1006&number=63480",
-   "source": "krsite",
-   "region": "kr",
-   "outlet": "패션엔",
-   "cat": "market",
-   "headline": "베이프, 리사 '얼터 에고' 세계관 협업 캡슐 선보여",
-   "tag": "협업",
-   "detail": {
-    "points": [
-     "베이프가 가수 리사와 협업한 캡슐 컬렉션을 선보여요.",
-     "리사의 솔로 앨범 'Alter Ego' 속 다섯 자아 중 핑크 헤어의 '키키'가 중심이에요.",
-     "협업 전용 카모 그래픽을 의류와 액세서리 전반에 써서 티셔츠, 후디, 키링 등을 구성했어요."
-    ],
-    "so_what": [
-     "음악 아티스트의 앨범 세계관과 캐릭터를 상품으로 풀어내는 협업이 스트릿 시장에서 계속 통할 수 있어요.",
-     "의류부터 키링·플러시 참까지 컬렉터블 액세서리를 함께 구성해 팬덤 소비를 겨냥하는 방식을 참고할 수 있어요."
-    ],
-    "extra": "기사에는 출시 일정, 판매처, 가격이 나와 있지 않아요. 국내 전개 여부는 베이프 공식 채널에서 확인이 필요해요.",
-    "figure": null,
-    "terms": [
-     {
-      "term": "캡슐 컬렉션",
-      "meaning": "적은 수의 아이템으로 짧게 선보이는 소규모 한정 컬렉션이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-14T13:53:36Z",
-   "why": "K팝 스타의 세계관을 활용한 스트리트 브랜드 협업 사례로 볼 만해요",
-   "pick": 4
-  },
-  {
-   "id": "fashionunited_it-f85ca7fb88",
-   "title": "Milano fashion week uomo 2027/2028: in calendario 80 appuntamenti e debutta l’hub in Triennale",
-   "url": "https://fashionunited.it/news/moda/milano-fashion-week-uomo-2027-2028-in-calendario-80-appuntamenti-e-debutta-lhub-in-triennale/2026121432508",
-   "source": "feed",
-   "region": "global",
-   "outlet": "FashionUnited (IT)",
-   "cat": "market",
-   "headline": "밀라노 남성복 패션위크 2027년 1월 15~19일, 80개 일정·트리엔날레 허브 신설",
-   "tag": "패션위크",
-   "detail": {
-    "points": [
-     "2027/28 F/W 밀라노 남성복 패션위크가 2027년 1월 15~19일 열리고, 일정은 총 80개예요.",
-     "구성은 오프라인 쇼 19개, 디지털 8개, 프레젠테이션 37개, 예약제 2개, 행사 14개예요.",
-     "트리엔날레 밀라노와 손잡고 쇼·프레젠테이션 두 구역의 남성복 허브를 처음 만들어요."
-    ],
-    "so_what": [
-     "신진 디자이너 중심 허브가 생겨, 새 브랜드를 찾는 MD·바이어가 한곳에서 볼 수 있어요.",
-     "Woolrich 런웨이 데뷔, Dsquared2 복귀, Stone Island·Malo 프레젠테이션 복귀는 출장 일정과 경쟁사 동향을 볼 때 참고가 될 수 있어요.",
-     "쇼 온라인 중계, 가상 쇼룸, 행사 후 판매 구역이 마련돼 현장에 못 가도 보는 방법이 있을 수 있어요."
-    ],
-    "extra": "행사는 이탈리아 패션협회(CNMI)가 외교부, 무역진흥기관 ICE, 밀라노시의 지원을 받아 주관해요. CNMI 회장 카를로 카파사는 어려운 경제 환경에서도 이탈리아 패션이 버티는 힘을 보이고 있다고 말했어요.",
-    "figure": {
-     "type": "bars",
-     "title": "일정 구성(총 80개)",
-     "unit": "개",
-     "bars": [
-      {
-       "label": "프레젠테이션",
-       "value": 37
-      },
-      {
-       "label": "오프라인 쇼",
-       "value": 19
-      },
-      {
-       "label": "행사",
-       "value": 14
-      },
-      {
-       "label": "디지털",
-       "value": 8
-      },
-      {
-       "label": "예약제",
-       "value": 2
-      }
-     ]
-    },
-    "terms": [
-     {
-      "term": "프레젠테이션",
-      "meaning": "런웨이 대신 전시·설명 형태로 컬렉션을 보여주는 방식이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-14T13:53:36Z",
-   "why": "해외 바잉·출장 일정을 짜는 MD와 해외 진출을 노리는 브랜드가 챙길 만해요",
-   "pick": 3
-  },
-  {
-   "id": "vogue-840cbbf822",
-   "title": "The Vogue Business People Moves Tracker",
-   "url": "https://www.vogue.com/article/the-vogue-business-people-moves-tracker",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Vogue Business",
-   "cat": "people",
-   "headline": "보그 비즈니스, 패션업계 최신 인사 이동 모음",
-   "tag": "인사",
-   "detail": {
-    "points": [
-     "Vogue Business는 'People Moves Tracker'라는 이름으로 최근 영입과 퇴임 소식을 모아 전한다고 소개했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-14T13:53:36Z",
-   "why": "글로벌 패션업계의 영입·퇴임 흐름을 한곳에서 확인할 수 있어요",
-   "brief": true
-  },
-  {
-   "id": "sole24ore-cdf28020b1",
-   "title": "Per Galderma crescita record del 25,1% nei primi nove mesi del 2026",
-   "url": "https://www.ilsole24ore.com/art/per-galderma-crescita-record-251percento-primi-nove-mesi-2026-AJO3VelC",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Il Sole 24 Ore (IT)",
-   "cat": "brand",
-   "headline": "갈더마, 올해 1~9월 25.1% 성장 기록",
-   "tag": "실적",
-   "detail": {
-    "points": [
-     "갈더마가 2026년 1~9월 25.1% 성장하며 기록적인 성과를 냈어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-14T13:53:36Z",
-   "why": "더마 코스메틱 수요가 강하다는 신호라 뷰티 사업을 하는 패션사가 참고할 만해요",
-   "brief": true
-  },
-  {
-   "id": "voguekr-be326ddb76",
-   "title": "자기표현의 무한한 가능성, 케이스티파이의 15년",
-   "url": "https://www.vogue.co.kr/2026/12/14/%ec%9e%90%ea%b8%b0%ed%91%9c%ed%98%84%ec%9d%98-%eb%ac%b4%ed%95%9c%ed%95%9c-%ea%b0%80%eb%8a%a5%ec%84%b1-%ec%bc%80%ec%9d%b4%ec%8a%a4%ed%8b%b0%ed%8c%8c%ec%9d%b4%ec%9d%98-15%eb%85%84/",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "보그코리아",
-   "cat": "people",
-   "headline": "케이스티파이 창립 15주년, 서울서 창의적 여정 조명",
-   "tag": "인사이트",
-   "detail": {
-    "points": [
-     "보그코리아는 케이스티파이가 창립 15주년을 맞아 자기표현의 무한한 가능성을 이야기했다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-14T13:53:36Z",
-   "why": "자기표현을 핵심 가치로 키운 테크 라이프스타일 브랜드의 성장 이야기를 들을 수 있어요",
-   "brief": true
-  },
-  {
-   "id": "gnews-b42580da7f",
-   "title": "Nicolas Houzé reconduit à la présidence de l’IADS, Olivier Bron nommé vice-président",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOX2hnaHlkd2hVZUh6NGx5VXJIYU5QUGc3V1FhQThtYUNQMzV2R0NmOGdsbzhCelF0X0tRZlpMZEVJV0xSLWhvZ2pGUWtNdlpydTd4SGFRX291YnRGQWVRcm5hZUFGR0RCU2FhNFlybl9FNE5WNDl6OWt6cTdoRTk2aFlVOWQwTWZQMWxVX0JObzR0UlRJWDlTd19sa1pvTTFlRzlZazJJRXBtWW5HX3AwbHZDN0hNUlVnQm8xUVBTc3BQTlRYZ2NqajJ2NA?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (FR)",
-   "cat": "retail",
-   "headline": "니콜라 우제, 佛 IADS 회장 연임…올리비에 브롱 부회장",
-   "tag": "인사",
-   "detail": {
-    "points": [
-     "니콜라 우제가 IADS 회장에 다시 선임됐고, 올리비에 브롱이 부회장에 지명됐어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-14T13:53:36Z",
-   "why": "프랑스 유통업계 단체의 리더십 변화를 확인할 수 있어요",
-   "brief": true
-  },
-  {
    "id": "pambianco-bef7ac4a40",
    "title": "Jw Anderson sbarca negli Stati Uniti con il primo flagship a New York",
    "url": "https://www.pambianconews.com/2026/12/14/jw-anderson-sbarca-negli-stati-uniti-con-il-primo-flagship-a-new-york-503427/",
@@ -4310,7 +4016,9 @@
    },
    "collected_at": "2026-12-18T20:30:55Z",
    "why": "여러 브랜드와 F&B를 한 건물에 모은 국내 매장 사례라 오프라인 공간을 기획할 때 참고할 만해요.",
-   "brief": true
+   "brief": true,
+   "superseded_by": "kr-fashionbiz-232031",
+   "superseded_at": "2026-12-21T19:48:44Z"
   },
   {
    "id": "fashionunited_it-60d00da81a",
@@ -6384,7 +6092,9 @@
    },
    "collected_at": "2026-12-20T21:34:34Z",
    "why": "세계 최대 럭셔리 그룹의 구조 변화라 글로벌 럭셔리 판도를 볼 때 참고할 만해요",
-   "brief": true
+   "brief": true,
+   "superseded_by": "fashionunited_it-23f71085e2",
+   "superseded_at": "2026-12-21T19:48:44Z"
   },
   {
    "id": "gnews-cb8767e9fd",
@@ -6932,7 +6642,9 @@
    "collected_at": "2026-12-21T08:51:17Z",
    "why": "케링이 발렌티노 투자 가치를 크게 낮춰 잡아 럭셔리 M&A 가치 평가에 경고등이 켜졌어요.",
    "buzz": true,
-   "brief": true
+   "brief": true,
+   "superseded_by": "pambianco-94ba1afc91",
+   "superseded_at": "2026-12-21T19:48:44Z"
   },
   {
    "id": "gnews-bf322f94a1",
@@ -6955,6 +6667,331 @@
    },
    "collected_at": "2026-12-21T08:51:17Z",
    "why": "국내 브랜드의 일본 오프라인 진출 사례라 일본 시장을 노리는 회사가 참고할 만해요.",
+   "brief": true
+  },
+  {
+   "id": "pambianco-94ba1afc91",
+   "title": "Kering svaluta di 1,2 miliardi la sua quota in Valentino. Impatto sui conti 2026",
+   "url": "https://www.pambianconews.com/2026/12/21/kering-svaluta-di-12-miliardi-la-sua-quota-in-valentino-impatto-sui-conti-2026-503861/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Pambianco (IT)",
+   "cat": "brand",
+   "headline": "케링, 발렌티노 지분 30% 약 12억유로 상각…2026 실적 반영",
+   "tag": "실적",
+   "detail": {
+    "points": [
+     "케링이 발렌티노 지분 30%의 가치를 약 12억 유로 낮추기로 했어요.",
+     "장부가는 2026년 6월 말 16억 5,500만 유로에서 약 4억 5,500만 유로로 내려가요.",
+     "나머지 70% 풋옵션 평가도 다시 보며, 전체 영향은 2027년 2월 10일 연간 실적에서 밝혀요."
+    ],
+    "so_what": [
+     "발렌티노 브랜드 가치를 낮춰 본 것이어서, 이 브랜드의 사업 전망과 협상 환경이 달라질 수 있는지 지켜볼 만해요.",
+     "럭셔리 수요가 2026년 하반기에 둔화됐다는 분석이 함께 나와, 내년 해외 브랜드 물량·가격 정책을 보수적으로 볼 수 있어요."
+    ],
+    "extra": "케링은 2023년 11월 카타르 펀드 마유홀라에서 발렌티노 지분 30%를 17억 유로에 샀어요. 당시 발렌티노 전체 가치는 약 57억 유로로 평가됐어요. 같은 시기 구찌 관련 CEO 발언 논란도 나왔는데, 케링은 이를 FT 보도와 다르다고 반박했어요.",
+    "figure": {
+     "type": "compare",
+     "title": "발렌티노 지분 장부가",
+     "before": "2026년 6월 30일 기준 약 16억 5,500만 유로",
+     "after": "상각 후 약 4억 5,500만 유로",
+     "before_label": "상각 전",
+     "after_label": "상각 후"
+    },
+    "terms": [
+     {
+      "term": "상각",
+      "meaning": "자산의 장부상 가치를 낮춰 손실로 처리하는 회계 조치예요."
+     },
+     {
+      "term": "풋옵션",
+      "meaning": "정해진 시기에 정해진 조건으로 지분을 팔 수 있는 권리예요."
+     },
+     {
+      "term": "비현금성 조정",
+      "meaning": "실제 현금이 나가지 않고 장부에만 반영되는 조정이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-21T19:48:44Z",
+   "why": "케링의 발렌티노 인수 구도가 흔들리는 신호라 럭셔리 업계 재편 흐름을 볼 수 있어요.",
+   "pick": 8,
+   "buzz": true,
+   "replaces": "gnews-ebe8d4469c"
+  },
+  {
+   "id": "ktnews-4c7afda2bc",
+   "title": "친환경 설계가 경쟁력…EU, 섬유패션 환경규제 3대 축 본격화",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=151087",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "material",
+   "headline": "EU, 에코디자인·EPR·PFAS 제한 등 섬유 환경규제 3대 축 본격화",
+   "tag": "환경규제",
+   "detail": {
+    "points": [
+     "EU가 섬유패션 환경규제를 설계·화학물질·폐기물 관리의 세 축으로 구체화하고 있어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "EU 집행위원회가 15일 섬유제품 에코디자인 요건 공개협의를 시작하고, 회원국별 생산자책임재활용제도 차이를 줄일 순환경제법 패키지를 발표했어요. 14일에는 유럽화학물질청이 PFAS 제한안의 최종 과학평가 의견서를 제출했어요."
+    }
+   },
+   "collected_at": "2026-12-21T19:48:44Z",
+   "why": "유럽 수출·소싱 기업은 설계·화학물질·폐기물 규제 대응을 지금부터 준비해야 해요.",
+   "buzz": true,
+   "brief": true
+  },
+  {
+   "id": "fashionunited_it-23f71085e2",
+   "title": "L'autorità di vigilanza finanziaria spiana la strada alla fusione tra Christian Dior e Agache",
+   "url": "https://fashionunited.it/news/business/lautorita-di-vigilanza-finanziaria-spiana-la-strada-alla-fusione-tra-christian-dior-e-agache/2026122132613",
+   "source": "feed",
+   "region": "global",
+   "outlet": "FashionUnited (IT)",
+   "cat": "brand",
+   "headline": "佛 금융당국, 디올·아가슈 합병 앞두고 공개매수 의무 면제",
+   "tag": "지배구조",
+   "detail": {
+    "points": [
+     "프랑스 AMF가 아르노 가문과 Christian Dior에 의무 공개매수 면제를 승인했어요.",
+     "Agache와 Christian Dior가 합병하면 Christian Dior는 Agache로 사명을 바꿔요.",
+     "합병 뒤 Agache는 LVMH 지분 49.8%, 의결권 65.6%를 직접 가져요."
+    ],
+    "so_what": [
+     "LVMH 최대주주 구조가 단순해질 뿐 사업 변화는 원문에 없어요. 브랜드 운영에 당장 영향은 크지 않을 수 있어요.",
+     "소수 주주 대상 현금 공개매수가 2027년 1분기에 시작될 전망이라 일정을 지켜볼 만해요."
+    ],
+    "extra": "아르노 가문은 9월에 LVMH 지배 구조를 한 회사로 모으는 계획을 발표했어요. 11월에는 공개매수 가격을 Christian Dior 순자산가치의 95%로 하겠다고 밝혔어요. 강제로 소수 주주를 내보내는 절차는 예정돼 있지 않아요.",
+    "figure": {
+     "type": "flow",
+     "title": "합병·공개매수 일정",
+     "steps": [
+      "AMF 면제 승인",
+      "12월 30일 임시총회",
+      "1월 계획서 제출",
+      "2027년 1분기 공개매수"
+     ]
+    },
+    "terms": [
+     {
+      "term": "공개매수",
+      "meaning": "주식을 시장 밖에서 정해진 가격에 공개적으로 사들이겠다고 제안하는 일이에요."
+     },
+     {
+      "term": "순자산가치",
+      "meaning": "회사가 가진 자산에서 빚을 뺀 가치를 말해요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-21T19:48:44Z",
+   "why": "아르노 가문의 LVMH 지배구조 개편이 진전돼 그룹 승계·운영 방향을 가늠할 수 있어요.",
+   "pick": 6,
+   "buzz": true,
+   "replaces": "gnews-bf9c0f461c"
+  },
+  {
+   "id": "fashionunited_it-86d9d714f9",
+   "title": "Luca de Meo, ceo di Kering, ai dipendenti Gucci: \"vi spronerò sempre a fare meglio\"",
+   "url": "https://fashionunited.it/news/business/luca-de-meo-ceo-di-kering-ai-dipendenti-gucci-vi-spronero-sempre-a-fare-meglio/2026122132612",
+   "source": "feed",
+   "region": "global",
+   "outlet": "FashionUnited (IT)",
+   "cat": "brand",
+   "headline": "케링 CEO 데 메오, 구찌 직원에 이메일로 발언 취지 해명",
+   "tag": "경영",
+   "detail": {
+    "points": [
+     "데 메오 케링 CEO가 12월 21일 구찌 직원들에게 이메일을 보냈어요.",
+     "몇 주 전 피렌체 행사에서 한 발언이 SNS에서 논란이 된 데 대한 해명이에요.",
+     "직원을 탓할 뜻은 없었고 함께 브랜드를 되살릴 수 있다고 강조했어요."
+    ],
+    "so_what": [
+     "구찌가 어려운 시기를 지나는 만큼 경영진의 말 한마디가 사내 사기와 외부 평판에 바로 영향을 줄 수 있어요.",
+     "구찌와 협업하거나 납품하는 곳은 브랜드 쇄신 과정에서 조직 분위기가 어떤지 지켜볼 수 있어요."
+    ],
+    "extra": "이메일에서 데 메오는 구찌의 장인 기술, 창작 유산, 인재를 강점으로 꼽았어요. 이를 실제 성과로 바꾸는 것이 모두의 몫이라고 했어요. 상황이 어렵고 직원 사기에도 영향을 준다는 점은 인정했어요.",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-21T19:48:44Z",
+   "why": "구찌 재건을 이끄는 케링 수장의 내부 메시지라 럭셔리 조직 운영 방향을 엿볼 수 있어요.",
+   "pick": 5
+  },
+  {
+   "id": "fashionista-8c95bf84e0",
+   "title": "Inside Fashion’s 'Niche Cool Girl' Obsession (Best of 2026)",
+   "url": "https://fashionista.com/2026/12/niche-cool-girl-indie-fashion-trend-tiktok-2",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Fashionista",
+   "cat": "market",
+   "headline": "'니치 쿨걸' 영상 인기, 신진 브랜드 발견 방식 바꾸나",
+   "tag": "소비동향",
+   "detail": {
+    "points": [
+     "인스타그램·틱톡에서 잘 알려지지 않은 브랜드를 소개하는 '니치 쿨걸' 영상이 인기를 끌고 있어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "화제가 된 영상들이 숨은 브랜드를 소개하면서, 소비자가 독립 디자이너를 찾고 응원하는 방식이 달라질 수 있어요.",
+     "body": "WGSN은 짧게 유행하는 마이크로 트렌드의 시대가 지나고 개인 스타일을 중시하는 때가 왔다고 봤어요. 크리에이터 야그무르 톡은 터키 브랜드 소개로 시작해 독립·빈티지 브랜드로 넓혔고, 팔로워가 빈티지와 독립 브랜드를 더 사는 것을 확인했다고 해요. 영상에 소개된 LA 디자이너 리앤 후앙과 엘라 메이는 영상이 브랜드를 알리는 데 도움이 된다고 봤어요."
+    }
+   },
+   "collected_at": "2026-12-21T19:48:44Z",
+   "why": "숏폼 바이럴로 작은 브랜드를 찾는 소비 흐름이라 마케팅 채널 전략에 참고할 만해요.",
+   "brief": true
+  },
+  {
+   "id": "kr-fashionbiz-232031",
+   "title": "[르포] ‘층층이 다른 취향’ 하우스바이하우스 안국 스토어 현장 가보니",
+   "url": "https://fashionbiz.co.kr/article/232031",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션비즈",
+   "cat": "retail",
+   "headline": "하우스바이하우스 안국 스토어 오픈…층마다 다른 브랜드",
+   "tag": "매장",
+   "detail": {
+    "points": [
+     "하우스바이하우스가 12월 18일 서울 종로구 윤보선길에 안국 스토어를 열었어요.",
+     "1층 밀로아카이브, 2층 밀로우먼, 3층 에토아, 4층 카페 포스트텍스트로 꾸몄어요.",
+     "에토아는 올봄 론칭 후 이번에 첫 플래그십을 열었고, 카페는 이 회사의 첫 카페 브랜드예요."
+    ],
+    "so_what": [
+     "한 건물에 여러 브랜드와 카페를 묶으면 브랜드 세계관을 보여 주고 체류 시간을 늘리는 데 도움이 될 수 있어요.",
+     "아래층 구매 고객에게 카페 쿠폰을 줘 위층으로 이끄는 방식은 층간 동선 설계에 참고할 수 있어요."
+    ],
+    "extra": "매장은 안국역, 서울공예박물관, 국립현대미술관과 가까운 골목에 있고 한옥 담장이 이어져요. 1·2층은 브랜드의 새 장을 연다는 뜻으로 '챕터 스토어'라 불러요. 기사에 매출 등 실적 수치는 없어요.",
+    "figure": {
+     "type": "flow",
+     "title": "안국 스토어 층별 구성",
+     "steps": [
+      "1층 밀로아카이브",
+      "2층 밀로우먼",
+      "3층 에토아",
+      "4층 카페"
+     ]
+    },
+    "terms": [
+     {
+      "term": "플래그십",
+      "meaning": "브랜드를 대표하는 큰 규모의 핵심 매장이에요."
+     },
+     {
+      "term": "챕터 스토어",
+      "meaning": "하우스바이하우스가 1·2층 매장에 붙인 이름으로, 브랜드의 새 장을 뜻해요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-21T19:48:44Z",
+   "why": "멀티 브랜드와 카페를 엮은 오프라인 매장 구성 사례로 매장 기획에 참고할 만해요.",
+   "pick": 4,
+   "replaces": "ktnews-32dddcc28d"
+  },
+  {
+   "id": "vogue-c9e4a2534f",
+   "title": "Where Fashion’s Supply Chain Stands at the End of 2026",
+   "url": "https://www.vogue.com/article/where-fashions-supply-chain-stands-at-the-end-of-2026",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Vogue Business",
+   "cat": "material",
+   "headline": "관세 변동 속 2026년 패션 공급망 결산",
+   "tag": "공급망",
+   "detail": {
+    "points": [
+     "Vogue Business는 2026년 말 기준 패션 공급망이 어떤 상황인지 짚는 기사를 냈다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "주문과 납품 사이에 관세가 바뀌고, 늦어진 물량을 만회하는 비용도 커졌어요. 올해 소싱 결정은 이런 불확실성에 얼마나 잘 적응하느냐에 달려 있었다고 전해요."
+    }
+   },
+   "collected_at": "2026-12-21T19:48:44Z",
+   "why": "관세가 수시로 바뀐 한 해의 소싱 판단을 돌아보고 내년 계획에 참고할 수 있어요.",
+   "brief": true
+  },
+  {
+   "id": "sole24ore-2936019088",
+   "title": "Rosa Vaia, l’arte di creare fragranze tra intuizione e ricerca",
+   "url": "https://www.ilsole24ore.com/art/rosa-vaia-l-arte-creare-fragranze-intuizione-e-ricerca-AJOh40mC",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Il Sole 24 Ore (IT)",
+   "cat": "people",
+   "headline": "조향사 로사 바이아가 말하는 직관과 연구 사이의 향 만들기",
+   "tag": "인터뷰",
+   "detail": {
+    "points": [
+     "Il Sole 24 Ore는 마스터 조향사 로사 바이아가 직관과 연구 사이에서 향을 만드는 방식을 다뤘다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "로사 바이아는 창작의 자유가 전문성과 함께 커진다고 봐요. 도구를 깊이 알아야 더 대담하고 분명한 의식을 갖고 쓸 수 있다는 생각이에요."
+    }
+   },
+   "collected_at": "2026-12-21T19:48:44Z",
+   "why": "향수 카테고리를 키우는 브랜드라면 조향 전문가의 창작 철학을 참고할 만해요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-70e0f9cf76",
+   "title": "H&M esce dalla startup di riciclo tessile Syre Impact",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWnJGQkE2SlRBYnJlUnhVZUtnSVRtZ2ZGakZ6ODBXN1ItSWJLM255Vy1QUzl4S01QTXh3d0FfaUhSdERKZUxDTjk3d1hhS1U0WlFrZXJYT2RCMEdCS0lRZ1hYUWVBUzdKR1Y4NkZTS1llR1hocmdNTmZXSXQ1clFtRkpRRUtZZEczTzZSdnlYSmlFaFdYNlp6N1pXUGpQeE1NdHFV?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (IT)",
+   "cat": "material",
+   "headline": "H&M, 섬유 재활용 스타트업 사이어 임팩트에서 빠져",
+   "tag": "재활용",
+   "detail": {
+    "points": [
+     "FashionNetwork 이탈리아판은 H&M이 섬유 재활용 스타트업 Syre Impact에서 빠진다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-21T19:48:44Z",
+   "why": "대형 SPA의 섬유 재활용 투자 방향 변화라 순환 소재 전략을 다시 볼 계기예요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-3a49c9a4e3",
+   "title": "슈마커, 유명 텀블러 '스탠리1913' 1호점 오픈",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xQXJXVkdnQllSSEZ1a3dtcFlTaThOZUVoTkRueXc4dVlQcTg5SlBxNnZlcjZMQ1ByQ1Nudm5DWGt6Wjd6X3V3NWpXVTMzLTJMdXdaNUtUSXdSV2ZtOGhIQXNhd3lDWW9ybDZkbVVMaWMzUEJtdmc?oc=5",
+   "source": "gnews",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "retail",
+   "headline": "슈마커, 텀블러 브랜드 '스탠리1913' 1호점 열어",
+   "tag": "매장",
+   "detail": {
+    "points": [
+     "어패럴뉴스는 슈마커가 텀블러로 유명한 '스탠리1913'의 1호점을 열었다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-21T19:48:44Z",
+   "why": "신발 유통사가 라이프스타일 브랜드 매장으로 영역을 넓히는 사례예요.",
    "brief": true
   }
  ]
