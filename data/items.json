@@ -2,273 +2,6 @@
  "schema": 2,
  "items": [
   {
-   "id": "fashionunited_it-284549f555",
-   "title": "E' atteso per domani l’accordo per la cessione del 15% di Armani a L’Oréal ed EssilorLuxottica",
-   "url": "https://fashionunited.it/news/business/e-atteso-per-domani-laccordo-per-la-cessione-del-15-a-loreal-ed-essilorluxottica/2026121532556",
-   "source": "feed",
-   "region": "global",
-   "outlet": "FashionUnited (IT)",
-   "cat": "brand",
-   "headline": "아르마니 재단, 지분 15% 매각 승인…계약은 내일",
-   "tag": "지분매각",
-   "detail": {
-    "points": [
-     "아르마니 재단 이사회가 그룹 지분 15% 매각을 승인했어요.",
-     "매수자는 로레알, 에실로룩소티카, 아르마니 상속인들이에요.",
-     "계약 서명은 12월 16일로 예정됐고, 총액은 약 8억 유로로 전해졌어요."
-    ],
-    "so_what": [
-     "뷰티·아이웨어 대기업이 아르마니 주주가 되면서 협업이나 라이선스 사업이 더 커질 수 있어요.",
-     "기업가치가 약 50억 유로로 거론돼, 독립 럭셔리 브랜드의 몸값 기준으로 참고할 수 있어요."
-    ],
-    "extra": "조르조 아르마니가 2025년 9월 별세한 뒤 그룹 지분 전체가 재단으로 넘어갔어요. 이번 15%는 더 큰 지분 재편의 첫 단계로, 이후 추가 매각이나 상장(창업자 사후 5~8년 사이)도 검토 대상이에요. 재단은 최소 30.1%를 유지해야 해요.",
-    "figure": {
-     "type": "bars",
-     "title": "매각 지분 15%의 배분",
-     "unit": "%",
-     "bars": [
-      {
-       "label": "로레알",
-       "value": 10
-      },
-      {
-       "label": "에실로룩소티카",
-       "value": 2
-      },
-      {
-       "label": "상속인",
-       "value": 3
-      }
-     ]
-    },
-    "terms": []
-   },
-   "collected_at": "2026-12-15T21:39:17Z",
-   "why": "창업자가 떠난 뒤 럭셔리 하우스의 지배구조가 바뀌는 첫 사례라 업계 판도를 볼 수 있어요.",
-   "pick": 7,
-   "buzz": true
-  },
-  {
-   "id": "fashionunited_it-fd6bdea08f",
-   "title": "Moda, previsto il dimezzamento del traffico Google entro il 2028",
-   "url": "https://fashionunited.it/news/business/moda-previsto-il-dimezzamento-del-traffico-google-entro-il-2028/2026121532555",
-   "source": "feed",
-   "region": "global",
-   "outlet": "FashionUnited (IT)",
-   "cat": "retail",
-   "headline": "구글 유입 감소 뚜렷, 2028년 반토막 전망은 신중히",
-   "tag": "검색유입",
-   "detail": {
-    "points": [
-     "Seocrawl 분석에서 구글 유기적 클릭이 1년간 15% 줄었고, 하락폭은 계속 커지고 있어요.",
-     "Gartner는 2028년까지 브랜드 검색 유입이 50% 넘게 준다고 봤지만, 과거 예측이 빗나간 적도 있어요.",
-     "패션 리테일러는 유료 검색 비중이 2.8%에서 8.2%로 늘며 광고비 부담이 커졌어요."
-    ],
-    "so_what": [
-     "자사몰의 구글 무료 검색 유입에만 기대면 위험할 수 있어요. 유료 검색 의존과 비용 변화를 점검해 볼 만해요.",
-     "AI 답변에 인용되려면 공식몰 외에 리뷰·기사·플랫폼 정보도 관리해야 할 수 있어요. 공식 사이트는 AI 참조 출처의 5~10%뿐이에요.",
-     "정확한 상품 데이터와 스타일·분위기 중심 콘텐츠가 AI 검색 대응에 도움이 될 수 있어요."
-    ],
-    "extra": "구글 검색량은 오히려 늘고 있지만, AI 요약이 답을 바로 보여 줘서 외부 사이트로 가는 클릭이 줄고 있어요. 기사는 McKinsey의 20~50% 감소 전망도 소개하지만 방법론이 공개되지 않았다고 짚어요. 패션은 다른 업종보다 타격이 늦었지만 보호막이 약해지고 있어요.",
-    "figure": {
-     "type": "compare",
-     "title": "패션 리테일러 유료 검색 트래픽 비중 (Mapp)",
-     "before": "2024년 유료 검색 비중 2.8%",
-     "after": "2025년 유료 검색 비중 8.2%",
-     "before_label": "2024년",
-     "after_label": "2025년"
-    },
-    "terms": [
-     {
-      "term": "유기적 트래픽",
-      "meaning": "광고가 아니라 검색 결과에서 자연스럽게 들어오는 방문이에요."
-     },
-     {
-      "term": "AI 개요",
-      "meaning": "구글 검색 상단에 AI가 요약해 보여 주는 답변이에요."
-     },
-     {
-      "term": "Universal Commerce P",
-      "meaning": "구글 AI 안에서 바로 결제하게 하는 개방형 표준이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-15T21:39:17Z",
-   "why": "자사몰 유입이 크게 줄 수 있어 검색·마케팅 전략을 다시 짜야 할 때예요.",
-   "pick": 6
-  },
-  {
-   "id": "ktnews-1b895ddeb2",
-   "title": "피스피스스튜디오, 51만주 추가 소각…주주환원 가속",
-   "url": "https://www.ktnews.com/news/articleView.html?idxno=150944",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "한국섬유신문",
-   "cat": "brand",
-   "headline": "피스피스스튜디오, 대표 증여 주식 51만주 소각…주주환원 속도",
-   "tag": "주주환원",
-   "detail": {
-    "points": [
-     "피스피스스튜디오가 박화목 대표에게 무상으로 받은 자기주식 50만9160주를 모두 없애기로 했어요.",
-     "박화목 대표는 11월 11일 주주환원을 위해 보유주식 일부를 회사에 무상증여하겠다고 공시했어요.",
-     "회사는 이달 11일 주식을 넘겨받았고, 15일 이사회에서 전량 소각을 결정했어요."
-    ],
-    "so_what": [
-     "대표가 주식을 내놓아 소각하는 방식이라 회사 현금을 쓰지 않고 주주환원을 하는 사례로 볼 수 있어요.",
-     "상장 패션 회사는 주주환원 요구가 커질 때 비슷한 방식을 검토할 수 있어요."
-    ],
-    "extra": "소각은 회사가 가진 자기주식을 없애 전체 주식 수를 줄이는 일이에요. 보통 주당 가치를 높이는 주주환원 수단으로 쓰여요. 수집된 본문이 일부만 있어 소각 예정일과 발행주식 대비 비율은 확인하지 못했어요.",
-    "figure": {
-     "type": "flow",
-     "title": "소각 진행 순서",
-     "steps": [
-      "11/11 증여 공시",
-      "12/11 주식 취득",
-      "12/15 이사회 결정",
-      "주식 전량 소각"
-     ]
-    },
-    "terms": [
-     {
-      "term": "자기주식",
-      "meaning": "회사가 자기 회사 주식을 직접 갖고 있는 것을 말해요."
-     },
-     {
-      "term": "주주환원",
-      "meaning": "회사가 번 이익이나 자산을 주주에게 돌려주는 일이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-15T21:39:17Z",
-   "why": "상장 패션기업이 주주에게 이익을 돌려주는 방식의 사례라 IR 담당자가 참고할 만해요.",
-   "pick": 4
-  },
-  {
-   "id": "glossy-5edf57fe40",
-   "title": "USA Fencing is courting luxury brands ahead of the 2028 Olympics",
-   "url": "https://www.glossy.co/fashion/usa-fencing-luxury-brands-2028-olympics/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Glossy",
-   "cat": "market",
-   "headline": "미국 펜싱협회, LA28 앞두고 럭셔리 브랜드 파트너 유치 나서",
-   "tag": "스포츠마케팅",
-   "detail": {
-    "points": [
-     "USA Fencing이 디자이너 브리트니 버튼과 전 F1 챔피언 젠슨 버튼을 글로벌 앰배서더로 선임했어요.",
-     "LA 비트모어 호텔에 3만 2천 제곱피트 규모 접객 공간 '메종 데스크림'을 열 계획이에요.",
-     "회원의 32%가 럭셔리 구매층으로, 미국 성인 평균의 3.2배라는 조사 결과를 내세워요."
-    ],
-    "so_what": [
-     "럭셔리 브랜드가 테니스·골프·F1 너머로 스포츠 후원처를 넓히는 흐름일 수 있어요. 새 협업 후보를 살펴볼 만해요.",
-     "경기 관람보다 프라이빗 행사와 선수 이야기로 고객을 만나는 접객형 마케팅이 커지고 있어요. VIP 행사 기획에 참고할 수 있어요.",
-     "Caraa의 캡슐 컬렉션처럼 협회와 패션 브랜드의 상품 협업 사례도 있어요. 비주류 종목과의 협업 가능성을 볼 수 있어요."
-    ],
-    "extra": "상업 계약은 아직 확정 전이고, 지금까지 알려진 LA28 파트너는 Cloudflare예요. 협회 회원은 5만 명을 넘었고 2028년까지 7만 명이 목표예요. 파리 올림픽 이후 클럽 200곳 이상이 새로 문을 열었어요.",
-    "figure": {
-     "type": "bars",
-     "title": "USA Fencing 회원 수",
-     "unit": "명",
-     "bars": [
-      {
-       "label": "1년 전",
-       "value": 45157
-      },
-      {
-       "label": "현재(5만 명 이상)",
-       "value": 50000
-      },
-      {
-       "label": "LA28 목표",
-       "value": 70000
-      }
-     ]
-    },
-    "terms": [
-     {
-      "term": "LA28",
-      "meaning": "2028년 로스앤젤레스 올림픽을 뜻해요."
-     },
-     {
-      "term": "접객 공간(hospitality)",
-      "meaning": "후원사와 VIP를 초대해 대접하는 행사용 공간이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-15T21:39:17Z",
-   "why": "고소득층 스포츠를 활용한 럭셔리 후원 방식을 보여 줘서 스포츠 마케팅을 기획할 때 참고할 만해요.",
-   "pick": 3
-  },
-  {
-   "id": "vogue-9fda140e58",
-   "title": "Apple CEO John Ternus Talks Luxury, Creativity and Cultural Relevance",
-   "url": "https://www.vogue.com/article/apple-ceo-john-ternus-talks-luxury-creativity-and-cultural-relevance",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Vogue Business",
-   "cat": "people",
-   "headline": "애플 새 CEO 존 터너스, 럭셔리·창의성·웨어러블 개인화 말해",
-   "tag": "인터뷰",
-   "detail": {
-    "points": [
-     "보그 비즈니스는 애플 새 CEO 존 터너스가 럭셔리, 창의성, 문화적 영향력을 이야기했다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-15T21:39:17Z",
-   "why": "테크 기업이 프리미엄 웨어러블로 다가오는 흐름을 볼 수 있어요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-ca3c9889f2",
-   "title": "Saudi Fashion Awards 2026: la troisième génération de lauréats dévoilée",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSXRaV2JwbjZlcEpWVW9CZXdMV1JMSTk1TlZwakxDRzFtMy1qV3VBR1U2VFlncE1ZTndCS3dlbktZellkR0VBTTdxclhYY1FpMmtaeFROZ3R1VDRic0VvQXkyQWlnN3N2VG1FcnM4UmFFTlhseXNsN3lvaE9LdFExaGh1UDRid2FMQV8xUDBFR3hqWks0VThLSmpYOWNad2FCLXRDcDdPbmVNN19ONFMzeFNvTmJMbFI3Smc?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (FR)",
-   "cat": "people",
-   "headline": "사우디 패션 어워즈 2026, 세 번째 수상자 공개",
-   "tag": "시상",
-   "detail": {
-    "points": [
-     "FashionNetwork(FR)는 사우디 패션 어워즈 2026의 세 번째 수상자 그룹이 공개됐다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-15T21:39:17Z",
-   "why": "중동 패션 시장이 신진 디자이너를 키우는 움직임을 볼 수 있어요.",
-   "brief": true
-  },
-  {
-   "id": "vogue-9a3dbab8bb",
-   "title": "Inside the Rise of the AI Co-Founder",
-   "url": "https://www.vogue.com/article/inside-the-rise-of-the-ai-co-founder",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Vogue Business",
-   "cat": "people",
-   "headline": "'AI 공동창업자'의 부상, 사람의 창의성은 어떻게 지킬까",
-   "tag": "AI",
-   "detail": {
-    "points": [
-     "Vogue Business는 AI 도구를 받아들이면서도 기업의 가치를 만드는 사람과 창의적 사고를 잃지 않는 방법을 다뤘다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-15T21:39:17Z",
-   "why": "AI 도입이 늘어나는 지금, 조직이 무엇을 지켜야 할지 생각해 볼 수 있어요.",
-   "brief": true
-  },
-  {
    "id": "ktnews-5ff64a41d8",
    "title": "[2026 글로벌 패션 10대 뉴스] 전쟁·관세가 지도 흔들고 폭염이 달력 바꿨다",
    "url": "https://www.ktnews.com/news/articleView.html?idxno=150984",
@@ -7308,6 +7041,305 @@
    },
    "collected_at": "2026-12-22T17:33:16Z",
    "why": "업황이 나빠도 성장하는 가방 브랜드 사례예요. 중소 브랜드의 전략을 참고할 수 있어요.",
+   "brief": true
+  },
+  {
+   "id": "wwd-f26a895ceb",
+   "title": "Burmese Workers Win Right to Sue Tesco in London",
+   "url": "https://wwd.com/sourcing-journal/sustainability/tesco-vk-garment-lawsuit-burmese-workers-london-1239510456/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "WWD",
+   "cat": "material",
+   "headline": "미얀마 봉제 노동자, 런던서 테스코 상대 소송 가능",
+   "tag": "공급망",
+   "detail": {
+    "points": [
+     "미얀마 출신 봉제 노동자들이 영국 런던에서 테스코를 상대로 소송을 낼 수 있게 됐어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "영국 고등법원이 노동자 학대 주장 사건을 태국으로 옮겨 달라는 테스코의 요청을 받아들이지 않았어요."
+    }
+   },
+   "collected_at": "2026-12-22T23:03:25Z",
+   "why": "해외 협력공장의 노동 문제로 발주처가 본국에서 소송당할 수 있음을 보여줘요. 소싱 실사를 다시 점검할 때입니다.",
+   "brief": true
+  },
+  {
+   "id": "fashionunited_it-d57fbd0827",
+   "title": "Partecipazione aperta: la Commissione Ue avvia una consultazione sui requisiti di sostenibilità per i prodotti tessili",
+   "url": "https://fashionunited.it/news/business/partecipazione-aperta-la-commissione-ue-avvia-una-consultazione-sui-requisiti-di-sostenibilita-per-i-prodotti-tessili/2026122232620",
+   "source": "feed",
+   "region": "global",
+   "outlet": "FashionUnited (IT)",
+   "cat": "material",
+   "headline": "EU 집행위, 섬유제품 지속가능성 요건 의견수렴 시작",
+   "tag": "EU규제",
+   "detail": {
+    "points": [
+     "EU 집행위가 12월 15일 섬유제품 지속가능성 요건에 대한 공개 의견수렴을 시작했어요.",
+     "의견은 2027년 3월 9일까지 온라인 설문으로 낼 수 있고, EU 공식 언어 24개를 쓸 수 있어요.",
+     "내구성·수리 가능성·재활용 가능성을 중심으로 EU 전역에 통일된 요건을 만들려는 거예요."
+    ],
+    "so_what": [
+     "EU로 수출하거나 EU에서 파는 브랜드는 앞으로 제품의 내구성·수리·재활용 기준을 맞춰야 할 수 있어요.",
+     "마감 전에 협회나 거래처를 통해 의견을 낼 수 있어서, 소재·상품 기획 쪽에서 미리 동향을 챙겨 둘 만해요."
+    ],
+    "extra": "이 요건은 EU 지속가능한 제품 생태설계 규정(ESPR)에 따른 하위 법안으로 만들어져요. 섬유는 ESPR 2025~2030 작업계획의 우선 제품군이에요. 구체적인 기준 수치는 아직 나오지 않았어요.",
+    "figure": {
+     "type": "flow",
+     "title": "의견수렴 일정",
+     "steps": [
+      "12/15 개시",
+      "온라인 의견 제출",
+      "2027/3/9 마감",
+      "영향 평가",
+      "위임법 마련"
+     ]
+    },
+    "terms": [
+     {
+      "term": "위임법(delegated act)",
+      "meaning": "EU 기본 규정을 바탕으로 집행위가 세부 기준을 정하는 법이에요."
+     },
+     {
+      "term": "ESPR",
+      "meaning": "EU의 지속가능한 제품 생태설계 규정이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-22T23:03:25Z",
+   "why": "유럽에 수출하는 브랜드가 따라야 할 섬유 규제 기준이 만들어지는 단계예요. 기업도 의견을 낼 수 있습니다.",
+   "pick": 5
+  },
+  {
+   "id": "ktnews-143c8f7914",
+   "title": "외국인 매출 80% 마리끌레르, 성수에 두 번째 대형 플래그십",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=151116",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "retail",
+   "headline": "마리끌레르, 성수에 두 번째 플래그십 '성수 마르쉐' 오픈",
+   "tag": "플래그십",
+   "detail": {
+    "points": [
+     "마리끌레르가 성수동에 두 번째 대형 플래그십 스토어를 열었어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "퍼스트에프앤씨의 마리끌레르가 22일 서울 성수동에 80평 규모의 새 콘셉트 스토어 '성수 마르쉐'를 열었어요. 기존 성수 플래그십에 이은 두 번째 매장이에요."
+    }
+   },
+   "collected_at": "2026-12-22T23:03:25Z",
+   "why": "외국인 관광객 수요를 겨냥해 성수 매장을 늘리는 사례예요. 인바운드 상권 전략을 짤 때 참고할 만합니다.",
+   "brief": true
+  },
+  {
+   "id": "pambianco-5f9aa99e56",
+   "title": "Coin chiude per un anno in piazza Cinque Giornate. Riaprirà dimezzata",
+   "url": "https://www.pambianconews.com/2026/12/22/coin-chiude-per-un-anno-in-piazza-cinque-giornate-sciopero-la-vigilia-di-natale-504086/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Pambianco (IT)",
+   "cat": "retail",
+   "headline": "밀라노 코인 백화점 1월 말 휴점, 규모 40% 줄여 재개장 검토",
+   "tag": "백화점",
+   "detail": {
+    "points": [
+     "밀라노 친퀘조르나테 광장의 코인 백화점이 1월 31일 문을 닫고, 재고 정리 세일을 시작했어요.",
+     "건물주가 건물 리모델링을 추진해 공사에 약 1년이 걸리고, 코인은 재입점을 두고 협상 중이에요.",
+     "재개장하면 면적이 약 40% 줄어 3,000㎡가 되고, 노조는 고용 불안으로 12월 24일 파업을 해요."
+    ],
+    "so_what": [
+     "대형 백화점형 매장도 건물주의 개발 계획에 따라 면적이 줄거나 문을 닫을 수 있어요. 임대 조건과 입점 안정성을 점검해 볼 만해요.",
+     "코인 매장 안에 입점한 브랜드는 약 1년의 휴점 동안 매출 공백이 생길 수 있어요. 대체 채널을 미리 챙겨 볼 수 있어요."
+    ],
+    "extra": "코인은 지난 7월 밀라노 코르소 베르첼리 매장도 닫았어요. 노조는 회사의 정상화·재도약 계획에 불확실한 점이 많다고 우려해요. 9월 이후 이 매장에서는 점장 전원을 포함해 17명이 자발적으로 퇴직했어요.",
+    "figure": {
+     "type": "compare",
+     "title": "재개장 시 매장 규모(검토안)",
+     "before": "현재 5개 층 규모(Repubblica 보도 기준)",
+     "after": "3개 층, 약 3,000㎡로 축소. 나머지는 사무실·숙박·식당 가능성",
+     "before_label": "현재",
+     "after_label": "재개장안"
+    },
+    "terms": []
+   },
+   "collected_at": "2026-12-22T23:03:25Z",
+   "why": "건물주 리모델링으로 1월 31일 문을 닫는 밀라노 주요 백화점이에요. 이탈리아 유통 축소 흐름을 보여줍니다.",
+   "pick": 4
+  },
+  {
+   "id": "hypebeast-c9c051e709",
+   "title": "The Best (and Most Controversial) Watch Collaborations of 2026",
+   "url": "https://hypebeast.com/2026/12/the-best-and-most-controversial-watch-collaborations-of-2026",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Hypebeast",
+   "cat": "market",
+   "headline": "2026년 시계 협업 결산…밤샘 줄 세운 화제작과 논란",
+   "tag": "협업",
+   "detail": {
+    "points": [
+     "오데마 피게와 스와치의 로열 팝이 5월 16일 출시되자 전 세계 매장에 인파가 몰렸어요.",
+     "허블로트×제프 쿤스, 모저×리복 등 디자인과 작동 방식까지 바꾼 협업이 꼽혔어요.",
+     "지샥×코카콜라는 약 175달러로 부담 없는 가격의 협업도 통한다는 걸 보여줬어요."
+    ],
+    "so_what": [
+     "협업이 색상 변경이나 로고 병기에 그치지 않고 구조·작동에 이야기를 담을 때 화제성이 커졌어요. 우리 협업 기획에도 참고할 수 있어요.",
+     "로열 팝은 400~420달러대 가격으로 젊은 첫 구매층을 노렸어요. 저가 협업이 브랜드 입문 통로가 될 수 있어요. 다만 기존 팬 반발과 리셀 문제도 함께 따랐어요.",
+     "지샥×코카콜라처럼 소재와 디테일로 브랜드 서사를 풀면 고가가 아니어도 호평받을 수 있어요."
+    ],
+    "extra": "로열 팝은 스와치가 자기 그룹 밖 브랜드와 처음 만든 협업이에요. 오데마 피게는 수익금을 사라져 가는 시계 제작 기술 보존에 쓰겠다고 밝혔어요. 한국에서는 서울 AP 하우스에서 윤·버벌(AMBUSH)의 로열 오크 컨셉 협업품이 공개됐어요.",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-22T23:03:25Z",
+   "why": "오데마 피게 등 명품 시계도 대중 협업에 뛰어든 한 해였어요. 협업을 기획할 때 득과 실을 참고할 수 있습니다.",
+   "pick": 3
+  },
+  {
+   "id": "kr-fashionbiz-232072",
+   "title": "나날(NANAL), 롱제비티 뷰티 시장 겨냥… 프리미엄 스킨케어 브랜드 공식 론칭",
+   "url": "https://fashionbiz.co.kr/article/232072",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션비즈",
+   "cat": "brand",
+   "headline": "프리미엄 스킨케어 '나날' 론칭…롱제비티 겨냥",
+   "tag": "론칭",
+   "detail": {
+    "points": [
+     "스킨케어 브랜드 나날(NANAL)이 롱제비티·웰니스를 내세워 공식 론칭했어요.",
+     "첫 제품은 미백·주름개선 이중 기능성 '바쿠치올 PDRN 앰플'이에요.",
+     "앰플을 시작으로 제품군을 단계적으로 늘리고 국내외 유통을 넓힐 계획이에요."
+    ],
+    "so_what": [
+     "안티에이징에서 건강하게 나이드는 쪽으로 뷰티 관심이 옮겨 가고 있어요. 패션사가 뷰티·웰니스 사업을 볼 때 참고할 수 있어요.",
+     "가격과 유통 채널, 운영사는 공개되지 않았어요. 실제 판매 방식은 이후 소식을 더 봐야 해요."
+    ],
+    "extra": "브랜드명은 날이 쌓여가는 아름다움을 뜻하고, 슬로건은 'Better, day by day.'예요. 임지은 이사가 브랜드를 총괄해요.",
+    "figure": null,
+    "terms": [
+     {
+      "term": "롱제비티",
+      "meaning": "오래 건강하게 사는 것을 뜻해요. 뷰티에서는 건강하게 나이드는 관리를 말해요."
+     },
+     {
+      "term": "PDRN",
+      "meaning": "피부 재생과 보습 쪽으로 쓰이는 화장품 성분이에요."
+     },
+     {
+      "term": "앰플",
+      "meaning": "성분을 농축해 소량씩 쓰는 집중 케어 제품이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-22T23:03:25Z",
+   "why": "뷰티 시장의 관심이 안티에이징에서 '건강하게 나이 들기'로 옮겨가고 있어요. 신사업 방향을 잡는 데 참고가 됩니다.",
+   "pick": 3
+  },
+  {
+   "id": "sole24ore-4d584e26bd",
+   "title": "Diamanti, la grande corsa dei sintetici: ora servono anche per l’IA",
+   "url": "https://www.ilsole24ore.com/art/diamanti-grande-corsa-sintetici-ora-servono-anche-l-ia-AJcC69tC",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Il Sole 24 Ore (IT)",
+   "cat": "material",
+   "headline": "합성 다이아몬드 급성장…AI 등 새 용도로 확대",
+   "tag": "주얼리",
+   "detail": {
+    "points": [
+     "Il Sole 24 Ore는 합성 다이아몬드가 이제 AI 분야에도 쓰이게 됐다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "합성 다이아몬드는 1954년에 처음 만들어졌고, 주얼리 시장에는 훨씬 나중에 들어와 시장을 바꿔 놓았어요. 천연 다이아몬드와 경쟁하는 가운데 천연도 잘 버티고 있고, 합성은 새 용도로도 넓어지고 있어요."
+    }
+   },
+   "collected_at": "2026-12-22T23:03:25Z",
+   "why": "합성 다이아몬드가 주얼리 시장을 바꾸고 있어요. 주얼리 사업의 소재 전략을 짤 때 참고할 만합니다.",
+   "brief": true
+  },
+  {
+   "id": "gnews-e166186168",
+   "title": "The Defining Fashion Stories of 2026",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMU9BSzh5XzJmY0RYbmoyUGhRcktJSm5pSmpMb0Iyck1wMl9hSjhicFJucl9LbnlvMWxtb2NKcndreUZVUEtRM3hXSGtOS0xyWUNXeEdpYTJ4RHRPSkZaS3hmUklySDN4azVlMENWam9Hek40aFhhb1JmQ19fVVA1ZHRQMGhKNUI0aXVDZURrbFFjOUV1NVNUa0Vn?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "The Business of Fashion",
+   "cat": "market",
+   "headline": "BoF가 꼽은 2026년 패션계를 규정한 주요 뉴스",
+   "tag": "결산",
+   "detail": {
+    "points": [
+     "The Business of Fashion은 2026년 패션계를 규정한 주요 이야기들을 다룬 글을 냈다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-22T23:03:25Z",
+   "why": "해외 업계지가 올해 핵심 이슈를 정리한 글이에요. 내년 계획을 세우기 전에 훑어볼 만합니다.",
+   "brief": true
+  },
+  {
+   "id": "gnews-0064beb8e2",
+   "title": "Valentino: Iacopo Martini scelto come nuovo Chief Financial Officer",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbThUd3ZIWVBtX05qTVpUNW9lSXNqME9pREduVWFZZGJWWV82bHY5MkJHejhJcmxqLVFoUldYamhNSWV4LWlsQ3poQjZFckxDR3RsV0ttR2JUNjdFZHNveENCbVhwNW1rQTFQZ0NMbGZYVWdhWXZKbVcwU2R3TW1nbGp3VWFzY0tQcGs0cVFIajRvb0VJZEp3ZGpFaF9QbGg3ang5cUt4TU9vekNZOU9xcXBHbUk?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (IT)",
+   "cat": "brand",
+   "headline": "발렌티노, 새 CFO에 이아코포 마르티니 선임",
+   "tag": "인사",
+   "detail": {
+    "points": [
+     "FashionNetwork 이탈리아판은 발렌티노가 새 최고재무책임자(CFO)로 이아코포 마르티니를 선임했다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-22T23:03:25Z",
+   "why": "재무 책임자 교체는 브랜드의 재무·지배구조 변화를 가늠하는 신호예요. 발렌티노의 행보를 지켜볼 만합니다.",
+   "brief": true
+  },
+  {
+   "id": "gnews-570989c7ad",
+   "title": "Luxury’s Status Symbols Lose Their Grip",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPc3UxeDRLSXotSG9FS0FqR2Qyc292M0pMNXp5aHFka0ZOVUZxQ3dPT09uM1JsQ3F1WlppbTVoaG9ZeXVWREI2ckU3c2lQaGNVWUI1TnpWa1h0cFBESE5XVnE4STh6Q2ZNVnVhYXVCcmtpbFFvcEhCV3dpaHphZ3FnWktUSkRDZ2FRY3RJQnRKa0RkSGs?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "The Business of Fashion",
+   "cat": "market",
+   "headline": "BoF \"럭셔리 상징물, 예전 같은 힘 잃는다\"",
+   "tag": "럭셔리",
+   "detail": {
+    "points": [
+     "The Business of Fashion은 럭셔리 업계의 지위 상징물이 예전만큼 영향력을 갖지 못하고 있다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-22T23:03:25Z",
+   "why": "명품 로고·상징이 주던 지위 효과가 약해진다는 분석이에요. 프리미엄 브랜딩 전략을 다시 볼 만합니다.",
    "brief": true
   }
  ]
