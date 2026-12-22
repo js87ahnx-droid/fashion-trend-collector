@@ -2166,35 +2166,6 @@
    "brief": true
   },
   {
-   "id": "wwd-3a17fa558b",
-   "title": "Nike Narrowly Misses Q2 Expectations as Multi-year Turnaround Persists",
-   "url": "https://wwd.com/footwear-news/shoe-industry-news/nike-nke-q2-2027-earnings-miss-stock-price-1239504687/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "WWD",
-   "cat": "brand",
-   "headline": "나이키 2분기 매출 110억2천만달러, 11% 감소…예상 소폭 밑돌아",
-   "tag": "실적",
-   "detail": {
-    "points": [
-     "나이키 2분기 실적이 시장 예상을 소폭 밑돌았고, 여러 해째 이어지는 회복 작업도 계속되고 있어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "이번 분기 순매출은 110억2천만달러로, 작년 같은 기간보다 11% 줄었어요."
-    }
-   },
-   "collected_at": "2026-12-17T22:02:20Z",
-   "why": "스포츠웨어 1위의 부진이 길어지고 있어요. 국내 스포츠·아웃도어 유통과 가격 전략에 영향을 줄 수 있습니다.",
-   "buzz": true,
-   "brief": true,
-   "superseded_by": "hypebeast-8758b294ae",
-   "superseded_at": "2026-12-19T07:52:21Z"
-  },
-  {
    "id": "ktnews-c5ef183ba8",
    "title": "글로벌 패션 브랜드, 방글라데시 임금 인상 구매단가에 반영",
    "url": "https://www.ktnews.com/news/articleView.html?idxno=151031",
@@ -2819,34 +2790,6 @@
    "collected_at": "2026-12-18T08:12:40Z",
    "why": "럭셔리 소비가 가방에서 주얼리·시계로 옮겨 가고 있어 잡화 전략을 다시 점검할 때예요.",
    "pick": 6
-  },
-  {
-   "id": "ktnews-6d2330f7ca",
-   "title": "현대百그룹, 지배구조 개편 마침표…한섬 직속 편입",
-   "url": "https://www.ktnews.com/news/articleView.html?idxno=151056",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "한국섬유신문",
-   "cat": "brand",
-   "headline": "현대百그룹 지배구조 개편 마무리…한섬, 지주사 직속으로",
-   "tag": "지배구조",
-   "detail": {
-    "points": [
-     "현대백화점그룹이 지배구조 개편을 마무리하며 한섬을 지주사 직속으로 편입해요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "현대지에프홀딩스가 자회사 현대홈쇼핑지주를 흡수합병하기로 18일 공시했어요. 지주회사 체제를 굳히고 배당수익과 재무구조를 개선하려는 전략이에요."
-    }
-   },
-   "collected_at": "2026-12-18T08:12:40Z",
-   "why": "한섬이 지주사 바로 아래로 들어가면서 그룹 안 패션 사업의 위상과 투자 방향이 바뀔 수 있어요.",
-   "brief": true,
-   "superseded_by": "kr-fashionbiz-231991",
-   "superseded_at": "2026-12-19T07:52:21Z"
   },
   {
    "id": "fashionunited_it-e21f3846ab",
@@ -3877,7 +3820,9 @@
    },
    "collected_at": "2026-12-19T01:16:29Z",
    "why": "이탈리아 아동복 기업이 새 브랜드를 내놓은 소식이라 아동복 시장 흐름을 볼 수 있어요.",
-   "brief": true
+   "brief": true,
+   "superseded_by": "pambianco-5da3f18496",
+   "superseded_at": "2026-12-22T08:51:57Z"
   },
   {
    "id": "gnews-3089bbec79",
@@ -3971,8 +3916,7 @@
    "collected_at": "2026-12-19T07:52:21Z",
    "why": "글로벌 1위 스포츠 브랜드의 비용 긴축은 국내 스포츠 시장 전략에도 신호가 됩니다.",
    "pick": 8,
-   "buzz": true,
-   "replaces": "wwd-3a17fa558b"
+   "buzz": true
   },
   {
    "id": "kr-fashionbiz-231991",
@@ -4023,8 +3967,7 @@
    "collected_at": "2026-12-19T07:52:21Z",
    "why": "한섬이 지주사 직속이 되며 현대百그룹 패션 사업 의사결정 구조가 바뀝니다.",
    "pick": 7,
-   "buzz": true,
-   "replaces": "ktnews-6d2330f7ca"
+   "buzz": true
   },
   {
    "id": "kr-eyesmag-165827",
@@ -6724,6 +6667,327 @@
    },
    "collected_at": "2026-12-22T02:08:27Z",
    "why": "유럽 신발 업계 대표 단체의 수장이 바뀌는 소식이라 함께 알아두면 좋아요.",
+   "brief": true
+  },
+  {
+   "id": "kr-fashionn-63588",
+   "title": "이랜드, 글로벌 스포츠 호카 1월 스타트! 온라인 채널, 팝업, 플래그십스토어 순차적 오픈",
+   "url": "https://www.fashionn.com/board/read_new.php?table=1006&number=63588",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션엔",
+   "cat": "retail",
+   "headline": "이랜드, 1월 호카 국내 전개…2027년 매장 20여 곳 연다",
+   "tag": "유통",
+   "detail": {
+    "points": [
+     "이랜드가 글로벌 스포츠 브랜드 호카의 국내 사업을 2027년 1월 공식 홈페이지 오픈으로 시작해요.",
+     "1월 잠실 롯데월드몰, 1월 말~2월 더현대 서울에서 팝업스토어를 열어요.",
+     "3월 성수에 국내 첫 공식 매장을 열고, 2027년 중 약 20여 개 매장을 순차 오픈해요."
+    ],
+    "so_what": [
+     "호카가 온라인·팝업·플래그십 순서로 들어오니, 러닝 카테고리 경쟁 브랜드는 성수·백화점 팝업 상권의 고객 반응을 눈여겨볼 수 있어요.",
+     "1년 안에 20여 개 매장을 내겠다는 계획이라, 러닝화 매대와 주요 상권 입점 경쟁이 거세질 수 있어요."
+    ],
+    "extra": "호카는 쿠셔닝이 두꺼운 로드 러닝화로 알려진 브랜드예요. 이번 기사에는 매출 목표나 담당자 발언은 나오지 않아요.",
+    "figure": {
+     "type": "flow",
+     "title": "호카 국내 전개 일정",
+     "steps": [
+      "1월 홈페이지 오픈",
+      "1월 잠실 팝업",
+      "1~2월 더현대 팝업",
+      "3월 성수 플래그십",
+      "2027년 20여 곳"
+     ]
+    },
+    "terms": [
+     {
+      "term": "플래그십 스토어",
+      "meaning": "브랜드의 대표 이미지를 보여주는 핵심 대형 매장이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-22T08:51:57Z",
+   "why": "이랜드가 러닝 브랜드 호카를 팝업·성수 플래그십 순서로 키우면 스포츠·러닝화 시장 경쟁이 달라질 수 있어요.",
+   "pick": 7
+  },
+  {
+   "id": "glossy-276113ead7",
+   "title": "Fashion’s AI shopping agents need a better brief from brands",
+   "url": "https://www.glossy.co/fashion/fashion-brands-ai-shopping-agents-styling/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Glossy",
+   "cat": "retail",
+   "headline": "패션 AI 쇼핑 비서, 브랜드 상품정보가 자세해야 제 역할",
+   "tag": "AI쇼핑",
+   "detail": {
+    "points": [
+     "J.Crew, Prada, Zalando, Daydream 등이 코디·상담·사이즈 추천 AI를 잇달아 내놓았어요.",
+     "AI가 잘 추천하려면 격식, 핏, 소재, 어울리는 자리 같은 자세한 상품 정보가 필요해요.",
+     "Zalando는 사이즈 맞춤 노출로 장바구니 담기가 4% 늘었지만 구매·반품 효과는 밝히지 않았어요."
+    ],
+    "so_what": [
+     "'자수 맥시' 같은 분류만으로는 AI가 격식을 알기 어려워요. 상품 정보에 핏·소재·착용 상황을 채우는 일이 먼저일 수 있어요.",
+     "답을 못 한 검색이나 어긋난 추천을 보면 상품 정보의 빈틈을 찾을 수 있어요. 상황별 검색 데이터는 바잉과 상품 구성에도 참고할 수 있어요.",
+     "AI 도입 효과는 추천 정확도, 구매 전환, 반품 후 수익성으로 나눠 따져보는 편이 좋을 수 있어요."
+    ],
+    "extra": "J.Crew는 11월 12일 Anthropic과 Style Advisor를 선보였고, Prada는 10월에 ChatGPT 시범 서비스를 했어요. Zalando는 2027년에 파트너사 Westwing에서 고객 대신 구매하는 기능을 시험할 계획이에요.",
+    "figure": {
+     "type": "flow",
+     "title": "AI 추천이 제대로 되려면",
+     "steps": [
+      "상품 정보 보강",
+      "AI가 상품 찾기",
+      "고객 구매",
+      "반품 후 수익 확인"
+     ]
+    },
+    "terms": [
+     {
+      "term": "A/B 테스트",
+      "meaning": "고객을 두 그룹으로 나눠 방식별 결과를 비교하는 실험이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-22T08:51:57Z",
+   "why": "AI 추천이 쓸모 있으려면 상품 데이터와 MD의 판단이 필요해, 자사몰 AI 도입 전에 볼 만해요.",
+   "pick": 6
+  },
+  {
+   "id": "wwd-a59fd2089d",
+   "title": "Yoox Takes Over Italian Ski Resort of Courmayeur With Brand Activations",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/yoox-brand-activations-ski-resort-courmayeur-italy-1239508198/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "WWD",
+   "cat": "market",
+   "headline": "육스, 伊 스키 휴양지 쿠르마예르서 브랜드 체험 행사 열어",
+   "tag": "브랜드체험",
+   "detail": {
+    "points": [
+     "육스가 이탈리아 스키 휴양지 쿠르마예르에서 브랜드 체험 행사를 열었어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "고급 스키 휴양지에서 세 갈래로 진행하는 행사예요. 'Leave Your Mark'라는 이름의 라이프스타일 활동 시리즈의 첫 순서입니다."
+    }
+   },
+   "collected_at": "2026-12-22T08:51:57Z",
+   "why": "온라인 플랫폼이 휴양지에서 오프라인 체험으로 고객을 만나는 방식이라 겨울 마케팅에 참고할 만해요.",
+   "brief": true
+  },
+  {
+   "id": "pambianco-5da3f18496",
+   "title": "Monnalisa lancia il nuovo marchio Pbnj – Peanut Butter ‘n Jelly",
+   "url": "https://www.pambianconews.com/2026/12/21/monnalisa-lancia-il-nuova-marchio-pbnj-peanut-butter-n-jelly-503854/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Pambianco (IT)",
+   "cat": "brand",
+   "headline": "伊 아동복 모나리자, 젊은 부모 겨냥 새 브랜드 PBNJ 출시",
+   "tag": "브랜드론칭",
+   "detail": {
+    "points": [
+     "모나리자가 새 아동복 브랜드 PBNJ(피넛버터 앤 젤리)를 선보였어요.",
+     "패스트패션과 럭셔리 사이에서 선택지가 마땅찮은 밀레니얼·Z세대 부모가 타깃이에요.",
+     "첫 컬렉션은 2027 가을겨울이고, 엄선한 멀티브랜드 매장에서 국내외로 판매해요."
+    ],
+    "so_what": [
+     "아동복 시장이 저가 패스트패션과 고가 럭셔리로 갈렸다는 진단이에요. 합리적 가격의 감각적인 중간 구간을 노린 기획이 늘 수 있어요.",
+     "옷보다 마스코트 캐릭터를 먼저 내세워 SNS로 알리는 방식이에요. 아동복 마케팅에서 캐릭터 중심 전략을 참고할 수 있어요."
+    ],
+    "extra": "모나리자 그룹은 모나리자, 에르마노 셰르비노 키즈, 필로소피 디 로렌조 세라피니 키즈, 돈답 키즈를 운영해요. PBNJ는 이들과 겹치지 않는 새 구간을 맡아요. 창업 가문 3세인 지네브라·만프레디 그리골로가 이끌어요.",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-22T08:51:57Z",
+   "why": "패스트패션과 고가 사이의 빈틈을 노린 아동복 전략이라 국내 아동복 기획에 참고할 만해요.",
+   "pick": 4,
+   "replaces": "gnews-2f6fa1a9cf"
+  },
+  {
+   "id": "ktnews-efdeab52de",
+   "title": "팜에이스 권민지·정수진 공동대표 “더마코스메틱 시대, 약사의 상담 역량이 경쟁력 가른다”",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=151115",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "people",
+   "headline": "팜에이스 공동대표 \"약국 뷰티, 약사 상담 역량이 경쟁력\"",
+   "tag": "인터뷰",
+   "detail": {
+    "points": [
+     "팜에이스 권민지·정수진 공동대표가 더마코스메틱 시대에는 약사의 상담 역량이 경쟁력을 가른다고 말했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "약국용 스킨케어 '알엑스미(RX:me)'를 만드는 팜에이스는 약사 상담을 바탕으로 기획·연구개발·유통까지 사업을 넓히고 있어요. 지난해 9월 '리쥬영'을 시작으로 '쥬베클', '레티포어'를 내놓았고, 일본 큐텐·미국 아마존·홍콩 사사 등 해외 유통망에도 진출했어요."
+    }
+   },
+   "collected_at": "2026-12-22T08:51:57Z",
+   "why": "외국인 관광객이 키운 약국 뷰티 시장과 해외 판로 확장 사례라 뷰티 사업 담당자가 볼 만해요.",
+   "brief": true
+  },
+  {
+   "id": "glossy-0c4eada747",
+   "title": "Beauty Briefing: What luxury beauty shoppers are buying for the holidays",
+   "url": "https://www.glossy.co/beauty/beauty-briefing-what-luxury-beauty-shoppers-are-buying-for-the-holidays/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Glossy",
+   "cat": "market",
+   "headline": "블루머큐리 연말 쇼핑객, 고가 럭셔리 뷰티 뭘 사나",
+   "tag": "소비동향",
+   "detail": {
+    "points": [
+     "미국 뷰티 매장 블루머큐리에서 연말 고가 선물 세트가 잘 팔리고 있어요.",
+     "$500 넘는 선물 세트 14종은 매장 전체 평균보다 빨리 팔리고 있어요.",
+     "$28 립 듀오 같은 소액 선물도 작년보다 가장 크게 늘었어요."
+    ],
+    "so_what": [
+     "연말 선물은 고가 세트와 1~3만 원대 소액 상품이 함께 팔리는 양극화 흐름일 수 있어요. 가격대별 구성을 점검해 볼 만해요.",
+     "블루머큐리 측은 포장과 크기에서 오는 체감 가치를 중요하게 봤어요. 세트 구성과 패키지 기획에 참고할 수 있어요."
+    ],
+    "extra": "블루머큐리는 미국의 럭셔리 뷰티 전문 매장이에요. 이번 내용은 미국 시장 기준이라, 국내에 그대로 적용하기보다 참고용으로 보는 게 좋아요. 셀러브리티 뷰티에서는 제니퍼 로렌스의 헤어케어 브랜드 Mes가 짧은 영상 시리즈를 시작했어요. 스칼렛 요한슨의 The Outset은 새 주인을 만나 12월에 온라인 판매를 재개했어요.",
+    "figure": {
+     "type": "bars",
+     "title": "블루머큐리 연말 대표 선물 세트 가격",
+     "unit": "달러",
+     "bars": [
+      {
+       "label": "Augustinus Bader 11종",
+       "value": 1865
+      },
+      {
+       "label": "Byredo 어드벤트 25개",
+       "value": 955
+      },
+      {
+       "label": "La Mer 듀오",
+       "value": 390
+      },
+      {
+       "label": "Trish McEvoy 메이크업",
+       "value": 325
+      }
+     ]
+    },
+    "terms": [
+     {
+      "term": "어드벤트 캘린더",
+      "meaning": "크리스마스까지 하루에 하나씩 열어 보는 작은 상품 모음 세트예요."
+     },
+     {
+      "term": "판매 속도",
+      "meaning": "재고가 얼마나 빨리 팔려 나가는지를 뜻해요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-22T08:51:57Z",
+   "why": "연말 고가 뷰티 수요와 셀럽 뷰티 브랜드의 콘텐츠 전략을 함께 보여줘 선물 시즌 기획에 참고할 만해요.",
+   "pick": 3
+  },
+  {
+   "id": "vogue-27e7b8d14e",
+   "title": "Vogue Business’s Top 10 Words of the Year",
+   "url": "https://www.vogue.com/article/vogue-businesss-top-10-words-of-the-year-2026",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Vogue Business",
+   "cat": "market",
+   "headline": "보그 비즈니스가 꼽은 2026년 올해의 단어 10개",
+   "tag": "트렌드",
+   "detail": {
+    "points": [
+     "보그 비즈니스는 2026년 올해의 단어 10개를 꼽았다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "2026년 패션, 뷰티, 지속가능성, 기술 분야에서 문화에 영향을 주고 흐름을 규정한 용어들을 정리했어요."
+    }
+   },
+   "collected_at": "2026-12-22T08:51:57Z",
+   "why": "패션·뷰티·지속가능성·테크를 아우른 올해 키워드라 내년 기획 방향을 정리할 때 참고할 만해요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-6d9d5899f7",
+   "title": "Chanel’s Unstoppable Year",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPS3VOVFFfWjNHNkRnUUR6QV9rSEtzTzBQcDQ2TjBtc1ZyT2xkR1B5eUtMdHBVT1IxblcySVVkcld4a2xNVDNtMXRjVUpZQ2FSWEktVTNaUkgwbmtSeThGMGhobnF1RFJiX1VWcDNRSTA4WEpzcGFUY3k0d0Jibnh1Uw?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "The Business of Fashion",
+   "cat": "brand",
+   "headline": "BoF가 짚은 샤넬의 거침없던 한 해",
+   "tag": "결산",
+   "detail": {
+    "points": [
+     "The Business of Fashion은 샤넬의 한 해를 '멈출 수 없는 해'라는 제목으로 다뤘다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-22T08:51:57Z",
+   "why": "럭셔리 선두 브랜드의 올해 흐름을 정리한 글이라 시장 분위기 파악에 도움이 돼요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-ffdaef6b24",
+   "title": "키크, 스타자동차 전 직원에 ‘필로우디’ 공급",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVFRpLTJ0bU1jR3RCOG9ZSHZUazZ4cUw0TS1YcVpmWEJNNjBiUnJaVUQ5OWpqTkw5R1RMM0ZjYTVwUEh1Y0lCMHlRdmZ4akFJV2JZdmxxNHl5dkIzUjlLY1QxSGV3X0tPeXMzM2tsV3hJMV9tOEVNODNQOVZGUWlmd2VraHNRcWlJMzVBWS1rS2tQTHlCRnZtWUlkQ1oxUQ?oc=5",
+   "source": "gnews",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "retail",
+   "headline": "키크, 스타자동차 전 직원에 '필로우디' 공급",
+   "tag": "단체납품",
+   "detail": {
+    "points": [
+     "어패럴뉴스는 키크가 스타자동차 전 직원에게 '필로우디'를 공급한다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-22T08:51:57Z",
+   "why": "기업 단체 납품이라는 B2B 판로 사례라 판로를 넓히려는 브랜드가 참고할 만해요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-ec7c8543a4",
+   "title": "에펠르, 부산 아난티코브 입점",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHLVVNUzZkaU9GU0F1SkhKWF9heEFpVENlM2N6V0k4M3VjdkctX1lvNVFzZm9HMlRDaS02TFNwTjlOREJRTkFRODRWYmhDOGVKRU5XSFFxNmRZZDRNSE5JYjdzZXJPOHdEVW0wWWM5dUE0WDlfUFE?oc=5",
+   "source": "gnews",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "retail",
+   "headline": "에펠르, 부산 아난티코브 입점",
+   "tag": "입점",
+   "detail": {
+    "points": [
+     "어패럴뉴스는 에펠르가 부산 아난티코브에 입점했다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-22T08:51:57Z",
+   "why": "리조트형 복합 공간에 입점하는 사례라 새 오프라인 유통 채널을 찾을 때 참고할 만해요.",
    "brief": true
   }
  ]
