@@ -2,498 +2,6 @@
  "schema": 2,
  "items": [
   {
-   "id": "pambianco-bef7ac4a40",
-   "title": "Jw Anderson sbarca negli Stati Uniti con il primo flagship a New York",
-   "url": "https://www.pambianconews.com/2026/12/14/jw-anderson-sbarca-negli-stati-uniti-con-il-primo-flagship-a-new-york-503427/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Pambianco (IT)",
-   "cat": "retail",
-   "headline": "JW 앤더슨, 뉴욕 소호에 첫 미국 플래그십 열어",
-   "tag": "플래그십",
-   "detail": {
-    "points": [
-     "JW 앤더슨이 미국 첫 플래그십 스토어를 뉴욕에 열었어요.",
-     "매장은 소호의 우스터 스트리트 138번지에 있어요.",
-     "여성·남성 의류와 액세서리, 홈&가든 라인을 함께 팔아요."
-    ],
-    "so_what": [],
-    "extra": "소호는 예전부터 아티스트 작업실과 갤러리가 모인 동네예요. 원문을 열지 못해 수집된 앞부분만 정리했고, 매장 규모나 계획 등 세부 내용은 확인하지 못했어요.",
-    "figure": null,
-    "terms": [
-     {
-      "term": "플래그십",
-      "meaning": "브랜드를 대표하는 가장 크고 상징적인 직영 매장이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-14T23:12:13Z",
-   "why": "조나단 앤더슨 브랜드가 미국 시장에 본격 진출해 해외 매장 전략을 짤 때 참고할 만해요.",
-   "pick": 5
-  },
-  {
-   "id": "fashionunited_it-d2876de84e",
-   "title": "Woolrich debutta in passerella alla Milano fashion week Men's e consolida il retail italiano",
-   "url": "https://fashionunited.it/news/moda/woolrich-debutta-in-passerella-alla-milano-fashion-week-mens-e-consolida-il-retail-italiano/2026121432507",
-   "source": "feed",
-   "region": "global",
-   "outlet": "FashionUnited (IT)",
-   "cat": "brand",
-   "headline": "울리치, 2027년 1월 밀라노서 첫 패션쇼·매장 확대",
-   "tag": "전략",
-   "detail": {
-    "points": [
-     "울리치가 2027년 1월 16일 밀라노에서 브랜드 역사상 첫 패션쇼를 열어요.",
-     "남녀 컬렉션을 함께 선보이며, 2027-28 가을겨울 상품이에요.",
-     "밀라노 새 매장이 11월 19일 열렸고, 로마 매장은 2027년 1월 열릴 예정이에요."
-    ],
-    "so_what": [
-     "헤리티지 아웃도어 브랜드가 패션쇼와 직영 매장을 함께 써서 이미지를 새로 만들고 있어요. 국내 유사 브랜드도 참고할 수 있어요.",
-     "유통권을 가진 그룹이 브랜드를 키우는 방식의 사례로 볼 수 있어요."
-    ],
-    "extra": "울리치는 1830년 미국 펜실베이니아에서 시작한 브랜드예요. 2025년 12월부터 이탈리아 토리노의 BasicNet 그룹이 유럽 사업을 맡아 운영해요. 이 그룹은 카파, 슈퍼가, 케이웨이, 세바고도 갖고 있어요.",
-    "figure": {
-     "type": "compare",
-     "title": "울리치 밀라노 새 매장 면적",
-     "before": "전체 면적 225㎡",
-     "after": "판매 공간 118㎡",
-     "before_label": "전체",
-     "after_label": "판매 구역"
-    },
-    "terms": []
-   },
-   "collected_at": "2026-12-14T23:12:13Z",
-   "why": "아우터 브랜드가 쇼와 직영 매장으로 브랜드 위상을 높이는 전략이라 국내 아웃도어에도 참고가 돼요.",
-   "pick": 4
-  },
-  {
-   "id": "kr-fashionbiz-231862",
-   "title": "페퍼앤솔트, K-SNS 캐릭터 해외 사업 확대… 중국·일본 시장 본격 공략",
-   "url": "https://fashionbiz.co.kr/article/231862",
-   "source": "krsite",
-   "region": "kr",
-   "outlet": "패션비즈",
-   "cat": "market",
-   "headline": "페퍼앤솔트, SNS 캐릭터 3종 중국 계약·일본 협의",
-   "tag": "캐릭터IP",
-   "detail": {
-    "points": [
-     "페퍼앤솔트가 유미어스·수북즈·깨댕이 3종으로 중국·일본 해외 사업을 넓혀요.",
-     "중국은 마오옌 계열사와 계약했고, 일본은 현지 상장사와 협의 중이에요.",
-     "유미어스는 일본 팝업을 이어 가고, 수북즈·깨댕이는 중국에서 SNS 콘텐츠와 라이선싱을 해요."
-    ],
-    "so_what": [
-     "SNS에서 팬을 모은 캐릭터를 팝업과 라이선싱으로 해외 매출에 연결하는 방식이라, 협업 IP를 고를 때 참고할 수 있어요.",
-     "일본 팝업을 여러 도시에서 반복한 점은 해외 오프라인 테스트를 단계적으로 넓히는 사례로 볼 수 있어요."
-    ],
-    "extra": "페퍼앤솔트는 자체 IP 가치 산정 솔루션으로 캐릭터를 분석한 뒤 상품 기획, 팝업 운영, 해외 유통까지 맡는다고 해요. 회사는 2027년에 중국·일본 파트너와 해외 진출을 더 넓힐 계획이에요.",
-    "figure": {
-     "type": "compare",
-     "title": "페퍼앤솔트 해외 매출 비중",
-     "before": "1% 미만",
-     "after": "10% 이상",
-     "before_label": "2025년",
-     "after_label": "2026년 12월"
-    },
-    "terms": [
-     {
-      "term": "라이선싱",
-      "meaning": "캐릭터 사용권을 다른 회사에 주고 상품을 만들게 하는 사업이에요."
-     },
-     {
-      "term": "IP",
-      "meaning": "캐릭터처럼 권리를 가진 지식재산을 말해요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-14T23:12:13Z",
-   "why": "SNS 캐릭터 IP가 해외로 나가면서 패션 협업·라이선스를 할 기회가 넓어지고 있어요.",
-   "pick": 2
-  },
-  {
-   "id": "gnews-b277c59848",
-   "title": "India Warns Walmart Unit Myntra, Tiger Global of Penalties in E-Commerce Probe",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMThqTnBuM1N6ZWdfVEtxYTE0LTlSMUVUUE82SGFTMnhBaVhGaXFIX3FSYWlTeWp5d2QzenpqclVUYWFvTUhQa2pSZkpkM1dURXdoSThJam56b1B2M2dwdlZ1eE9tZF95VlZXSVdaaVF4Nzk0SUVucG1mZElIeWNxVlhTTzZhem5EaVp3YmxMRk41blY5RWlULUQzX2cxWHR5bmJIYXFGM0JyWGlfdjI5emlLRWxKaFotWjYzbF9jZUc2QQ?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "The Business of Fashion",
-   "cat": "retail",
-   "headline": "인도, 이커머스 조사서 민트라·타이거글로벌에 제재 경고",
-   "tag": "규제",
-   "detail": {
-    "points": [
-     "The Business of Fashion은 인도가 이커머스 조사와 관련해 월마트 계열 민트라와 타이거글로벌에 제재를 경고했다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-14T23:12:13Z",
-   "why": "인도 패션 플랫폼에 대한 규제 동향은 현지 진출을 검토하는 회사가 챙겨 볼 만해요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-d749fccc70",
-   "title": "How Unilever Is Quietly Carving Out a Corner of the Luxury Beauty Market",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQjlnVC1CWVNCMHliWGxYOUlBSGhqRGtNQno2bjg2OFY3MF9aN0o4SGdxckl3aUV3QjVWNDhkZ3pXbU1iWXktX3J6QzBaWWdFOGlkYm1KRng4Zk5xN19RWndablBCWndVMm95ck9ROEZCd1BTV0FZS1ZaVW9hTzJnOUJ4VURHeXJCWEJnWmJXZHdYQmlKVXFONUp5VUZSOUQ5UmRSd2Z6ZDExQndhZlpOM1R5SEtxdk82N2pF?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "The Business of Fashion",
-   "cat": "brand",
-   "headline": "유니레버, 럭셔리 뷰티 시장에서 조용히 입지 넓혀",
-   "tag": "전략",
-   "detail": {
-    "points": [
-     "The Business of Fashion은 유니레버가 럭셔리 뷰티 시장의 한 영역을 조용히 넓혀 가고 있다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-14T23:12:13Z",
-   "why": "생활용품 대기업이 럭셔리 뷰티로 넓혀 가는 흐름은 뷰티 사업을 검토하는 회사가 볼 만해요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-97be38a8d4",
-   "title": "Retail: seule une réflexion axée sur l'humain peut relancer la vente en physique, selon RMS",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTnlpSVFyQlVVN2xBejJaME80TWE5QzZkdTFVQWhtOHo2X2tzNVc3VGNLdF9lN055djYwTDQwUGhmaWd2c3FQUjZTYzRpZjJwSXJnZ2R3RDhscWIwTDJyb2ZrTHdkY21EMzJ4UTg4VmpDdVZTQmVSWXFXX1JmX2pKQWw1WUI5Q2RsY2VqMVhrb1ZfdmFDeWpVbHREMUxrdm5MVm5oTTdFN0diNmZ3aDduaC04RlJObWF3ZnFtZ2lndHVxOFZaQlJ6ZW8tTDJQcy02Yk9R?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (FR)",
-   "cat": "retail",
-   "headline": "RMS \"사람 중심 사고만이 오프라인 매장을 살린다\"",
-   "tag": "오프라인",
-   "detail": {
-    "points": [
-     "FashionNetwork(FR)는 RMS의 말을 인용해, 사람 중심의 사고만이 오프라인 판매를 다시 살릴 수 있다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-14T23:12:13Z",
-   "why": "오프라인 매장 활성화 방안을 고민하는 유통·영업 담당자가 참고할 만해요.",
-   "brief": true
-  },
-  {
-   "id": "ktnews-ab81fa4252",
-   "title": "무신사 엠프티, 아시아 브랜드 거래액 33% 증가… ‘한국 데뷔 무대’로",
-   "url": "https://www.ktnews.com/news/articleView.html?idxno=150923",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "한국섬유신문",
-   "cat": "retail",
-   "headline": "무신사 엠프티, 아시아 브랜드 거래액 33%↑…중국은 80%가량",
-   "tag": "편집숍",
-   "detail": {
-    "points": [
-     "무신사 엠프티가 아시아 신진 디자이너 브랜드의 한국 첫 진출 무대가 되고 있어요.",
-     "올해 1~11월 중국·일본·동남아 브랜드의 온·오프라인 거래액이 전년 동기보다 33% 늘었어요.",
-     "중국 디자이너 브랜드는 80%에 가깝게 늘었고, 슈즈 브랜드 리매진은 218% 늘었어요."
-    ],
-    "so_what": [
-     "국내 편집숍·플랫폼에서 아시아 신진 브랜드가 새 성장 축이 될 수 있어요. 소싱·바잉 대상을 넓혀 볼 만해요.",
-     "구두와 운동화를 합친 '구동화'처럼 새로운 형태의 상품이 반응을 얻을 수 있어요. 신발 기획에 참고할 수 있어요."
-    ],
-    "extra": "무신사 엠프티는 무신사가 운영하는 고감도 편집숍이에요. 원문 전체를 읽지 못하고 수집된 일부 본문만 정리했어요. 그래서 중국 문화 관련 설명 등 뒷부분은 담지 못했어요.",
-    "figure": {
-     "type": "bars",
-     "title": "아시아 브랜드 거래액 증가율(1~11월, 전년 동기 대비)",
-     "unit": "%",
-     "bars": [
-      {
-       "label": "아시아 브랜드 전체",
-       "value": 33
-      },
-      {
-       "label": "중국 브랜드(약)",
-       "value": 80
-      },
-      {
-       "label": "리매진",
-       "value": 218
-      }
-     ]
-    },
-    "terms": [
-     {
-      "term": "거래액",
-      "meaning": "일정 기간 플랫폼에서 이뤄진 판매 금액의 합계예요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-15T01:35:22Z",
-   "why": "중국 디자이너 브랜드가 국내에서 빠르게 크고 있어 바잉·경쟁 구도를 볼 때 꼭 참고해야 합니다.",
-   "pick": 7
-  },
-  {
-   "id": "pambianco-676f6d0bf5",
-   "title": "Armani, la cessione del primo 15% potrebbe chiudersi già entro Natale",
-   "url": "https://www.pambianconews.com/2026/12/14/armani-la-cessione-del-primo-15-potrebbe-chiudersi-gia-entro-natale-503283/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Pambianco (IT)",
-   "cat": "brand",
-   "headline": "아르마니 지분 첫 15% 매각, 성탄 전 마무리 가능성",
-   "tag": "지분매각",
-   "detail": {
-    "points": [
-     "조르조 아르마니 지분 중 첫 15% 매각이 연말 안에 끝날 수 있다고 해요.",
-     "로이터가 사정을 아는 두 사람을 인용해 전했고, 양측이 합의에 가깝다고 해요.",
-     "이르면 성탄절까지 마무리될 수 있지만, 일부 사항은 아직 조율이 더 필요해요."
-    ],
-    "so_what": [
-     "아르마니의 지분 구조가 바뀌기 시작하면 브랜드 운영과 전략에 변화가 올 수 있어요. 공식 발표를 지켜볼 만해요."
-    ],
-    "extra": "이 내용은 공식 발표가 아니라 로이터가 익명 취재원을 인용한 보도예요. 수집된 본문만으로는 매수자와 금액을 확인할 수 없었어요.",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-15T01:35:22Z",
-   "why": "창업자 사후 아르마니의 지분 구조가 바뀌는 첫 단계라 럭셔리 업계 판도에 영향이 커요.",
-   "pick": 7
-  },
-  {
-   "id": "kr-fashionn-63488",
-   "title": "헤지스, 외국인 크리에이터 75명과 연말 파티! 해외 진출 넘어 글로벌 팬덤 구축",
-   "url": "https://www.fashionn.com/board/read_new.php?table=1006&number=63488",
-   "source": "krsite",
-   "region": "kr",
-   "outlet": "패션엔",
-   "cat": "market",
-   "headline": "헤지스, 외국인 크리에이터 75명과 연말 파티 열고 팬덤 다져",
-   "tag": "인플루언서",
-   "detail": {
-    "points": [
-     "헤지스가 12월 11일 LF 본사에서 외국인 크리에이터 '글로벌 크루' 1~3기 75명과 연말 파티를 열었어요.",
-     "크루는 올해 SNS 콘텐츠 700건 이상을 만들었고, 누적 조회수는 350만 회예요.",
-     "공식 틱톡 팔로워는 4,700명에서 1만 8,100명으로 약 285% 늘었어요."
-    ],
-    "so_what": [
-     "일회성 협찬 대신 크리에이터를 커뮤니티로 묶어 오래 관계를 이어가는 방식을 참고할 수 있어요.",
-     "관광객 대상 여행 팁 콘텐츠를 매장 방문으로 잇는 구조는 국내 매장 마케팅에 응용할 수 있어요."
-    ],
-    "extra": "헤지스는 중국 샤오홍슈에 공식 계정을 열었고, 명동 플래그십 스토어 '스페이스H 서울'을 콘텐츠로 알리고 있어요. 내년에는 지금 규모와 채널을 유지하면서 콘텐츠 제작 거점과 영역을 넓힐 계획이에요.",
-    "figure": {
-     "type": "compare",
-     "title": "헤지스 공식 틱톡 팔로워 변화",
-     "before": "4,700명",
-     "after": "1만 8,100명 (약 285% 증가)",
-     "before_label": "이전",
-     "after_label": "현재"
-    },
-    "terms": [
-     {
-      "term": "샤오홍슈",
-      "meaning": "중국의 라이프스타일·쇼핑 후기 중심 SNS예요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-15T01:35:22Z",
-   "why": "한 번 쓰고 마는 협찬 대신 커뮤니티를 꾸려 해외 팬을 만드는 방식이라 참고할 만해요.",
-   "pick": 5
-  },
-  {
-   "id": "kr-fashionbiz-231877",
-   "title": "와디즈 ‘K-헤리티지’ 펀딩액 1년 새 2배… 패션·리빙 비중 60%로",
-   "url": "https://fashionbiz.co.kr/article/231877",
-   "source": "krsite",
-   "region": "kr",
-   "outlet": "패션비즈",
-   "cat": "market",
-   "headline": "와디즈 'K-헤리티지' 펀딩액 1년 새 2배…패션·리빙이 60%",
-   "tag": "소비동향",
-   "detail": {
-    "points": [
-     "와디즈 전통 유산 테마 펀딩액이 올해 12월 14일까지 약 32억 원으로, 작년 같은 기간의 2배예요.",
-     "패션·홈리빙·키즈 펀딩액은 3.5배 늘었고, 테마 내 비중은 36%에서 60%로 커졌어요.",
-     "로만손 시계, 71to96 댕기백, 호랑이수염단 비니 등이 1억~2억 원대 성과를 냈어요."
-    ],
-    "so_what": [
-     "전통 소재·문양이 감상용을 넘어 일상용 소비재로 팔리고 있어요. 한복 원단이나 복식 문양을 쓴 상품 기획의 수요를 가늠해 볼 수 있어요.",
-     "펀딩을 신제품 수요 테스트 채널로 쓸 수 있어요. 한정판이나 재출시 컬러로 반응을 보는 방식이 사례로 나왔어요."
-    ],
-    "extra": "와디즈 허지은 COO는 전통에 새 아이디어를 더하는 메이커가 수요를 확인하고 브랜드로 크도록 지원하겠다고 밝혔어요. 호랑이수염단의 이순신 투구 비니는 2025년 국립중앙박물관 문화상품 뮷즈에 선정된 제품이에요.",
-    "figure": {
-     "type": "bars",
-     "title": "주요 K-헤리티지 펀딩 성과",
-     "unit": "억 원",
-     "bars": [
-      {
-       "label": "전통 유산 테마 전체",
-       "value": 32
-      },
-      {
-       "label": "71to96 댕기백(올해)",
-       "value": 2
-      },
-      {
-       "label": "비씨토이 판옥선",
-       "value": 1.1
-      },
-      {
-       "label": "로만손 금룡 에디션",
-       "value": 1
-      },
-      {
-       "label": "호랑이수염단 첫 펀딩",
-       "value": 0.22
-      }
-     ]
-    },
-    "terms": [
-     {
-      "term": "뮷즈(MU:DS)",
-      "meaning": "국립중앙박물관이 선정·판매하는 문화상품 브랜드예요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-15T01:35:22Z",
-   "why": "전통문화를 일상 소비재로 즐기는 수요가 커지고 있어 상품 기획 아이디어로 쓸 수 있어요.",
-   "pick": 4
-  },
-  {
-   "id": "pambianco-d5b95ff4d7",
-   "title": "Fivefourfive, il negozio spinge la crescita: verso i 10 mln di ricavi nel 2026",
-   "url": "https://www.pambianconews.com/2026/12/14/fivefourfive-il-negozio-spinge-la-crescita-verso-i-10-mln-di-ricavi-nel-2026-503329/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Pambianco (IT)",
-   "cat": "brand",
-   "headline": "伊 파이브포파이브, 첫 매장 힘입어 올해 매출 1천만유로 전망",
-   "tag": "실적",
-   "detail": {
-    "points": [
-     "파이브포파이브는 2026년 매출을 1천만유로로 예상해요, 2025년 680만유로보다 47% 많아요.",
-     "2023년 매출은 약 480만유로였어요. 3년 만에 두 배 넘게 컸어요.",
-     "올해 성장은 첫 오프라인 매장 데뷔가 큰 몫을 했다고 해요."
-    ],
-    "so_what": [
-     "첫 매장이 성장에 크게 기여했다는 점은, 온라인 중심 브랜드에 직영 매장이 성장 카드가 될 수 있다는 신호일 수 있어요."
-    ],
-    "extra": "원문 일부만 확인해 매장 위치, 오픈 시기, 채널별 비중은 담지 못했어요. 우리 헤드라인은 '내년'이라고 했지만 1천만유로는 올해(2026년) 전망치예요.",
-    "figure": {
-     "type": "bars",
-     "title": "파이브포파이브 매출",
-     "unit": "백만유로",
-     "bars": [
-      {
-       "label": "2023",
-       "value": 4.8
-      },
-      {
-       "label": "2025",
-       "value": 6.8
-      },
-      {
-       "label": "2026(전망)",
-       "value": 10
-      }
-     ]
-    },
-    "terms": []
-   },
-   "collected_at": "2026-12-15T01:35:22Z",
-   "why": "온라인 브랜드가 오프라인 매장을 열어 매출을 47% 늘릴 전망이라 매장 확장 전략에 참고할 만해요.",
-   "pick": 3
-  },
-  {
-   "id": "gnews-7664b43a55",
-   "title": "Inside the Indian Atelier Giving Luxury Brands Their Sparkle",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRDBSNF9IejhfRXdYTkxkRHNxczlJYzROckxLQ0ljYk1HQmliOU15NVlJSXBVOEIxN1dGQ291M0t4MXdCNmFXSGFjendOS1NGRUpKUmpYeE5FODdnQ1diVXdXTzROVi12ZlYyRThpbENtZmVPMGp5UDJndjQ4QUFuQVUyQ0V6a2dWS1ljUnl5ZmJIb1FIdlBITms5UTFFNnVwTm9qcmloR1Z4R0VmQjlOUU9acWp3RW4yeVJ5Q00tMzdkdVlrcGpqM3pKOA?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "The Business of Fashion",
-   "cat": "material",
-   "headline": "럭셔리 브랜드 장식을 맡는 인도 공방 들여다보기",
-   "tag": "생산",
-   "detail": {
-    "points": [
-     "The Business of Fashion은 럭셔리 브랜드에 반짝임을 더해 주는 인도 공방의 내부를 소개했다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-15T01:35:22Z",
-   "why": "럭셔리 브랜드가 장식 작업을 어디에 맡기는지 보면 고급 장식 소싱 흐름을 이해할 수 있어요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-2a1d1df8fb",
-   "title": "Salomon: le partenariat avec l'Opéra national entre en scène",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ3UxbnZsTng0YWJicXJ2MzZkZTNCbTV1SEM4X0RvZW5iMUtvbEltV20tTnRWcjhKS0xiSlRUQWd2QUt1ZnFSempacDFaQ01nRENseDE0cWN4TXJoOXg3d0ljZ1FuaFVka0xlSFNhU1dwR3VrckdMZmMwX1Z0aGdrVXV2M2dpUWI5aEZnRkRYaGhpMnd6RzlpZWMtd0trYVlOaG5HbnhWbDlZYkk?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (FR)",
-   "cat": "market",
-   "headline": "살로몬, 국립오페라와 파트너십 시작",
-   "tag": "협업",
-   "detail": {
-    "points": [
-     "FashionNetwork(프랑스판)는 살로몬과 국립오페라의 파트너십이 무대에 오른다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-15T01:35:22Z",
-   "why": "스포츠 브랜드가 문화예술과 손잡고 이미지를 넓히는 사례라 협업 기획에 참고할 만해요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-e337950609",
-   "title": "태광산업, 친환경 자동차용 에어백 시장 공략",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMWFvdTlnWHk1eXV5eUNtSVY5TlEzYndGa1NKVTlHOTZrTUh4c0lTNm9TWnJkMDZDYkNKUnJTTFJsZjdtbWR1YTFaUTlmLVlLS2RuOXp2bXNtbWJnSWtFaXowZTlsZUhYZmxUODVZTGVFamZZTmhxSWM1N2VLTXg4MV9uVXlYTkxCZEhObDlhXzJrRmpneWctLVd3dFZBUQ?oc=5",
-   "source": "gnews",
-   "region": "kr",
-   "outlet": "어패럴뉴스",
-   "cat": "material",
-   "headline": "태광산업, 친환경 자동차 에어백 시장 공략",
-   "tag": "소재",
-   "detail": {
-    "points": [
-     "어패럴뉴스는 태광산업이 친환경 자동차용 에어백 시장을 공략한다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-15T01:35:22Z",
-   "why": "국내 섬유 기업이 의류 밖 산업용 소재로 사업을 넓히는 흐름을 볼 수 있어요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-e0cbf2e443",
-   "title": "How to Stand Out in 2027: Invest in Human Craft",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSm83Tzk0enBzeGVvcWtvb2R3VDB4Z0xueTFycVRGTzlyU1k2LXA2VFRVTHlSZjFuTFVOQVBfUXA4dENLZlN2eGY4MVNwTV9pbVRLX1ZxNjhRZGk0X2Q5dGJla1hlTWM0dGZydWs2Q1FyQUxlbHVSX3R3M2xHQkRYY3o0WU5TdzFxVFAwU2xEVDdpY1dVRVcyVFJvNkMwOW1VWDdpS1JHeXEyLTJ2UlBMX2pwOUVIUQ?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "The Business of Fashion",
-   "cat": "market",
-   "headline": "2027년 차별화 전략은 사람의 손기술에 투자하기",
-   "tag": "트렌드",
-   "detail": {
-    "points": [
-     "The Business of Fashion은 2027년에 두드러지려면 사람의 손기술(휴먼 크래프트)에 투자해야 한다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-15T01:35:22Z",
-   "why": "내년 브랜드 차별화 방향으로 수작업·장인 기술이 거론되고 있어 전략 수립에 참고할 만해요.",
-   "brief": true
-  },
-  {
    "id": "fashionunited_it-284549f555",
    "title": "E' atteso per domani l’accordo per la cessione del 15% di Armani a L’Oréal ed EssilorLuxottica",
    "url": "https://fashionunited.it/news/business/e-atteso-per-domani-laccordo-per-la-cessione-del-15-a-loreal-ed-essilorluxottica/2026121532556",
@@ -1995,32 +1503,6 @@
    "collected_at": "2026-12-17T01:25:19Z",
    "why": "인도 이커머스 규제 흐름을 볼 수 있어 현지 진출을 검토하는 회사에 참고가 돼요",
    "brief": true
-  },
-  {
-   "id": "gnews-0cf5af89ef",
-   "title": "L'Oréal et EssilorLuxottica entrent au capital de Giorgio Armani à hauteur de 10% et 2%",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUVNRWWotbkFGZmtaQ1Y4eUkzVE1MUVp5d2Q2dTdwbTlHU1VqLV9XS2ZmTGJqN3ZxZ0VDMzhVb2NxSnpibDhkbkJ2ZWtIdFJJOUk0WGdXSW5IQ3hvMWFTUVNQOGwxejF0dVhNbS1SZ1hkenhFSWMyMkNPa19mQ0hvaWJzQlR3MkxRVHVxYVFyVVpmazNXVkJUYnBDS1N6bDBVUXJQX3lLRmZwckQ4ajU1ZDRTcnZ1OFVzeDh2MURYWWZDQV9ZeGJxZW4tN19XN19pdzNVME5XbGF2UFo1eU9rUklVR1hBcU1qSEtxRl9B?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "Les Echos (FR)",
-   "cat": "brand",
-   "headline": "로레알·에실로룩소티카, 아르마니 지분 10%·2% 확보",
-   "tag": "지분",
-   "detail": {
-    "points": [
-     "Les Echos는 로레알과 에실로룩소티카가 조르조 아르마니 지분을 각각 10%, 2% 확보한다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-17T01:25:19Z",
-   "why": "아르마니 지분 매각의 인수자가 드러나 럭셔리 업계 지형 변화를 볼 수 있어요",
-   "buzz": true,
-   "brief": true,
-   "superseded_by": "kr-fashionbiz-231995",
-   "superseded_at": "2026-12-18T20:30:55Z"
   },
   {
    "id": "gnews-e1c1780b79",
@@ -3888,8 +3370,7 @@
    "collected_at": "2026-12-18T20:30:55Z",
    "why": "아르마니 창업자 사후 지배구조가 바뀌는 큰 소식이라 럭셔리 업계 판도를 볼 때 꼭 봐야 해요.",
    "pick": 7,
-   "buzz": true,
-   "replaces": "gnews-0cf5af89ef"
+   "buzz": true
   },
   {
    "id": "fashionunited_it-b8a2dafbbf",
@@ -6992,6 +6473,257 @@
    },
    "collected_at": "2026-12-21T19:48:44Z",
    "why": "신발 유통사가 라이프스타일 브랜드 매장으로 영역을 넓히는 사례예요.",
+   "brief": true
+  },
+  {
+   "id": "wwd-543d1ff23a",
+   "title": "Nike Abruptly Ends Kevin Durant Partnership After Nearly 20 Years and a Lifetime Deal Inked in 2023",
+   "url": "https://wwd.com/footwear-news/sneaker-news/nike-ends-kevin-durant-partnership-1239509143/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "WWD",
+   "cat": "market",
+   "headline": "나이키, 케빈 듀란트와 20년 가까운 파트너십 갑자기 끝내",
+   "tag": "후원",
+   "detail": {
+    "points": [
+     "나이키가 2023년 평생 계약까지 맺었던 케빈 듀란트와 거의 20년 만에 파트너십을 갑자기 끝냈어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "예상치 못한 소식이라 끝낸 이유를 두고 여러 추측이 나오고 있어요."
+    }
+   },
+   "collected_at": "2026-12-22T02:08:27Z",
+   "why": "평생 계약도 깨지는 걸 보면 나이키가 마케팅 비용을 다시 짜고 있다는 신호일 수 있어요.",
+   "brief": true
+  },
+  {
+   "id": "ktnews-d7ff140933",
+   "title": "래코드X서도호, 한정 재킷 21점 소진…2차 협업 추진",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=151100",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "market",
+   "headline": "래코드×서도호 한정 재킷 21점 완판…내년 상반기 2차 협업",
+   "tag": "협업",
+   "detail": {
+    "points": [
+     "래코드가 서도호 작가와 만든 한정 재킷 21점이 모두 팔려 내년 2차 협업을 준비해요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "코오롱FnC의 업사이클링 브랜드 래코드가 서도호 작가와 낸 '움직이는 스튜디오' 캡슐 컬렉션에서 스페셜 에디션 재킷 21점이 모두 팔렸어요. 내년 상반기에 2차 캡슐 컬렉션을 선보일 계획이에요."
+    }
+   },
+   "collected_at": "2026-12-22T02:08:27Z",
+   "why": "업사이클링 브랜드가 작가 협업으로 판매 성과를 낸 사례라 협업 기획에 참고할 만해요.",
+   "brief": true
+  },
+  {
+   "id": "kr-fashionn-63576",
+   "title": "2027 F/W 밀라노 남성복 패션위크, 내년 1월 15일~19일까지 5일간 개최",
+   "url": "https://www.fashionn.com/board/read_new.php?table=1025&number=63576",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션엔",
+   "cat": "market",
+   "headline": "밀라노 남성복 패션위크 1월 15~19일…쇼 19개·프레젠테이션 37개",
+   "tag": "일정",
+   "detail": {
+    "points": [
+     "이탈리아 국립 패션협회가 2027 F/W 밀라노 남성복 패션위크를 1월 15~19일 연다고 발표했어요.",
+     "런웨이 쇼 19개, 프레젠테이션 37개에 디지털 쇼케이스 8개가 더해져요.",
+     "랄프 로렌과 디스퀘어드2가 돌아오고, 서울 기반 블루디 블루가 처음 참여해요."
+    ],
+    "so_what": [
+     "프라다·제냐·조르지오 아르마니 등 주요 하우스의 F/W 남성복 방향을 1월 중순에 한꺼번에 볼 수 있어요. 기획·MD는 이 시기에 맞춰 트렌드 자료를 준비할 수 있어요.",
+     "서울 기반 브랜드가 밀라노 프레젠테이션에 처음 참여해요. 국내 브랜드의 해외 진출 방식을 살펴볼 참고 사례가 될 수 있어요."
+    ],
+    "extra": "행사는 이탈리아 국립 패션협회가 밀라노 트리엔날레와 협력해 진행해요. 일부 디자이너 작품은 미술관 공간에서도 전시돼요. 랄프 로렌은 20년 공백 뒤 복귀해 이번이 세 번째 시즌이에요.",
+    "figure": {
+     "type": "bars",
+     "title": "2027 F/W 밀라노 남성복 패션위크 규모",
+     "unit": "개",
+     "bars": [
+      {
+       "label": "프레젠테이션",
+       "value": 37
+      },
+      {
+       "label": "런웨이 쇼",
+       "value": 19
+      },
+      {
+       "label": "디지털 쇼케이스",
+       "value": 8
+      }
+     ]
+    },
+    "terms": [
+     {
+      "term": "프레젠테이션",
+      "meaning": "런웨이 대신 전시나 공간 연출로 컬렉션을 보여주는 방식이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-22T02:08:27Z",
+   "why": "내년 초 해외 출장과 바잉 일정을 짜는 데 필요한 정보예요.",
+   "pick": 3
+  },
+  {
+   "id": "ktnews-c599d011b1",
+   "title": "휠라 언더웨어, 광발열 소재 적용한 경량 겨울 이너웨어",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=151099",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "material",
+   "headline": "휠라 언더웨어, 광발열 소재 쓴 경량 겨울 이너 '에어로히트' 출시",
+   "tag": "기능소재",
+   "detail": {
+    "points": [
+     "휠라 언더웨어가 광발열 소재를 적용한 가벼운 겨울 이너웨어를 선보였어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "미스토코리아가 전개하는 휠라 언더웨어가 '에어로히트' 라인을 냈어요. 여러 겹 입어도 부담이 적도록 보온성과 얇고 가벼운 착용감을 고려했고, 일상 스타일링용 디자인도 더했어요."
+    }
+   },
+   "collected_at": "2026-12-22T02:08:27Z",
+   "why": "따뜻한 겨울 전망 속에 얇고 가벼운 보온 소재 수요를 엿볼 수 있어요.",
+   "buzz": true,
+   "brief": true
+  },
+  {
+   "id": "vogue-840cbbf822",
+   "title": "The Vogue Business People Moves Tracker",
+   "url": "https://www.vogue.com/article/the-vogue-business-people-moves-tracker",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Vogue Business",
+   "cat": "people",
+   "headline": "보그 비즈니스, 업계 주요 인사 영입·퇴임 소식 모음",
+   "tag": "인사",
+   "detail": {
+    "points": [
+     "Vogue Business는 패션 업계의 최신 영입과 퇴임 인사를 모아 전하는 인사 이동 트래커라고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "새로 영입된 인물과 떠나는 인물을 정리하고, 앞으로 업계를 이끌 리더들을 짚어 준다고 소개했어요."
+    }
+   },
+   "collected_at": "2026-12-22T02:08:27Z",
+   "why": "글로벌 패션 업계 리더십 변화를 한눈에 훑어볼 수 있어요.",
+   "brief": true
+  },
+  {
+   "id": "sole24ore-6a1e9e20fb",
+   "title": "«Il poliestere rappresenta il 60% delle fibre prodotte nel mondo. Così proviamo a contenerlo»",
+   "url": "https://www.ilsole24ore.com/art/il-poliestere-rappresenta-60percento-fibre-prodotte-mondo-cosi-proviamo-contenerlo-AJL9f2sC",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Il Sole 24 Ore (IT)",
+   "cat": "people",
+   "headline": "텍스타일 익스체인지 \"폴리에스터가 섬유 60%…재활용으로 줄여야\"",
+   "tag": "인터뷰",
+   "detail": {
+    "points": [
+     "Il Sole 24 Ore는 폴리에스터가 전 세계 생산 섬유의 60%를 차지하며, 이를 줄이려는 시도를 소개했다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "텍스타일 익스체인지의 최고 임팩트 책임자 베스 젠슨은 섬유 생산이 앞으로 더 늘 것이라고 봐요. 그래서 직물 재활용에 힘쓰고 새로운 공급망을 만들어야 한다고 말해요."
+    }
+   },
+   "collected_at": "2026-12-22T02:08:27Z",
+   "why": "합성섬유 의존을 줄이라는 압박이 커지는 흐름이라 소재 전략에 참고할 만해요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-6c982cca5e",
+   "title": "Amazon to Allow Instinct AI Agent to Shop Its Store",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeGl5Mmgyc2RXcmJSOVdOWXluN3NWTndxWk9JcHA1cU1hTWthbUpGT25HMS0xX1F0b2p2TmVKSlNXWXduUXplTzRRbm1HbDR4NWVlLUtYaG1WYjFhZTlFVGNYaEN0MmozNXhiZEFOSDJ5ZFJwZ2haekJUQ21wellvOHV1WjBSMy1OcDZTcklhbnJOb2NYTnozbFFLT2xzZnZrTHZzRg?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "The Business of Fashion",
+   "cat": "retail",
+   "headline": "아마존, AI 에이전트 '인스팅트'의 자사몰 쇼핑 허용",
+   "tag": "AI쇼핑",
+   "detail": {
+    "points": [
+     "The Business of Fashion은 아마존이 AI 에이전트 '인스팅트'가 아마존 스토어에서 쇼핑하도록 허용한다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-22T02:08:27Z",
+   "why": "AI 에이전트가 대신 사는 쇼핑이 커지면 온라인 판매 전략도 바뀔 수 있어요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-eb51b4266c",
+   "title": "What’s Worth the Splurge for Gen Z",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcXc2Z2F5X2dLT3JyWW9wTjhIR2dKelFBTFROVHUtMkgtSjB4X2gxbklEWjduYk8tQmJLZG5HaFRvRHYxWHhxa3ZhdHFtVl81cU9JRDk3Y3h5WGEwMktHYU9BVkRiUG9tUDNhUHV6SmpEWm94cmhCelhGQm1HR2ctVWVqaHVsR0RnZDFnWVhBRW02bFZC?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "The Business of Fashion",
+   "cat": "market",
+   "headline": "Z세대가 기꺼이 큰돈 쓰는 품목은",
+   "tag": "소비동향",
+   "detail": {
+    "points": [
+     "The Business of Fashion은 Z세대가 큰돈을 쓸 만하다고 여기는 품목이 무엇인지를 다룬 글을 냈다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-22T02:08:27Z",
+   "why": "젊은 소비자가 어디에 지갑을 여는지 알면 상품 기획에 도움이 돼요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-8d45d90eec",
+   "title": "Marek Górecki assumerà la presidenza della Confederazione Europea delle Calzature",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTjUwVkJpM05xQnVPZ3pERlE2R2JhSll5cE5lak96QzFHOHVlSjEyNEZPeEc0UjNCa0tmLVA5RGwycm5KLWZ4d2s5Smp6ZklQSEREa1h3b2c1UFVMMHFkQWgwY2l5ZnNJZkY2bkRiZS1OZzA1elpPMkpxNy1tNUxEQWhaanhpMnNLWEZ4WTJtdXZOVUVyZF9DODAxT1l4cnpOMklpU0NWWktXdjBpcklqMzRfd093STY5UmhXMGNxWmd6a0E0angtTQ?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (IT)",
+   "cat": "people",
+   "headline": "마레크 구레츠키, 유럽신발연맹 회장 맡는다",
+   "tag": "인사",
+   "detail": {
+    "points": [
+     "FashionNetwork 이탈리아판은 마레크 구레츠키가 유럽신발연맹 회장을 맡게 된다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-22T02:08:27Z",
+   "why": "유럽 신발 업계 대표 단체의 수장이 바뀌는 소식이라 함께 알아두면 좋아요.",
    "brief": true
   }
  ]
