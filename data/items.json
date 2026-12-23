@@ -2,334 +2,6 @@
  "schema": 2,
  "items": [
   {
-   "id": "ktnews-5ff64a41d8",
-   "title": "[2026 글로벌 패션 10대 뉴스] 전쟁·관세가 지도 흔들고 폭염이 달력 바꿨다",
-   "url": "https://www.ktnews.com/news/articleView.html?idxno=150984",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "한국섬유신문",
-   "cat": "market",
-   "headline": "2026 글로벌 패션 10대 뉴스…전쟁·관세·폭염이 판 흔들어",
-   "tag": "결산",
-   "detail": {
-    "points": [
-     "연초 미국과 이란의 전쟁으로 호르무즈 해협이 흔들려 운임·보험료·원료비가 함께 올랐어요.",
-     "미국은 강제노동 제품 수입 금지와 제조업 과잉생산 문제를 통상 압박 수단으로 썼어요.",
-     "관세와 폭염이 생산 여건을 바꿨고, 에이전트 커머스와 중고패션이 고객 접점을 넓혔어요."
-    ],
-    "so_what": [
-     "추가 비용을 브랜드와 협력업체가 어떻게 나누느냐에 따라 충격이 달라졌어요. 단가·계약 조건을 미리 점검할 수 있어요.",
-     "생산국을 늘려도 공급처 노동환경과 원료 이력까지 업체 책임이 될 수 있어요. 협력사 이력 관리 체계가 필요할 수 있어요.",
-     "에이전트 커머스와 중고패션은 새 고객 접점이 될 수 있어요. 채널 전략에 넣을지 검토할 수 있어요."
-    ],
-    "extra": "원문 중 일부만 수집되어 10대 뉴스 중 앞부분만 반영했어요. 유럽연합 관련 내용 등 나머지 항목은 확인하지 못해 적지 않았어요.",
-    "figure": null,
-    "terms": [
-     {
-      "term": "에이전트 커머스",
-      "meaning": "AI 에이전트가 소비자를 대신해 상품을 찾고 구매까지 돕는 쇼핑 방식이에요."
-     },
-     {
-      "term": "호르무즈 해협",
-      "meaning": "중동 원유 수송의 핵심 바닷길이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-16T09:50:30Z",
-   "why": "관세·공급망·에이전트 커머스 등 올해 변수를 한 번에 정리해 내년 계획 세우는 데 유용해요",
-   "pick": 6
-  },
-  {
-   "id": "pambianco-34fd2e076d",
-   "title": "Ovs in crescita del 7,5% nei nove mesi. Stefanel vola a +24%",
-   "url": "https://www.pambianconews.com/2026/12/16/ovs-in-crescita-del-75-nei-nove-mesi-stefanel-vola-a-24-503547/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Pambianco (IT)",
-   "cat": "brand",
-   "headline": "伊 OVS, 1~9월 매출 13억유로로 7.5% 늘어…스테파넬 24%↑",
-   "tag": "실적",
-   "detail": {
-    "points": [
-     "OVS의 올해 1~9월 순매출은 13억 유로로, 1년 전보다 7.5% 늘었어요.",
-     "골든포인트를 뺀 기존 범위로 보면 성장률은 4.5%예요.",
-     "직영 매장 매출은 10억 유로로 7.9% 늘었고, 제목상 스테파넬은 24% 올랐어요."
-    ],
-    "so_what": [
-     "골든포인트 인수 효과를 빼면 성장률이 4.5%로 낮아져요. 성장 수치는 인수 효과와 기존 사업을 나눠 봐야 할 수 있어요.",
-     "직영 매장이 전체 매출의 큰 몫을 차지하며 성장세도 이어가요. 오프라인 직영 운영이 여전히 힘이 될 수 있어요."
-    ],
-    "extra": "원문을 열지 못해 수집된 일부 본문과 제목만 근거로 정리했어요. 스테파넬 24% 상승의 기준(매출 등)과 온라인·도매 채널 수치는 확인하지 못했어요.",
-    "figure": {
-     "type": "bars",
-     "title": "OVS 1~9월 성장률",
-     "unit": "%",
-     "bars": [
-      {
-       "label": "전체 순매출",
-       "value": 7.5
-      },
-      {
-       "label": "골든포인트 제외",
-       "value": 4.5
-      },
-      {
-       "label": "직영 매장",
-       "value": 7.9
-      }
-     ]
-    },
-    "terms": []
-   },
-   "collected_at": "2026-12-16T09:50:30Z",
-   "why": "내수 의류 시장이 부진한 가운데서도 매장 재정비로 성장한 SPA 사례라 참고할 만해요",
-   "pick": 5,
-   "buzz": true
-  },
-  {
-   "id": "pambianco-890e8de584",
-   "title": "Moncler Grenoble sceglie Courchevel per la prima boutique francese",
-   "url": "https://www.pambianconews.com/2026/12/16/moncler-grenoble-sceglie-courchevel-per-la-prima-boutique-francese-503617/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Pambianco (IT)",
-   "cat": "retail",
-   "headline": "몽클레르 그르노블, 쿠르슈벨에 프랑스 첫 매장 연다",
-   "tag": "매장",
-   "detail": {
-    "points": [
-     "몽클레르의 산악·아웃도어 라인 그르노블이 프랑스 첫 매장 자리로 쿠르슈벨을 골랐어요.",
-     "이로써 그르노블 플래그십(대표 매장)은 전 세계 3곳이 돼요.",
-     "앞선 두 곳은 2023년 문을 연 생모리츠와 올해 연 아스펜이에요."
-    ],
-    "so_what": [
-     "럭셔리 브랜드가 아웃도어 라인을 고급 스키 리조트 상권의 단독 매장으로 키우고 있다고 볼 수 있어요."
-    ],
-    "extra": "쿠르슈벨은 몽클레르가 이미 매장을 운영하는 곳이라 브랜드에 낯선 상권이 아니에요. 원문 본문을 다 읽지 못해 매장 규모와 오픈 시기는 확인하지 못했어요.",
-    "figure": {
-     "type": "flow",
-     "title": "그르노블 플래그십 확장",
-     "steps": [
-      "2023 생모리츠",
-      "2026 아스펜",
-      "쿠르슈벨(프랑스 첫 매장)"
-     ]
-    },
-    "terms": [
-     {
-      "term": "플래그십",
-      "meaning": "브랜드를 대표하는 큰 규모의 핵심 매장이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-16T09:50:30Z",
-   "why": "아웃도어 라인을 휴양지 플래그십으로 키우는 방식이라 고급 아웃도어 출점 전략 참고가 돼요",
-   "pick": 4
-  },
-  {
-   "id": "glossy-38b0cef331",
-   "title": "How M.M.LaFleur uses Slack for customer engagement and IRL events",
-   "url": "https://www.glossy.co/fashion/how-m-m-lafleur-uses-slack-for-customer-engagement-and-irl-events/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Glossy",
-   "cat": "market",
-   "headline": "M.M.라플레르, 슬랙 커뮤니티로 피드백 받고 VIP 리트리트 운영",
-   "tag": "고객소통",
-   "detail": {
-    "points": [
-     "M.M.라플레르는 2020년 3월 슬랙 채널을 열었고, 일반 채널은 약 2,600명이에요.",
-     "VIP 채널은 주로 많이 쓰는 고객이 대상이고, 행사 참석이나 VIP 초대로 들어가요.",
-     "VIP 요청으로 2025년부터 1인 약 750달러 리트리트를 열었고, 초기 3회는 몇 시간 만에 매진됐어요."
-    ],
-    "so_what": [
-     "고객 대화방은 핏·소재·프린트 의견을 바로 듣는 창구가 될 수 있어요. 설문에 참여한 고객이 여름 원피스 10종 제작에 큰 역할을 했어요.",
-     "충성 고객은 유료 오프라인 경험에도 지갑을 열 수 있어요. 소규모 행사로 마케팅 메시지를 점검하는 방법도 참고할 만해요."
-    ],
-    "extra": "M.M.라플레르는 온라인 중심이고 매장은 일부만 운영해요. 오프라인 만남으로 온라인 커뮤니티와의 관계를 다지려는 거예요. 내년에는 보스턴·시카고 등 다른 미국 도시에서 소규모 VIP 행사를 열 계획이에요.",
-    "figure": {
-     "type": "flow",
-     "title": "슬랙 커뮤니티가 VIP 행사로 이어진 과정",
-     "steps": [
-      "2020년 슬랙 개설",
-      "VIP 채널 운영",
-      "오프라인 요청",
-      "2025년 리트리트",
-      "고객 피드백 수집"
-     ]
-    },
-    "terms": [
-     {
-      "term": "리트리트",
-      "meaning": "며칠간 함께 머물며 스타일링·식사·문화 활동을 하는 소규모 모임이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-16T09:50:30Z",
-   "why": "업무용 메신저를 고객 커뮤니티로 쓰는 사례라 충성 고객 관리 방식에 참고가 돼요",
-   "pick": 4
-  },
-  {
-   "id": "glossy-94789e374e",
-   "title": "Wellness Briefing: Everything that was ‘in’ and ‘out’ on ClassPass this year, plus news",
-   "url": "https://www.glossy.co/beauty/wellness/wellness-briefing-everything-that-was-in-and-out-on-classpass-this-year-plus-news/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Glossy",
-   "cat": "market",
-   "headline": "클래스패스 올해 웰니스 트렌드…영양제 레메 인수 예정",
-   "tag": "웰니스",
-   "detail": {
-    "points": [
-     "클래스패스에서 필라테스 예약이 39% 늘며 올해 최고 인기 운동이 됐어요.",
-     "근력 운동이 처음으로 요가를 제치고 예약 2위가 됐고, 복싱은 순위가 내려갔어요.",
-     "영양제 브랜드 레메를 독일 퀄리티 그룹이 인수할 예정이고 가치는 약 $1 billion으로 보도됐어요."
-    ],
-    "so_what": [
-     "필라테스·근력·회복·뷰티 수요가 함께 커져요. 운동복, 용품, 뷰티 협업 기획에 참고할 수 있어요.",
-     "하이록스는 예약이 133% 늘고 뷰티 브랜드 후원도 이어져요. 새 고객과 만나는 접점으로 볼 수 있어요.",
-     "필라테스를 한 뒤 마사지 같은 회복 서비스를 이어 예약하는 흐름이 있어요. 웰니스 묶음 상품에 힌트가 될 수 있어요."
-    ],
-    "extra": "클래스패스는 여러 피트니스·웰니스 스튜디오를 구독으로 예약하는 서비스예요. 이번 브리핑에는 미국 연방 CBD 음료 규제 시행, 플로 헬스의 엘렉트라 헬스 인수, 테마파크형 헬스장 소식도 담겼어요. 레메 인수는 아직 완료가 확인되지 않았어요.",
-    "figure": {
-     "type": "bars",
-     "title": "클래스패스 예약 증가율(전년 대비)",
-     "unit": "%",
-     "bars": [
-      {
-       "label": "히티드 스컬프트",
-       "value": 204
-      },
-      {
-       "label": "하이록스",
-       "value": 133
-      },
-      {
-       "label": "패들 수상스포츠",
-       "value": 120
-      },
-      {
-       "label": "필라테스",
-       "value": 39
-      },
-      {
-       "label": "뷰티",
-       "value": 34
-      },
-      {
-       "label": "회복",
-       "value": 30
-      }
-     ]
-    },
-    "terms": [
-     {
-      "term": "하이록스",
-      "meaning": "달리기와 기능성 운동을 번갈아 하는 대회형 피트니스 운동이에요."
-     },
-     {
-      "term": "히티드 스컬프트",
-      "meaning": "따뜻한 실내에서 가벼운 기구로 하는 근력 중심 수업이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-16T09:50:30Z",
-   "why": "애슬레저·웰니스 상품을 기획할 때 참고할 만한 피트니스·회복 트렌드를 정리했어요",
-   "pick": 2
-  },
-  {
-   "id": "vogue-3758beb1ef",
-   "title": "Fashion’s Biggest Business Lessons of 2026",
-   "url": "https://www.vogue.com/article/fashions-biggest-business-lessons-of-2026",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Vogue Business",
-   "cat": "people",
-   "headline": "주목받는 신진 디자이너 15인이 꼽은 2026년 사업 교훈",
-   "tag": "인터뷰",
-   "detail": {
-    "points": [
-     "Vogue Business는 주목받는 신진 인재 15인이 2026년에 얻은 가장 큰 사업 교훈을 풀어냈다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-16T09:50:30Z",
-   "why": "신진 브랜드들이 올해 무엇을 배웠는지 보면 내년 사업 계획에 참고할 수 있어요",
-   "brief": true
-  },
-  {
-   "id": "gnews-81f103ad70",
-   "title": "How Indie Retailers Are Scaling Up With Private Labels",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQnVEUWFZcjMyQlVpb1l1cVRJOThHV09BYkR3TlFPRFk0blctdEZmQmtpNW5PVmVmVnVKdzhNUkpDSl9TbUtWd2laWGtKOFlzZTNhVUF1ZFl3bzc0eE9PS0FiYV9NNXlSNFVUVFJpSktnUEtSWGpXd1hENE5IWHdNc2lJWXl4bHZ6dTV2Ymdic0taNmp2WU05V2plRS1zTU9hanV4RUxSSG0?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "The Business of Fashion",
-   "cat": "retail",
-   "headline": "인디 리테일러, PB 상품으로 몸집 키운다",
-   "tag": "PB",
-   "detail": {
-    "points": [
-     "The Business of Fashion은 인디 리테일러들이 PB(자체 브랜드) 상품으로 규모를 키우고 있다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-16T09:50:30Z",
-   "why": "편집숍·플랫폼이 자체 상품으로 성장하는 흐름이라 국내 유통사도 참고할 만해요",
-   "brief": true
-  },
-  {
-   "id": "gnews-da45f2a9ea",
-   "title": "Primark France: pourquoi la CFDT a déclenché une grève nationale illimitée",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTGFzRFd3YVpzUll0VndRSUwydnhrQ0hzV25GdGh5TG1QVXlVeVVEbk55WUVnOG1yNjlDNDd5bld6VUI4eGNnX0oxV0tTOV9wTUp1OWhPMjA1bjZocU9yMk51QUhBa2dKZTYySm1rNXp1dmMzTkdJdEVPemhQdXRHX0dadnA0b01VaTRQTUp1aUZFZ0s5YUJpMVNXb3htT1lURWttZGxpMkhhSzQ0VFVraF9YbUo0cHRGc2VlSktn?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (FR)",
-   "cat": "brand",
-   "headline": "프라이마크 프랑스, 노조 CFDT 무기한 전국 파업 돌입",
-   "tag": "파업",
-   "detail": {
-    "points": [
-     "FashionNetwork 프랑스판은 CFDT 노조가 프라이마크 프랑스에서 무기한 전국 파업을 시작한 이유를 다뤘다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-16T09:50:30Z",
-   "why": "글로벌 SPA의 현지 노사 갈등이라 해외 매장 운영 리스크를 살펴볼 수 있어요",
-   "brief": true
-  },
-  {
-   "id": "gnews-933bf4d985",
-   "title": "Cosmétique : Roger & Gallet, Lierac et Phyto Paris passent sous pavillon italien",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZXVZRm1kTUFVcXo5S1pTLTVwLWxlMTA4UW80ZTJIVDlsX3JZaG1MLU5oRkY4ZEZVT1p4cWZyeXR2MUlIbmpGUE02T2lfS2VwTVhGUllCLWFZaDE4UXg4MkxuejNnaWcyWEp6LWg5cjBtTlk5M29lRWZHUWk4QmVTNTlydkRiSkZmWVpjUHI3NGJHeWkxbE9mMk51RG9KODdqcV96aVFtejNMMnNxaG0yY2lCamVuVjJWc1JuMHlyWkFuRUNoUWRKRzhXT3FxY1l5Z3c?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "Les Echos (FR)",
-   "cat": "brand",
-   "headline": "로제 갈레·리에락·피토 파리, 이탈리아 회사 품으로",
-   "tag": "인수",
-   "detail": {
-    "points": [
-     "Les Echos(프랑스)는 로제 갈레, 리에락, 피토 파리가 이탈리아 회사 소유로 넘어간다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-16T09:50:30Z",
-   "why": "프랑스 더마·헤어 브랜드가 이탈리아로 넘어가는 뷰티 M&A 흐름을 볼 수 있어요",
-   "brief": true
-  },
-  {
    "id": "ktnews-3166c172de",
    "title": "美·인도 무역협정 타결…아시아 소싱 경쟁 격화",
    "url": "https://www.ktnews.com/news/articleView.html?idxno=150989",
@@ -7697,6 +7369,385 @@
    },
    "collected_at": "2026-12-23T05:58:03Z",
    "why": "아르마니 지분 매각 이후 주주 구도가 어떻게 바뀔지 가늠해 볼 수 있어요",
+   "brief": true
+  },
+  {
+   "id": "ktnews-940fe21e1a",
+   "title": "동대문 APM그룹, ‘주간 영업’ 전환…글로벌 패션 플랫폼 도약",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=151139",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "retail",
+   "headline": "동대문 APM 3개 상가, 3월부터 오후 2시~밤 11시 주5일 영업",
+   "tag": "동대문",
+   "detail": {
+    "points": [
+     "동대문 APM그룹이 3개 상가의 영업시간을 야간에서 낮 시간대로 바꾼다고 밝혔어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "에이피엠·에이피엠 플레이스·에이피엠 럭스는 내년 3월 1일부터 오후 2시~밤 11시에 문을 열어요. 월~금 주 5일 영업하고 토·일은 쉽니다."
+    }
+   },
+   "collected_at": "2026-12-23T13:44:57Z",
+   "why": "디오트에 이어 동대문 도매상가들이 낮 영업으로 바꾸고 있어서, 사입·생산 일정에 직접 영향을 줘요.",
+   "brief": true
+  },
+  {
+   "id": "pambianco-732e7aeb15",
+   "title": "Un 2027 prudente per l’alto di gamma. Trainano gioielli e Usa, moda debole",
+   "url": "https://www.pambianconews.com/2026/12/23/un-2027-prudente-per-il-lusso-trainano-gioielli-e-usa-moda-debole-503837/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Pambianco (IT)",
+   "cat": "market",
+   "headline": "2027 럭셔리 완만한 회복 전망…주얼리·미국이 끌고 패션은 약세",
+   "tag": "전망",
+   "detail": {
+    "points": [
+     "Altagamma는 2027년 명품 개인용품 시장이 0~4% 성장할 것으로 봤어요.",
+     "주얼리(+6%)와 화장품(+5%)이 끌고, 지역은 인도·북미가 강하며 중국은 +1%예요.",
+     "Barclays는 업계 전망을 '부정적'으로 낮추고 루이 비통·에르메스 전망도 깎았어요."
+    ],
+    "so_what": [
+     "명품 성장이 주얼리·화장품과 미국·인도 쪽으로 쏠릴 수 있어요. 패션·가죽 제품 중심 브랜드는 목표를 보수적으로 잡는 편이 나을 수 있어요.",
+     "중국과 서유럽 수요가 약하다는 전망이라, 이 지역 비중이 큰 브랜드는 판매 계획을 다시 살펴볼 수 있어요.",
+     "원문은 제품 혁신, 가격대 세분화, 여러 도시를 오가는 고액 고객 공략이 승부처라고 봐요. 상품·가격 전략에 참고할 만해요."
+    ],
+    "extra": "명품 업계는 2년간 성장이 둔해졌고, 2026년은 대체로 안정된 해였어요. 루이 비통은 2027년 1월 1일부터 새 CEO 다미앵 베르트랑이 이끌어요. Barclays는 가격 부담, 중고 시장 확대, 중국 수요 둔화를 루이 비통의 부담으로 꼽았어요.",
+    "figure": {
+     "type": "bars",
+     "title": "2027 명품 지역별 성장률 전망 (Altagamma)",
+     "unit": "%",
+     "bars": [
+      {
+       "label": "인도",
+       "value": 6
+      },
+      {
+       "label": "북미",
+       "value": 5
+      },
+      {
+       "label": "중동",
+       "value": 4.5
+      },
+      {
+       "label": "중국 제외 아시아",
+       "value": 4
+      },
+      {
+       "label": "유럽",
+       "value": 3
+      },
+      {
+       "label": "중국",
+       "value": 1
+      }
+     ]
+    },
+    "terms": []
+   },
+   "collected_at": "2026-12-23T13:44:57Z",
+   "why": "내년 럭셔리 시장이 품목·지역별로 갈린다는 전망이 모였어요. 수입 브랜드 운영과 상품 계획에 참고할 만해요.",
+   "pick": 6
+  },
+  {
+   "id": "kr-fashionn-63598",
+   "title": "올 겨울은 패딩 보다 코트! 확 달라진 요즘 아우터 트렌드 따뜻한 날씨에 코트 존재감 껑충",
+   "url": "https://www.fashionn.com/board/read_new.php?table=1006&number=63598",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션엔",
+   "cat": "market",
+   "headline": "따뜻한 겨울에 패딩 대신 코트…닥스 재킷형 코트 매출 3배",
+   "tag": "아우터",
+   "detail": {
+    "points": [
+     "포근한 겨울 날씨로 두꺼운 패딩 대신 코트를 입는 기간이 길어졌어요.",
+     "닥스 여성 재킷형 코트 매출은 약 3배, 질스튜어트뉴욕 남성 코트는 64% 늘었어요.",
+     "짧은 재킷형·미디·맥시 등 기장이 다양해지고 캐시미어 소재가 넓어졌어요."
+    ],
+    "so_what": [
+     "날씨가 따뜻하면 패딩보다 코트 수요가 커질 수 있어요. 다음 시즌 아우터 물량 배분에 참고할 만해요.",
+     "기본 테일러드 코트에 더해 짧은 기장·밝은 컬러·다양한 기장을 함께 기획하면 반응이 좋을 수 있어요.",
+     "캐시미어 소재가 캐주얼 코트까지 퍼지고 있어 소재 차별화가 상품 경쟁력이 될 수 있어요."
+    ],
+    "extra": "매출은 2026년 10월 1일~12월 22일 기간을 전년 같은 기간과 비교한 수치예요. 기사에는 브랜드별 매출·판매율 설명만 있고 인터뷰는 없어요.",
+    "figure": {
+     "type": "bars",
+     "title": "브랜드별 코트 매출 증가율(전년 동기 대비)",
+     "unit": "%",
+     "bars": [
+      {
+       "label": "질스튜어트뉴욕 남성",
+       "value": 64
+      },
+      {
+       "label": "마에스트로",
+       "value": 20
+      },
+      {
+       "label": "알레그리 핸드메이드",
+       "value": 20
+      }
+     ]
+    },
+    "terms": [
+     {
+      "term": "리오더",
+      "meaning": "잘 팔리는 상품을 추가로 생산해 다시 들이는 일이에요."
+     },
+     {
+      "term": "셋인 코트",
+      "meaning": "어깨선에 소매를 따로 달아 붙인 일반적인 구조의 코트예요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-23T13:44:57Z",
+   "why": "따뜻한 겨울 때문에 아우터 수요가 코트 쪽으로 옮겨가고 있어서, 겨울 물량과 상품 구성을 다시 볼 때예요.",
+   "pick": 5
+  },
+  {
+   "id": "pambianco-6981a8e038",
+   "title": "Big in tour. Così le fashion week si riposizionano",
+   "url": "https://www.pambianconews.com/2026/12/23/big-in-tour-cosi-le-fashion-week-si-riposizionano-503911/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Pambianco (IT)",
+   "cat": "market",
+   "headline": "샤넬·디올·LV 순회 쇼 일상화…패션위크 위상 재편",
+   "tag": "패션위크",
+   "detail": {
+    "points": [
+     "샤넬·디올·루이비통, 제냐·구찌까지 패션위크 밖 순회 쇼를 정례화했어요.",
+     "순회 쇼 개최지는 최상위 고객을 초대하기 좋은 곳으로 골라요. 이들이 개인 명품 구매의 약 48%를 차지해요.",
+     "파리는 정규 쇼에 순회 쇼를 더하고, 밀라노는 큰 브랜드가 빠진 자리를 신진·해외 브랜드가 채워요."
+    ],
+    "so_what": [
+     "큰 브랜드는 자체 이벤트에 투자하고 작은 브랜드는 정규 일정에 남아, 브랜드 간 노출 격차가 더 벌어질 수 있어요.",
+     "밀라노는 알려지고 싶은 브랜드의 무대가 될 수 있어요. 다만 일정이 알아보기 쉽고 바이어가 와야 효과가 나요."
+    ],
+    "extra": "순회 쇼 자체는 새롭지 않아요. 2007년 펜디의 만리장성 쇼가 대표 사례였지만, 당시엔 드문 일이었어요. 지금은 대형 브랜드 대부분이 매년 하나씩 열어요. 원문은 박람회에서 대형사가 공동 행사를 떠나 단독 행사를 여는 흐름과 비슷하다고 봐요.",
+    "figure": {
+     "type": "compare",
+     "title": "파리와 밀라노의 순회 쇼 활용",
+     "before": "정규 일정을 유지하면서 순회 쇼를 추가해요. 발렌티노도 10월에 파리로 돌아왔어요.",
+     "after": "특별한 계기가 있을 때만 순회 쇼를 하고, 이후 일정에 복귀하기도 해요. 제냐가 한 예예요.",
+     "before_label": "파리",
+     "after_label": "밀라노(특히 남성복)"
+    },
+    "terms": [
+     {
+      "term": "탑 클라이언트",
+      "meaning": "브랜드 매출에서 구매 비중이 가장 큰 최상위 고객층이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-23T13:44:57Z",
+   "why": "큰 브랜드들이 패션위크 밖에서 쇼를 열면서 쇼 일정과 마케팅 계획 짜는 법이 달라지고 있어요.",
+   "pick": 4
+  },
+  {
+   "id": "kr-fashionbiz-232093",
+   "title": "위고페어 ”K-브랜드 보호, 중국·동남아 넘어 중남미도 주목해야”",
+   "url": "https://fashionbiz.co.kr/article/232093",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션비즈",
+   "cat": "material",
+   "headline": "위고페어 \"K브랜드 위조품 신고, 중남미가 중국 수준\"",
+   "tag": "위조품",
+   "detail": {
+    "points": [
+     "브라질·멕시코의 해외 위조 신고 비중은 합쳐서 11.2%로, 중국(11.3%)과 비슷해요.",
+     "신고가 가장 많은 곳은 동남아 6개국으로, 전체 해외 신고의 62.2%예요.",
+     "2027년 온라인 위조상품 차단 지원사업 1차 모집이 2027년 1월 13일까지예요."
+    ],
+    "so_what": [
+     "중국·동남아 중심이던 위조품 모니터링 범위에 브라질·멕시코 등 중남미 플랫폼을 넣을지 점검해 볼 수 있어요.",
+     "브랜드별 최대 5,000만 원까지 지원되는 정부 사업이라, 상표 보호 예산이 부담이면 신청을 검토할 수 있어요."
+    ],
+    "extra": "이 수치는 위고페어가 자사 해외 온라인 플랫폼 신고 데이터를 2026년 12월 기준으로 분석한 결과예요. 위고페어는 2027년 지원사업 수행기관으로 참여해요. 지식재산처는 이달 10일 반복 판매자와 제조·유통망 단속을 강화하는 대책을 냈어요.",
+    "figure": {
+     "type": "bars",
+     "title": "해외 온라인 위조 신고 비중",
+     "unit": "%",
+     "bars": [
+      {
+       "label": "동남아 6개국",
+       "value": 62.2
+      },
+      {
+       "label": "중국",
+       "value": 11.3
+      },
+      {
+       "label": "브라질·멕시코",
+       "value": 11.2
+      }
+     ]
+    },
+    "terms": []
+   },
+   "collected_at": "2026-12-23T13:44:57Z",
+   "why": "중남미 위조품 신고가 중국에 맞먹을 만큼 늘었다고 해요. 해외로 나가는 브랜드는 상표권 대응을 미리 챙겨야 해요.",
+   "pick": 4
+  },
+  {
+   "id": "kr-fashionbiz-232092",
+   "title": "와디즈, 2027년 펀딩 트렌드 전망… ‘딴짓 브랜딩’ 등 5대 키워드 제시",
+   "url": "https://fashionbiz.co.kr/article/232092",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션비즈",
+   "cat": "market",
+   "headline": "와디즈, 2027 펀딩 트렌드 '딴짓 브랜딩' 등 5대 키워드",
+   "tag": "트렌드",
+   "detail": {
+    "points": [
+     "와디즈가 2026년 오픈 펀딩 1만 4,273개를 분석해 2027년 5대 키워드를 냈어요.",
+     "키워드는 딴짓 브랜딩, 완전판 컬렉터, 포켓 AI, 키링 라이프, K-힙트로예요.",
+     "키링 참여는 전년의 2.6배, K-힙트로 펀딩액은 66% 늘었어요."
+    ],
+    "so_what": [
+     "키링은 패션을 포함한 8개 카테고리에서 고르게 늘었어요. 기능을 더한 잡화·액세서리 기획에 참고할 수 있어요.",
+     "전통을 현대적으로 푼 주얼리와 시계가 성과를 냈어요. 국내 전통 소재를 쓰는 협업 아이디어로 이어질 수 있어요.",
+     "식품 브랜드 굿즈가 상위권이었어요. 익숙한 브랜드를 다른 제품에 접목하는 협업 기획을 살펴볼 수 있어요."
+    ],
+    "extra": "분석 기간은 2026년 1월 1일~12월 18일이에요. 캐릭터·굿즈 펀딩액은 전년 동기 대비 65% 늘었어요. 국내산 백옥 주얼리 컬렉션은 6억 2,000만 원, 로만손 자개 시계 시리즈는 총 3억 5,000만 원을 모았어요.",
+    "figure": {
+     "type": "bars",
+     "title": "2026년 와디즈 주요 분야 전년 대비 증가",
+     "unit": "배(전년 대비)",
+     "bars": [
+      {
+       "label": "도서 합본·전집",
+       "value": 2.8
+      },
+      {
+       "label": "키링 참여 건수",
+       "value": 2.6
+      },
+      {
+       "label": "포켓 AI 프로젝트",
+       "value": 2.4
+      }
+     ]
+    },
+    "terms": [
+     {
+      "term": "K-힙트로",
+      "meaning": "전통을 현대적 감각으로 다시 풀어 즐기는 소비 흐름이에요."
+     },
+     {
+      "term": "포켓 AI",
+      "meaning": "AI가 일상·자기계발·부업까지 퍼지는 흐름을 말해요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-23T13:44:57Z",
+   "why": "올해 펀딩 데이터로 뽑은 소비 키워드라, 신규 브랜드와 상품 기획 방향을 잡는 데 참고할 만해요.",
+   "pick": 4
+  },
+  {
+   "id": "fashionista-1d17734d12",
+   "title": "Can Indie Sun-Care Brands Reach ‘Tanmaxxing’ Gen Zs? (Best of 2026)",
+   "url": "https://fashionista.com/2026/12/gen-z-tanning-culture-independent-sun-care-brands-dermatologists-2",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Fashionista",
+   "cat": "market",
+   "headline": "인디 선케어, 겁주기 대신 진정성 메시지로 Z세대 공략",
+   "tag": "Z세대",
+   "detail": {
+    "points": [
+     "인디 선케어 브랜드들이 태닝에 빠진 Z세대에게 겁주기 대신 진정성 있는 메시지로 다가가고 있어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "선크림과 셀프태닝 브랜드들이 젊은 세대를 잡기 위해 공포 마케팅을 버리고, 진정성 있는 메시지와 한층 나아진 제형을 내세워요.",
+     "body": "2024년 미국피부과학회 조사에서 Z세대 응답자의 28%가 피부암 예방보다 태닝이 더 중요하다고 답했어요. Bask와 Spooge는 훈계 대신 유머와 눈에 띄는 비주얼로 소비자와 같은 눈높이에서 말해요. Naked Sundays는 SPF가 들어간 메이크업·스킨케어 겸용 제품을 내놓고 있어요."
+    }
+   },
+   "collected_at": "2026-12-23T13:44:57Z",
+   "why": "공포 마케팅을 버리고 진정성 있는 메시지로 바꾼 사례라, 젊은 층을 노리는 뷰티 마케팅에 참고할 만해요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-563cce2b84",
+   "title": "Nike valuta di interrompere la collaborazione con LeBron James",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeklHWFNDRmZXZDNqazEwc3doN0VJT2txY1d1TVBEdUt5dmlhWXNvWldEU1RtbWx3eXVoYnpWUERwUndiYllVTGNuejA1REluRzFfS3k2RUJlYmk1RkNCRmIxdEUtR3B1QUR0S2tGcy1UNHJsb2c0cjNHeFQ4b29Ba1pXWFMtMWZGT0NORFFrTzhfLTVhbVlkMmFDVENLRHQxVF9saGFxdi1Ub0RQZEFn?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (IT)",
+   "cat": "market",
+   "headline": "나이키, 르브론 제임스와 협업 중단 검토",
+   "tag": "후원",
+   "detail": {
+    "points": [
+     "FashionNetwork(IT)는 나이키가 르브론 제임스와의 협업을 중단하는 방안을 검토하고 있다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-23T13:44:57Z",
+   "why": "나이키가 간판 선수와의 관계를 다시 따져보고 있어서, 스포츠 마케팅 흐름을 볼 때 참고할 만해요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-d477bfb8c4",
+   "title": "트렉스타, 중국서 프리미엄 아웃도어로 런칭",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9icmJHd0VNQy1GS2lmektlQWVxaS1jU3BBR2JpbkNpRmsyVEN2STcwMUdLd0l4VnpoTGE2MzFKa2VwaGY4Tml5X0VPZ3lKcFAwMXkxSFBjS3pjMXBtTC1mc0EwSFpBM0hMZ3RTRENheUNUcXNhYUE?oc=5",
+   "source": "gnews",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "brand",
+   "headline": "트렉스타, 중국에서 프리미엄 아웃도어로 런칭",
+   "tag": "중국진출",
+   "detail": {
+    "points": [
+     "어패럴뉴스는 트렉스타가 중국에서 프리미엄 아웃도어 브랜드로 런칭한다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-23T13:44:57Z",
+   "why": "국내 아웃도어 브랜드가 중국에 프리미엄으로 들어간 사례라, 중국 진출 전략에 참고할 만해요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-cab7a4aea3",
+   "title": "L'action Kering à son plus bas depuis 10 ans",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdm9DaExhZUJoTjdnWlFRelZ4RDYwTnkwRlgxbFRNRy1aXy1IZ19KVmtpbGhzcHZTNFZaWHFqSWxQQjFfX3BSZ01qUm9fVFl0YXFyZngweTFGSTh2ZjVjSkNneFktMktmN1ducVMyZkoyTFlNU0pFN2Y4SWZtVlYzSXlwX0NJb1MyQ0VEMW1oLVlFS3pFcmFr?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (FR)",
+   "cat": "brand",
+   "headline": "케링 주가, 10년 만에 최저",
+   "tag": "주가",
+   "detail": {
+    "points": [
+     "FashionNetwork 프랑스판은 케링 주가가 10년 만에 가장 낮은 수준으로 떨어졌다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-23T13:44:57Z",
+   "why": "구찌 모회사 케링의 주가 흐름은 럭셔리 업황을 보여주는 신호라, 수입 브랜드 전략에 참고할 만해요.",
    "brief": true
   }
  ]
