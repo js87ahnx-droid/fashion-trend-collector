@@ -2,200 +2,6 @@
  "schema": 2,
  "items": [
   {
-   "id": "ktnews-3166c172de",
-   "title": "美·인도 무역협정 타결…아시아 소싱 경쟁 격화",
-   "url": "https://www.ktnews.com/news/articleView.html?idxno=150989",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "한국섬유신문",
-   "cat": "material",
-   "headline": "미·인도 잠정 무역협정 사실상 타결…인도 소싱 변화 예상",
-   "tag": "관세",
-   "detail": {
-    "points": [
-     "미국과 인도가 잠정 양자무역협정 협상을 사실상 마무리했어요.",
-     "인도산 제품에 붙는 미국의 관세 부담이 줄어들 전망이에요.",
-     "미국산 원료를 쓴 일부 섬유제품엔 무관세 혜택을 주는 별도 제도가 마련될 예정이에요."
-    ],
-    "so_what": [
-     "중국 외 생산기지를 찾던 글로벌 패션기업이 인도 소싱을 늘릴 수 있어요. 국내 업체도 인도 생산처를 다시 살펴볼 수 있어요.",
-     "미국 수출 비중이 큰 업체는 인도산과 가격 경쟁 구도가 달라질 수 있어요. 세부 관세율은 확인이 필요해요."
-    ],
-    "extra": "수집된 본문은 일부만 확보됐어요. 구체적인 관세율, 무관세 조건, 시행 시기는 확인하지 못했어요. 기사 제목은 아시아 소싱 경쟁 격화를 말하지만, 확인된 내용은 인도 소싱 확대 전망이에요.",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-16T19:55:19Z",
-   "why": "인도 소싱 매력이 커지면 생산기지 다변화와 원가 전략을 다시 짜야 할 수 있어요",
-   "pick": 7
-  },
-  {
-   "id": "ktnews-257e0a0d48",
-   "title": "글로벌 섬유산업 가동률 71%…수주절벽에 일감 두 달치 불과",
-   "url": "https://www.ktnews.com/news/articleView.html?idxno=150990",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "한국섬유신문",
-   "cat": "material",
-   "headline": "ITMF 조사, 세계 섬유 가동률 70%대 초반·주문잔량 2개월",
-   "tag": "생산",
-   "detail": {
-    "points": [
-     "세계 섬유 기업은 수요 부진, 생산비 상승, 신규 발주 위축을 한꺼번에 겪고 있어요.",
-     "생산설비 가동률은 70%대 초반이고, 주문잔량은 평균 2개월까지 줄었어요.",
-     "방적업체의 주문잔량은 1.1개월뿐이고, 신규주문 전망은 조사 이래 최저예요."
-    ],
-    "so_what": [
-     "원단·원사 공급사는 일감이 줄어든 상태예요. 발주 시기와 물량을 협상할 때 참고할 수 있어요.",
-     "업황 회복이 2027년 상반기에도 쉽지 않다고 해요. 소재 조달 계획과 재고 운영을 보수적으로 잡을 수 있어요."
-    ],
-    "extra": "ITMF(국제섬유제조업자연맹)가 12월에 낸 제41차 글로벌 섬유산업 조사(GTIS) 결과예요. 수집된 본문이 일부라 부문별 세부 수치와 지역별 차이는 확인하지 못했어요.",
-    "figure": {
-     "type": "bars",
-     "title": "섬유업계 주문잔량(개월)",
-     "unit": "개월",
-     "bars": [
-      {
-       "label": "전체 평균",
-       "value": 2
-      },
-      {
-       "label": "방적업체",
-       "value": 1.1
-      }
-     ]
-    },
-    "terms": [
-     {
-      "term": "주문잔량",
-      "meaning": "받아 두었지만 아직 만들지 않은 주문의 양이에요. 앞으로 남은 일감을 뜻해요."
-     },
-     {
-      "term": "방적업체",
-      "meaning": "솜이나 섬유로 실(원사)을 뽑는 회사예요."
-     },
-     {
-      "term": "가동률",
-      "meaning": "가진 생산설비 중 실제로 돌리는 비율이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-16T19:55:19Z",
-   "why": "수주 절벽이 이어져 내년 상반기 소싱 단가·생산 일정 협상에 영향을 줄 수 있어요",
-   "pick": 6
-  },
-  {
-   "id": "fashionunited_it-c7eb615113",
-   "title": "Creator, i nuovi asset del licensing: un nuovo modello di business?",
-   "url": "https://fashionunited.it/news/business/creator-i-nuovi-asset-del-licensing-un-nuovo-modello-di-business/2026121632568",
-   "source": "feed",
-   "region": "global",
-   "outlet": "FashionUnited (IT)",
-   "cat": "brand",
-   "headline": "OBSN 출범 3개월, 크리에이터 투자 최대 4억달러는 목표치",
-   "tag": "라이선스",
-   "detail": {
-    "points": [
-     "Authentic Brands와 스티븐 바틀렛이 9월 OBSN을 내고 크리에이터 기업에 최대 4억달러 투자를 내걸었어요.",
-     "Authentic은 IP만 갖고 제조·유통은 라이선시에 맡겨 매출의 약 6~7%를 로열티로 받아요.",
-     "3개월이 지났지만 OBSN은 크리에이터 계약을 한 건도 발표하지 않았어요."
-    ],
-    "so_what": [
-     "라이선시·제조사·바이어는 수요 데이터를 갖춘 크리에이터 브랜드 제안을 더 자주 받을 수 있어요.",
-     "기존 브랜드는 고객 확보 비용을 덜 들인 신생 레이블과 매장 진열 공간을 놓고 경쟁할 수 있어요.",
-     "시즌·반품·재고 부담이 큰 패션에선 아직 성공 사례가 없어, 협업 때 이 점을 따져 볼 수 있어요."
-    ],
-    "extra": "Authentic은 2027년 상반기 뉴욕 상장을 준비 중이라고 Sky News가 보도했어요. 기사는 상장용 성장 스토리에 새 IP가 필요하고, 크리에이터가 그 역할을 한다고 봐요. 뷰티에선 e.l.f.가 헤일리 비버의 Rhode를 최대 10억달러에 인수했어요.",
-    "figure": {
-     "type": "flow",
-     "title": "OBSN 역할 분담",
-     "steps": [
-      "Steven.com: 미디어·팬층",
-      "Authentic: 브랜드·제품",
-      "라이선시: 생산·유통",
-      "로열티 약 6~7%"
-     ]
-    },
-    "terms": [
-     {
-      "term": "라이선시",
-      "meaning": "브랜드 사용권을 받아 제품을 만들고 파는 회사예요."
-     },
-     {
-      "term": "IP",
-      "meaning": "브랜드 이름·로고 등 지식재산권이에요."
-     },
-     {
-      "term": "로열티",
-      "meaning": "브랜드 사용 대가로 판매액 일부를 내는 돈이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-16T19:55:19Z",
-   "why": "인플루언서를 브랜드 IP처럼 사고파는 모델은 국내 라이선스·크리에이터 브랜드 사업에도 시사점이 있어요",
-   "pick": 4
-  },
-  {
-   "id": "hypebeast-3e75d696e8",
-   "title": "Mysterious New York Posters Spark Rumors of a Supreme and Gucci Collaboration",
-   "url": "https://hypebeast.com/2026/12/mysterious-new-york-posters-spark-rumors-of-supreme-gucci-collaboration",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Hypebeast",
-   "cat": "market",
-   "headline": "뉴욕에 수수께끼 포스터…슈프림×구찌 협업설 확산",
-   "tag": "협업",
-   "detail": {
-    "points": [
-     "뉴욕 옥외광고판과 벽에 구찌의 빨강·초록 줄무늬가 들어간 검은 포스터가 나타났어요.",
-     "슈프림 창립자 제임스 제비아가 올해 밀라노 구찌 2027 크루즈 쇼에 참석한 것이 포착됐어요.",
-     "두 브랜드 모두 협업을 확인하지 않았고, 공식 발표도 아직 없어요."
-    ],
-    "so_what": [
-     "공식 확인 전 소문 단계예요. 협업이 사실이면 럭셔리와 스트리트 결합 흐름이 이어지는 신호일 수 있어요.",
-     "티저 포스터로 화제를 만드는 방식은 국내 브랜드의 협업 홍보에도 참고할 수 있어요."
-    ],
-    "extra": "슈프림은 2017년 루이비통, 구찌는 2022년 팔라스와 협업한 적이 있어요. 구찌 크리에이티브 디렉터 데므나는 발렌시아가 시절 계획했던 2023년 슈프림 협업이 무산된 적이 있어요.",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-16T19:55:19Z",
-   "why": "양사 모두 확인하지 않았지만 럭셔리와 스트리트의 협업 티징 방식으로 눈여겨볼 만해요",
-   "pick": 4
-  },
-  {
-   "id": "pambianco-ab783dbebe",
-   "title": "“Per noi è un pezzo di vita che se ne va”: chiude a Prato il Lanificio Bellucci",
-   "url": "https://www.pambianconews.com/2026/12/16/per-noi-e-un-pezzo-di-vita-che-se-ne-va-chiude-a-prato-il-lanificio-bellucci-503656/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Pambianco (IT)",
-   "cat": "material",
-   "headline": "伊 프라토 1950년 창업 모직물사 벨루치, 문 닫는다",
-   "tag": "원단",
-   "detail": {
-    "points": [
-     "이탈리아 프라토의 모직물사 마리오 벨루치가 문을 닫기로 했어요.",
-     "1950년에 세워져 3대째 가족이 이끌어 온 회사예요.",
-     "남은 직원 15명의 해고 절차를 시작했다고 현지 언론이 전했어요."
-    ],
-    "so_what": [
-     "프라토 같은 원단 산지에서 오래된 공장이 줄고 있어요. 이탈리아산 모직 원단을 쓰는 곳은 공급처를 미리 점검해 볼 수 있어요."
-    ],
-    "extra": "수집된 본문 일부만 확인했어요. 폐업 이유 등 자세한 내용은 확인하지 못했어요. 회사는 폐업 전에 1년간 근로시간을 줄여 고용을 지키는 방어적 연대계약을 썼다고 해요.",
-    "figure": null,
-    "terms": [
-     {
-      "term": "연대계약",
-      "meaning": "일감이 줄 때 근로시간과 임금을 함께 줄여 해고를 피하는 이탈리아 제도예요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-16T19:55:19Z",
-   "why": "이탈리아 원단 산지의 줄폐업은 수입 원단 조달 안정성에 영향을 줄 수 있어요",
-   "pick": 4
-  },
-  {
    "id": "gnews-e9752ea8a7",
    "title": "Inditex Tops LVMH in Market Value for First Time Since 2017",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVlB1azNQb2ZpWmtNRFE2b0U5V3J4Qm5Lbl9PUUc0eE90UFJscFhVUFMtNTg5UjVfX1FTVUcwT3R4Y2Q5OU9NWW55T1ZvdFNZazRMb2M3eUdhbWFaamdjemNIVnhxZ2dWanRoSlMyd1YxaWtvVUM4aFVWS0Q3T0I5RmtzT1ZwLXkxMzVLdktWVm4xS0Q1T2ZHZzRn?oc=5",
@@ -219,52 +25,6 @@
    "brief": true,
    "superseded_by": "fashionunited_it-e499523560",
    "superseded_at": "2026-12-20T21:34:34Z"
-  },
-  {
-   "id": "gnews-b01646ea89",
-   "title": "Cosmetics Europe nomme Nadine Graf à sa vice-présidence",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWTdFZTFSZXE2bzFqOWRiRGg0NWUyYTRVOEt4cGtWUkstR1Fta25QcEpZVHl0aTNGT1JpQm9IQmZGT0Nkd1dJakRyNkpHRXNvU0VZQTNFcE81ZVdpSGk4STdKSDQycVJmbGFZaGZvNWFMblREa0ZudXpuc3NNcHJuWUxQd3I3TEN4UzV3ZEo1Vm4xVjNDbjJ5OGwxUUk5RmpVUXdWSjZ3?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (FR)",
-   "cat": "people",
-   "headline": "코스메틱스 유럽, 나딘 그라프를 부회장에 선임",
-   "tag": "인사",
-   "detail": {
-    "points": [
-     "패션네트워크(FR)는 코스메틱스 유럽이 나딘 그라프를 부회장으로 선임했다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-16T19:55:19Z",
-   "why": "유럽 화장품 업계 단체의 인사로 뷰티 규제 대응 흐름을 볼 때 참고할 만해요",
-   "brief": true
-  },
-  {
-   "id": "gnews-bdb88f925a",
-   "title": "Cucinelli subisce un attacco hacker, ma nessun impatto sull'operatività",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaXJENXkwUm9td3RZTldPcllQaEVybXJxOG1fdW1Xb2w2V2FaNngxRUx1YldIaDJTd2dPV2ZwTmF6ZHczcWVya2ZvLVgwZ3NKR1NhVS1iMGxGblhlY1Mxa19IQXRVYXA1dkFLNXhkM2d1Vks5Yk00N0pMX1QzdDV6QXdMeW9fcEhfM0xVSFhSeXZDdUpWQ2x2ZTVwQjQzS0JjVE9qdzdKaWxfUXQ3b2QtYkoyNlJPbThCc2c?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (IT)",
-   "cat": "brand",
-   "headline": "쿠치넬리 해킹 공격 받아…운영 영향은 없어",
-   "tag": "보안",
-   "detail": {
-    "points": [
-     "쿠치넬리가 해커 공격을 받았지만 회사 운영에는 영향이 없었다고 해요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-16T19:55:19Z",
-   "why": "패션 기업도 사이버 공격 대상이 되고 있어 고객 데이터 보안을 점검할 필요가 있어요",
-   "brief": true
   },
   {
    "id": "wwd-e586a047ab",
@@ -7748,6 +7508,304 @@
    },
    "collected_at": "2026-12-23T13:44:57Z",
    "why": "구찌 모회사 케링의 주가 흐름은 럭셔리 업황을 보여주는 신호라, 수입 브랜드 전략에 참고할 만해요.",
+   "brief": true
+  },
+  {
+   "id": "pambianco-782336064b",
+   "title": "Frasers Group avanza in Burberry: sale all’8,1% e diventa il primo azionista",
+   "url": "https://www.pambianconews.com/2026/12/23/frasers-group-avanza-in-burberry-sale-all81-e-diventa-il-primo-azionista-504193/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Pambianco (IT)",
+   "cat": "brand",
+   "headline": "프레이저스, 버버리 지분 노출 8.1%로 확대해 1대 주주",
+   "tag": "지분",
+   "detail": {
+    "points": [
+     "프레이저스 그룹이 버버리 의결권 기준 잠재 지분을 6.05%에서 8.1%로 늘렸어요.",
+     "지분은 주식 매입이 아니라 팔아둔 풋옵션으로 쌓았고, 지금 의결권은 직접 행사하지 않아요.",
+     "이번 증가로 블랙록과 MFS를 제치고 버버리 최대주주가 됐어요."
+    ],
+    "so_what": [
+     "프레이저스가 럭셔리 비중을 키우고 있어요. 버버리를 비롯한 영국 럭셔리 브랜드의 유통·협업 구도에 변화가 생길 수 있어요.",
+     "주가는 이번 공시에 거의 반응하지 않았어요. 시장은 이미 단계적 지분 확대를 소화한 것으로 보여요."
+    ],
+    "extra": "프레이저스는 마이크 애슐리가 이끄는 영국 그룹이에요. 10월에 플란넬스, 하비 니콜스, 더 웹스터를 묶어 프레이저스 그룹 럭셔리 부문을 만들었어요. 같은 달 휴고 보스 지분도 50%를 넘겨 자회사로 만들었어요.",
+    "figure": {
+     "type": "flow",
+     "title": "프레이저스의 버버리 지분 확대",
+     "steps": [
+      "7월 4.2%",
+      "10월 7.4%",
+      "12월 8.1%",
+      "최대주주 등극"
+     ]
+    },
+    "terms": [
+     {
+      "term": "풋옵션",
+      "meaning": "정해진 가격에 주식을 살 의무를 지는 대신 대가를 받는 계약이에요. 여기서는 프레이저스가 팔았어요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-23T19:57:59Z",
+   "why": "마이크 애슐리의 프레이저스가 럭셔리 지분을 늘리고 있어요. 버버리 경영 방향이 바뀔 수 있어 지켜볼 만합니다.",
+   "pick": 7
+  },
+  {
+   "id": "fashionunited_it-e2f73c1c8e",
+   "title": "Voci: 21 Invest potrebbe cedere Gianni Chiarini",
+   "url": "https://fashionunited.it/news/business/voci-21-invest-potrebbe-cedere-gianni-chiarini/2026122332633",
+   "source": "feed",
+   "region": "global",
+   "outlet": "FashionUnited (IT)",
+   "cat": "brand",
+   "headline": "21인베스트, 伊 가방 브랜드 잔니 키아리니 매각 추진설",
+   "tag": "매각",
+   "detail": {
+    "points": [
+     "투자펀드 21 Invest가 가방 브랜드 Gianni Chiarini를 팔 구매자를 찾는다는 소문이에요.",
+     "21 Invest는 피렌체 기반 이 그룹의 지분 69%를 갖고 있어요.",
+     "Il Sole 24 Ore는 첫 구속력 없는 인수 제안이 1월 말까지 나올 수 있다고 전했어요."
+    ],
+    "so_what": [
+     "아직 소문 단계라 확정된 사실은 아니에요. 브랜드와 펀드 모두 논평하지 않았으니 이후 공식 발표를 지켜봐야 해요.",
+     "이탈리아 가방 브랜드의 주인이 바뀌면 유통·협업 전략이 달라질 수 있어요. 거래 중이라면 향후 방향을 확인해 두면 좋아요."
+    ],
+    "extra": "21 Invest는 2017년 3월 Gianni Chiarini를 인수하며 지분 69%를 확보했어요. 당시 공동 창업 파트너 Alessandro Benetton은 이 브랜드가 글로벌 가방·액세서리 시장에서 성장 잠재력이 크다고 봤어요. 구속력 없는 제안은 법적 의무가 없는 초기 의향 제시 단계예요.",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-23T19:57:59Z",
+   "why": "지분 69%를 가진 펀드가 매수자를 찾는다는 보도예요. 이탈리아 중소 가방 브랜드 M&A 흐름을 읽을 수 있습니다.",
+   "pick": 4
+  },
+  {
+   "id": "wwd-ea0bd941d9",
+   "title": "Material World: Spinnova Delays US IPO, Unifi Refinances Debt",
+   "url": "https://wwd.com/sourcing-journal/sustainability/spinnova-ipo-unifi-next-level-sedex-1239509666/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "WWD",
+   "cat": "material",
+   "headline": "섬유 개발사 스피노바, 美 나스닥 상장 2027년으로 미뤄",
+   "tag": "소재기업",
+   "detail": {
+    "points": [
+     "핀란드 섬유 개발사 스피노바가 미국 상장을 미뤘고, 유니파이는 부채를 재조정했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "핀란드 섬유 개발사 스피노바가 계획한 나스닥 상장을 2027년으로 미뤘어요. 넥스트 레벨 어패럴은 세덱스(Sedex)에 가입했어요."
+    }
+   },
+   "collected_at": "2026-12-23T19:57:59Z",
+   "why": "차세대 섬유 기업들의 자금 조달이 쉽지 않다는 신호예요. 신소재를 도입하려는 브랜드가 알아 둘 만합니다.",
+   "brief": true
+  },
+  {
+   "id": "pambianco-17cf4c5b4b",
+   "title": "Pattern completa l’integrazione di Dyloan Bond Factory e Umbria Verde Mattioli",
+   "url": "https://www.pambianconews.com/2026/12/23/pattern-completa-lintegrazione-di-dyloan-bond-factory-e-umbria-verde-mattioli-504197/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Pambianco (IT)",
+   "cat": "brand",
+   "headline": "패턴, 딜로안은 본사에 합병·움브리아 베르데는 자회사로 통합",
+   "tag": "합병",
+   "detail": {
+    "points": [
+     "이탈리아 럭셔리 생산그룹 패턴이 합병 두 건의 절차를 마쳤어요.",
+     "아브루초의 딜로안 본드 팩토리는 패턴 본사에 합쳐지고, 법적 효력은 12월 31일부터예요.",
+     "움브리아의 니트 업체 움브리아 베르데 마테올리는 자회사 SMT에 합쳐졌어요."
+    ],
+    "so_what": [
+     "명품 브랜드 생산을 맡는 이탈리아 업체들이 규모를 키우고 있어요. 해외 생산처를 고를 때 협력사 구조가 바뀌는지 살펴볼 수 있어요.",
+     "의류와 가죽제품 모두 매출이 늘었어요. 고급 제품 주문이 이어지는지 참고할 수 있어요."
+    ],
+    "extra": "패턴은 토리노에 본사를 두고, 고급 의류와 가죽제품의 설계와 생산을 맡는 그룹이에요. 이번 합병은 회사 구조를 정리하고 생산 역량을 더 긴밀하게 묶으려는 조치예요. 딜로안 합병은 9~10월에 이미 알려졌어요.",
+    "figure": {
+     "type": "bars",
+     "title": "패턴 연결 매출 (1~9월 누계)",
+     "unit": "백만 유로",
+     "bars": [
+      {
+       "label": "2025년",
+       "value": 85.4
+      },
+      {
+       "label": "2026년",
+       "value": 86.9
+      }
+     ]
+    },
+    "terms": []
+   },
+   "collected_at": "2026-12-23T19:57:59Z",
+   "why": "명품 브랜드에 의류·가죽 제품을 만들어 주는 이탈리아 생산기업들이 하나로 묶이는 흐름을 보여 줘요.",
+   "pick": 4
+  },
+  {
+   "id": "ktnews-173fffbf63",
+   "title": "‘AiDA 글로벌 디자인 어워드’ 11개국 1,640명 참가",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=151138",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "market",
+   "headline": "AI 디자인 플랫폼 'AiDA' 첫 글로벌 어워드, 11개국 1,640명 참가",
+   "tag": "AI디자인",
+   "detail": {
+    "points": [
+     "제1회 AiDA 글로벌 디자인 어워드에 11개국 1,640명이 참가했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "패션 AI 기업 코드크리에이트가 연 공모전이 11월 12일 홍콩과학원 내 AiDLab에서 시상식을 열고 끝났어요. 참가자는 AiDA로 4개 착장 포트폴리오와 1분 제작 영상을 냈어요."
+    }
+   },
+   "collected_at": "2026-12-23T19:57:59Z",
+   "why": "AI 디자인 도구를 써 본 디자이너가 그만큼 많다는 뜻이에요. 기획 실무에 AI를 들이는 흐름을 볼 수 있습니다.",
+   "brief": true
+  },
+  {
+   "id": "hypebeast-a9424b681e",
+   "title": "Vivienne Westwood Puts Its Orb on Ladurée Cookies for Valentine’s Day",
+   "url": "https://hypebeast.com/2026/12/vivienne-westwood-laduree-orb-cookie-tin-japan-release-info",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Hypebeast",
+   "cat": "market",
+   "headline": "비비안 웨스트우드×라뒤레 첫 협업 쿠키, 日 이세탄서 먼저 판매",
+   "tag": "협업",
+   "detail": {
+    "points": [
+     "비비안 웨스트우드와 라뒤레가 첫 협업으로 발렌타인 쿠키 틴을 일본에서 내놓아요.",
+     "틴 하나에 사블레 19개가 들어 있고, 가격은 세금 포함 ¥5,400이에요.",
+     "2027년 2월 4일 이세탄 신주쿠와 온라인몰에서 먼저 팔고, 2월 5일 일부 매장에서 판매해요."
+    ],
+    "so_what": [
+     "패션 브랜드가 옷이 아닌 디저트 같은 먹거리로 로고와 상징을 알리는 방식이에요. 시즌 행사에 맞춘 협업 상품 기획에 참고할 수 있어요.",
+     "백화점 매장과 온라인몰에서 하루 먼저 판매하는 방식은 유통사와 함께 신제품 관심을 모으는 방법으로 볼 수 있어요."
+    ],
+    "extra": "오브(Orb)는 비비안 웨스트우드를 대표하는 구체 모양 로고예요. 이번 상품은 라뒤레의 대표 상품인 마카롱 대신 사블레(버터 쿠키)로 구성한 점이 눈에 띄어요. 일본 외 지역 판매 계획은 원문에 나오지 않아요.",
+    "figure": {
+     "type": "flow",
+     "title": "일본 판매 일정",
+     "steps": [
+      "2/4 오전 10시 선판매",
+      "이세탄 신주쿠·온라인",
+      "2/5 일부 매장 판매",
+      "아오야마점 제외"
+     ]
+    },
+    "terms": [
+     {
+      "term": "사블레",
+      "meaning": "버터를 많이 넣어 바삭하게 구운 프랑스식 쿠키예요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-23T19:57:59Z",
+   "why": "패션 브랜드가 디저트로 시즌 선물 수요를 잡는 사례예요. 백화점 선판매 방식도 참고할 만합니다.",
+   "pick": 3
+  },
+  {
+   "id": "gnews-2314782cb4",
+   "title": "What Does It Cost to Fight a Dupe?",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTHUtNTR6d3N5MzNsNVlvaWk1Ujdrd19rWU5sUDVVX0d3VjEtS2N2MjdmVkhvUFlTd19vVm1xSloyRzRHWEI4elZsM1kxcFl4LVRQUi1PTGxCSi03UlJaZ3VaUC1CSGw0UTJoQmprbm9DWTAzWHpxM1NqcTJxUHpMR2RQaDRpdmdrWGRVYw?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "The Business of Fashion",
+   "cat": "material",
+   "headline": "BoF, 모조품(듀프)과 싸우는 데 드는 비용은",
+   "tag": "듀프",
+   "detail": {
+    "points": [
+     "The Business of Fashion은 모조품(듀프)에 맞서 싸우는 데 어떤 비용이 드는지를 다룬 기사를 냈다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-23T19:57:59Z",
+   "why": "듀프 상품이 늘어나 디자인 보호 비용을 따져 봐야 하는 브랜드가 참고할 만한 주제예요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-507805714a",
+   "title": "Schiaparelli, Snipes, Bottega Veneta, ... les États-Unis confirment leur dynamique retail",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWTlBQTNpNDF6MlZJWXBYN3hxT1dUNkdiQ1dwMWdlbVFyWWlORzcyc2hQenJ4V0JMZ0JuZnAwZVdRRDFTUXlSalVBVVJ4OC0tc1RqTnRxSHJrWUhJVjdpcGNpbHVlcHBkM013MHBQeGtKSnd6YU5UaEJjQTBManlfUUtRV3pTVHB4TjZXbGwtTmRqRFFzY3Fsem9Tblo1QUZhZWx2RG1HaU5YbHdOa0FYbFFuMTZfdDNrdkF0UW5sQnpMSEYxcnFlSjhn?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (FR)",
+   "cat": "retail",
+   "headline": "스키아파렐리·스나입스·보테가 베네타, 미국 리테일 확장",
+   "tag": "미국매장",
+   "detail": {
+    "points": [
+     "FashionNetwork 프랑스판은 스키아파렐리, 스나입스, 보테가 베네타 등을 예로 들며 미국에서 리테일 확장 흐름이 이어진다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-23T19:57:59Z",
+   "why": "해외 브랜드들이 미국 오프라인 매장을 계속 늘리고 있어요. 미국 진출을 검토하는 회사라면 볼 만합니다.",
+   "brief": true
+  },
+  {
+   "id": "gnews-810af19978",
+   "title": "Bouche-à-oreille et « chinamaxxing » : Pane, ces baskets rétro chinoises qui font le buzz",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObHEwaGdZcjhkTzdBbHpLaU16WEZ3Z1FMVDFmRllxaDNEOFdHOTllMHdmZE91T3REM1M2Q0tjdmRfOFBPOHZrZEwtVTVmUVhWUFZTbVBUdlR5Y29KMjI2ZzVLak95T3RfTElpUlFJbFdmb2ZRcXgzWHo5S1lEc040WjVOLU96Y2FWNWRNbnVIbGhuVzZPbGM1WF9FcGhNaEhDbVNGWEZLWjNVdDZNM3ZIeEd2MUl6S0ZjRHlMNTl4MUoydllWLXdYU3Q1aWJocjVNVkFvaGRvdlN6TjQ?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "Les Echos (FR)",
+   "cat": "market",
+   "headline": "입소문과 '차이나맥싱'으로 뜬 중국 레트로 스니커즈 '파네'",
+   "tag": "중국브랜드",
+   "detail": {
+    "points": [
+     "프랑스 매체 레제코(Les Echos)는 입소문과 '차이나맥싱' 흐름을 타고 중국 레트로 스니커즈 파네(Pane)가 화제라고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-23T19:57:59Z",
+   "why": "중국 신생 신발 브랜드가 입소문으로 유럽에서 화제가 된 사례예요. 중국 브랜드가 얼마나 빨리 크는지 보여 줍니다.",
+   "brief": true
+  },
+  {
+   "id": "gnews-72390351e6",
+   "title": "Saudi Arabia’s Fashion and Beauty Sales to Top $40 Billion by 2030",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSjBCQk44cWlGRVFMaHZQc1NDU0x2SEFDZmlRYTBuanBTNmgwRFlEaXBTZ0RmT091bExVNXh0VExBbS1USC1jMkV0d0RSOXpqUFZ6bW5nNWN0WTNTeVBQVHk3UVdvMVdIWGhaWHFmYkg3STBSVUFTbjJ4MUJWR3RjZWRCdS1xUTJTcjJTS2FMbV9raHdWRnVBYkI5blA2NkRLVmxxY0UxYmlGbmtSSzNuUWJSVFQ3ZU5NVl9N?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "The Business of Fashion",
+   "cat": "market",
+   "headline": "사우디 패션·뷰티 매출, 2030년 400억달러 넘을 전망",
+   "tag": "중동",
+   "detail": {
+    "points": [
+     "The Business of Fashion은 사우디아라비아의 패션·뷰티 매출이 2030년까지 400억달러를 넘을 것이라고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-23T19:57:59Z",
+   "why": "중동 시장이 빠르게 크고 있다는 전망이에요. 해외 진출 후보지를 고를 때 참고할 수 있습니다.",
    "brief": true
   }
  ]
