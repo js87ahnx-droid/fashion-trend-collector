@@ -7341,6 +7341,363 @@
    "collected_at": "2026-12-22T23:03:25Z",
    "why": "명품 로고·상징이 주던 지위 효과가 약해진다는 분석이에요. 프리미엄 브랜딩 전략을 다시 볼 만합니다.",
    "brief": true
+  },
+  {
+   "id": "wwd-c6f5807de3",
+   "title": "The Marketplace Mambo: Luxury Fashion Starts Syncing With the Online Giants",
+   "url": "https://wwd.com/business-news/business-features/luxury-fashion-marketplace-amazon-walmart-tiktok-1239509458/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "WWD",
+   "cat": "retail",
+   "headline": "아마존 등 대형 마켓플레이스와 손잡기 시작한 럭셔리 브랜드",
+   "tag": "플랫폼",
+   "detail": {
+    "points": [
+     "럭셔리 패션 브랜드가 아마존 같은 대형 온라인 마켓플레이스와 협력하는 움직임을 보여요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "디자이너 브랜드는 오랫동안 아마존 같은 대형 온라인 마켓플레이스를 경계했어요. 하지만 이들의 규모와 소비자 접근성을 무시하기 어려워지고 있어요."
+    }
+   },
+   "collected_at": "2026-12-23T05:58:03Z",
+   "why": "럭셔리도 대형 플랫폼 입점을 다시 보는 흐름이라 국내 채널 전략에 시사점이 있어요",
+   "brief": true
+  },
+  {
+   "id": "kr-fashionbiz-232096",
+   "title": "패션IP센터, K-패션 75개사 IP 보호 지원··· 위조상품 4470건 차단",
+   "url": "https://fashionbiz.co.kr/article/232096",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션비즈",
+   "cat": "material",
+   "headline": "패션IP센터, K패션 75개사 IP 보호 지원…위조품 4470건 차단",
+   "tag": "지식재산",
+   "detail": {
+    "points": [
+     "한국패션협회 패션IP센터가 올해 국내 패션기업 75개사의 지식재산 보호를 지원했어요.",
+     "온라인 위조상품 4470건을 차단해 목표 4000건을 넘겼고, 15개사가 대상이었어요.",
+     "중소 패션기업 41개사는 IP 컨설팅을, 19개사는 해외 분쟁 대응 49건을 지원받았어요."
+    ],
+    "so_what": [
+     "디자인·이미지 도용이 침해의 대부분이라, 자사 브랜드의 저작권 등록과 상시 모니터링을 점검해 볼 수 있어요.",
+     "중국·아세안·일본 등 진출을 준비 중이라면 현지 상표 선점 피해를 막기 위해 출원을 서둘러 볼 수 있어요.",
+     "중소 브랜드는 정부 지원 컨설팅과 분쟁 대응 사업을 활용할 여지가 있어요."
+    ],
+    "extra": "패션IP센터는 2024년에 출범했고, 올해 9월 지식재산처장상을 받았어요. 산업통상부와 지식재산처의 지원 사업으로 운영돼요.",
+    "figure": {
+     "type": "bars",
+     "title": "위조상품 차단 지역별 건수",
+     "unit": "건",
+     "bars": [
+      {
+       "label": "국내 플랫폼",
+       "value": 2541
+      },
+      {
+       "label": "해외 플랫폼",
+       "value": 1929
+      },
+      {
+       "label": "중국",
+       "value": 984
+      },
+      {
+       "label": "아세안",
+       "value": 719
+      },
+      {
+       "label": "일본",
+       "value": 226
+      }
+     ]
+    },
+    "terms": [
+     {
+      "term": "무효심판",
+      "meaning": "이미 등록된 상표나 권리가 효력이 없다고 다투는 절차예요."
+     },
+     {
+      "term": "불사용 취소심판",
+      "meaning": "등록 상표를 쓰지 않을 때 그 등록을 없애 달라고 하는 절차예요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-23T05:58:03Z",
+   "why": "해외 진출하며 위조품 피해가 커지는 브랜드라면 이용할 만한 지원 제도예요",
+   "pick": 5
+  },
+  {
+   "id": "glossy-a03af4192e",
+   "title": "‘We’re getting our Gap back’: How CEO Richard Dickson is making Gap cool again",
+   "url": "https://www.glossy.co/fashion/were-getting-our-gap-back-how-ceo-richard-dickson-is-making-gap-cool-again/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Glossy",
+   "cat": "people",
+   "headline": "갭 CEO 딕슨 \"우리의 갭을 되찾고 있다\"…3년 회생기",
+   "tag": "인터뷰",
+   "detail": {
+    "points": [
+     "리처드 딕슨은 2023년 갭 CEO로 온 뒤 브랜드의 문화적 영향력을 되살렸어요.",
+     "갭 브랜드는 12분기 연속 매출이 늘었고, 최근 분기엔 9% 늘었어요.",
+     "엔터 책임자 영입, 뷰티·액세서리 확대, 셀럽 협업이 성장 축이에요."
+    ],
+    "so_what": [
+     "셀럽 협업이 매출과 젊은 고객 유입에 '후광 효과'를 낼 수 있어요. 협업을 단발 이벤트가 아닌 브랜드 전체 전략으로 설계해 볼 만해요.",
+     "뷰티와 액세서리는 객단가를 높이는 카테고리로 쓰였어요. 의류 중심 브랜드도 확장 카테고리를 점검해 볼 수 있어요."
+    ],
+    "extra": "갭은 1969년 데님과 음반·테이프를 파는 가게로 시작했어요. 딕슨은 마텔 출신으로, 명확한 틀을 주고 인재에게 실행을 맡기는 방식을 씁니다. 갭 Inc.의 연 매출은 150억 달러가 넘지만, 전체 회복세는 브랜드별로 고르지 않아요.",
+    "figure": {
+     "type": "flow",
+     "title": "딕슨의 갭 회생 방식",
+     "steps": [
+      "아카이브 재발견",
+      "엔터·크리에이티브 인재 영입",
+      "셀럽·음악 협업",
+      "뷰티·액세서리 확장"
+     ]
+    },
+    "terms": [
+     {
+      "term": "객단가",
+      "meaning": "고객 한 명(한 번 구매)이 쓰는 평균 금액이에요."
+     },
+     {
+      "term": "후광 효과",
+      "meaning": "한 상품의 인기가 브랜드 전체 이미지와 판매로 번지는 효과예요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-23T05:58:03Z",
+   "why": "오래된 대중 브랜드가 정체성을 되살린 과정이라 리브랜딩 고민에 참고가 돼요",
+   "pick": 5
+  },
+  {
+   "id": "hypebeast-780f40d5e8",
+   "title": "Brooks Brothers Collaborate With Korean Designer Brand EASTLOGUE on a New Capsule Collection",
+   "url": "https://hypebeast.com/2026/12/brooks-brothers-eastlogue",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Hypebeast",
+   "cat": "market",
+   "headline": "브룩스브라더스, 국내 브랜드 이스트로그와 캡슐 컬렉션 협업",
+   "tag": "협업",
+   "detail": {
+    "points": [
+     "브룩스브라더스가 한국 디자이너 브랜드 이스트로그와 캡슐 컬렉션을 냈어요.",
+     "브룩스브라더스의 아우터 아카이브에 미국 대학풍 배지와 스포티한 요소를 담았어요.",
+     "바시티 재킷, 봄버, 파카 2종과 헬멧백, 볼캡이 나왔어요."
+    ],
+    "so_what": [
+     "해외 클래식 브랜드가 국내 브랜드의 아웃도어 워크웨어 감성을 빌려 왔어요. 협업 상대로 국내 브랜드가 주목받는 흐름일 수 있어요.",
+     "아카이브 디테일에 실루엣과 비율만 바꾸는 방식이라, 헤리티지 브랜드와 협업할 때 참고할 만해요."
+    ],
+    "extra": "이스트로그는 아웃도어 의류의 기능적인 디테일을 즐겨 쓰는 브랜드로 소개됐어요. 기사에는 가격, 출시일, 판매처가 나오지 않아요.",
+    "figure": {
+     "type": "compare",
+     "title": "협업에서 합친 것",
+     "before": "브룩스브라더스: 클래식 아우터 아카이브, 미국 대학풍 배지",
+     "after": "이스트로그: 아웃도어 워크웨어, 기능적인 디테일",
+     "before_label": "브룩스브라더스",
+     "after_label": "이스트로그"
+    },
+    "terms": [
+     {
+      "term": "캡슐 컬렉션",
+      "meaning": "적은 수의 제품만 한정해 선보이는 소규모 컬렉션이에요."
+     },
+     {
+      "term": "바시티 재킷",
+      "meaning": "미국 대학 팀 점퍼에서 나온, 가죽 소매의 야구 점퍼예요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-23T05:58:03Z",
+   "why": "국내 디자이너 브랜드가 미국 클래식 브랜드와 협업한 사례로 해외 협업 전략에 참고돼요",
+   "pick": 5
+  },
+  {
+   "id": "ktnews-fd80c9219d",
+   "title": "자연에서 얻은 색, 섬유산업의 새로운 가능성을 열다",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=151132",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "material",
+   "headline": "섬개연·에스앤디코리아, 식물 천연염료로 검은색 PET 원착사 개발",
+   "tag": "소재",
+   "detail": {
+    "points": [
+     "한국섬유개발연구원이 에스앤디코리아와 식물 천연염료로 검은색 PET 원착사를 개발했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "한국섬유개발연구원이 ㈜에스앤디코리아와 함께 식물 유래 천연염료로 검은색을 낸 폴리에스터 원착사 2종을 만들었어요. 원착사는 실을 뽑을 때 색을 넣어, 나중에 염색하는 공정을 줄일 수 있어요."
+    }
+   },
+   "collected_at": "2026-12-23T05:58:03Z",
+   "why": "후염 공정을 줄여 물·에너지를 아끼는 친환경 소재라 소싱 담당자가 볼 만해요",
+   "brief": true
+  },
+  {
+   "id": "wwd-28507d3df8",
+   "title": "EXCLUSIVE: Taika Waititi, Rita Ora Reveal Investment, Creative Input in Lab Atelier Brands, a Clean Fragrance House",
+   "url": "https://wwd.com/beauty-industry-news/fragrance/taika-waititi-rita-ora-invest-fragrance-lab-atelier-brands-1239509493/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "WWD",
+   "cat": "brand",
+   "headline": "타이카 와이티티·리타 오라, 랩 아틀리에 브랜즈에 투자·창작 참여",
+   "tag": "투자",
+   "detail": {
+    "points": [
+     "타이카 와이티티와 리타 오라가 클린 향수 회사 랩 아틀리에 브랜즈에 투자하고 창작에도 참여했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "두 사람은 이 회사의 초기 투자자예요. 최근에는 공동 창업자 조슈아 마노 길버트슨, 테스 리처즈와 함께 웰니스 중심 향수 사업의 창작 작업을 해 왔어요."
+    }
+   },
+   "collected_at": "2026-12-23T05:58:03Z",
+   "why": "셀럽이 투자에 그치지 않고 창작까지 맡는 웰니스 향수 브랜드 사례로 참고할 만해요",
+   "brief": true
+  },
+  {
+   "id": "glossy-31e12475f9",
+   "title": "Wellness Briefing: The categories set to drive wellness investor interest in 2027, plus news",
+   "url": "https://www.glossy.co/beauty/wellness/wellness-briefing-the-categories-set-to-drive-wellness-investor-interest-in-2027-plus-news/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Glossy",
+   "cat": "market",
+   "headline": "투자자들이 꼽은 2027년 웰니스 유망 분야",
+   "tag": "투자동향",
+   "detail": {
+    "points": [
+     "벤처 투자자 두 명은 수면, 오프라인 커뮤니티, 자연·공동체 중심 웰니스를 2027년 유망 분야로 봐요.",
+     "올해 상반기 피트니스·웰니스 스타트업 투자액은 Crunchbase 기준 38억 달러로, 부진했던 2025년 뒤 반등했어요.",
+     "Bala는 12월 26일 미국 Ulta 약 1,000개 매장에 입점하고, 마크 월버그의 럭셔리 짐은 12월 29일 2호점을 열어요."
+    ],
+    "so_what": [
+     "수면 제품, 오프라인 모임, 디지털 디톡스처럼 몸과 마음을 돌보는 주제가 투자 관심을 받고 있어요. 신규 웰니스 라인을 기획할 때 참고할 수 있어요.",
+     "젤리형 보충제는 포화 상태로 성장이 식고 있다는 평가예요. 비슷한 제품을 내기보다 효과나 차별점을 먼저 고민해 볼 수 있어요.",
+     "Bala처럼 운동용품이 뷰티 유통 채널로 들어가고 있어요. 패션·스포츠 액세서리도 뷰티 채널 협업을 검토해 볼 수 있어요."
+    ],
+    "extra": "기사는 미국 시장 기준이에요. 투자자 의견은 개인 전망이라 국내 시장에 그대로 맞지 않을 수 있어요. 펩타이드는 신규 회사가 줄어, 기존 대형 업체가 주도할 것이라는 시각도 있어요.",
+    "figure": null,
+    "terms": [
+     {
+      "term": "펩타이드",
+      "meaning": "아미노산이 짧게 이어진 물질로, 건강·미용 목적의 제품에 쓰여요."
+     },
+     {
+      "term": "시리즈 C",
+      "meaning": "스타트업이 성장 단계에서 받는 후기 투자 라운드예요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-23T05:58:03Z",
+   "why": "벤처투자자 시각에서 내년 웰니스 유망 분야를 짚어 신사업 검토에 참고가 돼요",
+   "pick": 3
+  },
+  {
+   "id": "pambianco-198663819f",
+   "title": "Shaft Jeans cresce del 15% negli Usa e punta a rafforzare il wholesale",
+   "url": "https://www.pambianconews.com/2026/12/22/shaft-jeans-cresce-del-15-negli-usa-e-punta-a-rafforzare-il-wholesale-504067/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Pambianco (IT)",
+   "cat": "brand",
+   "headline": "伊 데님 샤프트진, 미국서 15% 성장…홀세일 트렁크쇼 강화",
+   "tag": "해외확장",
+   "detail": {
+    "points": [
+     "피렌체 프리미엄 데님 샤프트진이 2027 봄여름 컬렉션 트렁크쇼를 거래처 매장에서 열고 있어요.",
+     "10월 말 미국 필라델피아·보스턴·뉴욕에서 시작해, 11월엔 오슬로까지 이어졌어요.",
+     "2026년 미국 매출은 전년보다 15% 늘었고, 전체 매출은 400만 유로를 넘어 7% 늘 전망이에요."
+    ],
+    "so_what": [
+     "작은 브랜드도 거래처 매장에서 신제품을 먼저 보여 주고 선주문을 받는 방식으로 매장 노출과 관계를 함께 챙길 수 있어요.",
+     "매출의 약 90%가 홀세일이고 직영 채널은 약 10%예요. 중소 브랜드는 거래처 협업이 성장의 중심이 될 수 있어요."
+    ],
+    "extra": "샤프트진은 피렌체 기반 브랜드예요. 2026년 EBITDA는 약 15% 수준이고, 직영 부티크는 밀라노와 포르테 데이 마르미에 있어요. 2027년에는 필리핀과 캐나다에 새 판매 채널을 열 계획이에요.",
+    "figure": null,
+    "terms": [
+     {
+      "term": "트렁크쇼",
+      "meaning": "브랜드가 신제품을 들고 매장을 찾아가 고객에게 먼저 보여 주고 주문받는 행사예요."
+     },
+     {
+      "term": "홀세일",
+      "meaning": "브랜드가 자체 매장이 아니라 다른 소매 매장에 제품을 도매로 파는 방식이에요."
+     },
+     {
+      "term": "EBITDA",
+      "meaning": "이자·세금·감가상각 전 이익으로, 본업의 수익력을 보는 지표예요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-23T05:58:03Z",
+   "why": "홀세일 거래처와 트렁크쇼를 함께 여는 방식이라 미국 진출 전략에 참고가 돼요",
+   "pick": 3
+  },
+  {
+   "id": "gnews-61e28d731b",
+   "title": "Zalando nomme une nouvelle responsable pour ses activités en Allemagne, en Autriche et en Suisse",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPODFiRzdxbGYxQ0JRN044Yml6VlBJS2V5RE1WcnJuX1IzMVVkdVozWFVEMWxSeV82emhNV1lhZUV2T1Nlb3VycmNoVXFPUl9jbGw4aHpwT08zcUZ2RkxIcTZoWjhuMGNNd0s2ejJQd3JxTnZjSG80d2szY3N0Nl9BRkxfTFNVdjhlZjNNWjVjMHdHZm5ROXlRYVI2bEotdERBOTNXeUJHenAzYXpmSzdCemlGOFN1NEdoRFJuOVVMdGp6N2RTYUZhOS1WdllXVXh6eTZkdGhUVmIzUHM?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (FR)",
+   "cat": "brand",
+   "headline": "잘란도, 독일·오스트리아·스위스 사업 새 책임자 선임",
+   "tag": "인사",
+   "detail": {
+    "points": [
+     "FashionNetwork(프랑스판)는 잘란도가 독일·오스트리아·스위스 사업을 맡을 새 책임자를 임명했다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-23T05:58:03Z",
+   "why": "유럽 최대 패션 플랫폼의 핵심 시장 리더십이 바뀌어 입점 브랜드가 챙겨 볼 만해요",
+   "brief": true
+  },
+  {
+   "id": "gnews-94307af370",
+   "title": "L'Oréal non aumenterà la sua partecipazione in Armani",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY0pNeDgyOWdVeU44Y3M2aUlCQnpJNl84VW0xc0QtLW5zRVlkcWwyWVdnMk1SOHY2TjJVRWNZblZKMkJFOTVSVGl0MzlJX2FDYW1pWDd4cnZmR0pEckppc0RjRm1vOUdkN3o0WHVBanN5aDVrOU85ZzdtbXNWY0VtT0pMWkpLTGJKWGt1QlR3UW5pb3ZIVkRIcW1yZU1LaGUxOXNz?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (IT)",
+   "cat": "brand",
+   "headline": "로레알, 아르마니 지분 더 늘리지 않는다",
+   "tag": "지분",
+   "detail": {
+    "points": [
+     "FashionNetwork 이탈리아판은 로레알이 아르마니에 대한 지분을 더 늘리지 않을 것이라고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-23T05:58:03Z",
+   "why": "아르마니 지분 매각 이후 주주 구도가 어떻게 바뀔지 가늠해 볼 수 있어요",
+   "brief": true
   }
  ]
 }
