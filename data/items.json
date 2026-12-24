@@ -2,265 +2,6 @@
  "schema": 2,
  "items": [
   {
-   "id": "ktnews-c5ef183ba8",
-   "title": "글로벌 패션 브랜드, 방글라데시 임금 인상 구매단가에 반영",
-   "url": "https://www.ktnews.com/news/articleView.html?idxno=151031",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "한국섬유신문",
-   "cat": "material",
-   "headline": "방글라데시 최저임금 36% 인상 추진, 글로벌 브랜드 단가 반영",
-   "tag": "소싱",
-   "detail": {
-    "points": [
-     "방글라데시에서 옷을 만드는 글로벌 패션 브랜드들이 임금 인상분을 구매단가에 반영하기로 했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "방글라데시 정부가 의류 노동자 월 최저임금을 1만 2500타카에서 1만 7000타카로 36% 올리는 방안을 추진해요. 브랜드들은 늘어나는 인건비를 공장에만 맡기지 않고 나눠 부담하겠다는 입장이에요."
-    }
-   },
-   "collected_at": "2026-12-17T22:02:20Z",
-   "why": "이미 계약한 물량까지 단가를 조정해요. 방글라데시에서 생산하는 국내 회사도 원가 부담을 점검해야 합니다.",
-   "brief": true
-  },
-  {
-   "id": "kr-fashionbiz-231963",
-   "title": "[해외리포트] 케어링이 미는 중국 로컬 럭셔리 '아이시클' 내수 넘어 글로벌로",
-   "url": "https://fashionbiz.co.kr/article/231963",
-   "source": "krsite",
-   "region": "kr",
-   "outlet": "패션비즈",
-   "cat": "brand",
-   "headline": "케링이 미는 中 로컬 럭셔리 '아이시클', 내수 넘어 글로벌로",
-   "tag": "해외리포트",
-   "detail": {
-    "points": [
-     "중국 로컬 럭셔리의 내수 점유율이 2020년 15%에서 2025년 30%로 커졌어요.",
-     "케링이 아이시클에 소수지분을 투자하고, 구찌 출신 사바토 드 사르노를 크리에이티브 디렉터로 앉혔어요.",
-     "아이시클은 2025년 매출 RMB 3.5bn, 중국 270개·해외 5개 매장이며 파리 패션위크에도 참가해요."
-    ],
-    "so_what": [
-     "중국 소비자가 가격과 취향, 애국 소비 흐름 때문에 로컬 럭셔리를 더 찾고 있어요. 중국 진출 전략을 다시 점검할 수 있어요.",
-     "광고보다 철학, 전시 후원, 브랜드 책자로 이미지를 쌓는 방식은 고급 브랜드 마케팅의 참고가 될 수 있어요.",
-     "해외용 라인과 내수용 라인이 다르면 브랜드가 하나로 보이기 어려워요. 라인 통합이 앞으로 과제가 될 수 있어요."
-    ],
-    "extra": "케링은 중국 내 럭셔리 사업이 부진한 가운데 로컬 브랜드를 키우려 해요. 사르노는 2027/28 가을·겨울 컬렉션으로 데뷔하고, 핸드백·구두·안경 같은 잡화를 새로 키울 것으로 보여요.",
-    "figure": {
-     "type": "bars",
-     "title": "중국 내수 브랜드의 럭셔리·프리미엄 시장 점유율",
-     "unit": "%",
-     "bars": [
-      {
-       "label": "2020년",
-       "value": 15
-      },
-      {
-       "label": "2025년",
-       "value": 30
-      }
-     ]
-    },
-    "terms": [
-     {
-      "term": "궈차오",
-      "meaning": "자국 브랜드와 문화를 선호하는 중국의 국풍·애국 소비 흐름이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-17T22:02:20Z",
-   "why": "중국에서 서구 럭셔리가 주춤하고 로컬 브랜드가 크고 있어요. 중국 진출 전략을 다시 볼 만합니다.",
-   "pick": 5
-  },
-  {
-   "id": "ktnews-9747b3a7a6",
-   "title": "부산 섬유산업, 신발 넘어 '미래 모빌리티'로 간다",
-   "url": "https://www.ktnews.com/news/articleView.html?idxno=151030",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "한국섬유신문",
-   "cat": "material",
-   "headline": "부산 신평산단 섬유기업, 신발 소재 넘어 모빌리티 섬유로 확장",
-   "tag": "소재",
-   "detail": {
-    "points": [
-     "부산 섬유산업이 신발 소재를 넘어 미래 모빌리티용 섬유로 영역을 넓히고 있어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "부산 신평산단 섬유기업들이 신발 소재 중심에서 자동차·조선·항공용 첨단 섬유로 넓혀 가고 있어요. 부산패션칼라산업협동조합 등이 지난 16일 섬유표면처리 특화단지 지원사업 2차년도 성과발표회를 열었어요."
-    }
-   },
-   "collected_at": "2026-12-17T22:02:20Z",
-   "why": "국내 소재 업체들이 사업을 바꾸고 있어요. 신발·의류용 원단 공급처가 어떻게 달라질지 살펴볼 만합니다.",
-   "brief": true
-  },
-  {
-   "id": "pambianco-31d258e99e",
-   "title": "EssilorLuxottica blinda la licenza con il Gruppo Armani: ancora insieme fino al 2042",
-   "url": "https://www.pambianconews.com/2026/12/17/essilorluxottica-blinda-la-licenza-con-il-gruppo-armani-ancora-insieme-fino-al-2042-503737/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Pambianco (IT)",
-   "cat": "brand",
-   "headline": "에실로룩소티카, 아르마니 안경 라이선스 5년 연장…2042년까지",
-   "tag": "라이선스",
-   "detail": {
-    "points": [
-     "에실로룩소티카와 아르마니 그룹이 안경 라이선스 계약을 5년 더 늘렸어요.",
-     "2037년 12월 31일까지였던 계약이 2042년 12월 31일까지로 늦춰졌어요.",
-     "같은 날 아르마니 지분 15% 매각도 발표됐고, 로레알이 10%, 에실로룩소티카가 2%를 가져가요."
-    ],
-    "so_what": [
-     "아르마니 안경은 2042년까지 에실로룩소티카가 맡아요. 이 분야의 브랜드·유통 구도는 당분간 바뀌지 않을 수 있어요.",
-     "아르마니는 파트너를 길게 가져가는 방식을 내세워요. 라이선스를 쓰는 브랜드는 장기 계약을 협상 카드로 삼을 수 있어요."
-    ],
-    "extra": "두 회사의 협업은 1988년 레오나르도 델 베키오와 조르조 아르마니가 첫 안경 컬렉션을 낸 데서 시작됐어요. 2022년에 15년 재계약을 했고, 이번에 다시 늘렸어요. 지분 매각 대금은 공개되지 않았고, 그룹 가치는 약 50억 유로로 알려졌어요.",
-    "figure": {
-     "type": "compare",
-     "title": "아르마니 안경 라이선스 만료 시점",
-     "before": "기존 계약은 2037년 12월 31일에 끝나요.",
-     "after": "연장 후 2042년 12월 31일에 끝나요.",
-     "before_label": "기존",
-     "after_label": "연장 후"
-    },
-    "terms": []
-   },
-   "collected_at": "2026-12-17T22:02:20Z",
-   "why": "지분 매각 뒤에도 아르마니가 핵심 파트너와 계속 손잡아요. 라이선스 사업 구조를 이해하는 데 도움이 됩니다.",
-   "pick": 4
-  },
-  {
-   "id": "fashionista-f1773cad21",
-   "title": "London Fashion Week's Fall 2027 Schedule Has Arrived",
-   "url": "https://fashionista.com/2026/12/london-fashion-week-fall-2027-schedule",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Fashionista",
-   "cat": "market",
-   "headline": "런던 패션위크 27FW 잠정 일정 공개…69개 참가",
-   "tag": "패션위크",
-   "detail": {
-    "points": [
-     "런던 패션위크 2027 가을 시즌이 2월 18일부터 22일까지 열려요.",
-     "잠정 일정에 69개 디자이너가 올랐지만 런웨이·프레젠테이션 구분과 시간은 아직 없어요.",
-     "크리스토퍼 케인의 멀버리 두 번째 컬렉션이 열리고, 맥퀸도 이번 시즌 쇼를 열어요."
-    ],
-    "so_what": [
-     "뉴욕 다음 순서인 런던에서는 신진·독립 브랜드를 많이 볼 수 있어요. 바이어와 MD는 발굴할 브랜드를 미리 골라 둘 수 있어요.",
-     "구체적인 시간과 쇼 형식이 아직 안 나왔어요. 출장이나 온라인 시청 계획은 확정 일정이 나온 뒤 짜는 편이 안전해요."
-    ],
-    "extra": "런던 패션위크는 패션 먼스에서 뉴욕 다음에 열려요. 영국패션협회(BFC)가 주최하고, 로라 웨어 CEO가 참석자를 늘리고 젊은 디자이너의 성장을 이어 가려고 재활성화 전략을 펴고 있어요. 맥퀸은 최근 버지니아 불리나를 크리에이티브 디렉터로 선임했지만, 이번 시즌에 그가 데뷔하는지는 확인되지 않았어요.",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-17T22:02:20Z",
-   "why": "해외 시즌 일정을 미리 알면 바잉·출장·마케팅 계획을 짜는 데 도움이 돼요.",
-   "pick": 3,
-   "buzz": true
-  },
-  {
-   "id": "sole24ore-82af7e1e62",
-   "title": "Bulgari, la storia ispira il futuro: «Prioritario formare i nuovi talenti»",
-   "url": "https://www.ilsole24ore.com/art/bulgari-storia-ispira-futuro-prioritario-formare-nuovi-talenti-AJ3XtroC",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Il Sole 24 Ore (IT)",
-   "cat": "people",
-   "headline": "불가리 디렉터 루치아 실베스트리 \"새 인재 양성이 최우선\"",
-   "tag": "인터뷰",
-   "detail": {
-    "points": [
-     "Il Sole 24 Ore는 불가리가 역사에서 미래의 영감을 얻고 있고, 새로운 인재를 키우는 일을 가장 우선으로 둔다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "크리에이티브 디렉터 루치아 실베스트리가 발렌차에서 로마까지 이어지는 젊은 인재용 학교와 교육 과정에 투자 중인 상황을 전했어요. 장인 기술이 혁신의 영감이 된다는 내용이에요."
-    }
-   },
-   "collected_at": "2026-12-17T22:02:20Z",
-   "why": "럭셔리 브랜드가 장인 기술을 이을 학교와 교육 과정에 투자하는 방향을 볼 수 있어요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-1c3cfd9598",
-   "title": "Inside Songmont’s International Expansion Plans",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQamNtNERQRE1VUHEzSEozY1RScHBkMkNrVGpUUkpibEdwYk9ZaGxGaU5mRThPOVFMUHNaRDJ4MGVxbmFDbmU5ck9QRlBEeVFUcURWclQ2VkVOX2l1LUM4cVVxWUgyUjdpcUlsX0RiWk1YcWkyZlVBTWpVYy1mLWx2bXIyS2Z0ekY5QlZmdXRLQTlFMHZUMnFwekkzUkcwY1k2UGdxMDc1NmZvNmZCNzk4?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "The Business of Fashion",
-   "cat": "brand",
-   "headline": "송몬트의 해외 진출 계획",
-   "tag": "해외진출",
-   "detail": {
-    "points": [
-     "The Business of Fashion은 송몬트의 해외 진출 계획을 들여다봤다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-17T22:02:20Z",
-   "why": "아시아 가방 브랜드가 해외로 나가는 방식을 보여 줘요. 국내 브랜드의 해외 전략에 참고할 만합니다.",
-   "brief": true
-  },
-  {
-   "id": "gnews-7c9c3b45a9",
-   "title": "Canada Goose nomme son nouveau directeur commercial",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRTJBR3ZrQTlNWml6T1ZqUk1XXzhXSmMxLXIwaWpkZ1VkT2djczk3TWZySUh6dy1MNzZiVzdOX0tCYWhmemNiU0VfZ2RNSDBibDhFY1VleDFZQ2gwcm9PT202YnlrbkJncTBlWkw3amw0NkdPLV92cEZyNHhLNDFsM25CUGZfLW9GYnZjTXk0Q0dpazZYNHVscm90dElUUUJf?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (FR)",
-   "cat": "brand",
-   "headline": "캐나다구스, 새 영업 책임자 선임",
-   "tag": "인사",
-   "detail": {
-    "points": [
-     "FashionNetwork(프랑스판)는 캐나다구스가 새 영업 책임자(커머셜 디렉터)를 선임했다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-17T22:02:20Z",
-   "why": "프리미엄 아우터 브랜드의 영업 책임자가 바뀌었어요. 영업 전략이 달라질지 지켜볼 만합니다.",
-   "brief": true
-  },
-  {
-   "id": "gnews-798c754e0c",
-   "title": "Avec Longchamp, la fondation Amipi ouvre son usine de Cholet à la maroquinerie",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSUVQX3ZFTG9VdUFCVVk4dl9GN0hHVWNNQldQakZzTFdCNDUzSGVUcDFLZkFZb0M4aElwNFBnVmdHSUZWLTlSRnp4SDViSnJHdzlGd1AzTk9QRjZTSEdtOUJIR3NNZld3VXZtZjNSSk83TGJTQWFjOU4wZmVSb2pvLW9yNjF2ZHFsMEFGT0tnM0JLWXdHRk96YTVRYng4SWk0QmJHaE9teG04cllKbWo5cngyOUhXM3JQcEVwNDh1bGR3ODJPcjc2eDRKSGtiQll0YjFaTQ?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "Les Echos (FR)",
-   "cat": "material",
-   "headline": "롱샴과 아미피 재단, 숄레 공장에서 가죽 잡화 생산",
-   "tag": "생산",
-   "detail": {
-    "points": [
-     "Les Echos는 아미피 재단이 롱샴과 함께 숄레 공장을 가죽 잡화 분야로 넓힌다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-17T22:02:20Z",
-   "why": "프랑스에서 가죽 잡화 생산 기반을 넓히는 움직임이에요. 소싱 흐름을 살필 때 참고하세요.",
-   "brief": true
-  },
-  {
    "id": "pambianco-ae21f5a818",
    "title": "I marchi asiatici si impongono nel retail europeo: così cambia il risiko dei negozi",
    "url": "https://www.pambianconews.com/2026/12/17/i-marchi-asiatici-si-impongono-nel-retail-europeo-cosi-cambia-il-risiko-dei-negozi-503230/",
@@ -1251,34 +992,6 @@
    "collected_at": "2026-12-18T20:30:55Z",
    "why": "미국 패션 기업의 감원과 노무 소송 비용을 보여 줘서 인력 운영 리스크를 점검할 때 참고할 만해요.",
    "pick": 4
-  },
-  {
-   "id": "ktnews-32dddcc28d",
-   "title": "[현장]밀로아카이브, 안국서 패션과 F&B의 경계를 허물다",
-   "url": "https://www.ktnews.com/news/articleView.html?idxno=151057",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "한국섬유신문",
-   "cat": "retail",
-   "headline": "하우스바이하우스, 안국에 브랜드 3개·카페 결합 매장 열어",
-   "tag": "복합매장",
-   "detail": {
-    "points": [
-     "밀로아카이브가 서울 안국에서 패션과 F&B(식음료)를 합친 공간을 선보였어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "하우스바이하우스가 서울 안국에 패션 브랜드 3개와 새 카페 브랜드를 모은 복합 공간을 만들었어요. 18일 프레스데이를 열었고, 19일 정식 개점해요."
-    }
-   },
-   "collected_at": "2026-12-18T20:30:55Z",
-   "why": "여러 브랜드와 F&B를 한 건물에 모은 국내 매장 사례라 오프라인 공간을 기획할 때 참고할 만해요.",
-   "brief": true,
-   "superseded_by": "kr-fashionbiz-232031",
-   "superseded_at": "2026-12-21T19:48:44Z"
   },
   {
    "id": "fashionunited_it-60d00da81a",
@@ -3302,31 +3015,6 @@
    "brief": true
   },
   {
-   "id": "gnews-bf9c0f461c",
-   "title": "Réorganisation de LVMH: des dérogations obtenues auprès de l'AMF",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSlFzYWI5aTdzT0FXMjYtZUJwb3dZZHViNlRWOVdUZjFnVklVd1Z2RnRLUHZFb3hRS2ZKYmVJOW5Oak5VRHdGV3RLQTl0aDhUVlRVSk9QRmZDZFdXTU9wZXFwVTlQNTM3MERnQ0RXNFZCcXcyNmZwT3N2R0NNX1NtbTFCX3phdnZaeWc2aWUxdVdpZ01lb3hzS0gtMVlTZUpaYnR4MHdtWG1aVnBXOFBVdA?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (FR)",
-   "cat": "brand",
-   "headline": "LVMH 조직 개편, 프랑스 금융당국 예외 승인",
-   "tag": "지배구조",
-   "detail": {
-    "points": [
-     "FashionNetwork(프랑스판)는 LVMH가 조직 개편과 관련해 프랑스 금융시장청(AMF)으로부터 예외(면제) 승인을 받았다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-20T21:34:34Z",
-   "why": "세계 최대 럭셔리 그룹의 구조 변화라 글로벌 럭셔리 판도를 볼 때 참고할 만해요",
-   "brief": true,
-   "superseded_by": "fashionunited_it-23f71085e2",
-   "superseded_at": "2026-12-21T19:48:44Z"
-  },
-  {
    "id": "gnews-cb8767e9fd",
    "title": "한성에프아이, 내년에도 공격적인 사업 확장",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SMjJoNm4zT2F2ellkcFpnMmxGcUt1RmZmQTc1R2NuTEtpX28xV05RdlF3M0JpOHVMTnNVMlowN0RVVDdCbDNBeEFCVmlpRzg3dm5iYVpxc19wS2xhOXU3Z0JxdExNdw?oc=5",
@@ -3853,32 +3541,6 @@
    "brief": true
   },
   {
-   "id": "gnews-ebe8d4469c",
-   "title": "Kering svaluta di circa 1,2 miliardi la sua partecipazione in Valentino",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOblNpbGFKOWk3NGo2UnpxRkZTWjBHN1JIR0NnZk1GVzBVdXBSV3gxdU4wRmtNT191M3A4cDVWMnd3TEZMR3M2LVBXQWdzMVFqRWI0NVlXcFlwdTlLNHUzU2xQTjJyNGpzazRGYU14YndGQkNEZkxURm9mZEZXTE9MNlJSbUVhaXlsOG5kTlFmci1ld21jVG5TYm1vM0xRalI0ODRnT2NiN2J5M0VDY3JSX3hGd1djaFA3ZVZZ?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (IT)",
-   "cat": "brand",
-   "headline": "케링, 발렌티노 지분 가치 약 12억 낮춰",
-   "tag": "손상차손",
-   "detail": {
-    "points": [
-     "FashionNetwork 이탈리아판은 케링이 보유한 발렌티노 지분의 장부 가치를 약 12억 규모로 낮췄다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-21T08:51:17Z",
-   "why": "케링이 발렌티노 투자 가치를 크게 낮춰 잡아 럭셔리 M&A 가치 평가에 경고등이 켜졌어요.",
-   "buzz": true,
-   "brief": true,
-   "superseded_by": "pambianco-94ba1afc91",
-   "superseded_at": "2026-12-21T19:48:44Z"
-  },
-  {
    "id": "gnews-bf322f94a1",
    "title": "에이유브랜즈, 일본 오사카에 첫 대형 플래그십 오픈",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeS1RTXdJbC1ycFRYSnFNQlhvMjNmU0lMcmJGWm1MZllPUG40Z2ItRjdwYWpUd1g3SmxSNndvMFJHTU42YWc3OTh3bTVhclJCUmNJZ0J4WDktN1dJdE5PU1c1WUUtZGxiYkY5S0FNZEV0UnV5YURvemtkWGo1Nnp4THFLME9NVDZHQ0ZEYWxKTmNybGczektua054SGY2UQ?oc=5",
@@ -3948,8 +3610,7 @@
    "collected_at": "2026-12-21T19:48:44Z",
    "why": "케링의 발렌티노 인수 구도가 흔들리는 신호라 럭셔리 업계 재편 흐름을 볼 수 있어요.",
    "pick": 8,
-   "buzz": true,
-   "replaces": "gnews-ebe8d4469c"
+   "buzz": true
   },
   {
    "id": "ktnews-4c7afda2bc",
@@ -4023,8 +3684,7 @@
    "collected_at": "2026-12-21T19:48:44Z",
    "why": "아르노 가문의 LVMH 지배구조 개편이 진전돼 그룹 승계·운영 방향을 가늠할 수 있어요.",
    "pick": 6,
-   "buzz": true,
-   "replaces": "gnews-bf9c0f461c"
+   "buzz": true
   },
   {
    "id": "fashionunited_it-86d9d714f9",
@@ -4125,8 +3785,7 @@
    },
    "collected_at": "2026-12-21T19:48:44Z",
    "why": "멀티 브랜드와 카페를 엮은 오프라인 매장 구성 사례로 매장 기획에 참고할 만해요.",
-   "pick": 4,
-   "replaces": "ktnews-32dddcc28d"
+   "pick": 4
   },
   {
    "id": "vogue-c9e4a2534f",
@@ -7521,6 +7180,348 @@
    },
    "collected_at": "2026-12-24T17:15:33Z",
    "why": "연말 대목을 노린 복합몰 팝업 사례예요.",
+   "brief": true
+  },
+  {
+   "id": "ktnews-e15377bf57",
+   "title": "무신사, 오프라인 편집숍 재편…핵심 상권 집중·전문 매장 확대",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=151169",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "retail",
+   "headline": "무신사, 강남·명동점 내년 1월 닫고 성수·홍대 집중",
+   "tag": "오프라인",
+   "detail": {
+    "points": [
+     "무신사가 오프라인 편집숍을 핵심 상권 중심으로 줄이고, 전문 매장은 늘리는 쪽으로 바꿔요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "외국인과 10·20대가 모이는 성수·홍대에 집중하고, 신발·뷰티·가방 전문 매장은 늘려요. 강남점과 명동점은 내년 1월 중 문을 닫아요."
+    }
+   },
+   "collected_at": "2026-12-24T22:51:25Z",
+   "why": "입점 브랜드의 오프라인 판로와 상권 전략에 직접 영향이 있어요.",
+   "brief": true
+  },
+  {
+   "id": "fashionunited_it-5593761e23",
+   "title": "Riassetto Christian Dior: la famiglia Arnault offre 426 euro per azione",
+   "url": "https://fashionunited.it/news/business/riassetto-christian-dior-la-famiglia-arnault-offre-426-euro-per-azione/2026122432637",
+   "source": "feed",
+   "region": "global",
+   "outlet": "FashionUnited (IT)",
+   "cat": "brand",
+   "headline": "아르노 가문, 크리스챤 디올 주당 426유로 공개매수",
+   "tag": "지배구조",
+   "detail": {
+    "points": [
+     "아르노 가문 지주회사가 크리스챤 디올 주식을 주당 426유로 현금으로 사겠다고 밝혔어요.",
+     "가격은 LVMH 최근 한 달 평균 주가를 기준으로 했고, 8월 말 순자산가치의 95%예요.",
+     "12월 30일 주총에서 회사 형태 전환을 표결하고, 공개매수는 2027년 1분기에 시작할 예정이에요."
+    ],
+    "so_what": [
+     "아르노 가문이 지배 구조를 단순하게 정리하는 과정이라, LVMH 그룹 지배 구조 변화를 볼 때 참고할 수 있어요.",
+     "공개매수 뒤에도 강제 매수청구는 하지 않는다고 해서, 소액 주주가 남는 구조일 수 있어요."
+    ],
+    "extra": "크리스챤 디올은 아르노 가문이 LVMH를 지배하는 데 쓰는 지주회사로 알려져 있어요. 이번 공개매수는 그 구조를 단순화하는 큰 계획의 일부예요. 공개매수 시작은 프랑스 금융시장청(AMF) 승인이 먼저 필요해요.",
+    "figure": {
+     "type": "flow",
+     "title": "공개매수 진행 일정",
+     "steps": [
+      "12/23 발표",
+      "12/30 주총 표결",
+      "AMF 승인",
+      "2027 1분기 개시"
+     ]
+    },
+    "terms": [
+     {
+      "term": "공개매수",
+      "meaning": "주식을 시장 밖에서 정해진 가격에 공개적으로 사들이겠다고 제안하는 일이에요."
+     },
+     {
+      "term": "스퀴즈아웃",
+      "meaning": "대주주가 남은 소액 주주 주식을 강제로 사들이는 제도예요."
+     },
+     {
+      "term": "순자산가치",
+      "meaning": "회사가 가진 자산의 가치에서 빚을 뺀 금액이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-24T22:51:25Z",
+   "why": "LVMH 지배구조 단순화의 핵심 단계로 업계 관심이 커요.",
+   "pick": 7,
+   "buzz": true
+  },
+  {
+   "id": "fashionunited_it-4cb3b9a490",
+   "title": "Le azioni Shein perdono il 27% dall'Ipo di settembre",
+   "url": "https://fashionunited.it/news/business/le-azioni-shein-perdono-il-27-dallipo-di-settembre/2026122432638",
+   "source": "feed",
+   "region": "global",
+   "outlet": "FashionUnited (IT)",
+   "cat": "brand",
+   "headline": "쉬인 주가, 상장 후 27% 하락…유럽 매출 급감",
+   "tag": "주가",
+   "detail": {
+    "points": [
+     "쉬인 주가가 12월 23일 35.58홍콩달러로, 공모가보다 26.7% 낮아요.",
+     "상장 첫날부터 단 하루도 공모가 위에서 마감하지 못했어요.",
+     "3분기 유럽 매출은 27.6% 줄었지만, 마케팅비를 줄여 영업이익은 늘었어요."
+    ],
+    "so_what": [
+     "유럽의 소액 소포 관세 면제가 끝나면서 초저가 직구 모델이 흔들려요. 유럽 시장에서 쉬인과 겹치던 가격대의 경쟁 구도가 달라질 수 있어요.",
+     "쉬인이 광고비를 크게 줄이는 중이라, 온라인 광고 시장과 인플루언서 협업 단가에도 영향이 갈 수 있어요.",
+     "쉬인이 현지 물류센터 비중을 늘리고 있어요. 해외 직구 중심 경쟁사는 배송 속도 경쟁이 더 세질 수 있어요."
+    ],
+    "extra": "쉬인은 중국에서 출발해 싱가포르에 본사를 둔 패스트패션 업체예요. 9월 1일 홍콩 증시에 상장했어요. 경영진은 유럽 수요가 2027년 하반기부터 서서히 살아날 것으로 봐요. 2월 28일에는 기존 주주의 주식 매각 제한이 풀려요.",
+    "figure": {
+     "type": "bars",
+     "title": "상장 후 주가 변동(%)",
+     "unit": "%",
+     "bars": [
+      {
+       "label": "H&M",
+       "value": 0
+      },
+      {
+       "label": "인디텍스",
+       "value": 2.5
+      },
+      {
+       "label": "패스트리테일링",
+       "value": 5.3
+      }
+     ]
+    },
+    "terms": [
+     {
+      "term": "공모가",
+      "meaning": "상장할 때 투자자가 처음 주식을 산 가격이에요."
+     },
+     {
+      "term": "보호예수",
+      "meaning": "상장 직후 일정 기간 기존 주주가 주식을 팔지 못하게 묶는 제도예요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-24T22:51:25Z",
+   "why": "초저가 플랫폼에 대한 투자자 평가가 식고 있다는 신호예요.",
+   "pick": 6
+  },
+  {
+   "id": "wwd-1782a21793",
+   "title": "Italian Consumer Association Files Antitrust Complaint Over Gucci Bag Pricing",
+   "url": "https://wwd.com/business-news/business-features/codacons-complaint-gucci-pricing-1239511903/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "WWD",
+   "cat": "brand",
+   "headline": "伊 소비자단체, 구찌 마몽 가방 가격 문제로 당국에 신고",
+   "tag": "가격 논란",
+   "detail": {
+    "points": [
+     "이탈리아 소비자단체가 구찌 가방 가격 문제로 반독점 당국에 신고했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "이탈리아 소비자단체 코다콘스가 구찌의 가격과 제품 설명이 소비자를 오도했는지 조사해 달라고 당국에 요청했어요. 구찌 CEO가 GG 마몽 가방의 가격과 가죽 원가를 말한 영상이 계기예요."
+    }
+   },
+   "collected_at": "2026-12-24T22:51:25Z",
+   "why": "명품 가격 근거가 규제·여론의 표적이 되는 위험을 보여줘요.",
+   "brief": true
+  },
+  {
+   "id": "hypebeast-876bcba570",
+   "title": "Jaylen Brown Plans To Take 741 Global With ANTA While Keeping Full Ownership",
+   "url": "https://hypebeast.com/2026/12/jaylen-brown-anta-741-performance-ownership-partnership",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Hypebeast",
+   "cat": "market",
+   "headline": "제일런 브라운, 안타와 제휴 추진…741 소유권 100% 유지",
+   "tag": "협업",
+   "detail": {
+    "points": [
+     "NBA 제일런 브라운이 안타와 다년 제휴를 추진하고, 자기 브랜드 741 퍼포먼스 지분 100%를 지켜요.",
+     "741은 안타의 공장과 유통망을 빌려 전 세계에서 팔고, 브라운은 안타 농구의 최고혁신책임자를 맡아요.",
+     "첫 공동 제품은 2027년 중반이 목표예요. 세부 조건은 아직 조율 중이고 공동 신발도 공개 전이에요."
+    ],
+    "so_what": [
+     "선수가 브랜드 소유권을 지키면서 대형 제조·유통사와 손잡는 방식이 퍼질 수 있어요. 선수 협업 계약을 짤 때 참고할 만해요.",
+     "안타가 농구 카테고리에서 해외 확장을 키우려는 움직임으로 볼 수 있어요. 글로벌 농구화 시장의 경쟁 구도를 지켜볼 필요가 있어요."
+    ],
+    "extra": "브라운은 2024년 741을 만들 때 5,000만 달러(USD) 넘는 후원 제안을 거절했다고 해요. 창작 통제권을 지키려는 선택이었어요. 이번 내용은 ESPN 등 보도에 기댄 것이고, 최종 조건은 아직 확정되지 않았어요.",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-24T22:51:25Z",
+   "why": "선수가 브랜드 소유권을 지키며 대형사와 제휴하는 새 계약 모델이에요.",
+   "pick": 4
+  },
+  {
+   "id": "fashionunited_it-b10816447e",
+   "title": "Analisi: Groupe Dynamite alza le stime e riconquista gli investitori",
+   "url": "https://fashionunited.it/news/business/analisi-groupe-dynamite-alza-le-stime-e-riconquista-gli-investitori/2026122432636",
+   "source": "feed",
+   "region": "global",
+   "outlet": "FashionUnited (IT)",
+   "cat": "brand",
+   "headline": "캐나다 그룹 다이너마이트, 전망 상향에 4주 새 주가 39% 상승",
+   "tag": "실적",
+   "detail": {
+    "points": [
+     "주가가 4주간 38.8% 올라 C$51.82에서 C$71.94가 됐어요.",
+     "3분기(10월 31일 종료) 매출은 27.4% 늘어 C$4.625억이에요.",
+     "올해 매출 성장 전망을 25~27%에서 28~29%로 올렸어요."
+    ],
+    "so_what": [
+     "Garage는 미국에 매장을 늘리고 있어요. 신규 매장이 18개월 안에 투자금을 회수한다고 밝힌 만큼, 같은 방식의 오프라인 확장이 국내 SPA·여성복에도 참고가 될 수 있어요.",
+     "생산 리드타임이 짧아 인기 상품을 빠르게 다시 채우는 점이 마진을 지탱한다고 해요. 반응 생산 체계의 가치를 다시 볼 수 있어요."
+    ],
+    "extra": "Groupe Dynamite는 Gen Z·밀레니얼 여성 대상의 Garage와 Dynamite를 운영해요. 매장은 313개이고 미국이 3분기 매출의 62.5%를 차지해요. 회장이 의결권 97.8%를 쥔 지배구조와 공매도 업체의 문제 제기는 리스크로 꼽혀요.",
+    "figure": {
+     "type": "bars",
+     "title": "Groupe Dynamite 3분기 주요 지표",
+     "unit": "%",
+     "bars": [
+      {
+       "label": "매출 증가율",
+       "value": 27.4
+      },
+      {
+       "label": "동일 매장 매출 증가",
+       "value": 11.3
+      },
+      {
+       "label": "매출총이익률",
+       "value": 67.3
+      },
+      {
+       "label": "조정 EBITDA 마진",
+       "value": 43.2
+      }
+     ]
+    },
+    "terms": [
+     {
+      "term": "EBITDA",
+      "meaning": "이자·세금·감가상각 전 영업 이익으로, 본업의 수익력을 보는 지표예요."
+     },
+     {
+      "term": "동일 매장 매출",
+      "meaning": "기존 매장만 비교한 매출 증가율이에요."
+     },
+     {
+      "term": "특별배당",
+      "meaning": "정기 배당과 별도로 한 번 더 주는 배당이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-24T22:51:25Z",
+   "why": "불황에도 성장하는 중저가 여성복 기업의 전략을 볼 수 있어요.",
+   "pick": 4
+  },
+  {
+   "id": "gnews-67c59db2de",
+   "title": "Arabie saoudite: une année 2026 placée sous le signe de l’essor du retail et d'une montée en puissance industrielle",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMUl6a1VDSURTTzdaZ1pjcTVMX2EzVzkwbzBNWmdpQmdaMlFaUVZGYmlyZnA0d2M5MmtDZ2FIRHdBaDh0ekY4V3poYzY4SWtHZG0yelVfYWdiQy1JS2tYbm04c3JDdnFBS2Q3c3VCX0xRSXRTSTdoRjNQejQxLUFRUzJWU3N5d3AyYUdCNnF6N1dzUmE1SDdVUlV3QzlQZkJBTzllaHN4UWVsbGFnLXJCVE9paVduUUkxb3JaeVNkQ3RVbUVyXzRaNzN5czRxS2dwaTM0SUpfMkRYdDhvSFFlUkE5YUotU2NBUHEwNDA4cS1SdmMy?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (FR)",
+   "cat": "market",
+   "headline": "사우디, 2026년은 리테일 성장·산업 역량 강화의 해",
+   "tag": "중동",
+   "detail": {
+    "points": [
+     "FashionNetwork(프랑스어판)는 사우디아라비아의 2026년이 리테일 성장과 산업 역량 강화를 중심으로 흘러간다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-24T22:51:25Z",
+   "why": "중동 진출을 검토하는 브랜드라면 시장 흐름을 살펴볼 만해요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-fb2ccbc5a8",
+   "title": "Sodalis Group compra Laboratoire Native coi marchi Phyto, Lierac e Roger & Gallet",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYkk4U3hQYXZQN1BhTWI3V3JZR2U1MVFnWlNRSVpLdndjaGJHSjJmOG10SHV2Y003LUNaNXpZc3lxQlRuSWh4N2U4QnZfVUNYb0ZzTkVBOHpfV05CdDQyT1BFZk9wNmZ4RVd3QzdveERRY3o4MjFVVjA2enVFamM5NkE4SElQN0poektwbEZJaENEMFRyaDBZYlc0M3NYajZhYjFtemxSbi1JUzBHcjlsemRwYnhWamlPcHNOcjNtOGZjMFVi?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (IT)",
+   "cat": "brand",
+   "headline": "소달리스 그룹, 피토·리어락·로제갈레 보유 나티브 인수",
+   "tag": "인수",
+   "detail": {
+    "points": [
+     "FashionNetwork 이탈리아판은 소달리스 그룹이 피토, 리어락, 로제갈레 브랜드를 가진 라보라트와르 나티브를 인수한다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-24T22:51:25Z",
+   "why": "유럽 더마·헤어 뷰티 브랜드 재편 흐름을 보여줘요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-706c6f8457",
+   "title": "펜디(FENDI), 롯데 에비뉴엘월드타워점 이전 오픈",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGbzNfZDllLW5UX3gwYzFrdUU2N3ZRSmNzSVljZGptRndNS1hVTm9GcFRHajVscFZCLTh1QkZiTVp3OWdwN3hSSXdsX2p0c0hYZ3BsLTZ5ekJvUnZPN1BYdmtSS3VVQWtfaTc5emVseE9hRUFkaFE?oc=5",
+   "source": "gnews",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "retail",
+   "headline": "펜디, 롯데 에비뉴엘 월드타워점 이전 오픈",
+   "tag": "매장",
+   "detail": {
+    "points": [
+     "어패럴뉴스는 펜디(FENDI)가 롯데 에비뉴엘 월드타워점으로 이전해 문을 열었다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-24T22:51:25Z",
+   "why": "국내 백화점 명품 매장 재배치 흐름을 확인할 수 있어요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-f77b1b5f08",
+   "title": "중고나라, AI 사기 위험 사전 판단 기술 특허 등록",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85WnhGZjRERzgxNEQtaElZNmlxWGpFNXoyWUxPbExUOWdRbTBkYnpmWjA5QkZ1ZHh4NjN3eW1vcmNzeFQwMF9nT0JjSmJMeXJBWjQ1WjAyMWFlX0NTdU5jTjJfTlVaUkpMbW4wNFRVRTF4WXkzQ3c?oc=5",
+   "source": "gnews",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "retail",
+   "headline": "중고나라, AI로 사기 위험 미리 판단하는 기술 특허 등록",
+   "tag": "리셀",
+   "detail": {
+    "points": [
+     "어패럴뉴스는 중고나라가 AI로 사기 위험을 사전에 판단하는 기술의 특허를 등록했다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-24T22:51:25Z",
+   "why": "중고거래 플랫폼의 신뢰 확보 경쟁을 보여줘요.",
    "brief": true
   }
  ]
