@@ -2,664 +2,6 @@
  "schema": 2,
  "items": [
   {
-   "id": "pambianco-728533f5db",
-   "title": "Giornata nera del lusso: crolla Cucinelli (-8%). Pesa il taglio di Barclays su Lvmh ed Hermès",
-   "url": "https://www.pambianconews.com/2026/12/16/giornata-nera-del-lusso-in-borsa-crolla-cucinelli-8-pesa-il-taglio-di-barclays-su-lvmh-ed-hermes-503651/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Pambianco (IT)",
-   "cat": "brand",
-   "headline": "럭셔리주 급락…쿠치넬리 약 8%↓, 해킹 보도·바클레이스 하향",
-   "tag": "주가",
-   "detail": {
-    "points": [
-     "이날 주요 럭셔리주가 1.9~8% 내렸고, 이탈리아 그룹과 중간 가격대 브랜드가 더 크게 빠졌어요.",
-     "쿠치넬리는 약 8% 하락했고, 현지 언론은 랜섬웨어 공격과 30만 달러 요구를 전했어요.",
-     "바클레이스가 업종 전망과 에르메스·LVMH 투자의견을 낮췄고, 인디텍스가 시총에서 LVMH를 넘어섰어요."
-    ],
-    "so_what": [
-     "중국 수요와 가격에 민감한 소비자 비중이 큰 브랜드일수록 시장 눈초리가 엄격해질 수 있어요. 해외 본사의 실적 발표와 한국 물량 계획을 살펴볼 만해요.",
-     "쿠치넬리 해킹 건은 현지 언론 보도 단계이고 회사 입장은 없어요. 협업하는 해외 브랜드의 정보 보안 관리도 점검해 볼 수 있어요."
-    ],
-    "extra": "쿠치넬리 해킹 소식은 현지 언론 보도이며 회사는 아직 공식 입장을 내지 않았어요. 기사에 따르면 에르메스 주가는 올해 들어 40% 넘게 빠졌고, LVMH는 최근 6개월간 약 30% 내렸어요.",
-    "figure": {
-     "type": "bars",
-     "title": "이날 주가 하락폭(대략)",
-     "unit": "%",
-     "bars": [
-      {
-       "label": "쿠치넬리",
-       "value": 8
-      },
-      {
-       "label": "에실로룩소티카",
-       "value": 4
-      },
-      {
-       "label": "케링",
-       "value": 4
-      },
-      {
-       "label": "몽클레르",
-       "value": 3
-      },
-      {
-       "label": "에르메스",
-       "value": 2.5
-      },
-      {
-       "label": "LVMH",
-       "value": 2
-      }
-     ]
-    },
-    "terms": [
-     {
-      "term": "랜섬웨어",
-      "meaning": "파일을 암호화하거나 공개하겠다며 돈을 요구하는 해킹 방식이에요."
-     },
-     {
-      "term": "투자의견 하향",
-      "meaning": "증권사가 해당 주식의 전망을 이전보다 나쁘게 평가하는 것이에요."
-     },
-     {
-      "term": "시가총액",
-      "meaning": "주가에 발행 주식 수를 곱한 회사의 시장 가치예요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-17T01:25:19Z",
-   "why": "대형 증권사가 럭셔리 전망을 낮춰 업계 경기 둔화 신호로 읽을 수 있어요",
-   "pick": 6,
-   "buzz": true
-  },
-  {
-   "id": "fashionunited_it-916286c280",
-   "title": "Gli archivi come asset class: cosa significano le aste per i brand di moda",
-   "url": "https://fashionunited.it/news/business/gli-archivi-come-asset-class-cosa-significano-le-aste-per-i-brand-di-moda/2026121632566",
-   "source": "feed",
-   "region": "global",
-   "outlet": "FashionUnited (IT)",
-   "cat": "market",
-   "headline": "다이애나 드레스 720만달러 낙찰…패션 아카이브가 자산이 된다",
-   "tag": "아카이브",
-   "detail": {
-    "points": [
-     "다이애나 '리벤지 드레스'가 소더비 뉴욕에서 7,196,000달러에 낙찰돼 경매 드레스 최고가를 냈어요.",
-     "마이클 잭슨 '스릴러' 재킷은 13.3백만 달러로, 2011년 낙찰가의 7배를 넘었어요.",
-     "Dior·Margiela 등 디자이너 아카이브도 전량 낙찰되며 사설 박물관·젊은 컬렉터 수요가 커졌어요."
-    ],
-    "so_what": [
-     "샘플·프로토타입·유니크 피스를 버리지 않고 보관하고 기록해 두는 일이 장기 브랜드 자산 관리가 될 수 있어요.",
-     "자사 제품의 재판매·경매 가격을 브랜드 힘의 지표로 추적해 볼 수 있어요.",
-     "아카이브를 디지털 고객 경험과 연결하는 것이 과제로 지적돼, 마케팅 소재로 쓸 여지가 있어요."
-    ],
-    "extra": "기사는 패션·럭셔리 중고 시장이 2,100억~2,200억 달러 규모로 신상품보다 약 3배 빠르게 큰다고 전해요. 반면 2025년 에르메스 버킨·켈리백 가격은 0.2% 내렸고, 출처가 특별한 작품만 기록을 세운다고 해요.",
-    "figure": {
-     "type": "bars",
-     "title": "주요 경매 낙찰가(백만 단위)",
-     "unit": "백만 달러/유로",
-     "bars": [
-      {
-       "label": "다이애나 드레스(달러)",
-       "value": 7.196
-      },
-      {
-       "label": "마릴린 먼로 드레스 2016(달러)",
-       "value": 4.8
-      },
-      {
-       "label": "마이클 잭슨 재킷(달러)",
-       "value": 13.3
-      },
-      {
-       "label": "Dior 95점 컬렉션(유로)",
-       "value": 6.19
-      },
-      {
-       "label": "Margiela 아카이브(유로)",
-       "value": 1.39
-      }
-     ]
-    },
-    "terms": [
-     {
-      "term": "아카이브",
-      "meaning": "브랜드가 과거 컬렉션의 의류·스케치·자료를 모아 보관한 것이에요."
-     },
-     {
-      "term": "로트",
-      "meaning": "경매에 나오는 한 건의 출품 단위예요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-17T01:25:19Z",
-   "why": "브랜드 아카이브를 자산으로 관리·활용하는 흐름을 이해하는 데 도움이 돼요",
-   "pick": 3
-  },
-  {
-   "id": "pambianco-5488d115a6",
-   "title": "L’India nel mirino dello sportswear: Hoka aprirà fino a 20 negozi in tre anni",
-   "url": "https://www.pambianconews.com/2026/12/16/lindia-nel-mirino-dello-sportswear-hoka-aprira-fino-a-20-negozi-in-tre-anni-503587/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Pambianco (IT)",
-   "cat": "retail",
-   "headline": "호카, 인도 진출…3년 내 단독 매장 최대 20곳",
-   "tag": "해외진출",
-   "detail": {
-    "points": [
-     "호카가 현지 업체 Agilitas Sports와 손잡고 인도에 공식 진출해요.",
-     "Agilitas는 2~3년 안에 호카 단독 매장을 15~20곳 열 계획이에요.",
-     "첫 매장은 12월 자이푸르에 열고, 온라인몰은 이달 말 문을 열어요."
-    ],
-    "so_what": [
-     "인도가 스포츠 브랜드의 새 성장 시장으로 떠오르고 있어요. 해외 진출이나 소싱을 보는 팀은 흐름을 눈여겨볼 만해요.",
-     "호카는 직접 진출하지 않고 현지 파트너 방식을 택했어요. 해외 진출을 검토할 때 참고할 수 있어요."
-    ],
-    "extra": "Agilitas는 2023년 푸마 인도 출신 경영진이 세웠어요. 나이키도 11월 투자자 행사에서 인도를 가장 큰 기회 중 하나로 꼽았고, 5년 안에 인도 사업을 3배로 키우겠다고 밝혔어요.",
-    "figure": {
-     "type": "bars",
-     "title": "인도 스포츠 의류·신발 시장 규모",
-     "unit": "십억 달러",
-     "bars": [
-      {
-       "label": "현재(약)",
-       "value": 9
-      },
-      {
-       "label": "2031년 전망(약)",
-       "value": 14
-      }
-     ]
-    },
-    "terms": []
-   },
-   "collected_at": "2026-12-17T01:25:19Z",
-   "why": "스포츠 브랜드들이 인도를 새 성장 시장으로 보는 흐름을 확인할 수 있어요",
-   "pick": 3
-  },
-  {
-   "id": "kr-fashionbiz-231935",
-   "title": "‘다운 5단계로 세분화’ 헤지스골프, 기온 맞춤 오프시즌 컬렉션 선봬",
-   "url": "https://fashionbiz.co.kr/article/231935",
-   "source": "krsite",
-   "region": "kr",
-   "outlet": "패션비즈",
-   "cat": "market",
-   "headline": "헤지스골프, 다운 5단계 세분화…오프시즌 컬렉션 선봬",
-   "tag": "기후",
-   "detail": {
-    "points": [
-     "헤지스골프가 다운 아우터를 기존 3단계에서 초경량·중경량을 더한 5단계로 늘렸어요.",
-     "올 F/W 아우터 스타일 수를 전년보다 10% 늘리고, 일상에서 입기 좋은 제품을 강화했어요.",
-     "9~11월 점퍼 매출은 전년 동기 대비 20%, 여성 점퍼는 40% 늘었어요."
-    ],
-    "so_what": [
-     "겨울에도 따뜻한 날이 늘면서, 두께 단계를 촘촘히 나눈 상품 구성이 골프웨어 기획의 한 방향이 될 수 있어요.",
-     "필드 전용보다 일상에서도 입는 디자인이 잘 팔리는 흐름이라, 타운웨어 겸용 기획을 점검해 볼 수 있어요."
-    ],
-    "extra": "헤지스골프는 LF가 전개하는 브랜드예요. 앞서 '로고로고' 컬렉션으로 스마트 레이어링을 제안했고, 이번에 아우터를 취향별로 더 나눴어요. 2027년에는 기능성 소재와 제품 설계 전문성을 높일 계획이에요.",
-    "figure": {
-     "type": "bars",
-     "title": "헤지스골프 대표 다운 점퍼 판매율",
-     "unit": "%",
-     "bars": [
-      {
-       "label": "남성용",
-       "value": 70
-      },
-      {
-       "label": "여성용",
-       "value": 83
-      }
-     ]
-    },
-    "terms": [
-     {
-      "term": "레이어링",
-      "meaning": "옷을 여러 겹 겹쳐 입어 온도에 맞게 조절하는 입는 방식이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-17T01:25:19Z",
-   "why": "따뜻한 겨울에 맞춰 아우터 기획을 바꾸는 사례라 시즌 기획에 참고돼요",
-   "pick": 3
-  },
-  {
-   "id": "wwd-f18a64566f",
-   "title": "Johnston & Murphy Puts a Spotlight on Houston With 5 New Store Openings",
-   "url": "https://wwd.com/footwear-news/shoe-industry-news/johnston-murphy-houston-texas-store-openings-2026-1239502906/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "WWD",
-   "cat": "retail",
-   "headline": "존스턴앤머피, 휴스턴에 매장 5곳 새로 열어…공항점 포함",
-   "tag": "출점",
-   "detail": {
-    "points": [
-     "존스턴앤머피가 미국 텍사스 휴스턴 지역에 새 매장 5곳을 연다고 해요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "이번 확장에는 조지 부시 인터컨티넨탈 공항의 세 번째 매장 개점이 들어 있어요."
-    }
-   },
-   "collected_at": "2026-12-17T01:25:19Z",
-   "why": "공항 같은 특수 상권까지 묶어 한 지역에 집중 출점하는 사례로 참고할 만해요",
-   "brief": true
-  },
-  {
-   "id": "fashionista-a127cc6c95",
-   "title": "Which Beauty Retailers Are Winning the Indie Perfume Race? (Best of 2026)",
-   "url": "https://fashionista.com/2026/12/retailers-competing-with-indie-fragrance-brands-2",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Fashionista",
-   "cat": "retail",
-   "headline": "인디 향수 수요 커져…뷰티 리테일러들 니치 향수 구색 경쟁",
-   "tag": "향수",
-   "detail": {
-    "points": [
-     "인디·니치 향수 인기가 커지면서 뷰티 리테일러들이 취급 브랜드를 넓히는 경쟁을 벌이고 있어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "니치 향수에 대한 관심이 커지고 있어요. 리테일러가 구색을 넓히지 않으면 새 고객을 놓치고 뒤처질 수 있다는 내용이에요.",
-     "body": "프렝탕 뉴욕은 향수 매장 중앙 대리석 테이블에 대중 브랜드 없이 인디 향수만 진열했어요. 니치 향수 시장은 2025년 85억 5천만 달러에서 2035년 224억 7천만 달러로 커질 전망이에요. 바니스가 문을 닫은 뒤 독립 편집숍이 성장했고, 센트바는 4개 매장에 댈러스 출점을 계획 중이에요."
-    }
-   },
-   "collected_at": "2026-12-17T01:25:19Z",
-   "why": "니치 향수 구색이 리테일러 경쟁력이 되고 있어 뷰티·편집숍 MD가 볼 만해요",
-   "brief": true
-  },
-  {
-   "id": "gnews-aa94ef26c8",
-   "title": "India Court Pauses Scrutiny of Myntra After Challenge",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdThHMm9iTjVzbmlUWHpXend2bUdYZFdRdXNES1Q2Y0EzUWo3ckhQMmQybUJBWFFLRXctQ3hlY1pDTmN3TTVRTVdZS01aZVY0cEtBaTZXOVFQV1RaazVpenNpWF9YU3haYjdDTnhNbGQ1eTE3eFJaV202cDlIY0EzMnplOHVHVUxn?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "The Business of Fashion",
-   "cat": "retail",
-   "headline": "인도 법원, 민트라 조사 일시 중단",
-   "tag": "규제",
-   "detail": {
-    "points": [
-     "The Business of Fashion은 인도 법원이 이의 제기를 받아들여 민트라에 대한 조사를 일시 중단했다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-17T01:25:19Z",
-   "why": "인도 이커머스 규제 흐름을 볼 수 있어 현지 진출을 검토하는 회사에 참고가 돼요",
-   "brief": true
-  },
-  {
-   "id": "gnews-e1c1780b79",
-   "title": "Castel Romano passa a Hines",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQelc0NFRyOHg0SUNobVJNd2NoWUw0NEU1X3NoeEFTa0JiamRXR3lsTTF5MXNZVUVINmxnVmJDWjZmYm1tcTE2T3F0blo3LWo5ZlhFVGY2N1RURFJ4TFhsM3dMckRHVzVaRUlGZTFkQnpOZnh3NHppckNMcm9GUzhfNw?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (IT)",
-   "cat": "retail",
-   "headline": "카스텔 로마노, 하인스로 넘어가",
-   "tag": "매각",
-   "detail": {
-    "points": [
-     "FashionNetwork(이탈리아판)는 카스텔 로마노가 하인스로 넘어간다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-17T01:25:19Z",
-   "why": "유통 시설 소유권 변화를 다룬 소식으로 오프라인 유통 동향 참고가 돼요",
-   "brief": true
-  },
-  {
-   "id": "gnews-7a7fc9361a",
-   "title": "Why 2027 Will Be the Year Small Brands Do Big Things",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeWRPNF9yVXJFeGMtSmRsNElXQ3JRNFE3bzI4d1d5TWNfd09pSFg5aFBTZDY3Z1picWRTV3diR0owVGZyTUp1c1R6cmxOMnVmeUpXR19tRVBTb3N4VzBTQjRETG03QVZRVm85V1p3LXNuNnhWYzZVMDdFSkRzc3hFRzVieWc1NUpCcXM3UUlwb3E3ZVgwWDJVMW85RmJkOFhVLUlsQjlXXzMwcVhXS0l0SnMyaUpNV3JLQkd2VGRJTQ?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "The Business of Fashion",
-   "cat": "market",
-   "headline": "BoF \"2027년은 작은 브랜드가 큰일 내는 해\"",
-   "tag": "전망",
-   "detail": {
-    "points": [
-     "The Business of Fashion은 2027년이 작은 브랜드들이 큰 일을 해내는 해가 될 것이라는 제목의 글을 냈어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-17T01:25:19Z",
-   "why": "중소 브랜드의 내년 기회를 짚은 전망이라 전략 점검에 참고가 돼요",
-   "brief": true
-  },
-  {
-   "id": "kr-fashionbiz-231942",
-   "title": "삼성패션연구소가 뽑은 2026년 패션산업 10대 이슈는?",
-   "url": "https://fashionbiz.co.kr/article/231942",
-   "source": "krsite",
-   "region": "kr",
-   "outlet": "패션비즈",
-   "cat": "market",
-   "headline": "삼성패션연구소, 2026 패션 10대 이슈 발표",
-   "tag": "트렌드",
-   "detail": {
-    "points": [
-     "삼성패션연구소가 2026년 키워드를 '연금술사(ALCHEMISTS)'로 잡고 10대 이슈를 뽑았어요.",
-     "3분기부터 소비가 식으면서, 시장 흐름보다 브랜드 고유의 경쟁력이 더 중요해졌어요.",
-     "외국인 관광객, 세분화된 스포츠, 체험형 매장, 팬덤이 주요 성장 이슈로 꼽혔어요."
-    ],
-    "so_what": [
-     "외국인 소비가 커지고 있어요. 주요 상권 매장과 외국인 전용 서비스, 동남아 등 해외 진출을 함께 검토할 만해요.",
-     "히트 상품이 줄고 스타일링과 브랜드 세계관이 중요해져요. 매장·팝업은 체험과 일관된 감도에 무게를 둘 수 있어요.",
-     "스포츠는 러닝·테니스·요가처럼 종목별로 나뉘고 있어요. 캐주얼·컨템포러리 브랜드도 스포츠 라인을 고민할 수 있어요."
-    ],
-    "extra": "소비자심리지수(CCSI)는 11월 103.1로 기준선 100을 웃돌지만, 전월보다 2.3포인트 내려 4월 이후 가장 낮아요. 패션 소매판매액은 1·2분기 8%대 증가에서 3분기 2.9%로 둔화됐고, 10월엔 5.3% 감소했어요. 패션 시장은 올해 3.6%, 내년 2.2% 성장할 것으로 전망했어요.",
-    "figure": null,
-    "terms": [
-     {
-      "term": "리커버리노믹스",
-      "meaning": "몸과 마음의 회복에 쓰는 돈이 늘어나는 소비 흐름이에요."
-     },
-     {
-      "term": "소비자심리지수(CCSI)",
-      "meaning": "소비자가 경기를 어떻게 보는지 나타내는 지수로, 100보다 높으면 낙관적이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-17T08:25:40Z",
-   "why": "올해 국내 업계 흐름을 정리하고 내년 사업 계획을 세울 때 기준으로 삼기 좋아요",
-   "pick": 7
-  },
-  {
-   "id": "glossy-e136e8b9b7",
-   "title": "Fashion Briefing: How lifestyle products and apparel are helping Adidas outshine its rivals",
-   "url": "https://www.glossy.co/fashion/fashion-briefing-how-lifestyle-products-and-apparel-are-helping-adidas-outshine-its-rivals/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Glossy",
-   "cat": "brand",
-   "headline": "아디다스, 라이프스타일·의류·협업 힘입어 경쟁사 앞서",
-   "tag": "전략",
-   "detail": {
-    "points": [
-     "아디다스가 라이프스타일, 의류, 오리지널스 협업의 성공으로 경쟁사보다 좋은 성과를 내고 있어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "세계 3대 스니커 회사 중 두 곳이 최근 부진한 모습을 보인 가운데, 아디다스는 퍼렐 윌리엄스, 오아시스, 그레이스 웨일스 보너 등과의 협업으로 선전하고 있어요.",
-     "body": "아디다스는 10월 실적 발표에서 3분기 매출이 80억 달러를 넘어 분기 기준 사상 최대라고 밝혔어요. 전년보다 9% 늘었어요. 오리지널스 의류 매출은 50% 증가했고, 퍼포먼스 부문도 39% 성장했어요. 리세일 플랫폼 StockX에서도 올해 상반기 아디다스 의류 판매가 687% 늘었어요."
-    }
-   },
-   "collected_at": "2026-12-17T08:25:40Z",
-   "why": "퍼렐·웨일스 보너 협업과 라이프스타일 라인이 어떻게 실적을 끌어올렸는지 볼 수 있어요",
-   "brief": true
-  },
-  {
-   "id": "pambianco-eb01403ffa",
-   "title": "Maglificio BM investe nella storia di Brums e ne rilancia il futuro",
-   "url": "https://www.pambianconews.com/2026/12/16/brums-riparte-dal-talento-e-lexpertise-di-maglificio-bm-503248/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Pambianco (IT)",
-   "cat": "brand",
-   "headline": "마글리피초 BM, 아동복 브럼스를 품에 안고 재도약",
-   "tag": "인수",
-   "detail": {
-    "points": [
-     "1951년 탄생한 이탈리아 아동복 브랜드 브럼스가 마글리피초 BM 포트폴리오에 들어와요.",
-     "BM은 Yours, 02Tandem, Cecyle에 이어 역사 있는 브랜드를 늘리는 전략을 이어가요.",
-     "2027 가을·겨울 컬렉션을 2027년 1월 초 쇼룸에서 선보이고, 도매 채널부터 키워요."
-    ],
-    "so_what": [
-     "오래된 브랜드의 인지도를 살려 되살리는 방식이 아동복에서 이어지고 있어요. 국내 브랜드 기획에도 참고가 될 수 있어요.",
-     "브럼스는 직접 판매보다 도매 거래처 확보부터 시작해요. 이탈리아산 아동복 수입·유통을 보는 곳은 1월 쇼룸 일정을 살펴볼 수 있어요."
-    ],
-    "extra": "마글리피초 BM은 1977년 Eugenio Luoni와 Carla Bollini가 세운 롬바르디아 회사예요. 원문에는 인수 금액이나 거래 조건이 나오지 않아요.",
-    "figure": {
-     "type": "flow",
-     "title": "브럼스 재도약 일정",
-     "steps": [
-      "BM 포트폴리오 편입",
-      "27 F/W 컬렉션",
-      "1월 초 쇼룸 공개",
-      "도매 채널 확대"
-     ]
-    },
-    "terms": []
-   },
-   "collected_at": "2026-12-17T08:25:40Z",
-   "why": "오래된 아동복 브랜드를 인수해 되살리는 사례라 헤리티지 브랜드 전략에 참고가 돼요",
-   "pick": 4
-  },
-  {
-   "id": "ktnews-42e5928bf8",
-   "title": "프룻오브더룸, 첫 수트 연속 소진…포멀웨어 확장 청신호",
-   "url": "https://www.ktnews.com/news/articleView.html?idxno=151027",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "한국섬유신문",
-   "cat": "brand",
-   "headline": "프룻오브더룸, 첫 남성 수트 1·2차 물량 연속 완판",
-   "tag": "신사업",
-   "detail": {
-    "points": [
-     "프룻오브더룸이 국내 첫 남성 수트를 내놓았고, 입고 물량이 연달아 모두 팔렸어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "하이라이트브랜즈가 전개하는 프룻오브더룸의 '포멀 더블 수트'가 자사몰에서 초도 물량은 3일 만에, 2차 물량은 2일 만에 모두 팔렸어요. 네이비·블랙 전 색상과 사이즈가 품절 상태예요."
-    }
-   },
-   "collected_at": "2026-12-17T08:25:40Z",
-   "why": "캐주얼 브랜드의 포멀웨어 확장이 자사몰에서 통한 사례로 카테고리 확장 참고가 돼요",
-   "brief": true
-  },
-  {
-   "id": "fashionunited_it-6676121d3e",
-   "title": "Cybersecurity 2027: la protezione delle filiere e degli impianti produttivi al centro degli investimenti aziendali",
-   "url": "https://fashionunited.it/news/business/cybersecurity-2027-la-protezione-delle-filiere-e-degli-impianti-produttivi-al-centro-degli-investimenti-aziendali/2026121632564",
-   "source": "feed",
-   "region": "global",
-   "outlet": "FashionUnited (IT)",
-   "cat": "material",
-   "headline": "2027년 사이버보안, 데이터에서 생산·물류·매장 설비 보호로",
-   "tag": "보안",
-   "detail": {
-    "points": [
-     "보안업체 Claroty는 2027년 기업 보안 예산이 데이터 보호에서 연결된 물리 설비 보호로 옮겨간다고 봐요.",
-     "공격 목표가 정보 탈취보다 생산라인·물류·매장 설비를 멈추게 하는 쪽으로 이동하고 있어요.",
-     "유럽 사이버 복원력법(CRA)의 주요 의무가 2027년 12월 11일부터 적용돼 협력사 보안 기준도 중요해져요."
-    ],
-    "so_what": [
-     "생산 협력사와 물류 파트너를 고를 때 보안 기준을 평가 항목에 넣는 방안을 검토할 수 있어요.",
-     "매장·물류센터의 연결 설비 목록과 복구 계획을 점검해 두면 가동 중단 피해를 줄일 수 있어요.",
-     "유럽에 디지털 기능이 있는 제품이나 설비를 공급·구매한다면 CRA 적용 시점을 확인해 볼 수 있어요."
-    ],
-    "extra": "기사는 패션 업계를 직접 다루지 않고 제조·물류·리테일 전반의 전망을 담았어요. 2026년 유럽 대형 유통업체의 냉장 설비 공격이 사례로 나와요.",
-    "figure": {
-     "type": "bars",
-     "title": "Claroty Team82가 밝힌 보안 점검 수치",
-     "unit": "%",
-     "bars": [
-      {
-       "label": "제조·수도·에너지 사고 비중(이상)",
-       "value": 45
-      },
-      {
-       "label": "건물관리시스템 안전하지 않은 통신",
-       "value": 88
-      },
-      {
-       "label": "건물관리시스템 구형 펌웨어",
-       "value": 40
-      }
-     ]
-    },
-    "terms": [
-     {
-      "term": "OT",
-      "meaning": "공장·설비를 직접 움직이는 운영기술이에요."
-     },
-     {
-      "term": "제로 트러스트",
-      "meaning": "내부 접속도 믿지 않고 매번 확인하는 보안 방식이에요."
-     },
-     {
-      "term": "Exposure Management",
-      "meaning": "실제 악용될 취약점을 골라 우선 대응하는 관리 방식이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-17T08:25:40Z",
-   "why": "AI로 해킹 문턱이 낮아져 공장·물류·매장 운영 중단 위험을 점검해야 해요",
-   "pick": 3
-  },
-  {
-   "id": "pambianco-2ba3ca687e",
-   "title": "Slam Jam affida a Wivian’s Factory la gestione commerciale del portfolio nel Nord Italia",
-   "url": "https://www.pambianconews.com/2026/12/16/slam-jam-affida-a-wivians-factory-la-gestione-commerciale-del-portfolio-nel-nord-italia-503562/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Pambianco (IT)",
-   "cat": "retail",
-   "headline": "슬램잼, 북부 이탈리아 브랜드 영업을 위비안스 팩토리에 맡겨",
-   "tag": "유통",
-   "detail": {
-    "points": [
-     "슬램잼이 북부 이탈리아 영업 관리를 위비안스 팩토리에 맡겼어요.",
-     "대상은 나이키, 조던, 컨버스, 디키즈, 리복 등 11개 브랜드예요.",
-     "위비안스는 슬램잼 컬렉션 전용 공간을 늘렸고, 밀라노에 새 전시·영업 거점도 만들어요."
-    ],
-    "so_what": [
-     "슬램잼이 지역별 영업을 전문 에이전시에 맡겼어요. 국내 수입·유통사도 지역 영업을 외부 파트너와 나누는 방식을 참고할 수 있어요.",
-     "디키즈 공식 유통과 나이키 협업 재개로 슬램잼의 스트리트·스포츠웨어 취급 범위가 넓어지는 흐름이에요. 관련 브랜드 담당자는 움직임을 살펴볼 수 있어요."
-    ],
-    "extra": "위비안스 팩토리는 1989년 밀라노에서 시작한 영업 대행·유통 회사예요. 전국에 5개 거점이 있고, 직원은 95명, 맡은 브랜드는 65개가 넘어요.",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-17T08:25:40Z",
-   "why": "스트리트·스포츠웨어 유통사의 지역 영업 위탁 방식을 참고할 수 있어요",
-   "pick": 3
-  },
-  {
-   "id": "vogue-31baf78c7d",
-   "title": "The Fashion and Beauty Deals That Defined 2026",
-   "url": "https://www.vogue.com/article/the-fashion-and-beauty-deals-that-defined-2026",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Vogue Business",
-   "cat": "brand",
-   "headline": "건수는 줄고 규모는 커진 2026년 패션·뷰티 M&A 결산",
-   "tag": "M&A",
-   "detail": {
-    "points": [
-     "Vogue Business는 2026년 패션·뷰티·리테일 업계의 인수합병이 건수는 적었지만 규모는 컸다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "2026년 패션, 뷰티, 리테일 업계를 대표한 인수합병 소식을 정리했어요. 내년에 투자자들이 눈여겨볼 점도 함께 다뤘어요."
-    }
-   },
-   "collected_at": "2026-12-17T08:25:40Z",
-   "why": "올해 주요 인수합병과 내년 투자자 관심사를 한눈에 정리할 수 있어요",
-   "brief": true
-  },
-  {
-   "id": "gnews-fc5cd95c71",
-   "title": "Refashion: les fédérations saisissent Matignon face à une remise en cause des engagements obtenus",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMHVCOVZScndNYzQ1YlppeWpXekQ4MGJTR2ZINWp4OFdYeW5sZVZlY0ViM2M3bjJjeTh2N0x0bjNMUGNGbk9rWm1QeHVYVVNWRThBR2w0OUxmVmM0Z0F6UGpOUVZZMXlsTmlMZk54Z3QzNU1DcHo1bHZvWUVxa0xtdldZZWx2SEIteHBOVVJpcHB4Zjk4Mmh4eFhxYjJjSWFjN1QtWlMyN2ZuMk9PZWR1aXUzOE1LcEN5cG94MjlqeTlkc000VnJLVHdTS2d3R2thaDZBZldpWkVDckZX?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (FR)",
-   "cat": "material",
-   "headline": "佛 업계 단체, 리패션 약속 번복 우려에 총리실 호소",
-   "tag": "규제",
-   "detail": {
-    "points": [
-     "FashionNetwork(프랑스)는 업계 단체들이 이미 얻어낸 리패션 관련 약속이 흔들릴 수 있다며 총리실에 문제를 제기했다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-17T08:25:40Z",
-   "why": "프랑스 섬유 순환 정책 변화는 유럽 수출 브랜드의 비용·규제에 영향을 줄 수 있어요",
-   "brief": true
-  },
-  {
-   "id": "gnews-8e85821b20",
-   "title": "UBS revoit sa position sur Euronext et Bernstein passe en revue le secteur du luxe : les recommandations des analystes",
-   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPanMzc3JoTWNTYzhGTEpuS2RLQUdrSVEySWxTQllDVHBIaEZBdjR5UXdvdDV3ZzZYNXQ0bWl6ZHlPN0g4WlkzMzdMU2c1SjNXUjVwWHljRTAtMWduWjRJVURHR3lYbXZWU1NIV2ViYTZnUGV0S0RuTlNBQVV0R3ZTdWxEZUp4QlRqc3lkT3RyTDJHcXpfMlVwdmxfdXA5Nnh0MFgtWHdmdXREbjBtTWZWWnBvV21CSzYyZGVUMjYzT3V1UXZCblZLa1E3U0JJU1l4a0xzNFFHRGVjVm1mSmhPOVJ3U3JLa1BFYlNLVmQtdERyRXFKcXpCVWpwZFJjemtBVVJUNFdRbFNFbllWek1KSkt6MjlIdDJvNEhQMFpBUUphbUcxM2N5OEd3?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "Les Echos (FR)",
-   "cat": "brand",
-   "headline": "UBS 유로넥스트 의견 조정, 번스타인 럭셔리 점검",
-   "tag": "증권",
-   "detail": {
-    "points": [
-     "Les Echos는 UBS가 Euronext 의견을 조정하고 Bernstein이 럭셔리 업종을 점검했다며 애널리스트 추천을 정리해 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-17T08:25:40Z",
-   "why": "증권가가 럭셔리 업종을 어떻게 보는지 시장 분위기를 가늠할 수 있어요",
-   "brief": true
-  },
-  {
-   "id": "gnews-c671e2af8c",
-   "title": "더 시에나 라이프, 골프존카운티 프로샵 입점 확대 검토",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTTZVU1JjS25yRzk0eFBSYU8tVjEtbm9tOGxPcUtzbHJTMWhuUzFFLVFLQkZ6eVM1NmJfV3ZIWnRoQ1NuY3NpOXZaUHJUZFh5OTMzRGxOWUpscElLZDZMUXNUZUhqYjZJeXJFa1loMFJjdDdablpENW1vNE9mM2ozOW1VNUNrOC1oQi0wbHVoWTBaTFF5YXJtdEJHdDB4QQ?oc=5",
-   "source": "gnews",
-   "region": "kr",
-   "outlet": "어패럴뉴스",
-   "cat": "retail",
-   "headline": "더 시에나 라이프, 골프존카운티 프로샵 입점 확대 검토",
-   "tag": "입점",
-   "detail": {
-    "points": [
-     "어패럴뉴스는 더 시에나 라이프가 골프존카운티 프로샵 입점을 늘리는 방안을 검토한다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-17T08:25:40Z",
-   "why": "골프웨어 브랜드가 골프장 프로샵 채널을 넓히려는 움직임이에요",
-   "brief": true
-  },
-  {
    "id": "kr-fashionbiz-231964",
    "title": "아동복 빈·블루테일 전개사 이현어패럴, 27년 만에 사업 중단",
    "url": "https://fashionbiz.co.kr/article/231964",
@@ -7776,6 +7118,366 @@
    },
    "collected_at": "2026-12-24T00:19:37Z",
    "why": "증권가의 럭셔리 업종 시각은 업황 판단에 참고할 지표가 됩니다",
+   "brief": true
+  },
+  {
+   "id": "ktnews-9ffc9e11e0",
+   "title": "[상하이 현지 르포] 헤지스, 20년 투자로 증명한 ‘글로벌 1조’ 경쟁력",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=151171",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "brand",
+   "headline": "LF 헤지스, 상하이 신톈디에 첫 해외 플래그십 열어",
+   "tag": "중국진출",
+   "detail": {
+    "points": [
+     "헤지스가 중국 상하이에서 20년간 투자해 글로벌 1조 매출 경쟁력을 키웠다는 현지 르포예요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "LF 헤지스가 중국 진출 20년을 앞두고 상하이 신톈디에 첫 해외 플래그십 스토어 '스페이스H 상하이'를 열었어요."
+    }
+   },
+   "collected_at": "2026-12-24T08:49:34Z",
+   "why": "국내 기업이 직접 키운 브랜드가 중국 고급 상권에 자리 잡은 사례라, 중국 진출 전략을 세울 때 참고하기 좋아요.",
+   "brief": true
+  },
+  {
+   "id": "kr-fashionn-63621",
+   "title": "스튜디오 톰보이, 성수에 패션과 음악, 예술 경계 허문 첫 플래그십 스토어 오픈",
+   "url": "https://www.fashionn.com/board/read_new.php?table=1006&number=63621",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션엔",
+   "cat": "retail",
+   "headline": "스튜디오 톰보이, 성수에 141평 첫 플래그십 열어",
+   "tag": "플래그십",
+   "detail": {
+    "points": [
+     "스튜디오 톰보이가 서울 성수동에 지하 1층~지상 5층, 141.1평 첫 단독 매장을 열어요.",
+     "여성·남성 컬렉션과 아카이브, 음악·전시 공간을 층별로 나눠 꾸몄어요.",
+     "성수점을 아시아 고객과 만나는 글로벌 거점으로 키울 계획이에요."
+    ],
+    "so_what": [
+     "패션 브랜드가 매장을 판매 공간을 넘어 음악·전시를 함께 하는 문화 공간으로 쓰는 흐름을 보여줘요.",
+     "성수 매장 한정 에디션은 매장 방문을 이끄는 장치로 참고할 수 있어요."
+    ],
+    "extra": "2011년 신세계인터내셔날이 인수한 뒤 처음 내는 단독 매장이에요. 최근 싱가포르에 해외 정식 매장을 열었고, 일본 도쿄에서는 팝업스토어를 열었어요.",
+    "figure": {
+     "type": "flow",
+     "title": "성수 플래그십 층별 구성",
+     "steps": [
+      "1층 쇼케이스",
+      "2층 여성",
+      "3층 남성",
+      "4층 더 룸",
+      "5층 아카이브"
+     ]
+    },
+    "terms": [
+     {
+      "term": "플래그십 스토어",
+      "meaning": "브랜드의 대표 이미지를 보여주는 핵심 대형 매장이에요."
+     },
+     {
+      "term": "아카이브",
+      "meaning": "브랜드의 과거 옷과 기록물을 모아 둔 자료예요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-24T08:49:34Z",
+   "why": "싱가포르·일본 진출에 이어 성수를 해외 고객 접점으로 삼는 전략이라, 성수 상권 전략을 짤 때 참고할 만해요.",
+   "pick": 6
+  },
+  {
+   "id": "glossy-ea319b8929",
+   "title": "The 7 biggest fashion and luxury business stories of 2026",
+   "url": "https://www.glossy.co/fashion/luxury/biggest-fashion-luxury-business-stories-2026/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Glossy",
+   "cat": "brand",
+   "headline": "삭스 글로벌 파산·빈티드 미국 진출 등 2026 패션 7대 뉴스",
+   "tag": "연말결산",
+   "detail": {
+    "points": [
+     "삭스 글로벌이 1월 챕터 11을 신청하고 6월 엑젬플러 럭셔리 그룹으로 재출범했어요.",
+     "프라다 그룹은 베르사체 인수 후 12월에 1913 그룹으로 이름을 바꿨어요.",
+     "빈티드가 미국에서 빠르게 크고, 이베이는 14억 달러에 뎁을 인수했어요."
+    ],
+    "so_what": [
+     "백화점·편집숍 구조조정으로 판로가 흔들리면서, 브랜드가 새 유통 채널을 찾는 움직임이 커질 수 있어요.",
+     "미국에서 중고 플랫폼이 빠르게 크고 있어서, 해외 판매나 리세일 전략에 영향을 줄 수 있어요.",
+     "관세와 비용 부담으로 생산지·재고 보충 속도를 다시 따져 보는 브랜드가 늘 수 있어요."
+    ],
+    "extra": "베인·알타가마 11월 전망에서 2026년 개인 명품 매출은 미주가 7~9% 늘고 중국 본토는 1~3% 줄 것으로 봤어요. 성장 중심지가 바뀌고 있다는 뜻이에요.",
+    "figure": {
+     "type": "bars",
+     "title": "빈티드 2025년 실적",
+     "unit": "십억 달러",
+     "bars": [
+      {
+       "label": "총거래액",
+       "value": 12.2
+      },
+      {
+       "label": "매출",
+       "value": 1.3
+      }
+     ]
+    },
+    "terms": [
+     {
+      "term": "챕터 11",
+      "meaning": "미국에서 사업을 계속하면서 빚을 정리하는 파산보호 절차예요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-24T08:49:34Z",
+   "why": "한 해 동안 생산·유통·판매 방식이 어떻게 바뀌었는지 정리돼 있어 내년 계획을 세울 때 참고하기 좋아요.",
+   "pick": 5
+  },
+  {
+   "id": "glossy-d5b93de947",
+   "title": "The year beauty won the mall through white labeling, co-branding and Gen Z-focused third-party curation",
+   "url": "https://www.glossy.co/beauty/the-year-beauty-won-the-mall-through-white-labeling-co-branding-and-gen-z-focused-third-party-curation/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Glossy",
+   "cat": "retail",
+   "headline": "갭·익스프레스도 뷰티 판매, 2026년 미국 쇼핑몰 뷰티 열풍",
+   "tag": "뷰티유통",
+   "detail": {
+    "points": [
+     "2026년 1~11월 미국 실내 쇼핑몰 방문은 2.3%, 야외형은 4.6% 늘었어요.",
+     "갭·익스프레스는 인기 향수를 재출시했고, 빅토리아 시크릿은 협업 컬렉션을 냈어요.",
+     "샐리뷰티는 Z세대용 매장 해피뷰티를 10곳 열어 쇼핑몰에 처음 확장했어요."
+    ],
+    "so_what": [
+     "의류 브랜드가 뷰티를 넓힐 때는 자체 제작보다 인지도 있는 뷰티 브랜드와의 협업이 신뢰를 얻는 데 유리할 수 있어요.",
+     "향수는 다른 뷰티 분야보다, 뷰티는 의류보다 잘 팔린다는 진단이 있어요. 향수·바디케어부터 시작하는 방안을 검토할 수 있어요.",
+     "Z세대는 쇼핑몰에서 립글로스나 향수 같은 작은 소비를 즐겨요. 체험과 발견 중심 매장 구성이 도움이 될 수 있어요."
+    ],
+    "extra": "1990년대에도 의류 업체들이 자체 상표 뷰티를 팔았지만 새 상품을 계속 내놓기 어려웠다고 해요. 보통 향수, 바디케어, 홈프래그런스, 메이크업, 네일 순으로 넓혔고 스킨케어는 잘 안 맞았어요.",
+    "figure": {
+     "type": "bars",
+     "title": "미국 쇼핑몰 방문 증가율 (전년 대비)",
+     "unit": "%",
+     "bars": [
+      {
+       "label": "실내 2026",
+       "value": 2.3
+      },
+      {
+       "label": "야외형 2026",
+       "value": 4.6
+      },
+      {
+       "label": "실내 2024-25",
+       "value": 1.2
+      },
+      {
+       "label": "야외형 2024-25",
+       "value": 0.5
+      }
+     ]
+    },
+    "terms": [
+     {
+      "term": "화이트 라벨링",
+      "meaning": "다른 업체가 만든 제품에 우리 브랜드 이름을 붙여 파는 방식이에요."
+     },
+     {
+      "term": "코브랜딩",
+      "meaning": "두 브랜드가 이름을 함께 내걸고 만드는 협업 상품이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-24T08:49:34Z",
+   "why": "의류 브랜드가 자체 뷰티 상품(화이트라벨)과 공동 브랜딩으로 매장을 넓히는 흐름이라, 카테고리 확장을 검토할 때 참고하세요.",
+   "pick": 5
+  },
+  {
+   "id": "pambianco-f51b1770d0",
+   "title": "Saldi invernali più lunghi in Francia: il Governo concede una settimana extra",
+   "url": "https://www.pambianconews.com/2026/12/23/saldi-invernali-piu-lunghi-in-francia-il-governo-concede-una-settimana-extra-504165/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Pambianco (IT)",
+   "cat": "retail",
+   "headline": "프랑스 겨울 정기세일 4주→5주로 연장…1월 6일 시작",
+   "tag": "세일정책",
+   "detail": {
+    "points": [
+     "프랑스 총리가 겨울 정기세일을 4주에서 5주로 늘린다고 12월 21일 밝혔어요.",
+     "세일은 2027년 1월 6일에 시작해 대부분 지역에서 2월 9일에 끝나요.",
+     "가을 시위와 파손으로 도심 상권이 타격을 입어 이를 돕기 위한 조치예요."
+    ],
+    "so_what": [
+     "프랑스에 판매나 수출을 하는 곳은 세일이 한 주 길어지는 점을 감안해 재고와 가격 계획을 짤 수 있어요.",
+     "도심 매장 중심의 유통 파트너라면 세일 기간 판매 흐름이 평소와 다를 수 있어요."
+    ],
+    "extra": "연장 결정은 정부가 12월 중순에 상인 지원금 요구를 예산 부족으로 거절한 뒤 나왔어요. 상인 단체는 도심 상점이 외곽 상업지구보다 더 큰 피해를 봤다고 말해요.",
+    "figure": {
+     "type": "compare",
+     "title": "프랑스 겨울 세일 기간",
+     "before": "기존: 4주, 2월 2일 종료 예정",
+     "after": "변경: 5주, 1월 6일 시작해 대부분 지역 2월 9일 종료",
+     "before_label": "기존",
+     "after_label": "변경"
+    },
+    "terms": []
+   },
+   "collected_at": "2026-12-24T08:49:34Z",
+   "why": "프랑스 겨울 세일이 한 주 늘어 현지 판매·재고 계획이 바뀌어요. 유럽에 진출했거나 홀세일하는 회사는 꼭 보세요.",
+   "pick": 5
+  },
+  {
+   "id": "ktnews-e5bc353901",
+   "title": "섬유패션산업 대전환·미래 정책 세미나, 29일 국회서 개최",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=151172",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "material",
+   "headline": "섬유패션산업 대전환 정책 세미나, 29일 국회서 열려",
+   "tag": "정책",
+   "detail": {
+    "points": [
+     "섬유패션산업의 대전환과 미래 정책을 논의하는 세미나가 29일 국회에서 열려요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "제조 경쟁력 강화와 지속가능한 성장을 위한 세미나예요. 29일 오전 10시 국회의원회관에서 열리고, 업계·학계 등 130여 명이 참석할 예정이에요."
+    }
+   },
+   "collected_at": "2026-12-24T08:49:34Z",
+   "why": "공급망 재편·친환경 규제·AI 대응을 다루는 정책 논의라, 앞으로 나올 정부 지원 방향을 미리 볼 수 있어요.",
+   "brief": true
+  },
+  {
+   "id": "kr-fashionbiz-232130",
+   "title": "페퍼앤솔트, 2026년 수출 210만 달러 기록…해외 매출 비중 10% 넘어",
+   "url": "https://fashionbiz.co.kr/article/232130",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션비즈",
+   "cat": "brand",
+   "headline": "페퍼앤솔트, 2026년 수출 210만달러…해외 비중 10% 넘어",
+   "tag": "수출",
+   "detail": {
+    "points": [
+     "페퍼앤솔트의 2026년 수출액은 약 210만 달러로, 해외 매출 비중이 10%를 넘었어요.",
+     "수출은 북미가 중심이고, 해외 비중은 2025년엔 1%에도 못 미쳤어요.",
+     "2027년엔 수출 300만 달러, 연매출 300억 원, 해외 비중 20% 근접을 목표로 해요."
+    ],
+    "so_what": [
+     "캐릭터 IP와 팝업을 묶은 패키지가 해외에서 통했다는 사례예요. IP 기반 상품을 준비하는 팀은 참고할 수 있어요.",
+     "직접 수출, 라이선싱, 현지 유통, 팝업을 함께 쓰는 방식이에요. 해외 진출 때 채널을 한 가지로 좁히지 않는 접근을 검토할 수 있어요.",
+     "중국은 현지 상장사와 협력하고 일본은 2027년 현지 상장사와 협업해요. 현지 파트너를 앞세운 진출 방식을 볼 수 있어요."
+    ],
+    "extra": "페퍼앤솔트는 국내외 캐릭터 IP로 상품 기획, 팝업스토어, 공간 콘텐츠, 유통까지 맡는 회사예요. SNS 기반 캐릭터와 팬덤을 가진 크리에이터를 발굴해 육성하는 사업도 강화할 계획이에요.",
+    "figure": {
+     "type": "compare",
+     "title": "수출액 목표",
+     "before": "2026년 수출 약 210만 달러, 해외 매출 비중 10% 넘음",
+     "after": "2027년 수출 300만 달러 목표(약 43% 증가), 해외 비중 20% 근접",
+     "before_label": "2026년",
+     "after_label": "2027년 목표"
+    },
+    "terms": [
+     {
+      "term": "IP",
+      "meaning": "캐릭터처럼 상품·콘텐츠로 확장할 수 있는 지식재산권이에요."
+     },
+     {
+      "term": "라이선싱",
+      "meaning": "브랜드나 캐릭터 사용권을 상대에게 주고 대가를 받는 방식이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-24T08:49:34Z",
+   "why": "국내 중소 브랜드가 해외 매출 비중 10%를 넘긴 사례라, 수출을 준비하는 회사가 참고하기 좋아요.",
+   "pick": 4
+  },
+  {
+   "id": "fashionista-94cc42d50d",
+   "title": "Are Fashion Students Designing for the Algorithm? (Best of 2026)",
+   "url": "https://fashionista.com/2026/12/fashion-careers-fashion-design-schools-students-social-media-presence-2",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Fashionista",
+   "cat": "market",
+   "headline": "패션 학생들, SNS 알고리즘에 맞춰 디자인하나",
+   "tag": "교육·SNS",
+   "detail": {
+    "points": [
+     "패션 학생들이 SNS 알고리즘을 의식해 디자인하는지 묻는 기사예요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "패션 학교 교수와 학생들이 SNS가 수업과 창작 과정에서 어떤 역할을 하는지 이야기해요.",
+     "body": "Numerator 조사에서 Z세대의 44%가 SNS 앱에서 물건을 샀고, 82%는 SNS의 영향을 받아요. 학생들은 1학년부터 인스타그램 계정을 포트폴리오로 써요. SCAD 학생은 시선을 멈추게 할 요소를 고민한다고 해요. 파슨스 학생은 알고리즘을 의식하면 혁신이 막힌다고 봐요. 파슨스는 게시물·스토리·릴스 차이도 가르쳐요."
+    }
+   },
+   "collected_at": "2026-12-24T08:49:34Z",
+   "why": "신진 디자이너가 SNS 반응을 의식해 작업한다는 얘기라, 채용이나 신진 브랜드 협업을 볼 때 참고할 만해요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-5da025daf7",
+   "title": "Quand l'intelligence artificielle s'invite dans les pratiques d'encadrement",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaXpidnkyd3RoeDc0LXhPR2ZfdUg5VTFHckNPbWR1QU43Y2R3SUwyUU9Ua2l5WnJMX2NCQVZQbmFmSTRuNE9KSDg5dzdjR19tR0tzYmhySENtV2dIQ0VDR1JpdTJlX1VJUmFaMGFvWmUtOUVpVDZoX1NpVHRRWkFpTlFkUEs2QlpZRHpLYjFWTV9fajJxdmxsc1dxMjZIQ2RER1c5SU5jVG1NWUNiMnhPd25PZEVaeVJLQklsYXVWbEI?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (FR)",
+   "cat": "brand",
+   "headline": "인공지능, 조직 관리 현장에도 들어오다",
+   "tag": "AI",
+   "detail": {
+    "points": [
+     "FashionNetwork 프랑스판은 인공지능이 팀을 이끄는 관리 방식에도 들어오고 있다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-24T08:49:34Z",
+   "why": "AI가 관리자 업무 방식까지 바꾸고 있다는 흐름이라, 조직 운영을 고민하는 분이 참고할 만해요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-0f12e1df2d",
+   "title": "Carlo Capasa (Cnmi) premiato a Capri",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOREFWNTJnSzdKSk1DWk1TeTdfZ3MyRTRjcGU0QzY5bjk2LV9ScVpodnZhamFxS3Q1OWxocW83RXJSczBYRklkMDdJVmRyQ0pmZzRZekdyTlZWV2NDR0FYSzk1MW1EY0s1cVdZcm9DbFVqTFBUR0NHazdDaVVTUHdGc3cyZw?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (IT)",
+   "cat": "people",
+   "headline": "이탈리아패션협회(CNMI) 카를로 카파사, 카프리서 수상",
+   "tag": "수상",
+   "detail": {
+    "points": [
+     "FashionNetwork 이탈리아판은 CNMI의 카를로 카파사가 카프리에서 상을 받았다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-24T08:49:34Z",
+   "why": "이탈리아 패션위크를 이끄는 협회 대표 소식이라, 밀라노 업계 동향을 볼 때 참고가 돼요.",
    "brief": true
   }
  ]
