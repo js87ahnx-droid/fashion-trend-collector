@@ -2,310 +2,6 @@
  "schema": 2,
  "items": [
   {
-   "id": "kr-fashionbiz-231964",
-   "title": "아동복 빈·블루테일 전개사 이현어패럴, 27년 만에 사업 중단",
-   "url": "https://fashionbiz.co.kr/article/231964",
-   "source": "krsite",
-   "region": "kr",
-   "outlet": "패션비즈",
-   "cat": "brand",
-   "headline": "아동복 빈·블루테일 이현어패럴, 27년 만에 사업 중단",
-   "tag": "폐업",
-   "detail": {
-    "points": [
-     "이현어패럴이 당좌거래 정지로 폐업 절차를 밟고 있어요.",
-     "백화점 매장을 모두 철수했고, 신사동 직영점과 자체 온라인몰도 닫았어요.",
-     "매장 매니저와 협력사 일부가 대금을 못 받았고, 본사 직원 퇴직금도 풀리지 않았어요."
-    ],
-    "so_what": [
-     "빈·블루테일과 거래했거나 같은 백화점 라인에 있던 협력사라면 미수금과 남은 재고를 점검해 볼 수 있어요.",
-     "백화점 아동복 매장에 빈 자리가 생기면, 입점을 노리는 브랜드에는 기회가 될 수 있어요."
-    ],
-    "extra": "빈은 1999년, 블루테일은 2006년에 론칭했어요. 업계에서는 아동복 시장의 성장 한계, 중국 진출 성과 부진, 지난해 론칭한 성인 캐주얼 '에데닉'의 투자 대비 낮은 매출을 부진 원인으로 봐요.",
-    "figure": null,
-    "terms": [
-     {
-      "term": "당좌거래 정지",
-      "meaning": "어음·수표 대금을 못 막아 은행이 당좌 계좌 거래를 막은 상태예요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-17T16:32:04Z",
-   "why": "당좌거래 정지로 폐업 수순을 밟고 있어요. 저출산 속 아동복 시장의 어려움과 거래처 리스크를 살펴야 합니다.",
-   "pick": 7
-  },
-  {
-   "id": "glossy-5fcd309966",
-   "title": "Poshmark, ThredUp, Fashionphile ramp up holiday promotions as shoppers turn to resale",
-   "url": "https://www.glossy.co/fashion/poshmark-thredup-fashionphile-ramp-up-holiday-promotions-as-shoppers-turn-to-resale/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Glossy",
-   "cat": "retail",
-   "headline": "포시마크·스레드업·패션파일, 연말 중고 판촉 강화",
-   "tag": "리세일",
-   "detail": {
-    "points": [
-     "포시마크·스레드업·패션파일이 연말 할인, 팝업, 라이브 판매로 중고 수요를 노려요.",
-     "미국 성인 70% 넘게 중고 선물을 주거나 받을 의향이 있다고 해요.",
-     "스레드업과 패션파일은 틱톡숍 등 라이브 커머스를 처음 또는 적극 활용해요."
-    ],
-    "so_what": [
-     "중고 플랫폼이 블랙프라이데이 같은 대형 행사에 정면으로 뛰어들어, 신상품 브랜드와 할인 경쟁 구도가 될 수 있어요.",
-     "틱톡숍·왓낫 라이브 판매가 성과를 내는 만큼, 유일한 상품이나 재고가 한정된 품목은 라이브 판매와 잘 맞을 수 있어요.",
-     "한정 증정품으로 지금 사야 할 이유와 재방문을 함께 만드는 방식은 참고할 만해요."
-    ],
-    "extra": "미국 소비자는 경기 부담 때문에 연말 지출을 조절하고 있어요. 전미소매협회 조사로는 연말 쇼핑객의 56%가 경제 상황이 지출에 영향을 준다고 답했어요. 이런 분위기가 중고 선물에 대한 거부감을 줄이고 있어요.",
-    "figure": {
-     "type": "bars",
-     "title": "중고 선물·연말 소비 관련 조사 (미국)",
-     "unit": "%",
-     "bars": [
-      {
-       "label": "중고 선물 줄/받을 의향",
-       "value": 70
-      },
-      {
-       "label": "중고·빈티지 선물 선호",
-       "value": 55
-      },
-      {
-       "label": "경기가 지출에 영향",
-       "value": 56
-      }
-     ]
-    },
-    "terms": []
-   },
-   "collected_at": "2026-12-17T16:32:04Z",
-   "why": "할인·라이브커머스·팝업으로 중고를 연말 선물로 밀어요. 리세일 사업 구상에 참고할 만합니다.",
-   "pick": 5
-  },
-  {
-   "id": "fashionista-8ba700d8e4",
-   "title": "A Fashion Brand's Guide to Weathering Demand Spikes (Best of 2026)",
-   "url": "https://fashionista.com/2026/12/fashion-brands-production-strategy-sudden-demand-viral-2",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Fashionista",
-   "cat": "people",
-   "headline": "바이럴 뒤 주문 폭주, 신진 브랜드가 버티는 법",
-   "tag": "인사이트",
-   "detail": {
-    "points": [
-     "갑작스러운 주문 폭주를 감당하지 못하면 인기 있는 신진 브랜드도 무너질 수 있고, 전문가들이 대비법을 알려줘요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "바이럴로 주문이 갑자기 몰리면 신진 디자이너 브랜드가 위기를 맞을 수 있어서, 업계 전문가들이 대비법을 짚어줘요.",
-     "body": "Hanifa는 생산 지연과 배송 문제로 3월에 생산을 무기한 멈췄다가 11월에 다시 문을 열었어요. Martine Rose도 2026 가을 컬렉션 생산을 취소했어요. 전문가들은 공장과 탄탄한 관계 맺기, 공급처 분산, 자금 계획을 강조해요. 공장은 선금을 요구하고, 백화점·편집숍 대금은 6~8개월 뒤에 들어올 수도 있다고 해요."
-    }
-   },
-   "collected_at": "2026-12-17T16:32:04Z",
-   "why": "갑작스런 주문 급증이 재고·생산 위기로 번지지 않게 하는 방법을 전문가들이 조언해요.",
-   "brief": true
-  },
-  {
-   "id": "pambianco-d1cb2b5d8e",
-   "title": "Centri commerciali, nei dieci mesi vendite e ingressi a +1,7%. Abbigliamento a +1,2%",
-   "url": "https://www.pambianconews.com/2026/12/17/centri-commerciali-vendite-e-ingressi-a-17-nei-dieci-mesi-abbigliamento-a-12-503756/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Pambianco (IT)",
-   "cat": "retail",
-   "headline": "이탈리아 쇼핑몰 1~10월 매출 1.7%↑, 의류는 1.2%↑",
-   "tag": "유통동향",
-   "detail": {
-    "points": [
-     "2026년 1~10월 이탈리아 쇼핑몰 매출은 전년 동기보다 1.7% 늘었어요.",
-     "방문객 수도 같은 1.7% 늘었고, 의류는 1.2%로 평균보다 낮게 컸어요.",
-     "소매업체 80%는 매장을 늘릴 계획이고, 90%는 오프라인 확장을 노려요."
-    ],
-    "so_what": [
-     "의류가 쇼핑몰 평균보다 덜 큰 만큼, 이탈리아 쇼핑몰 입점 때는 외식·건강 같은 방문 유도 업종과의 시너지를 따져볼 수 있어요.",
-     "소매업체들이 오프라인 확장을 이어가고 매장 면적은 유지하거나 줄이려 해요. 국내에서도 매장 효율 중심의 출점 전략이 힘을 얻을 수 있어요."
-    ],
-    "extra": "조사는 CNCC와 EY의 관측 자료로, 이탈리아 전역 약 300개 쇼핑몰과 1만 개 매장을 꾸준히 추적한 결과예요. 소매업체 설문은 이번에 주택용품·전자제품 업체를 대상으로 했어요. 의류 업체 조사는 아니에요.",
-    "figure": {
-     "type": "bars",
-     "title": "2026년 1~10월 업종별 매출 증감",
-     "unit": "%",
-     "bars": [
-      {
-       "label": "가전·전자",
-       "value": 3.8
-      },
-      {
-       "label": "외식",
-       "value": 3.4
-      },
-      {
-       "label": "퍼스널케어·건강",
-       "value": 3.4
-      },
-      {
-       "label": "의류",
-       "value": 1.2
-      }
-     ]
-    },
-    "terms": [
-     {
-      "term": "리테일 파크",
-      "meaning": "차로 접근하기 쉬운 대형 매장이 모인 교외형 상업 단지예요."
-     },
-     {
-      "term": "클릭 앤 콜렉트",
-      "meaning": "온라인으로 주문하고 매장에서 찾아가는 방식이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-17T16:32:04Z",
-   "why": "유럽 오프라인 쇼핑몰 매출과 방문객이 함께 늘었어요. 해외 오프라인 유통 흐름을 읽는 데 도움이 됩니다.",
-   "pick": 3
-  },
-  {
-   "id": "pambianco-162216263d",
-   "title": "Valentino posticipa l’appuntamento annuale con la couture a luglio",
-   "url": "https://www.pambianconews.com/2026/12/17/valentino-posticipa-lappuntamento-annuale-con-la-couture-a-luglio-503703/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Pambianco (IT)",
-   "cat": "brand",
-   "headline": "발렌티노, 쿠튀르 쇼를 7월 패션위크 기간으로 옮겨",
-   "tag": "일정",
-   "detail": {
-    "points": [
-     "Vogue Business에 따르면 발렌티노 쿠튀르 쇼가 7월 패션위크 기간에 열려요.",
-     "그동안 쿠튀르 쇼는 파리에서 1월에 한 번 여는 방식이었고, 이번 변경은 더 넓은 전략 일정의 일부예요.",
-     "브랜드와 주주 Mayhoola·Kering은 알레산드로 미켈레 퇴진설을 근거 없다고 부인했어요."
-    ],
-    "so_what": [
-     "주요 하우스가 쿠튀르 일정을 바꾸면 시즌 캠페인과 VIP 행사, 협업 시점도 함께 달라질 수 있어요.",
-     "퇴진설 부인과 주주의 신뢰 표명은 미켈레 체제가 길게 갈 거라는 신호예요. 브랜드 방향이 이어질 수 있어요."
-    ],
-    "extra": "미켈레는 발렌티노에서 쿠튀르 디자이너로 데뷔했어요. 2025년 1월 'Vertigineux'와 2026년 1월 'Kaiserpanorama'가 파리에서 연출과 스토리텔링으로 주목받았어요. CEO 리카르도 벨리니는 최근 WWD에서 새 디자이너에게 시간을 줘야 한다고 말했어요.",
-    "figure": {
-     "type": "compare",
-     "title": "발렌티노 쿠튀르 쇼 일정",
-     "before": "파리에서 1월에 쿠튀르 쇼 한 번 진행",
-     "after": "7월 패션위크 기간에 쿠튀르 쇼 진행",
-     "before_label": "기존",
-     "after_label": "변경"
-    },
-    "terms": [
-     {
-      "term": "쿠튀르",
-      "meaning": "고객 맞춤으로 수작업 제작하는 최고급 의상이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-17T16:32:04Z",
-   "why": "미켈레 체제 발렌티노가 쿠튀르 일정을 바꿨어요. 퇴진설이 나왔던 만큼 브랜드 행보를 지켜볼 만합니다.",
-   "pick": 3
-  },
-  {
-   "id": "vogue-76248de3de",
-   "title": "Can Fashion Filter Out Microplastics?",
-   "url": "https://www.vogue.com/article/can-fashion-filter-out-microplastics",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Vogue Business",
-   "cat": "material",
-   "headline": "미세플라스틱 줄이라는 압박, 패션업계 커져",
-   "tag": "환경",
-   "detail": {
-    "points": [
-     "Vogue Business는 패션업계가 미세플라스틱을 걸러낼 수 있는지 묻는 기사를 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "수십 년간 진전이 더뎠지만, 패션업계가 미세섬유와 미세플라스틱 문제를 발생 단계에서부터 해결하라는 압박이 커지고 있어요."
-    }
-   },
-   "collected_at": "2026-12-17T16:32:04Z",
-   "why": "미세섬유·미세플라스틱을 원천에서 줄이라는 압박이 커지고 있어요. 소재 선택에 영향을 줄 수 있습니다.",
-   "brief": true
-  },
-  {
-   "id": "sole24ore-32afaf7d70",
-   "title": "L’Oréal ottiene la “tripla A” da Cdp per l’undicesimo anno consecutivo",
-   "url": "https://www.ilsole24ore.com/art/l-oreal-ottiene-tripla-a-cdp-l-undicesimo-anno-consecutivo-AJst92oC",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Il Sole 24 Ore (IT)",
-   "cat": "material",
-   "headline": "로레알, CDP 환경평가 11년 연속 '트리플 A'",
-   "tag": "ESG",
-   "detail": {
-    "points": [
-     "Il Sole 24 Ore는 로레알이 CDP에서 11년 연속으로 '트리플 A' 등급을 받았다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "로레알이 독립적인 글로벌 환경 정보 공개 평가 기관 CDP에서 11년 연속 '트리플 A'를 받았어요. 이 평가는 그룹의 선도적인 역할을 인정한 것이라고 해요."
-    }
-   },
-   "collected_at": "2026-12-17T16:32:04Z",
-   "why": "글로벌 뷰티 1위의 환경 공시 성과예요. ESG 평가 대응 기준을 가늠해 볼 수 있습니다.",
-   "brief": true
-  },
-  {
-   "id": "gnews-2e2696fd63",
-   "title": "Loops Raises $5 Million",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBMemVhWGFERnBQSVZReDVCaFVmNVYza1FQQjhZM2RiSTRhVlJlRXVMakp2VXVybFVLeUpmYlBIdDh0azkyTXFHd1RTZVhIU2JJM3RhcnBiTHVKTmFsSkx5MW5YQ1hxcnBiTnZBdUEwaHFMNHFCS3V0SQ?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "The Business of Fashion",
-   "cat": "brand",
-   "headline": "룹스, 500만달러 투자 유치",
-   "tag": "투자",
-   "detail": {
-    "points": [
-     "The Business of Fashion은 룹스(Loops)가 500만달러 투자를 유치했다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-17T16:32:04Z",
-   "why": "BoF가 다룬 투자 유치 소식이에요. 패션 관련 스타트업 투자 흐름을 볼 수 있습니다.",
-   "brief": true
-  },
-  {
-   "id": "gnews-e9ad67145a",
-   "title": "Les BHV de province vont bientôt changer de nom",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcWp6eG1FNy1XM0F0dFhmY1NTalU2MG9YTFF4T3BKVnRISmF5cHBJYzMzTWxZSVh1VzZpaENRS3Vxd0VMemc3LXVrZk9BQzFjQ2diLS1Qc2pob2E0WHQzUmlzR2RzSmNjdkY4NjJ6ZkRkZ3doZV91dHFMY01RQ25aUHJ5bkJXcmhXU1FEdGQ5ZnpOMlNQTjI4N0dKZw?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (FR)",
-   "cat": "retail",
-   "headline": "프랑스 지방 BHV 백화점들, 곧 이름 바꾼다",
-   "tag": "백화점",
-   "detail": {
-    "points": [
-     "FashionNetwork(프랑스판)는 지방에 있는 BHV 매장들이 곧 이름을 바꾼다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-17T16:32:04Z",
-   "why": "프랑스 백화점 BHV의 지방 매장이 간판을 바꿉니다. 유럽 백화점 재편 흐름을 보여 줘요.",
-   "brief": true
-  },
-  {
    "id": "ktnews-c5ef183ba8",
    "title": "글로벌 패션 브랜드, 방글라데시 임금 인상 구매단가에 반영",
    "url": "https://www.ktnews.com/news/articleView.html?idxno=151031",
@@ -7478,6 +7174,353 @@
    },
    "collected_at": "2026-12-24T08:49:34Z",
    "why": "이탈리아 패션위크를 이끄는 협회 대표 소식이라, 밀라노 업계 동향을 볼 때 참고가 돼요.",
+   "brief": true
+  },
+  {
+   "id": "wwd-0463cb7b52",
+   "title": "EssilorLuxottica Agrees to Acquire New Look Vision Group",
+   "url": "https://wwd.com/business-news/mergers-acquisitions/essilorluxottica-acquiring-new-look-vision-group-1239511898/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "WWD",
+   "cat": "brand",
+   "headline": "에실로룩소티카, 뉴룩비전그룹 인수 합의…북미 확대",
+   "tag": "인수",
+   "detail": {
+    "points": [
+     "에실로룩소티카가 뉴룩비전그룹(New Look Vision Group)을 인수하기로 합의했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "이번 거래로 이 안경 업계 대기업의 북미 사업 기반이 더 넓어져요."
+    }
+   },
+   "collected_at": "2026-12-24T17:15:33Z",
+   "why": "세계 최대 안경 기업이 북미 유통망을 넓혀요. 아이웨어 사업과 라이선스 구도를 볼 때 참고할 만합니다.",
+   "buzz": true,
+   "brief": true
+  },
+  {
+   "id": "pambianco-a791315405",
+   "title": "La moda in Borsa archivia un anno in profondo rosso",
+   "url": "https://www.pambianconews.com/2026/12/23/la-moda-in-borsa-archivia-un-anno-controcorrente-gelata-per-il-lusso-504121/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Pambianco (IT)",
+   "cat": "brand",
+   "headline": "상장 패션사 50곳, 2026년 주가 평균 6.7% 떨어져",
+   "tag": "주가",
+   "detail": {
+    "points": [
+     "상장 패션 기업 50곳의 주가가 2026년 1월 1일부터 12월 18일까지 평균 6.7% 내렸어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "Pambianco가 분석한 상장 패션 50곳은 올해 12월 18일까지 평균 6.7% 하락했어요. 주요 증시 지수와 달리 부진했어요.",
+     "body": "50곳 중 32곳이 내렸고 18곳만 올랐어요. 시가총액은 약 1조 1,330억 유로로, 지난해 말보다 약 22.7% 줄었어요. LVMH(-42.9%), 에르메스(-44.8%), 케링(-50.2%) 등 유럽 명품이 크게 내렸어요. 미국에서는 나이키가 50.2%, 룰루레몬이 56.4% 내렸어요. 영국 멀버리는 95.2% 올랐어요."
+    }
+   },
+   "collected_at": "2026-12-24T17:15:33Z",
+   "why": "시장 흐름과 달리 패션 주식은 1년 내내 약세였어요. 투자 심리와 업황을 가늠하는 데 도움이 됩니다.",
+   "brief": true
+  },
+  {
+   "id": "fashionunited_it-c05446b002",
+   "title": "L'Ia nel marketing e nei contenuti di brand: cosa fare oggi",
+   "url": "https://fashionunited.it/news/business/lia-nel-marketing-e-nei-contenuti-di-brand-cosa-fare-oggi/2026122432639",
+   "source": "feed",
+   "region": "global",
+   "outlet": "FashionUnited (IT)",
+   "cat": "market",
+   "headline": "아소스 AI 콘텐츠 25%…패션사 AI 마케팅 활용 사례",
+   "tag": "AI",
+   "detail": {
+    "points": [
+     "아소스의 AI Studios가 11월 기준 상품 콘텐츠 물량의 25%를 맡고 있어요.",
+     "베스트셀러는 예상 반품액을 뺀 매출을 구글 광고에 넘겨 클릭당 비용을 최대 24.5% 낮췄어요.",
+     "프리마크는 2개월 시범 운영 뒤 Claude로 상품 설명을 쓰고, 하루 작성량이 70% 늘었어요."
+    ],
+    "so_what": [
+     "상품 설명, 번역, 배경 교체처럼 범위가 분명한 업무부터 AI로 시범 적용하고 기존 방식과 비교해 볼 수 있어요.",
+     "광고 효율을 볼 때 반품까지 반영한 순매출 기준으로 입찰을 설계하는 방안을 검토할 수 있어요.",
+     "기사 속 성과는 대부분 기업·공급사가 직접 밝힌 수치라, 도입 전 자사 데이터로 매출과 반품을 테스트하는 게 안전해요."
+    ],
+    "extra": "FashionUnited의 'AI in 기업' 시리즈 네 번째 편이에요. 기사는 성과 수치가 독립적으로 검증되지 않았다고 짚고, 업무를 좁게 정해 기존 방식과 비교한 사례에서 효과가 가장 뚜렷했다고 전해요.",
+    "figure": {
+     "type": "bars",
+     "title": "AI 도입 사례별 성과(각 사 발표)",
+     "unit": "%",
+     "bars": [
+      {
+       "label": "프리마크 하루 설명 작성량 증가",
+       "value": 70
+      },
+      {
+       "label": "베르덴 상품 등록 시간 감소",
+       "value": 80
+      },
+      {
+       "label": "아소스 현지화 비용 절감(예상)",
+       "value": 90
+      },
+      {
+       "label": "로빈메이 릴스 구매당 비용 절감",
+       "value": 38
+      },
+      {
+       "label": "베스트셀러 클릭당 비용 최대 하락",
+       "value": 24.5
+      }
+     ]
+    },
+    "terms": [
+     {
+      "term": "ROAS",
+      "meaning": "광고비 대비 매출을 나타내는 광고수익률이에요."
+     },
+     {
+      "term": "GMV",
+      "meaning": "일정 기간 거래된 상품의 총 거래액이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-24T17:15:33Z",
+   "why": "해외 플랫폼은 상품 콘텐츠 제작에 AI를 이미 크게 쓰고 있어요. 촬영·제작 비용을 줄일 방법을 찾을 때 참고하세요.",
+   "pick": 5
+  },
+  {
+   "id": "fashionunited_it-55535edb83",
+   "title": "Marrone, pizzo e pois: le tendenze del 2026 davvero indossate",
+   "url": "https://fashionunited.it/news/moda/marrone-pizzo-e-pois-le-tendenze-del-2026-davvero-indossate/2026122432640",
+   "source": "feed",
+   "region": "global",
+   "outlet": "FashionUnited (IT)",
+   "cat": "market",
+   "headline": "옷장 앱 데이터로 보니 2026년엔 클래식·미니멀을 더 입었다",
+   "tag": "소비동향",
+   "detail": {
+    "points": [
+     "런던 옷장 앱 Whering 데이터로 2026 트렌드 예측 8개의 구매와 실제 착용을 비교했어요.",
+     "마롱색·레이스·땡땡이 무늬는 많이 추가되고 평균보다 더 많이 입혔어요.",
+     "카키·하늘색·플로럴은 샀지만 덜 입었고, 화이트·글리터·애슬레저는 추가 자체가 줄었어요."
+    ],
+    "so_what": [
+     "클래식을 핵심 구색으로 두고 트렌드 상품은 보완용으로 가져가는 전략을 고려할 수 있어요.",
+     "카키·하늘색·플로럴처럼 구매만 늘고 착용이 약한 품목은 2027년 물량과 깊이를 줄일 수 있어요.",
+     "마롱색·레이스·땡땡이는 구매와 착용이 모두 확인돼 기획 우선순위를 높여 볼 수 있어요."
+    ],
+    "extra": "Whering은 사용자 약 1,200만 명(대부분 Gen Z)이 옷을 기록하는 앱이에요. 판매 데이터가 아니라 사용자 기록이고, 선물과 중고도 포함돼요. 트렌드 변화는 2026년 6~11월을 전년 같은 기간과 비교했어요.",
+    "figure": {
+     "type": "bars",
+     "title": "평균 대비 착용 증감 (트렌드별)",
+     "unit": "%",
+     "bars": [
+      {
+       "label": "레이스",
+       "value": 26
+      },
+      {
+       "label": "마롱색",
+       "value": 21
+      },
+      {
+       "label": "땡땡이",
+       "value": 16
+      },
+      {
+       "label": "카키",
+       "value": 4
+      }
+     ]
+    },
+    "terms": []
+   },
+   "collected_at": "2026-12-24T17:15:33Z",
+   "why": "트렌드 전망과 실제로 입은 옷이 달랐어요. 내년 기획에서 클래식 상품 비중을 정할 때 참고하세요.",
+   "pick": 4
+  },
+  {
+   "id": "ktnews-594286c699",
+   "title": "K뷰티, 8조 아시아 시장서 새 성장법 찾는다",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=151170",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "market",
+   "headline": "K뷰티 아시아 수출 1~11월 10% 늘어 55억달러",
+   "tag": "수출",
+   "detail": {
+    "points": [
+     "K뷰티가 수출 비중이 큰 아시아 시장에서 새로운 성장 방법을 찾고 있어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "키움증권이 관세청 통계를 분석해 보니 2026년 1~11월 화장품 아시아 수출은 전년보다 10% 늘어 55억3700만 달러였어요. 아시아는 여전히 수출의 40% 넘게 차지해요."
+    }
+   },
+   "collected_at": "2026-12-24T17:15:33Z",
+   "why": "중국 의존이 줄면서 일본·동남아 비중이 커졌어요. 뷰티 사업 해외 진출 순서를 정할 때 볼 만합니다.",
+   "brief": true
+  },
+  {
+   "id": "kr-fashionbiz-232137",
+   "title": "국내 주요 아웃도어 구스다운 9종, 품질·안전성 시험 모두 통과",
+   "url": "https://fashionbiz.co.kr/article/232137",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션비즈",
+   "cat": "material",
+   "headline": "소비자원 시험 결과, 아웃도어 구스다운 9종 품질·안전 모두 통과",
+   "tag": "품질",
+   "detail": {
+    "points": [
+     "한국소비자원이 9개 브랜드 구스다운 점퍼를 시험했고, 모두 품질·안전 기준을 통과했어요.",
+     "거위털 함량은 9종 모두 80% 이상이고, 솜털 비율도 표시 기준을 맞췄어요.",
+     "보온성은 내셔널지오그래픽어패럴·K2가 우수했고, 가장 가벼운 건 노스페이스 608g이에요."
+    ],
+    "so_what": [
+     "보온성·무게·충전도가 제품마다 달라서, 스펙을 앞세운 상품 설명과 비교 마케팅이 더 중요해질 수 있어요.",
+     "소비자원이 충전도와 충전재 무게 표시를 바람직하다고 본 만큼, 상세페이지 표기 보강을 검토할 수 있어요.",
+     "보강용 합성섬유 위치 표시가 지적됐어요. 제품 정보 표기 점검 항목으로 삼을 수 있어요."
+    ],
+    "extra": "시험 대상은 최근 2년 내 구스다운 구매 소비자 1,000명 설문으로 고른 9개 브랜드의 숏다운 점퍼예요. 지난해 조사에서는 24개 중 5개가 거위털 함량 기준에 못 미쳤어요. 보온성은 브랜드당 한 제품만 시험해 브랜드 전체 우열로 보긴 어려워요.",
+    "figure": {
+     "type": "bars",
+     "title": "시험 제품 무게 비교",
+     "unit": "g",
+     "bars": [
+      {
+       "label": "노스페이스",
+       "value": 608
+      },
+      {
+       "label": "스노우피크어패럴",
+       "value": 621
+      },
+      {
+       "label": "K2",
+       "value": 764
+      },
+      {
+       "label": "내셔널지오그래픽어패럴",
+       "value": 878
+      }
+     ]
+    },
+    "terms": [
+     {
+      "term": "충전도",
+      "meaning": "다운이 얼마나 잘 부풀어 오르는지 보여 주는 수치로, 높을수록 보온에 유리해요."
+     },
+     {
+      "term": "견뢰도",
+      "meaning": "마찰·세탁·햇빛에 색이 얼마나 덜 변하고 덜 묻어나는지 보는 지표예요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-24T17:15:33Z",
+   "why": "브랜드별 보온성과 무게 비교가 나왔어요. 다운 상품을 기획하고 마케팅 문구를 정할 때 기준이 됩니다.",
+   "pick": 4
+  },
+  {
+   "id": "gnews-ba31f7b141",
+   "title": "Vivienne Westwood, en recul au Royaume-Uni, mise sur l'Europe, les États-Unis et l'Asie",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQT1F4X21tN05pUUMxSmtOaUE1X09Ha3JscERGcUhBU19LWmFYVjZrN3d2Szd6TmVYNENjbTc1QTJPYzRJcHUtMTNDZWtCVUhyRUlYSG5mZzVrVmYtYWhTRVRHTHI0OXBjWHZJZjFZSDE0V0xIdkVORTgwaUhLQlRmMkxmRHVQZ1c2Yy1fM3RIdW5XQkgzaF9jeGtyd3NoNDNTNkhuV01wTG5UaFQ5aW9BbVRMZkViVDZJTHNiVDZrTjBnWXRVUHZabmVra3A?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (FR)",
+   "cat": "brand",
+   "headline": "비비안 웨스트우드, 영국 부진에 유럽·미국·아시아 공략",
+   "tag": "해외전략",
+   "detail": {
+    "points": [
+     "FashionNetwork 프랑스판은 비비안 웨스트우드가 영국에서 뒷걸음질 치는 가운데 유럽, 미국, 아시아에 힘을 싣는다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-24T17:15:33Z",
+   "why": "본국 시장이 부진한 브랜드가 해외 시장으로 성장 동력을 옮기는 사례예요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-4f737462e9",
+   "title": "Reebok: il fatturato sale, ma le maggiori spese di marketing pesano sugli utili",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZ1FQNldCZVBwZmdDamw2XzJGWHZKMHVkWFBOVHBUcnBUOEdMRTR3RjdwS2o1WlRYd0pfdzhnZXRJc0VKZXVuTFVLNHBySWhzTEJ2eXBRV245LXU5d2Z1WFpkOU9TaW5mbkVRbmpkQ2Q0cldYODdzS0lkTjlYNVlSZ25TQTktRm5xVGl1OFBDYU1qWnJWdlhfX3lreFVSN3ZHcF9pemM2b3EtZGI4a2hZcWhZd3FyWmUweGEyYTd6cFZUZmc?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (IT)",
+   "cat": "brand",
+   "headline": "리복, 매출은 늘었지만 마케팅비 부담에 이익 압박",
+   "tag": "실적",
+   "detail": {
+    "points": [
+     "FashionNetwork 이탈리아판은 리복의 매출이 늘었지만 마케팅 비용이 커져 이익에 부담이 됐다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-24T17:15:33Z",
+   "why": "매출을 키우려 늘린 마케팅비가 이익을 깎는 구조를 보여 줘요. 예산 짤 때 참고할 만합니다.",
+   "brief": true
+  },
+  {
+   "id": "gnews-5fad75f7f5",
+   "title": "Pioneer Denim apre a Milano e lancia Archive Intelligence con Maurizio Donadi",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQU2s5MmRQRjAyVUFfMlZ5UjJxcVVfNEFkWk5sNWd2MnczUDliQlEzNVlwdE1RMWdwTmN1eXV0X3lKbWFYNUlxMGp4VVJRUmZFLWlJaUdxc21jOVpRdEthcWItSWExcHpwNXYwbWJCeFNoLUgybnV1ZlEzQnpIaTYtMjZ5emMxR0NEMnpuNHduMkZtT21CY3Z5dThOX0ZJMXNCQWZWM1ctQ2tEQ0JjSjZKRUozVVVjY1cxelF4UmNrUDJfeUE?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (IT)",
+   "cat": "retail",
+   "headline": "파이오니어 데님, 밀라노 오픈…도나디와 아카이브 인텔리전스 공개",
+   "tag": "매장",
+   "detail": {
+    "points": [
+     "FashionNetwork 이탈리아판은 파이오니어 데님이 밀라노에 문을 열고 마우리치오 도나디와 '아카이브 인텔리전스'를 시작한다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-24T17:15:33Z",
+   "why": "데님 브랜드가 매장을 열면서 아카이브를 활용한 프로젝트도 함께 내놨어요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-0b9156dd05",
+   "title": "끌라베, 롯데월드몰 크리스마스 팝업스토어 운영…인기 가방 10종 선봬",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hNTQwMGl5dVNxTS1ydko0ZlRZSjZwYUhSSUZ1RERlLUhmMEpZdVVhOElXSl8yT0JlNUlJT09KWU9fVUZZLWRoZXZBUl9meno5SU56dkQ3RnFjTzl2Mjd4dWs3d01wdzgtWV9xZUN6czBjZFB4bWc?oc=5",
+   "source": "gnews",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "retail",
+   "headline": "끌라베, 롯데월드몰에 크리스마스 팝업…인기 가방 10종",
+   "tag": "팝업",
+   "detail": {
+    "points": [
+     "어패럴뉴스는 끌라베가 롯데월드몰에서 크리스마스 팝업스토어를 열고 인기 가방 10종을 선보인다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-24T17:15:33Z",
+   "why": "연말 대목을 노린 복합몰 팝업 사례예요.",
    "brief": true
   }
  ]
