@@ -2,294 +2,6 @@
  "schema": 2,
  "items": [
   {
-   "id": "kr-fashionn-63552",
-   "title": "F&F, 테일러메이드 인수 포기...5500억 베팅해 1조원 이상 투자수익",
-   "url": "https://www.fashionn.com/board/read_new.php?table=1006&number=63552",
-   "source": "krsite",
-   "region": "kr",
-   "outlet": "패션엔",
-   "cat": "brand",
-   "headline": "F&F, 테일러메이드 인수 포기…1조원 넘는 투자수익 회수",
-   "tag": "인수",
-   "detail": {
-    "points": [
-     "F&F가 테일러메이드를 직접 인수하지 않고 투자금을 회수하기로 했어요.",
-     "2021년 센트로이드 인수 때 5000억원대를 출자했고, 1조원 넘는 수익을 거두게 돼요.",
-     "센트로이드는 테일러메이드 지분 100%를 28억5000만달러에 외국계 컨소시엄에 팔기로 했어요."
-    ],
-    "so_what": [
-     "F&F는 회수한 돈을 신규 브랜드 투자, 글로벌 확장, 주주환원에 쓸 계획이라, 신규 브랜드 소식이 이어질 수 있어요.",
-     "주력 브랜드 성장 둔화와 재무 부담이 포기 배경으로 꼽혀, 대형 인수보다 기존 브랜드 체력 강화에 무게가 실릴 수 있어요."
-    ],
-    "extra": "F&F는 2021년 사모펀드 센트로이드가 테일러메이드를 살 때 전략적투자자로 참여했어요. 올해 1~3분기 누적 매출은 1조4126억원으로 4.0% 늘었지만, 3분기 매출은 4521억원으로 4.7% 줄었어요. 기사에는 출자액이 5580억원과 5500억원으로 함께 나와요.",
-    "figure": null,
-    "terms": [
-     {
-      "term": "전략적투자자(SI)",
-      "meaning": "재무 수익뿐 아니라 사업 협력을 목적으로 투자에 참여하는 회사예요."
-     },
-     {
-      "term": "인수금융",
-      "meaning": "기업을 인수할 때 필요한 자금을 빌리는 대출이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-18T08:12:40Z",
-   "why": "국내 대형 패션사의 해외 인수 전략이 바뀐 것이라, 회수한 자금을 어디에 쓸지 지켜볼 만해요.",
-   "pick": 8,
-   "buzz": true
-  },
-  {
-   "id": "glossy-9b20dfb932",
-   "title": "Luxury Briefing: Jewelry’s rise is putting pressure on luxury fashion’s handbag business",
-   "url": "https://www.glossy.co/fashion/luxury/luxury-briefing-jewelry-watches-luxury-handbags/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Glossy",
-   "cat": "market",
-   "headline": "주얼리·시계 강세, 럭셔리 핸드백은 가격 부담에 압박",
-   "tag": "소비동향",
-   "detail": {
-    "points": [
-     "리슈몽 주얼리 메종은 3분기 자체 성장률 14%, LVMH 패션·가죽은 5% 감소했어요.",
-     "필립스의 2026년 시계 경매·개인 판매 합계는 7억 1,100만 달러로 92% 늘었어요.",
-     "미국 명품 의류 할인 비중은 41%에서 34%로 줄고, 입문용 소품이 젊은 고객을 끌어요."
-    ],
-    "so_what": [
-     "핸드백은 가격 인상 이후 납득할 근거를 찾기 어렵다는 지적이 있어요. 가격 대비 가치를 어떻게 설명할지 점검해 볼 수 있어요.",
-     "샤넬처럼 5~10만 원대가 아닌 입문 가격대 소품으로 젊은 고객을 끌어오는 방식이 할인 대안이 될 수 있어요.",
-     "한정판·컬렉터블 액세서리는 패션과 주얼리 수요를 잇는 시도로 볼 수 있어요. 대표 상품을 키우면 AI 검색 노출에도 도움이 될 수 있어요."
-    ],
-    "extra": "애널리스트 룩 솔카(번스타인)는 주얼리는 승자, 가죽 제품은 패자라고 평가했어요. 유럽 명품 지수(STOXX Luxury 10)도 2025년 초 고점보다 40% 가까이 낮아졌어요. AI 검색 노출 수치는 판매가 아니라 답변에 나온 비중이에요.",
-    "figure": {
-     "type": "compare",
-     "title": "미국 명품 의류 할인 비중",
-     "before": "2025년 41%",
-     "after": "2026년 34%",
-     "before_label": "2025년",
-     "after_label": "2026년"
-    },
-    "terms": [
-     {
-      "term": "유기적 성장",
-      "meaning": "환율·인수합병 영향을 뺀 기존 사업의 실제 매출 성장이에요."
-     },
-     {
-      "term": "sell-through rate",
-      "meaning": "경매에 나온 물건 중 실제로 팔린 비율이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-18T08:12:40Z",
-   "why": "럭셔리 소비가 가방에서 주얼리·시계로 옮겨 가고 있어 잡화 전략을 다시 점검할 때예요.",
-   "pick": 6
-  },
-  {
-   "id": "fashionunited_it-e21f3846ab",
-   "title": "Aeffe, il Tribunale di Rimini dichiara illegittimi i licenziamenti di massa",
-   "url": "https://fashionunited.it/news/business/aeffe-il-tribunale-di-rimini-dichiara-illegittimi-i-licenziamenti-di-massa/2026121732583",
-   "source": "feed",
-   "region": "global",
-   "outlet": "FashionUnited (IT)",
-   "cat": "brand",
-   "headline": "伊 법원, 알베르타 페레티 모회사 에페의 집단 해고 '위법' 판결",
-   "tag": "구조조정",
-   "detail": {
-    "points": [
-     "리미니 법원이 에페(Aeffe)의 집단 해고를 위법으로 본 판결을 세 건 내놨어요.",
-     "해고 대상을 고르는 순위 명단에서 약 174명이 비교 대상에서 빠진 점이 문제가 됐어요.",
-     "2015년 이전 입사자 12명은 해고가 취소돼 복직 명령을 받았고, 나머지는 보상 판결을 받았어요."
-    ],
-    "so_what": [
-     "해외 법인을 구조조정할 때 대상자 선발 기준과 비교 범위를 꼼꼼히 설명해야 한다는 사례로 볼 수 있어요.",
-     "에페는 자회사 폴리니와 함께 채무 정리 절차 중이라, 자산 매각 결과에 따라 라이선스·협력 관계에 영향이 있을 수 있어요."
-    ],
-    "extra": "에페는 알베르타 페레티 등을 가진 이탈리아 패션 그룹이에요. 이번 판결은 1심이고, 노조 발표와 언론 보도를 바탕으로 했어요. 회사는 12월 5일 채무 정리 서류 제출 기한을 60일 늘려 달라고 신청했어요. Oxy Capital Italia는 2027년 1월 31일까지 에페 자산 인수 제안을 유지하기로 했어요.",
-    "figure": {
-     "type": "bars",
-     "title": "집단 해고 선발 명단의 빈틈",
-     "unit": "명",
-     "bars": [
-      {
-       "label": "해고 대상(회사 발표)",
-       "value": 540
-      },
-      {
-       "label": "선발 명단 포함",
-       "value": 366
-      },
-      {
-       "label": "비교에서 빠진 인원",
-       "value": 174
-      }
-     ]
-    },
-    "terms": []
-   },
-   "collected_at": "2026-12-18T08:12:40Z",
-   "why": "실적 부진에 따른 구조조정이 법적 문제에 부딪힌 사례라 인력 조정 리스크를 볼 수 있어요.",
-   "pick": 5
-  },
-  {
-   "id": "fashionista-574b8ec175",
-   "title": "How This Indie Skin-Care Brand Is Able to Drop Prices in an Uncertain Market (Best of 2026)",
-   "url": "https://fashionista.com/2026/12/dieux-skin-care-deliverance-price-drop-charlotte-palermino-interview-2",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Fashionista",
-   "cat": "brand",
-   "headline": "인디 스킨케어 듀, 불확실한 시장에서도 가격 내린 이유",
-   "tag": "가격전략",
-   "detail": {
-    "points": [
-     "듀가 베스트셀러 딜리버런스 세럼(30mL)을 $69에서 $62로 영구 인하했어요.",
-     "60mL 점보 사이즈($89)를 새로 냈고, 6월 세포라에 들어갔어요.",
-     "용기는 플라스틱에서 100% 재활용 알루미늄 병으로 바꿨어요."
-    ],
-    "so_what": [
-     "인플레이션과 관세 속에서도 인기 제품은 가격을 내려 신규 고객을 늘리는 전략이 가능하다는 사례로 볼 수 있어요.",
-     "큰 용량을 낱개 두 개보다 싸게 내는 구성은 객단가와 재구매를 함께 노리는 방법이 될 수 있어요."
-    ],
-    "extra": "듀는 원가 구조를 소비자에게 공개해 온 브랜드예요. 공동창업자 샬럿 팔레르미노는 가격을 내려도 이 제품으로 계속 수익을 낼 수 있다고 말했어요. 다만 관세로 타격받은 소규모 브랜드엔 맞지 않을 수 있다고도 했어요.",
-    "figure": {
-     "type": "compare",
-     "title": "딜리버런스 세럼 가격 변화",
-     "before": "30mL 한 병 $69",
-     "after": "30mL 한 병 $62, 60mL 점보 $89 (30mL 두 병보다 $35 저렴)",
-     "before_label": "인하 전",
-     "after_label": "인하 후"
-    },
-    "terms": []
-   },
-   "collected_at": "2026-12-18T08:12:40Z",
-   "why": "가격을 올리는 브랜드가 많은 때에 가격을 내려 팬층과 성장을 나누는 전략을 볼 수 있어요.",
-   "pick": 4
-  },
-  {
-   "id": "ktnews-824f76cf5c",
-   "title": "섬산련, 글로벌 환경규제 대응·순환경제 전환 가속",
-   "url": "https://www.ktnews.com/news/articleView.html?idxno=151054",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "한국섬유신문",
-   "cat": "material",
-   "headline": "섬산련, SCT 포럼 총회 열고 환경규제·순환경제 지원 강화",
-   "tag": "지속가능",
-   "detail": {
-    "points": [
-     "섬산련이 글로벌 환경규제 대응과 순환경제 전환을 위한 지원을 강화해요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "섬산련이 17일 서울 섬유센터에서 산·학·연 관계자 100여 명이 모인 가운데 2026년 SCT 포럼 총회를 열었어요. 환경규제 대응과 순환경제 전환을 위한 현장 지원을 강화한다고 해요."
-    }
-   },
-   "collected_at": "2026-12-18T08:12:40Z",
-   "why": "EU 등 글로벌 환경규제가 다가오고 있어 업계 단체의 지원 방향을 미리 확인해 둘 만해요.",
-   "brief": true
-  },
-  {
-   "id": "wwd-2eb11cc0f5",
-   "title": "This Former Argentine Professional Skier Wants Skiwear to Look Cool Again",
-   "url": "https://wwd.com/fashion-news/designer-luxury/carolina-blaquier-eiras-ski-goggles-dover-street-market-1239479949/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "WWD",
-   "cat": "brand",
-   "headline": "전 프로 스키선수의 스키웨어 브랜드, DSM 뉴욕서 고글 첫선",
-   "tag": "신생브랜드",
-   "detail": {
-    "points": [
-     "아르헨티나 출신 전 프로 스키선수가 스키웨어를 다시 멋있게 만들겠다며 브랜드를 이끌고 있어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "카롤리나 블라키에 에이라스가 2025년에 만든 브랜드가 새 상품으로 스키 고글을 내놓고, 도버 스트리트 마켓 뉴욕에서 처음 선보여요."
-    }
-   },
-   "collected_at": "2026-12-18T08:12:40Z",
-   "why": "스키웨어를 멋있는 옷으로 바꾸려는 신생 브랜드가 편집숍을 발판으로 커 가는 방식을 볼 수 있어요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-12d5693b9e",
-   "title": "Jeunes et riches : ce qu'ils veulent (vraiment)",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORVRkZVVMYS1TektUNFdXSWhxQjZqQ3JYb25YejNXdk84eml2WkxBVGR4WUVrdm1JSHlqQ3Q3WTFGXzJQRUs5M2FKTUpCTWd6NVIwWG82YWgtZ1MybWZ2VWJORWw0alVwN2tUcUtsa3lBTEdVX0NKemNlS2FNY09wNXgxcDd3b2xhXzRZMlJGTnRvX1k4cFEwV21R?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "Les Echos (FR)",
-   "cat": "market",
-   "headline": "젊은 부자들이 진짜 원하는 것",
-   "tag": "소비자",
-   "detail": {
-    "points": [
-     "Les Echos는 젊은 부자들이 진짜 원하는 것이 무엇인지를 다룬 기사를 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-18T08:12:40Z",
-   "why": "젊은 부유층의 소비 취향은 프리미엄 브랜드 기획에 참고가 됩니다.",
-   "brief": true
-  },
-  {
-   "id": "gnews-c76c3401ce",
-   "title": "Moda, le emissioni di Co2 equivalente superano il miliardo di tonnellate",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUmRSN2NxdGtFdU43V29XMU82aFh3bGU5S21tRncyRHNOdDZYckxNZ3NJZGcySVBLWk8tZ0xjWTFNN29uQWQ4dVVqamNDbW1QWGJmR3BqaWFJX0l0Tmo4alJHUzJqcVo5ODZaOEdEem5SaDlVbHk4V0JVSVZVUnBUNmY4QlYxejFWODVNMWZxb3FnNjFmVkZMZFdMSXpjYnRXTzhZX212RU9NTk5KSUN0LVJiZVByNTdORkYw?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (IT)",
-   "cat": "material",
-   "headline": "패션 산업 탄소 배출, CO2 환산 10억톤 넘어",
-   "tag": "탄소배출",
-   "detail": {
-    "points": [
-     "FashionNetwork 이탈리아판은 패션 산업의 CO2 환산 배출량이 10억 톤을 넘어섰다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-18T08:12:40Z",
-   "why": "탄소 배출 규모가 커지면서 환경 규제와 공급망 감축 요구가 거세질 수 있어요.",
-   "brief": true
-  },
-  {
-   "id": "vogue-0d47e94652",
-   "title": "Are Hotels the New Brand Showrooms?",
-   "url": "https://www.vogue.com/article/are-hotels-the-new-brand-showrooms",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Vogue Business",
-   "cat": "retail",
-   "headline": "호텔이 새로운 브랜드 쇼룸이 되나",
-   "tag": "공간마케팅",
-   "detail": {
-    "points": [
-     "Vogue Business는 호텔이 패션 브랜드의 새로운 쇼룸 역할을 하는지 짚어 봤다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "캐시미어 미니바, 객실 안 진동 운동기구 등 브랜드가 투숙 경험에 들어가는 독창적인 방식이 늘고 있어요. 호텔과 손잡은 새로운 체험 마케팅 시대가 열리고 있다는 내용이에요."
-    }
-   },
-   "collected_at": "2026-12-18T08:12:40Z",
-   "why": "호텔 객실 속 브랜드 체험이 늘어나 오프라인 접점을 다양하게 만들 아이디어가 됩니다.",
-   "brief": true
-  },
-  {
    "id": "ktnews-08fbad3671",
    "title": "캐시미어, 가격은 내렸지만…초지 황폐화·원료 확보난 심화",
    "url": "https://www.ktnews.com/news/articleView.html?idxno=151060",
@@ -1035,31 +747,6 @@
    "collected_at": "2026-12-19T01:16:29Z",
    "why": "AI로 쇼핑하는 소비자를 유통사가 얼마나 따라가고 있는지 점검해 볼 계기가 돼요.",
    "brief": true
-  },
-  {
-   "id": "gnews-2f6fa1a9cf",
-   "title": "Il Gruppo Monnalisa lancia il nuovo marchio di kidswear PBNJ",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVlNKZUNmRGlqdlhxZy1TckJRbFdEbTE4b2xtZEp2S0YwNE41ZlRwY3ViZ29NVXlTUDB3b2Y4eHpXYlRXaDZMcjh2azBKMWdtck85eFI2amRLUnVwVm9HRXB5NFFqWUl5ekxhc3Y5TjNXUWpJYV9LclgyaDUyVzRTRHc3bFdtS0ZQTUUtcE5FZVdGb0tjT3hpcHNHekhjM29iTnllemRtRXljYmMz?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (IT)",
-   "cat": "brand",
-   "headline": "모나리자 그룹, 새 아동복 브랜드 PBNJ 출시",
-   "tag": "신규브랜드",
-   "detail": {
-    "points": [
-     "FashionNetwork 이탈리아판은 모나리자 그룹이 새 아동복 브랜드 PBNJ를 선보였다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-19T01:16:29Z",
-   "why": "이탈리아 아동복 기업이 새 브랜드를 내놓은 소식이라 아동복 시장 흐름을 볼 수 있어요.",
-   "brief": true,
-   "superseded_by": "pambianco-5da3f18496",
-   "superseded_at": "2026-12-22T08:51:57Z"
   },
   {
    "id": "gnews-3089bbec79",
@@ -3992,8 +3679,7 @@
    },
    "collected_at": "2026-12-22T08:51:57Z",
    "why": "패스트패션과 고가 사이의 빈틈을 노린 아동복 전략이라 국내 아동복 기획에 참고할 만해요.",
-   "pick": 4,
-   "replaces": "gnews-2f6fa1a9cf"
+   "pick": 4
   },
   {
    "id": "ktnews-efdeab52de",
@@ -6922,7 +6608,9 @@
    },
    "collected_at": "2026-12-24T22:51:25Z",
    "why": "입점 브랜드의 오프라인 판로와 상권 전략에 직접 영향이 있어요.",
-   "brief": true
+   "brief": true,
+   "superseded_by": "kr-fashionbiz-232133",
+   "superseded_at": "2026-12-25T13:42:51Z"
   },
   {
    "id": "fashionunited_it-5593761e23",
@@ -7581,6 +7269,312 @@
    },
    "collected_at": "2026-12-25T05:57:38Z",
    "why": "스트리트와 럭셔리를 이은 디자이너의 영향력을 다시 짚어 볼 수 있어요",
+   "brief": true
+  },
+  {
+   "id": "kr-fashionbiz-232133",
+   "title": "무신사, 강남·명동 스토어 문 닫는다… 전문 매장 중심 재편",
+   "url": "https://fashionbiz.co.kr/article/232133",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션비즈",
+   "cat": "retail",
+   "headline": "무신사, 강남·명동 스토어 2027년 1월 폐점…전문 매장 중심 재편",
+   "tag": "매장재편",
+   "detail": {
+    "points": [
+     "무신사스토어 강남점과 명동점이 2027년 1월에 운영을 끝내요.",
+     "편집숍은 성수·홍대 등 핵심 상권에 모으고, 카테고리 전문 매장은 늘려요.",
+     "직영 편집숍 21곳 합산 거래액이 올해 1월~12월 20일 전년 동기보다 161% 늘었어요."
+    ],
+    "so_what": [
+     "오프라인은 매장 수보다 상권별 역할이 중요해지고 있어요. 외국인·1020이 모이는 상권에 체험과 단독 발매 기능을 두는 흐름이에요.",
+     "슈즈·뷰티처럼 한 카테고리에 집중한 매장이 성과를 내고 있어요. 종합 편집숍보다 전문 매장이 유리할 수 있어요.",
+     "외국인 거래액 비중이 높아 입점·협업 브랜드는 외국인 고객을 고려한 팝업과 상품 구성을 짤 수 있어요."
+    ],
+    "extra": "무신사는 2023년 첫 편집숍을 연 뒤 3년간 상권별로 맞는 매장 형태를 시험해 왔어요. 이번 재편은 '오프라인 스토어 2.0' 전략의 일부예요. 2027년 1월에는 제주 탑동에 스탠다드·킥스·뷰티를 한 건물에 모은 복합 매장도 열어요.",
+    "figure": {
+     "type": "bars",
+     "title": "무신사 전문 매장 성과",
+     "unit": "외국인 거래액 비중(%",
+     "bars": [
+      {
+       "label": "직영 편집숍 전체",
+       "value": 40
+      },
+      {
+       "label": "무신사킥스 홍대",
+       "value": 63
+      },
+      {
+       "label": "무신사킥스 성수",
+       "value": 69
+      }
+     ]
+    },
+    "terms": [
+     {
+      "term": "거래액",
+      "meaning": "고객이 매장·앱에서 실제로 결제한 금액의 합계예요."
+     },
+     {
+      "term": "IP 팝업",
+      "meaning": "캐릭터·콘텐츠 등 지식재산을 내세워 잠깐 여는 체험형 매장이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-25T13:42:51Z",
+   "why": "국내 최대 플랫폼이 오프라인 전략을 바꿔 입점 브랜드의 매장 운영에도 영향이 있어요.",
+   "pick": 7,
+   "buzz": true,
+   "replaces": "ktnews-e15377bf57"
+  },
+  {
+   "id": "ktnews-34e9f6f91a",
+   "title": "29CM, 스타일링 콘텐츠 통했다…FW 소개 상품 거래액 86% 증가",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=151165",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "retail",
+   "headline": "29CM 스타일링 콘텐츠, FW 소개 상품 거래액 86% 늘려",
+   "tag": "콘텐츠커머스",
+   "detail": {
+    "points": [
+     "29CM의 스타일링 콘텐츠에 소개된 FW 시즌 상품의 거래액이 크게 늘었어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "29CM가 올해 1~11월 '29 스타일 레시피'에 소개한 상품은 공개 후 2주간 거래액이 전년 같은 기간보다 56% 늘었어요. 9~11월 FW 콘텐츠 3편의 소개 상품은 86% 이상 늘었어요."
+    }
+   },
+   "collected_at": "2026-12-25T13:42:51Z",
+   "why": "플랫폼 콘텐츠가 입점 브랜드의 매출로 이어진다는 수치라 입점 마케팅에 쓸 만해요.",
+   "brief": true
+  },
+  {
+   "id": "ktnews-2ae14dce13",
+   "title": "스노우피크 어패럴, 겨울 추위에 ‘헤비 다운’ 라인업 강화",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=151167",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "market",
+   "headline": "스노우피크 어패럴, 추위에 맞춰 헤비 다운 라인업 강화",
+   "tag": "아우터",
+   "detail": {
+    "points": [
+     "스노우피크 어패럴이 겨울 추위에 맞춰 헤비 다운 라인업을 강화했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "감성코퍼레이션의 스노우피크 어패럴이 보온성과 스타일을 갖춘 헤비 다운을 늘렸어요. 초겨울엔 경량·미들 다운이 인기였지만, 기온이 내려가며 헤비 다운으로 관심이 넓어졌다고 해요."
+    }
+   },
+   "collected_at": "2026-12-25T13:42:51Z",
+   "why": "온화한 초겨울 뒤 한파로 바뀐 아우터 수요 흐름을 재고·물량 계획에 참고할 만해요.",
+   "brief": true
+  },
+  {
+   "id": "wwd-66af06d234",
+   "title": "Massive Storm Doesn’t Dampen Positive Holiday Outlook",
+   "url": "https://wwd.com/business-news/retail/massive-storm-positive-holiday-outlook-christmas-retail-1239511761/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "WWD",
+   "cat": "market",
+   "headline": "폭풍 아라벨라 피해에도 연말 소매 매출 전망은 긍정적",
+   "tag": "소비동향",
+   "detail": {
+    "points": [
+     "큰 폭풍이 왔지만 연말 소매 시장의 긍정적인 전망은 꺾이지 않았어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "폭풍 아라벨라로 홍수와 정전이 생기고 교통이 큰 혼란을 겪었어요. 그래도 연말 소매 매출 전체에는 영향이 작을 것으로 봐요."
+    }
+   },
+   "collected_at": "2026-12-25T13:42:51Z",
+   "why": "악천후에도 연말 소비가 버틴다는 해외 전망이라 시즌 판매 계획에 참고할 만해요.",
+   "brief": true
+  },
+  {
+   "id": "hypebeast-2a3bee3794",
+   "title": "BALMUDA Plans To Pause North American Sales in April",
+   "url": "https://hypebeast.com/2026/12/balmuda-north-america-sales-pause-april-2027-service",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Hypebeast",
+   "cat": "material",
+   "headline": "발뮤다, 원가·미국 관세 부담에 2027년 4월 북미 판매 중단",
+   "tag": "관세",
+   "detail": {
+    "points": [
+     "발뮤다가 2027년 4월 말쯤 북미 가전 판매를 멈출 계획이에요.",
+     "재료비 상승과 미국 관세 정책 때문에 수요가 있어도 꾸준한 이익을 내기 어려웠어요.",
+     "이미 판 제품의 사후 서비스는 계속하고, 앞으로는 일본과 아시아에 집중해요."
+    ],
+    "so_what": [
+     "북미 매출이 늘어도 원가와 관세 부담이 크면 이익을 내기 어렵다는 사례예요. 미국 진출·확대 계획이 있다면 관세를 반영한 가격과 마진을 미리 따져볼 수 있어요.",
+     "가격을 이미 한 번 올렸는데도 철수를 택했어요. 가격 인상만으로는 관세 부담을 감당하기 어려울 수 있어요."
+    ],
+    "extra": "발뮤다는 일본의 가전 브랜드로, 스팀 토스터가 대표 제품이에요. 중단 대상은 주방 가전 중심의 9개 제품이에요. 판매 상황에 따라 시점이 바뀔 수 있고, 재개 가능성도 열어 뒀지만 재개 날짜는 정하지 않았어요.",
+    "figure": {
+     "type": "bars",
+     "title": "발뮤다 북미 매출",
+     "unit": "백만 엔",
+     "bars": [
+      {
+       "label": "2025년 연간",
+       "value": 716
+      },
+      {
+       "label": "2026년 1~9월",
+       "value": 697
+      }
+     ]
+    },
+    "terms": []
+   },
+   "collected_at": "2026-12-25T13:42:51Z",
+   "why": "미국 관세 때문에 판매를 접는 사례라 미국 진출 브랜드가 수익성을 점검할 때 참고돼요.",
+   "pick": 3
+  },
+  {
+   "id": "kr-fashionbiz-232136",
+   "title": "디어테일, 스타필드 수원서 연말 팝업스토어 운영… 오프라인 고객 접점 확대",
+   "url": "https://fashionbiz.co.kr/article/232136",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션비즈",
+   "cat": "retail",
+   "headline": "반려동물 플랫폼 디어테일, 스타필드 수원서 연말 팝업",
+   "tag": "팝업",
+   "detail": {
+    "points": [
+     "페치의 디어테일이 12월 24~31일 8일간 스타필드 수원 1층에서 팝업을 열어요.",
+     "스캠퍼, 티어하우스 등 6개 브랜드의 의류·산책·리빙·간식 상품을 최대 70% 할인해요.",
+     "5만원 이상 사면 신세계 상품권, 매장 음료 할인권, 앱 쿠폰을 줘요."
+    ],
+    "so_what": [
+     "온라인 중심 브랜드가 플랫폼 팝업으로 오프라인 접점을 넓히는 방식을 참고할 수 있어요.",
+     "반려동물 패션 브랜드는 이런 편집형 팝업을 새 판로로 검토해 볼 수 있어요."
+    ],
+    "extra": "디어테일은 스타필드 수원 8층에 플래그십 스토어도 운영해요. 플래그십, 팝업, 온라인 플랫폼을 이어 쇼핑 경험을 넓히려는 전략이에요. 매출이나 방문객 같은 성과 수치는 기사에 없어요.",
+    "figure": null,
+    "terms": [
+     {
+      "term": "플래그십 스토어",
+      "meaning": "브랜드나 플랫폼의 대표 매장이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-25T13:42:51Z",
+   "why": "펫 패션 플랫폼이 복합몰 팝업으로 오프라인 고객을 늘리려는 사례예요.",
+   "pick": 2
+  },
+  {
+   "id": "ktnews-a3ee25eeb7",
+   "title": "K2, 아이슬란드 트레킹부터 중남미 종단까지…‘어썸도어’ 도전 성공",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=151166",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "market",
+   "headline": "K2, 아웃도어 활동가 후원 캠페인 '어썸도어' 2026년 시즌 마무리",
+   "tag": "캠페인",
+   "detail": {
+    "points": [
+     "K2가 아이슬란드 트레킹과 중남미 종단 도전을 끝으로 '2026 어썸도어' 캠페인을 마쳤어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "K2가 아이슬란드 트레킹과 중남미 종단에 나선 활동가 2인의 도전을 마무리하고 '2026 어썸도어'를 마쳤다고 24일 밝혔어요. 2014년 시작한 이 후원 캠페인에는 지금까지 총 40개 팀이 참여했어요."
+    }
+   },
+   "collected_at": "2026-12-25T13:42:51Z",
+   "why": "2014년부터 이어 온 후원형 캠페인으로 브랜드 진정성을 쌓는 마케팅 사례예요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-08d3f3acf0",
+   "title": "Risultati Valentino",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5wMENvYkZMUzgxVm5uXzg4Rk9nYVU5WWVPaXBvbk9TUlF1VVd4LWpYM0dySVM2dTZRRDdFOVZWS0VZbUtHX09IS29fdm0xNWtwSEZVMHdoTQ?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (IT)",
+   "cat": "brand",
+   "headline": "발렌티노 실적 발표",
+   "tag": "실적",
+   "detail": {
+    "points": [
+     "FashionNetwork 이탈리아판은 발렌티노의 실적을 다룬 기사를 냈다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-25T13:42:51Z",
+   "why": "케링이 지분을 가진 발렌티노의 실적 흐름은 럭셔리 업황을 가늠하는 데 참고돼요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-132ea52cd1",
+   "title": "Lusso italiano: in 3 anni giù le valutazioni di Gucci, Armani e Valentino, ma altri big tengono",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZmdKeXBZYklXbm8zV2JBOW9WQTFZM3BaVk5HckMyRWdDM0NqbXRwRlN1b3JCaThVRzJtdVFJU1FjT2YtSVpxU3NIZ2Q2LWpHb1NRQ1Q5b3N2QW5lTEwyOG5ZdlpfUXIweHJTeG0tWnhQalo1cEFhVDhiektsYXVOVXlXS2FPN0w3ZHBqVnFaMFp4M2JoRmJ0MHBxeng5ZGUwSDZyclFRS1NobDdyV0dUSDZBSFBPY2ZVY1NUTnA2MHZZUmw3RTJPY05LdTBZeXh0Q25yMUx2OA?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (IT)",
+   "cat": "brand",
+   "headline": "이탈리아 럭셔리, 3년 새 구찌·아르마니·발렌티노 가치 하락",
+   "tag": "기업가치",
+   "detail": {
+    "points": [
+     "FashionNetwork 이탈리아판은 최근 3년 사이 구찌, 아르마니, 발렌티노의 평가 가치는 내려갔지만 다른 대형 브랜드는 버티고 있다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-25T13:42:51Z",
+   "why": "다른 대형 브랜드는 버틴다는 내용이라 럭셔리 브랜드 간 격차를 파악할 수 있어요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-32402ec11f",
+   "title": "지그재그, ‘직잭뷰티’ 선론칭 거래액 40% 증가",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzUURBV2hfcmZqWTdwNnJ5c1YyMHFmWWdIaEQ0dmpSUnpGN0RKalZKWURDc0haRkdjRmE0dWJ5MnZFWldNZzkwSXBFRlliLTN5YzIzRkZ0ZC1XaG83U1BibklwUnVxSWYzY1BvS2xZSmZLNzJNN3c?oc=5",
+   "source": "gnews",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "retail",
+   "headline": "지그재그 '직잭뷰티' 선론칭, 거래액 40% 증가",
+   "tag": "플랫폼",
+   "detail": {
+    "points": [
+     "어패럴뉴스는 지그재그가 '직잭뷰티'를 먼저 선보인 뒤 거래액이 40% 늘었다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-25T13:42:51Z",
+   "why": "패션 플랫폼이 뷰티로 넓히는 흐름이라 입점·카테고리 전략에 참고돼요.",
    "brief": true
   }
  ]
