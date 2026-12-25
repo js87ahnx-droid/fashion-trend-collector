@@ -2,280 +2,6 @@
  "schema": 2,
  "items": [
   {
-   "id": "kr-fashionbiz-231995",
-   "title": "아르마니 지분 15% 매각… 로레알·에실로룩소티카 주주로",
-   "url": "https://fashionbiz.co.kr/article/231995",
-   "source": "krsite",
-   "region": "kr",
-   "outlet": "패션비즈",
-   "cat": "brand",
-   "headline": "아르마니 지분 15% 매각…로레알·에실로룩소티카 주주로",
-   "tag": "지분매각",
-   "detail": {
-    "points": [
-     "조르지오아르마니재단이 그룹 지분 15% 매각을 12월 16일(현지시간) 발표했어요.",
-     "인수자는 로레알 10%, 에실로룩소티카 2%, 아르마니 상속인들 3%예요.",
-     "재단과 상속인들은 과반 지분을 유지하고, 거래는 2027년 1분기 초 마무리될 예정이에요."
-    ],
-    "so_what": [
-     "아르마니는 독립 경영을 유지하되 뷰티·아이웨어 파트너가 주주로 올라서, 앞으로 관련 사업 협업이 더 단단해질 수 있어요.",
-     "로레알이 이사회 의석을 갖게 되어 뷰티 등 카테고리 확장 방향에 영향을 줄 수 있어요."
-    ],
-    "extra": "매각은 창립자 조르지오 아르마니의 유언에 따른 결정이에요. 로레알은 1988년부터, 에실로룩소티카는 약 40년간 아르마니와 협력해 왔어요. 매각 금액은 공개되지 않았어요.",
-    "figure": {
-     "type": "bars",
-     "title": "아르마니그룹 지분 15% 인수자별 몫",
-     "unit": "%",
-     "bars": [
-      {
-       "label": "로레알",
-       "value": 10
-      },
-      {
-       "label": "아르마니 상속인들",
-       "value": 3
-      },
-      {
-       "label": "에실로룩소티카",
-       "value": 2
-      }
-     ]
-    },
-    "terms": [
-     {
-      "term": "에실로룩소티카",
-      "meaning": "안경 제조·유통 세계 1위 기업으로, 아르마니 안경 사업을 함께해 왔어요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-18T20:30:55Z",
-   "why": "아르마니 창업자 사후 지배구조가 바뀌는 큰 소식이라 럭셔리 업계 판도를 볼 때 꼭 봐야 해요.",
-   "pick": 7,
-   "buzz": true
-  },
-  {
-   "id": "fashionunited_it-b8a2dafbbf",
-   "title": "Legge Ue sull'economia circolare: cosa significa la nuova bozza per l'industria tessile e della moda",
-   "url": "https://fashionunited.it/news/business/legge-ue-sulleconomia-circolare-cosa-significa-la-nuova-bozza-per-lindustria-tessile-e-della-moda/2026121732580",
-   "source": "feed",
-   "region": "global",
-   "outlet": "FashionUnited (IT)",
-   "cat": "material",
-   "headline": "EU 순환경제법 초안 공개…섬유·신발도 EPR 대상",
-   "tag": "규제",
-   "detail": {
-    "points": [
-     "유럽위원회가 2026년 12월 15일 순환경제법(Cea) 제안을 내놨어요.",
-     "섬유·신발은 EPR 대상에 명시되고, 분담금이 내구성·수리성·재활용 비율에 연동돼요.",
-     "EU 내 대리인 의무는 없애고, 한 번에 등록·신고하는 디지털 창구를 만들어요."
-    ],
-    "so_what": [
-     "EU로 수출하거나 해외직배송하는 브랜드는 재활용 소재 비율과 내구성에 따라 분담금이 달라질 수 있어, 소재·설계 기획에 영향을 줄 수 있어요.",
-     "EU 밖에서 소비자에게 직접 파는 업체는 EU 내 대리인을 지정해야 해요. 역직구 채널 운영 시 점검이 필요할 수 있어요.",
-     "기준치와 분담금 산정 방식은 아직 미정이고 의회·이사회 심의가 남아 있어요. 확정 전까지 동향을 지켜볼 필요가 있어요."
-    ],
-    "extra": "EPR은 제품을 낸 기업이 폐기·재활용 비용까지 책임지는 제도예요. 이번 안은 회원국마다 달랐던 등록·신고 절차를 EU 공통 틀로 묶으려는 시도예요. 업계에서는 비영리 원칙과 중고품 이중 부과 문제를 두고 의견이 갈려요.",
-    "figure": {
-     "type": "flow",
-     "title": "EPR 분담금 구조",
-     "steps": [
-      "제품 출시",
-      "PRO에 의무 위탁",
-      "분담금 산정",
-      "재활용 소재 많으면 인하"
-     ]
-    },
-    "terms": [
-     {
-      "term": "EPR",
-      "meaning": "제품을 낸 기업이 폐기·재활용 비용까지 책임지는 생산자책임재활용 제도예요."
-     },
-     {
-      "term": "PRO",
-      "meaning": "기업을 대신해 EPR 의무를 맡아 처리하는 생산자책임조직이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-18T20:30:55Z",
-   "why": "재생 원료 시장과 섬유 재활용 규칙이 바뀌는 내용이라 유럽에 수출하는 회사는 미리 대비해야 해요.",
-   "pick": 6
-  },
-  {
-   "id": "ktnews-42611760f6",
-   "title": "젠틀몬스터, AI 아이웨어 오프라인 공략 가속",
-   "url": "https://www.ktnews.com/news/articleView.html?idxno=151051",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "한국섬유신문",
-   "cat": "retail",
-   "headline": "젠틀몬스터, 스타필드 하남점 새 단장…AI 아이웨어 현장 선결제",
-   "tag": "매장",
-   "detail": {
-    "points": [
-     "젠틀몬스터가 AI 아이웨어를 직접 체험하고 살 수 있는 오프라인 매장을 넓혀요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "젠틀몬스터가 18일 스타필드 하남점을 새로 열었어요. 새 브랜드 디자인을 처음 적용했고, 인텔리전트 아이웨어를 체험하고 상담받는 전용 공간을 뒀어요. 19일부터는 매장에서 선결제도 받아요."
-    }
-   },
-   "collected_at": "2026-12-18T20:30:55Z",
-   "why": "스마트 안경 같은 기술 제품을 매장에서 체험부터 결제까지 잇는 방식이라 오프라인 매장을 기획할 때 참고할 만해요.",
-   "brief": true
-  },
-  {
-   "id": "fashionista-8a980a24da",
-   "title": "Must Read: Good American Must Pay $9 Million to Fired Employee, Gap Inc. Cuts 124 Jobs",
-   "url": "https://fashionista.com/2026/12/good-american-9-million-fired-employee-lawsuit",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Fashionista",
-   "cat": "brand",
-   "headline": "굿아메리칸, 해고 직원에 900만달러 배상…갭은 124명 감원",
-   "tag": "구조조정",
-   "detail": {
-    "points": [
-     "캘리포니아 배심원단이 굿아메리칸에 부당해고 직원에게 900만달러를 지급하라고 판결했어요.",
-     "갭은 샌프란시스코 본사 인력 124명을 1월 12일부로 감원해요. MD·디자인 직군도 포함돼요.",
-     "나이키 2분기 매출은 11% 줄어 110억달러, 순이익은 31% 줄어 5억 4,300만달러였어요."
-    ],
-    "so_what": [
-     "직원이 치료 중일 때 근무 조정을 요청한 뒤 해고되면 법적 분쟁으로 번질 수 있어요. 인사·감원 절차와 기록을 다시 점검해 볼 수 있어요.",
-     "갭 감원은 머천다이징·디자인·상품기획 직군까지 닿았어요. 부진한 실적 뒤 조직 개편이 이런 직군에도 미칠 수 있다는 신호로 볼 수 있어요."
-    ],
-    "extra": "굿아메리칸은 항소하겠다고 밝혔고, 법정에서는 전사적으로 이뤄진 일반적인 경영상 감원이었다고 주장했어요. 같은 글에서 나이키는 이번 회계연도 매출이 한 자릿수 후반대로 줄 것이라는 전망을 유지했어요.",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-18T20:30:55Z",
-   "why": "미국 패션 기업의 감원과 노무 소송 비용을 보여 줘서 인력 운영 리스크를 점검할 때 참고할 만해요.",
-   "pick": 4
-  },
-  {
-   "id": "fashionunited_it-60d00da81a",
-   "title": "Vintage: il sogno che la moda contemporanea ha smarrito",
-   "url": "https://fashionunited.it/news/moda/vintage-il-sogno-che-la-moda-contemporanea-ha-smarrito/2026121732578",
-   "source": "feed",
-   "region": "global",
-   "outlet": "FashionUnited (IT)",
-   "cat": "people",
-   "headline": "빈티지 호황, 언세인 프랙티스 \"킬로 판매로 2027년 유럽 확장\"",
-   "tag": "인터뷰",
-   "detail": {
-    "points": [
-     "명품 가격이 크게 오르면서, 이야기가 있는 빈티지를 찾는 수요가 커졌어요.",
-     "언세인 프랙티스는 빈티지를 무게(kg)로 파는 행사로 2023년 이후 매출을 두 배로 키웠어요.",
-     "2027년 3~11월 스위스·오스트리아·독일로 행사 포맷을 수출할 계획이에요."
-    ],
-    "so_what": [
-     "명품 가격 부담으로 '역사가 있는 옷'을 찾는 수요가 커졌어요. 아카이브나 리페어 같은 이야기형 기획을 검토해 볼 수 있어요.",
-     "빈티지 소비가 오프라인 매장에서 개인 간 거래 플랫폼으로 옮겨가고 있어요. 중고·리세일 채널 전략에 참고할 수 있어요.",
-     "행사와 문화 프로그램이 성장의 중심이에요. 팝업에 음악·토크를 묶는 방식을 참고할 수 있어요."
-    ],
-    "extra": "언세인 프랙티스의 Andrea Maffei는 2020년 Velvet for Philosophers를 세웠어요. 2025년 매출은 100만 유로 미만이에요. 아직 작은 규모지만 빠르게 크고 있어요.",
-    "figure": {
-     "type": "bars",
-     "title": "언세인 빈티지 킬로 판매 구조",
-     "unit": "유로/kg",
-     "bars": [
-      {
-       "label": "최저 가격대",
-       "value": 30
-      },
-      {
-       "label": "최고 가격대",
-       "value": 120
-      }
-     ]
-    },
-    "terms": [
-     {
-      "term": "업사이클링",
-      "meaning": "안 쓰는 옷이나 소재를 새 제품으로 다시 만드는 일이에요."
-     },
-     {
-      "term": "아카이브",
-      "meaning": "브랜드가 보관한 과거 컬렉션과 자료예요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-18T20:30:55Z",
-   "why": "중고·빈티지 수요가 커지는 이유를 운영자 시각으로 들을 수 있어 리세일 전략에 도움이 돼요.",
-   "pick": 3
-  },
-  {
-   "id": "gnews-3a1cca4093",
-   "title": "Canada Goose’s Lessons for a Seasonless Market",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdmhmdkJTMXFLZzVzTzZFcFY1UUFCM0VDVVFia0R5cjB2T1FwQ3gwQWI5QWczUHZ1MEVBd1lhTHVhVnJJUnhFYTJrRml6OEotbnJ6a2JwMzN2YnJnejZXQ0lUcmUtOTdLMkZlSUNIZG1mWl9xbU8tNnEtZ004SnVSY1Y4cHA0RnVySTdfcHRXc2pkZmswTkl0ZXVTamJEWE1yZnNhNUd2WUZHVmx1MmVELUo4XzVCRXhu?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "The Business of Fashion",
-   "cat": "market",
-   "headline": "계절 구분이 흐려진 시장, 캐나다구스에서 배울 점",
-   "tag": "시즌리스",
-   "detail": {
-    "points": [
-     "The Business of Fashion은 계절 구분이 흐려진 시장에서 캐나다구스의 사례가 주는 교훈을 다뤘다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-18T20:30:55Z",
-   "why": "따뜻한 겨울로 아우터 시즌이 흔들리는 지금, 계절을 타는 브랜드가 어떻게 대응할지 생각해 볼 수 있어요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-b68128b631",
-   "title": "Primark France: la CFDT suspend son appel à la grève nationale",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV0lYcFJqa3hROG5JNmRMamJSQmp6VGhEVURhTkVDXzdGLVNES0ZnMjllUmhOMGotQnZjNWs2SzhPLW50U2phZ1NrV2ZOeVJETEJoNUl1Z3pwczMxcnlwNmhYNF9vLUloZ25rWXpxR0FCLXJWeW5HUzZGckFGOUNTUzA3eHAtSGRvdHg1dHZkd205dUFsZDhwU1Qwczlzb0N0NzRVWEZzcnV1UXdiYmc?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (FR)",
-   "cat": "brand",
-   "headline": "프라이마크 프랑스, 노조 CFDT 전국 파업 요구 보류",
-   "tag": "노사",
-   "detail": {
-    "points": [
-     "FashionNetwork 프랑스판은 프라이마크 프랑스에서 노조 CFDT가 전국 파업 요구를 보류했다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-18T20:30:55Z",
-   "why": "앞서 시작된 대형 SPA 파업의 후속 소식이라 해외 매장 운영 리스크를 파악하는 데 참고가 돼요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-42e47777d2",
-   "title": "L'institution BHV en liquidation judiciaire selon son exploitant",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObzR3NXVUeW0xejFzeHR5dnljcHJ0Yk03YlBqNUNjbU9JR2JSOGlybjdfWjNpZm9JamxqaEYwbmNlQTZucGlOTzVEU3FmSnUzRnNuRXhubkd0ODgyLWFXb1YxdFZIU0dGaUJtUzNOWmVMcXBUNWQ3ZC1JU1dSTGVrV1puRGhfbzJqa3Q4R2hSSFlITkhpc0sxZU9tZU8teERsZGhhSDhqbDlqMkc0SGdfc0FrYnNWMHI1WHlCV2p0VkNrdw?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "Les Echos (FR)",
-   "cat": "retail",
-   "headline": "파리 BHV 백화점, 운영사 \"법원 청산 절차 들어가\"",
-   "tag": "백화점",
-   "detail": {
-    "points": [
-     "Les Echos(프랑스)는 파리 BHV 백화점이 운영사 설명대로 법원 청산 절차에 들어갔다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-18T20:30:55Z",
-   "why": "파리의 대표 백화점이 청산된다는 소식이라 유럽 오프라인 유통이 얼마나 어려운지 보여 줘요.",
-   "brief": true
-  },
-  {
    "id": "wwd-c24a5710f7",
    "title": "A Bullseye For Indian Exporters As EU, US and Canada Give The Green Light",
    "url": "https://wwd.com/sourcing-journal/trade/indian-exporters-eu-us-canada-trade-agreements-apparel-textiles-1239506471/",
@@ -7484,6 +7210,179 @@
    },
    "collected_at": "2026-12-25T19:49:20Z",
    "why": "국내 브랜드와 해외 가방 브랜드의 연속 협업 사례라 협업 기획에 참고할 만해요.",
+   "brief": true
+  },
+  {
+   "id": "wwd-c3dfce206e",
+   "title": "The 170-Year-Old BHV Department Store Is Closing",
+   "url": "https://wwd.com/business-news/retail/170-year-old-bhv-department-store-close-1239512228/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "WWD",
+   "cat": "retail",
+   "headline": "170년 역사 파리 BHV 백화점, 12월 27일 문 닫는다",
+   "tag": "폐점",
+   "detail": {
+    "points": [
+     "170년 된 프랑스 BHV 백화점이 문을 닫는다는 소식이에요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "파리 매장과 이블린 매장이 12월 27일에 완전히 문을 닫아요."
+    }
+   },
+   "collected_at": "2026-12-25T23:58:30Z",
+   "why": "유럽 전통 백화점의 몰락 사례로, 국내 백화점 채널 의존도를 다시 점검해 볼 만합니다",
+   "brief": true
+  },
+  {
+   "id": "ktnews-24addc31d9",
+   "title": "젠틀몬스터, ‘인텔리전트 아이웨어’ 예약 매장 13곳으로 확대",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=151154",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "retail",
+   "headline": "젠틀몬스터 AI 안경, 예약 매장 7곳→13곳으로 확대",
+   "tag": "AI안경",
+   "detail": {
+    "points": [
+     "젠틀몬스터가 인텔리전트 아이웨어를 예약할 수 있는 매장을 13곳으로 늘려요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "24일부터 예약 구매를 받는 국내 매장이 기존 7곳에서 13곳으로 늘어요. 이 제품은 구글의 AI 기술과 삼성전자의 하드웨어 기술을 적용했고, 지난 10일 한국과 미국에서 공개됐어요."
+    }
+   },
+   "collected_at": "2026-12-25T23:58:30Z",
+   "why": "구글·삼성과 함께 만든 AI 안경이 패션 매장으로 판매처를 넓혀 업계에서 눈여겨볼 만해요",
+   "brief": true
+  },
+  {
+   "id": "ktnews-1cffbd27d8",
+   "title": "코하임·예삐, 美 캘리포니아서 K뷰티 2차 팝업",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=151158",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "retail",
+   "headline": "코하임·예삐, 美 캘리포니아 쇼핑몰서 K뷰티 2차 팝업…14개 브랜드",
+   "tag": "팝업",
+   "detail": {
+    "points": [
+     "코하임과 예삐가 미국 캘리포니아에서 K뷰티 2차 팝업 행사를 열었어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "22일 로스 세리토스 센터에서 2차 행사를 시작했어요. 2차에는 라운드랩 등 14개 브랜드가 스킨케어와 메이크업 제품을 선보여요."
+    }
+   },
+   "collected_at": "2026-12-25T23:58:30Z",
+   "why": "미국 오프라인에서 K브랜드를 공동 팝업으로 시험하는 방식이라 참고할 만해요",
+   "brief": true
+  },
+  {
+   "id": "ktnews-2876563926",
+   "title": "케이스티파이, 도산 플래그십서 창립 15주년 기념전",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=151157",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "market",
+   "headline": "케이스티파이, 도산 플래그십서 창립 15주년 기념전",
+   "tag": "전시",
+   "detail": {
+    "points": [
+     "케이스티파이가 도산 플래그십 스토어에서 창립 15주년 기념전을 열어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "연말까지 열려요. 지하 1층은 초기부터의 제품과 아티스트 협업을, 2층은 올해 15주년 프로젝트를 모은 '15 for 15 월'을 보여줘요."
+    }
+   },
+   "collected_at": "2026-12-25T23:58:30Z",
+   "why": "플래그십 매장을 브랜드 전시 공간으로 쓰는 마케팅 사례예요",
+   "brief": true
+  },
+  {
+   "id": "gnews-76fe611b93",
+   "title": "Recyclage : le gouvernement renforce la filière textile",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONmRBT3pzUk0wY1RLckdYcnRmNVJqZVlZYXA1R2VGc0l2NWdOd0lydlZwNXdNSENWQkdIaTlSeXpyakdnUFAwNWwtckVLbXp4MjFxRTNjU3lETTBPbzFlb1IxLXc4bTZkaHpOWFctSTNuUHFlMkgwT1ZkUTl6aHJvRXlWRzBoR3VKYmpjd3NDa3pHOEswWnpqWVRnakJOdDVpb2ZJYUUxM2poUEVXVVdvczJONGJVdUZDaVFoWEtrZU5UZHdl?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "Les Echos (FR)",
+   "cat": "material",
+   "headline": "프랑스 정부, 섬유 재활용 산업 지원 강화",
+   "tag": "재활용",
+   "detail": {
+    "points": [
+     "레제코(Les Echos)는 프랑스 정부가 섬유 재활용 산업을 강화한다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-25T23:58:30Z",
+   "why": "유럽 섬유 재활용 규제·지원 흐름은 수출 브랜드에도 영향을 줄 수 있어요",
+   "brief": true
+  },
+  {
+   "id": "gnews-9f862a26ee",
+   "title": "마르디 메크르디, 중국 티몰 거래액 119억 돌파…'국제 패션 신성상' 수상",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaVEVJMDhrOTZfMGlVV1R4dWFtaEhlc1lsUERuQXhFQ2FFdmozX1ZlNEdaRmgzZGhkakdISmVMLWZPcWpJbFhkM0tBdk1DVkpHcjlvdnBNaGxjdi1XR0xZSW5pWnNWUzBtNS1aWXhNcV9lUG5IS1E?oc=5",
+   "source": "gnews",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "retail",
+   "headline": "마르디 메크르디, 中 티몰 거래액 119억 넘어…신성상 수상",
+   "tag": "중국",
+   "detail": {
+    "points": [
+     "어패럴뉴스는 마르디 메크르디가 중국 티몰에서 거래액 119억을 넘기고 '국제 패션 신성상'을 받았다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-25T23:58:30Z",
+   "why": "K패션 브랜드의 중국 온라인 진출 성과 사례로 참고할 만해요",
+   "brief": true
+  },
+  {
+   "id": "gnews-25dc3aa0b6",
+   "title": "아모레퍼시픽 비레디, '세이브 더 히어로즈' 캠페인 전개",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FWUh6RjBmVXJRclRRcnFqb0k4RWFsczA4NDI4YnFNYVlmOXo3VnlZdW0ySU40eVFlcXNPUjl1TDk3dVJudWhsSjItYzNXM25ka21LZVhNUksxLXVoMDRsdkhJR1pxak9iNXR6UkdpMHptcjdBaUE?oc=5",
+   "source": "gnews",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "market",
+   "headline": "아모레퍼시픽 비레디, '세이브 더 히어로즈' 캠페인 전개",
+   "tag": "캠페인",
+   "detail": {
+    "points": [
+     "어패럴뉴스는 아모레퍼시픽 비레디가 '세이브 더 히어로즈' 캠페인을 전개한다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-25T23:58:30Z",
+   "why": "대형 뷰티 기업 남성 브랜드의 캠페인 동향이에요",
    "brief": true
   }
  ]
