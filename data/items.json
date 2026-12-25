@@ -2,290 +2,6 @@
  "schema": 2,
  "items": [
   {
-   "id": "pambianco-ae21f5a818",
-   "title": "I marchi asiatici si impongono nel retail europeo: così cambia il risiko dei negozi",
-   "url": "https://www.pambianconews.com/2026/12/17/i-marchi-asiatici-si-impongono-nel-retail-europeo-cosi-cambia-il-risiko-dei-negozi-503230/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Pambianco (IT)",
-   "cat": "retail",
-   "headline": "아시아 브랜드, 유럽 주요 상권 매장 잇따라 차지",
-   "tag": "해외진출",
-   "detail": {
-    "points": [
-     "아시아 브랜드들이 유럽 주요 상권에서 매장을 빠르게 늘리고 있어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "오랫동안 서구 기업이 아시아로 나갔지만, 이제는 아시아의 새 브랜드들이 유럽 주요 상권으로 들어오고 있어요.",
-     "body": "중국 Li-Ning·Anta·Bosideng·Xtep은 2019~2023년 연평균 13% 성장했지만 최근 5%로 둔화해 해외로 눈을 돌렸어요. Miniso는 2027년 3월 런던 옥스퍼드 스트리트의 HMV 자리(1,700㎡ 이상)에 들어와요. Uniqlo는 2026년 8월 마감 회계연도에 유럽 95개 매장, 매출 5,126억 엔(+38.7%)을 냈어요."
-    }
-   },
-   "collected_at": "2026-12-18T01:29:43Z",
-   "why": "아시아 브랜드가 유럽 핵심 상권에 들어가고 있어 K패션의 유럽 진출 전략에 바로 참고할 만해요.",
-   "brief": true
-  },
-  {
-   "id": "kr-fashionbiz-231982",
-   "title": "한국섬유개발연구원, AI 기반 제조 소싱 플랫폼 ‘FAMP’ 구축",
-   "url": "https://fashionbiz.co.kr/article/231982",
-   "source": "krsite",
-   "region": "kr",
-   "outlet": "패션비즈",
-   "cat": "material",
-   "headline": "섬유개발연구원, 대구 패션제조 소싱 플랫폼 FAMP 구축",
-   "tag": "소싱",
-   "detail": {
-    "points": [
-     "한국섬유개발연구원이 대구시 지원으로 제조 기업 검색·매칭 플랫폼 FAMP를 만들었어요.",
-     "대구·경북 봉제 등 제조 기업 558개사의 위치, 품목, 설비, 공정, 기술 정보를 담았어요.",
-     "지금은 정보 검색과 코디네이터 매칭 단계이고, AI 추천은 이후 고도화 계획이에요."
-    ],
-    "so_what": [
-     "대구·경북에서 봉제 공장을 찾는 MD·생산 담당자는 지역·품목·공정별로 후보를 좁혀 볼 수 있어요.",
-     "소량 다품종 생산처를 찾을 때 코디네이터 매칭과 소싱 가이드북을 참고할 수 있어요.",
-     "AI 추천과 실시간 단가·납기 반영은 아직 계획 단계라 당장 쓰기엔 이르다고 볼 수 있어요."
-    ],
-    "extra": "대구는 소재부터 봉제, 완제품까지 제조 기반이 모여 있어요. 하지만 소규모 업체가 많아 홍보와 거래처 확보가 어려웠어요. 이번 플랫폼은 그 문제를 풀려는 시도예요.",
-    "figure": {
-     "type": "flow",
-     "title": "FAMP 단계별 계획",
-     "steps": [
-      "1단계 정보 디지털화",
-      "2단계 AI 추천 고도화",
-      "3단계 전국·해외 확장"
-     ]
-    },
-    "terms": []
-   },
-   "collected_at": "2026-12-18T01:29:43Z",
-   "why": "국내 생산처를 AI로 연결해 주는 공공 플랫폼이라 생산처를 찾는 브랜드가 써 볼 만해요.",
-   "pick": 5
-  },
-  {
-   "id": "wwd-8c85f18568",
-   "title": "Brands Extend Bangladesh Safety Pact, But Pressure On Worker Rights Persists",
-   "url": "https://wwd.com/sourcing-journal/sustainability/bangladesh-accord-grievance-mechanism-human-rights-watch-1239504735/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "WWD",
-   "cat": "material",
-   "headline": "브랜드들 방글라데시 안전협약 연장…노동권 압박은 여전",
-   "tag": "공급망",
-   "detail": {
-    "points": [
-     "브랜드들이 방글라데시 안전협약을 연장했지만, 노동자 권리를 둘러싼 압박은 계속되고 있어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "휴먼라이츠워치는 확대된 고충 처리 제도를 환영하지만, 보복 문제와 임금을 눌러온 단가 압박까지 풀지는 못한다고 봤어요."
-    }
-   },
-   "collected_at": "2026-12-18T01:29:43Z",
-   "why": "방글라데시에서 생산하는 회사라면 납품 단가와 노동권 요구가 커지는 상황을 챙겨야 해요.",
-   "brief": true
-  },
-  {
-   "id": "fashionista-8f3495f918",
-   "title": "Must Read: P&G Beauty Acquires Drmtlgy, Brunello Cucinelli Faces Cyber Attack",
-   "url": "https://fashionista.com/2026/12/p-g-beauty-drmtlgy-acquisition",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Fashionista",
-   "cat": "brand",
-   "headline": "P&G 뷰티, 드엠톨로지 인수 추진…쿠치넬리 해킹 피해",
-   "tag": "인수",
-   "detail": {
-    "points": [
-     "P&G 뷰티가 스킨케어 브랜드 Drmtlgy를 인수하겠다고 발표했어요.",
-     "Brunello Cucinelli가 사이버 공격을 받았지만 매장과 시스템은 정상 운영 중이라고 밝혔어요.",
-     "Dr. Joyce F. Brown이 FIT 명예 총장에 임명됐어요. 27년간 6대 총장을 지냈어요."
-    ],
-    "so_what": [
-     "대기업이 전문 스킨케어 브랜드를 사들이는 흐름이 보여요. 창업자는 계속 경영하고 연구개발 지원을 받는 구조라서, 브랜드 제휴나 인수를 볼 때 참고할 수 있어요.",
-     "쿠치넬리는 영업에 지장이 없다고 했지만, 해커 측은 데이터 탈취를 주장했어요. 우리도 고객·거래처 데이터 보안을 점검해 볼 수 있어요."
-    ],
-    "extra": "P&G 인수의 거래 조건은 공개되지 않았어요. 아직 인수를 하겠다는 발표 단계예요. 쿠치넬리 사건은 현재 기술 조사가 진행 중이에요. 기사에는 이 밖에 캐시미어 가격 하락의 부작용, 미국 대마(THC) 규제 소식도 짧게 실렸어요.",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-18T01:29:43Z",
-   "why": "생활용품 대기업이 뷰티 브랜드를 계속 사들이고 있어 뷰티 M&A 흐름을 읽을 수 있어요.",
-   "pick": 4
-  },
-  {
-   "id": "kr-fashionn-63550",
-   "title": "르꼬끄 스포르티브, 2027년 신학기 한 달 앞당겨! 신학기 컬렉션 및 캠페인 전개",
-   "url": "https://www.fashionn.com/board/read_new.php?table=1006&number=63550",
-   "source": "krsite",
-   "region": "kr",
-   "outlet": "패션엔",
-   "cat": "market",
-   "headline": "르꼬끄 스포르티브, 따뜻한 겨울 전망에 신학기 캠페인 한 달 앞당겨",
-   "tag": "출시전략",
-   "detail": {
-    "points": [
-     "르꼬끄 스포르티브가 2027 신학기 캠페인을 전년보다 약 한 달 일찍 시작했어요.",
-     "강한 엘니뇨로 따뜻하고 기온 변동이 큰 겨울이 예상된다는 전망이 배경이에요.",
-     "백팩·아우터·스니커즈 3종을 내놓고, 모델 킥플립과 화보를 공개했어요."
-    ],
-    "so_what": [
-     "날씨 전망에 맞춰 신학기 출시 시점을 당기는 흐름이 나올 수 있어요. 우리 아동·스포츠 라인의 투입 일정도 점검해 볼 만해요.",
-     "겨울부터 봄까지 입는 간절기 아우터가 신학기 수요와 겨울 수요를 함께 노리는 상품이 될 수 있어요."
-    ],
-    "extra": "르꼬끄 스포르티브는 데상트코리아가 전개하는 브랜드예요. 캠페인명은 'Ready, Set, KICK!'이고, 백팩·아우터·스니커즈를 각각 Ready·Set·Kick에 연결했어요.",
-    "figure": {
-     "type": "flow",
-     "title": "캠페인 구성",
-     "steps": [
-      "Ready: 백팩",
-      "Set: 아우터",
-      "Kick: 스니커즈"
-     ]
-    },
-    "terms": [
-     {
-      "term": "엘니뇨",
-      "meaning": "바다 수온이 오르면서 세계 날씨에 영향을 주는 현상이에요."
-     },
-     {
-      "term": "간절기",
-      "meaning": "계절이 바뀌는 환절기 시기를 말해요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-18T01:29:43Z",
-   "why": "따뜻한 겨울 때문에 시즌 출시 일정을 다시 짜는 흐름이라 상품 계획에 바로 참고할 만해요.",
-   "pick": 4
-  },
-  {
-   "id": "ktnews-79839a4b92",
-   "title": "유니클로, 대구서 홀리데이 수선 워크숍",
-   "url": "https://www.ktnews.com/news/articleView.html?idxno=151037",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "한국섬유신문",
-   "cat": "market",
-   "headline": "유니클로, 대구 동성로점서 재니들과 옷 수선 워크숍",
-   "tag": "순환패션",
-   "detail": {
-    "points": [
-     "유니클로가 대구에서 홀리데이를 주제로 한 옷 수선 워크숍을 열었어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "12월 16~18일 대구 동성로점 리유니클로 스튜디오에서 순환 패션 플랫폼 재니들과 수선 워크숍을 해요. 니들 펠팅, 다닝, 사시코 기법으로 기존 옷을 새롭게 꾸며요."
-    }
-   },
-   "collected_at": "2026-12-18T01:29:43Z",
-   "why": "수선·업사이클 체험으로 매장에 손님을 모으는 사례라 친환경 마케팅을 기획할 때 참고할 만해요.",
-   "brief": true
-  },
-  {
-   "id": "vogue-7b25a340a4",
-   "title": "For Sustainable Fashion, 2026 Was a Year of Contradictions",
-   "url": "https://www.vogue.com/article/for-sustainable-fashion-2026-was-a-year-of-contradictions",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Vogue Business",
-   "cat": "material",
-   "headline": "지속가능 패션, 2026년은 진전과 후퇴가 뒤섞인 해",
-   "tag": "지속가능",
-   "detail": {
-    "points": [
-     "Vogue Business는 2026년 지속가능 패션이 진전과 모순이 함께한 한 해였다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "지속가능성 전략은 더 성숙해졌고, 탄소 감축 투자와 순환(재활용·재사용) 기반 시설도 늘었어요. 하지만 배출량은 계속 늘었고, 패스트패션이 시장을 장악했으며, 노동자는 소외됐어요."
-    }
-   },
-   "collected_at": "2026-12-18T01:29:43Z",
-   "why": "탈탄소·순환 투자는 늘었지만 배출량은 오히려 늘었어요. ESG 전략을 점검할 때 참고할 만합니다.",
-   "brief": true
-  },
-  {
-   "id": "gnews-eba0e1e1dd",
-   "title": "Fashion’s Next Wave of Challenger Brands Is Coming From China",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdS1XUXNGTjYwRFRQTVVMMVA5WEZ1Um5ZR3BIazhIOXp6LUh2VFE0NHpRWWtpNkw4U3g4V1R4SnJJN1RfNHB4TmhGeWt1eFNhT045RTNxNVZmR0hyRXB1TU8ycVdBZFcwempHcG8yYkNwV1NhOV9SbExPdGwzQ3dDbzFHTnNWWFVwZVJYMEkwUUd1Q0VITXRlalY4ODNfblZ3dTV4N0xpS2VHUHJRNHA3dWFLMVdiQ3QzRkUwZkttVFM?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "The Business of Fashion",
-   "cat": "market",
-   "headline": "패션 도전자 브랜드의 다음 물결은 중국에서 온다",
-   "tag": "중국브랜드",
-   "detail": {
-    "points": [
-     "The Business of Fashion은 패션 업계의 다음 도전자 브랜드 물결이 중국에서 나오고 있다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-18T01:29:43Z",
-   "why": "해외에서 중국 신흥 브랜드와 부딪히게 될 수 있어 흐름을 알아 둘 만해요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-8edecad27d",
-   "title": "Yves Salomon: comment le label parisien veut charmer le marché chinois ?",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSVQtbnZpaE1JSDgzMnBSUEgxM0o0eXhBckIxVUpJUklsdktUSWtKTVNKeUdJamlQSFlCVmNtTEQ1em93VndsUXp4Q2pyVjdsc3ktMndOeDdleTJzMmpiYjJXcWFLV0k0dXRKeVJaMmx4Z3cxaWJaVFhpZHlfcHlQNC1JS0MwYUl0YTJOVzFKSFZSYkhkYk1mQkJfbkl2TFhYeFR1VlRkekdtUnpZb2lPNFlkbEw0NWJrcnc?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (FR)",
-   "cat": "brand",
-   "headline": "파리 브랜드 이브 살로몬, 중국 시장 공략 나서",
-   "tag": "해외진출",
-   "detail": {
-    "points": [
-     "FashionNetwork 프랑스판은 파리 브랜드 이브 살로몬이 중국 시장 고객을 사로잡을 방법을 다뤘다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-18T01:29:43Z",
-   "why": "유럽 브랜드가 중국을 어떻게 공략하는지 보면 아시아 진출 전략에 참고가 돼요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-175adca188",
-   "title": "10명 중 9명 '여건 되면 명품 브랜드 다시 찾겠다'",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NbGhtbmE1SVVvdFpPR1BNZmMzSDRSQnBxdVljV0E0TkhvY2VVQjJET3FiZ18zbm9BSUN1NU1OQThhd3BGbGdaUTdUUUI5Z2UtZUg2VWNuX0RjRDFVeDZaTWF4M2FFdkNKV3RhZ1dVdzVQWUl3dkE?oc=5",
-   "source": "gnews",
-   "region": "kr",
-   "outlet": "어패럴뉴스",
-   "cat": "market",
-   "headline": "소비자 10명 중 9명 \"형편 되면 명품 다시 산다\"",
-   "tag": "소비조사",
-   "detail": {
-    "points": [
-     "어패럴뉴스는 소비자 10명 중 9명이 여건이 되면 명품 브랜드를 다시 찾겠다고 답했다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-18T01:29:43Z",
-   "why": "명품 수요가 다시 살아날 여지를 보여 줘서 프리미엄 상품 기획에 참고할 만해요.",
-   "brief": true
-  },
-  {
    "id": "kr-fashionn-63552",
    "title": "F&F, 테일러메이드 인수 포기...5500억 베팅해 1조원 이상 투자수익",
    "url": "https://www.fashionn.com/board/read_new.php?table=1006&number=63552",
@@ -7522,6 +7238,349 @@
    },
    "collected_at": "2026-12-24T22:51:25Z",
    "why": "중고거래 플랫폼의 신뢰 확보 경쟁을 보여줘요.",
+   "brief": true
+  },
+  {
+   "id": "pambianco-497720d227",
+   "title": "Shopping nel Quadrilatero: Fide rileva un palazzo per 70 milioni",
+   "url": "https://www.pambianconews.com/2026/12/23/shopping-nel-quadrilatero-fide-rileva-un-palazzo-per-70-milioni-504130/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Pambianco (IT)",
+   "cat": "retail",
+   "headline": "피데 그룹, 몬테나폴레오네 인근 건물 약 7천만유로에 인수",
+   "tag": "부동산",
+   "detail": {
+    "points": [
+     "피데 그룹이 투자자들과 함께 밀라노 패션 거리 건물을 약 7천만유로에 샀어요.",
+     "매도자는 제네랄리 부동산이고, 약 10년 전 약 5천만유로 안팎에 샀던 건물이에요.",
+     "8층, 연면적 약 5천㎡ 건물로 사무실과 소매 공간, 일부 이탈리아 브랜드 쇼룸이 들어 있어요."
+    ],
+    "so_what": [
+     "밀라노 중심 패션 상권의 건물값이 오르고 있어서, 이 일대 매장·쇼룸 임대료 협상에 영향을 줄 수 있어요.",
+     "사모 투자자 자금이 밀라노 부동산으로 몰리고 있어요. 현지에 거점을 두려는 회사는 건물주가 바뀌는 흐름을 살펴볼 만해요."
+    ],
+    "extra": "피데 그룹은 개인 투자자와 패밀리 오피스를 모아 공동 투자하는 방식(클럽 딜)으로 이번 건물을 샀어요. 건물 운영과 가치 높이기도 피데가 맡아요. 같은 기사에 따르면 12월 밀라노 사무실 시장 거래도 6억 유로에 육박했어요.",
+    "figure": {
+     "type": "bars",
+     "title": "이탈리아 민간 부동산 투자 규모",
+     "unit": "십억 유로",
+     "bars": [
+      {
+       "label": "2021년",
+       "value": 1.6
+      },
+      {
+       "label": "2025년",
+       "value": 5.2
+      }
+     ]
+    },
+    "terms": [
+     {
+      "term": "클럽 딜",
+      "meaning": "여러 투자자가 돈을 모아 한 건의 투자를 함께 하는 방식이에요."
+     },
+     {
+      "term": "패밀리 오피스",
+      "meaning": "부유한 가문의 자산을 대신 운용하는 투자 조직이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-25T05:57:38Z",
+   "why": "밀라노 명품 거리 상권에 투자자 돈이 계속 몰리고 있음을 보여줘요",
+   "pick": 3
+  },
+  {
+   "id": "hypebeast-c9a3bc8f39",
+   "title": "Kith and Columbia Sportswear Celebrate 40 Years of the Bugaboo Jacket",
+   "url": "https://hypebeast.com/2026/12/kith-columbia-sportswear-celebrate-40-years-bugaboo-jacket-collaboration-release-info",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Hypebeast",
+   "cat": "market",
+   "headline": "키스×컬럼비아, 부가부 재킷 40주년 협업…2026 에디션 공개",
+   "tag": "협업",
+   "detail": {
+    "points": [
+     "키스와 컬럼비아가 1986년 출시된 부가부 재킷의 40주년 컬렉션을 냈어요.",
+     "1986·1990·2000·2010년대 복각 4종과 키스가 디자인한 2026 에디션이 나와요.",
+     "12월 27일 맨해튼 팝업에서 먼저 열고, 12월 28일 키스 매장과 온라인에서 판매해요."
+    ],
+    "so_what": [
+     "오래된 아웃도어 대표 제품을 연대별로 다시 내는 방식은 브랜드 유산을 살리는 협업 기획에 참고할 수 있어요.",
+     "재킷 외에 장갑·모자·더플백·부츠까지 넓혀 구성해, 한 제품을 중심으로 상품군을 확장하는 예로 볼 수 있어요.",
+     "팝업 선공개와 선착순 혜택(zine, 조식)은 출시 전 화제를 만드는 방법으로 참고할 수 있어요."
+    ],
+    "extra": "부가부 재킷은 1986년 나온 컬럼비아의 3-in-1 재킷이에요. 플리스 안감을 지퍼와 단추로 겉옷에 붙였다 뗄 수 있어요. 키스는 오랜 협업 파트너이고, 이번엔 2026 재킷의 공식 첫 파트너로 참여했어요.",
+    "figure": {
+     "type": "flow",
+     "title": "부가부 재킷 40년, 이번 컬렉션 구성",
+     "steps": [
+      "1986 복각",
+      "1990년대 버전",
+      "2000년대 버전",
+      "2010년대 버전",
+      "2026 키스 에디션"
+     ]
+    },
+    "terms": []
+   },
+   "collected_at": "2026-12-25T05:57:38Z",
+   "why": "아카이브 아우터를 협업으로 다시 내놓는 방식을 참고할 만해요",
+   "pick": 3
+  },
+  {
+   "id": "ktnews-36b0dc3c11",
+   "title": "스마트에프앤씨, 100% 국내 맞춤모자·러닝캡 시장 확대",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=151173",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "material",
+   "headline": "스마트에프앤씨, 안양 공장서 100% 국내생산 맞춤모자·러닝캡 확대",
+   "tag": "국내생산",
+   "detail": {
+    "points": [
+     "스마트에프앤씨가 100% 국내 생산을 내세워 맞춤모자와 러닝캡 시장을 넓히고 있어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "경기도 안양에 공장을 둔 모자 제조사 스마트에프앤씨(대표 신영훈)가 기획부터 생산, 품질 관리까지 직접 맡아요. 재단, 레이저 타공, 자수, 봉제, 성형, 검수까지 전 공정을 안양 공장에서 해요."
+    }
+   },
+   "collected_at": "2026-12-25T05:57:38Z",
+   "why": "러닝 수요 속 국내 일괄 생산 업체를 소싱처로 검토해 볼 만해요",
+   "brief": true
+  },
+  {
+   "id": "kr-fashionn-63618",
+   "title": "폴햄, 이탈리아 거장 ‘조르조 모란디’ 전시 협업 이벤트! 해피투게더 브랜드 가치 확장",
+   "url": "https://www.fashionn.com/board/read_new.php?table=1003&number=63618",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션엔",
+   "cat": "market",
+   "headline": "폴햄, 조르조 모란디 전시 협업…스태프 의류 지원·티켓 이벤트",
+   "tag": "협업",
+   "detail": {
+    "points": [
+     "폴햄이 더현대 서울 ALT.1의 조르조 모란디 전시와 협업했어요.",
+     "전시장 스태프에게 니트 카디건, 와이드 슬랙스 등 겨울 옷을 지원했어요.",
+     "인스타그램 태그 이벤트로 10명에게 전시 티켓을 2매씩 줘요."
+    ],
+    "so_what": [
+     "전시와 협업해 브랜드 이미지를 높이는 방식은 큰 비용 없이 시도할 수 있는 마케팅 사례로 볼 수 있어요.",
+     "모란디 컬러(회색·베이지 계열)가 패션에서 꾸준히 주목받는 만큼, 차분한 색 상품 기획에 참고할 수 있어요."
+    ],
+    "extra": "전시는 2027년 3월 1일까지 더현대 서울 6층 ALT.1에서 열려요. 원작 80여 점을 선보이는 국내 최대 규모 모란디 전시예요. 폴햄은 에이션패션의 캐주얼 브랜드예요.",
+    "figure": {
+     "type": "flow",
+     "title": "티켓 이벤트 진행 순서",
+     "steps": [
+      "게시물에 지인 태그",
+      "12월 27일 마감",
+      "12월 28일 발표",
+      "10명에 티켓 2매"
+     ]
+    },
+    "terms": []
+   },
+   "collected_at": "2026-12-25T05:57:38Z",
+   "why": "캐주얼 브랜드가 전시 협업으로 브랜드 이미지를 넓히는 사례예요",
+   "pick": 3,
+   "buzz": true
+  },
+  {
+   "id": "pambianco-4e3bafec70",
+   "title": "Gas Milano 1984 affida l’underwear del brand Gas a Rise",
+   "url": "https://www.pambianconews.com/2026/12/23/gas-milano-1984-affida-lunderwear-del-brand-gas-a-rise-504125/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Pambianco (IT)",
+   "cat": "brand",
+   "headline": "가스 밀라노 1984, 가스 언더웨어 라이선스를 라이즈에 맡겨",
+   "tag": "라이선스",
+   "detail": {
+    "points": [
+     "가스 밀라노 1984가 라이즈(Rise Srl)와 가스 언더웨어 라이선스 계약을 맺었어요.",
+     "라이즈는 가스 속옷 제품의 유일한 공식 유통사가 돼요.",
+     "가스는 남성 속옷 중심으로 '접근 가능한 프리미엄' 포지션을 강화하려 해요."
+    ],
+    "so_what": [
+     "유통사를 하나로 모으면 정품 관리가 쉬워져요. 모조품이 고민인 브랜드는 참고할 수 있어요.",
+     "가스는 신발·여행용품·아동복·잡화로도 라이선스를 넓히고 있어요. 라이선스로 카테고리를 키우는 방식을 살펴볼 만해요."
+    ],
+    "extra": "가스는 이탈리아 캐주얼·데님 브랜드로, 남성복과 스포츠 감성이 강점이에요. 이번 계약은 브랜드가 진행 중인 라이선스 확대 계획의 일부예요.",
+    "figure": null,
+    "terms": [
+     {
+      "term": "라이선스",
+      "meaning": "브랜드 이름을 빌려주고 다른 회사가 제품을 만들어 파는 계약이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-25T05:57:38Z",
+   "why": "브랜드 라이선스로 카테고리를 넓히는 전략을 참고할 수 있어요",
+   "pick": 3
+  },
+  {
+   "id": "fashionunited_it-6543d3ef54",
+   "title": "Solo il 10% degli italiani sogna di trovare un abito firmato sotto l'albero",
+   "url": "https://fashionunited.it/news/moda/solo-il-10-degli-italiani-sogna-di-trovare-un-abito-firmato-sotto-lalbero/2026122432634",
+   "source": "feed",
+   "region": "global",
+   "outlet": "FashionUnited (IT)",
+   "cat": "market",
+   "headline": "이탈리아인 10.8%만 성탄 선물로 고가품 원해…경제 안정 우선",
+   "tag": "소비조사",
+   "detail": {
+    "points": [
+     "이탈리아인의 연말 최대 소망은 경제적 안정(26.6%)이고 건강(21.6%)이 뒤를 이어요.",
+     "자동차·보석·명품 의류 같은 고가품을 바라는 사람은 10.8%예요.",
+     "연말 지출은 식음료가 72.2%로 압도적이고 패션은 11.3%로 2위예요."
+    ],
+    "so_what": [
+     "소비자가 안정과 실속을 앞세우는 분위기라, 연말 프로모션에서 가격 대비 가치를 강조하는 편이 맞을 수 있어요.",
+     "패션이 연말 지출 2위여도 비중은 11.3%예요. 식음료와 예산을 나눠 쓰는 점을 감안해야 할 수 있어요."
+    ],
+    "extra": "고가품은 자동차, 보석, 명품 의류를 묶은 항목이에요. 조사 기관과 표본 규모는 기사에 나오지 않아요. 13월급은 이탈리아에서 연말에 받는 추가 월급이에요.",
+    "figure": {
+     "type": "bars",
+     "title": "연말 지출 중 가장 큰 항목 비중",
+     "unit": "%",
+     "bars": [
+      {
+       "label": "식음료",
+       "value": 72.2
+      },
+      {
+       "label": "패션",
+       "value": 11.3
+      },
+      {
+       "label": "이벤트·오락",
+       "value": 9
+      },
+      {
+       "label": "집 장식",
+       "value": 7.4
+      }
+     ]
+    },
+    "terms": [
+     {
+      "term": "13월급",
+      "meaning": "이탈리아에서 연말에 받는 추가 월급(tredicesima)이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-25T05:57:38Z",
+   "why": "유럽 소비자가 명품보다 안정을 택하는 흐름을 보여줘요",
+   "pick": 3
+  },
+  {
+   "id": "fashionunited_it-51142070cb",
+   "title": "Gutteridge apre un nuovo punto vendita a Napoli, in piazza Trieste e Trento",
+   "url": "https://fashionunited.it/news/retail/gutteridge-apre-un-nuovo-punto-vendita-a-napoli-in-piazza-trieste-e-trento/2026122432635",
+   "source": "feed",
+   "region": "global",
+   "outlet": "FashionUnited (IT)",
+   "cat": "retail",
+   "headline": "구테리지, 나폴리 트리에스테 에 트렌토 광장에 새 매장",
+   "tag": "매장",
+   "detail": {
+    "points": [
+     "구테리지가 12월 24일 나폴리 트리에스테 에 트렌토 광장에 새 매장을 열었어요.",
+     "매장 안에 전담 재단사가 있는 테일러링 코너를 함께 마련했어요.",
+     "1878년부터 나폴리에서 영업한 본거지 시장에 계속 투자한다는 전략의 일부예요."
+    ],
+    "so_what": [
+     "매장 안에 맞춤 수선·재단 서비스를 두는 방식은 고객 응대와 상품 경쟁력을 함께 높이려는 시도일 수 있어요.",
+     "오래된 브랜드가 본거지 도시에서 매장을 늘리는 흐름은 핵심 시장 투자를 다시 살피는 참고가 될 수 있어요."
+    ],
+    "extra": "Gruppo Capri의 파트너이자 경영진인 마리안나 콜렐라는 나폴리가 회사의 뿌리이자 가족사의 일부라고 밝혔어요. 매장 면적, 투자액, 전체 매장 수는 기사에 나오지 않아요.",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-25T05:57:38Z",
+   "why": "이탈리아 남성복 브랜드가 지방 핵심 상권에 매장을 늘리는 사례예요",
+   "pick": 2
+  },
+  {
+   "id": "voguekr-67e83d7029",
+   "title": "2027 뷰티 취향을 바꿀 5가지 트렌드",
+   "url": "https://www.vogue.co.kr/2026/12/25/2027-%eb%b7%b0%ed%8b%b0-%ec%b7%a8%ed%96%a5%ec%9d%84-%eb%b0%94%ea%bf%80-5%ea%b0%80%ec%a7%80-%ed%8a%b8%eb%a0%8c%eb%93%9c/",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "보그코리아",
+   "cat": "market",
+   "headline": "보그코리아, 2027년 뷰티 취향 바꿀 5가지 트렌드",
+   "tag": "트렌드",
+   "detail": {
+    "points": [
+     "보그코리아는 2027년 뷰티 취향을 바꿀 다섯 가지 트렌드를 소개했다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "새해에는 뷰티 제품을 고르는 이유부터 달라질 전망이에요. 색은 더 대담하게, 피부 관리는 더 세심하게 하는 흐름을 짚었어요.",
+     "body": "다섯 가지 흐름은 개성 있는 색조 메이크업, 향과 촉감으로 쉬어 가는 루틴, 내 피부 고민에 맞춘 AI 개인화 쇼핑, 운동할 때 피부를 지키는 '스킨 아머', 매장에서 직접 경험하는 뷰티예요. 보그 비즈니스의 전망을 바탕으로 했고, 흐름마다 어울리는 제품도 함께 골라 소개했어요. 매장 경험 쪽에서는 헤라, 조 말론 런던, 킬리안, 랑콤의 맞춤 서비스를 예로 들었어요."
+    }
+   },
+   "collected_at": "2026-12-25T05:57:38Z",
+   "why": "새해 뷰티 소비 흐름을 미리 짚어 기획에 참고할 수 있어요",
+   "brief": true
+  },
+  {
+   "id": "gnews-4c5034922a",
+   "title": "Puig mise sur une émission télévisée pour renouveler la visibilité de L'Artisan Parfumeur",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZmNtbS1YRUg1MWtPa3lpRlpCbzNHbTIwdlByNHdJenhZY3pnZGdFSW9pazM1NW5BZFlCUzV0Z0RhYzJGanVGdEhTaWZlM2U1eVVoTXVXQkxrU2dWVXFxSXZNeXRLcGFZV3dRMTJaRGtTd0JaMmpBdUZyT0VQY0RwbmFScUJLUllUSUZnVlI4eW1xb1dCa2IxWHdWRTVnMkotLTNoYVo2LUNISlRMdE9YUW9fQWM4ckMwb3h6bi1HRW1oUjRKbzRyM2cxWFZUUVJJNFpj?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (FR)",
+   "cat": "market",
+   "headline": "푸치, TV 프로그램으로 라티잔 파르퓌머 인지도 높인다",
+   "tag": "마케팅",
+   "detail": {
+    "points": [
+     "FashionNetwork(프랑스판)는 푸치가 TV 프로그램을 통해 라티잔 파르퓌머의 노출을 다시 키우려 한다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-25T05:57:38Z",
+   "why": "니치 향수 브랜드를 TV 방송으로 다시 알리려는 시도예요",
+   "brief": true
+  },
+  {
+   "id": "gnews-1917abc69b",
+   "title": "A cinque anni dalla sua scomparsa, New York celebra l’eredità di Virgil Abloh",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUGVaZE1sajdjS21BcUVBcFhRREpSbHM5cmk4MWxIdmQ0ak1FcWJ1Rm40MklHbWlreW9nczh6TnFhbThydTlTbnR5VDN1ZDhINXhlemQwVzh2Tm9QOWlQMnh5LVFOMk1SNHNqX1dXUEx1aUFibm14Wk1hX2pyS1FIcmlqZ3RJeHR0RG11d19sSE1Eb2xoa1BERHlldG42M3RiV3MtakJVYzRiUkVySFlRUG05NTROdE05Sy13UDlXN2xDQQ?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (IT)",
+   "cat": "people",
+   "headline": "버질 아블로 별세 5년, 뉴욕서 그의 유산 기린다",
+   "tag": "인물",
+   "detail": {
+    "points": [
+     "FashionNetwork 이탈리아판은 버질 아블로가 세상을 떠난 지 5년이 되어 뉴욕이 그의 유산을 기린다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-25T05:57:38Z",
+   "why": "스트리트와 럭셔리를 이은 디자이너의 영향력을 다시 짚어 볼 수 있어요",
    "brief": true
   }
  ]
