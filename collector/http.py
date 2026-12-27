@@ -60,7 +60,8 @@ def ungzip(body: bytes) -> bytes:
 
 def robots_lines(text: str) -> list[str]:
     """robots.txt 글 → 줄 목록. HTML(차단·안내 페이지)이면 규칙이 없다고 읽히지 않게 오류로 본다."""
-    if text.lstrip("\ufeff \r\n\t").startswith("<"):
+    text = text.lstrip("\ufeff \r\n\t")      # BOM이 남으면 첫 규칙이 무시된다
+    if text.startswith("<"):
         raise FetchError("robots.txt 대신 HTML이 옴(차단 페이지일 수 있음)")
     return text.splitlines()
 
@@ -92,10 +93,15 @@ def _read_page(url: str, opener, clock) -> bytes:
                 raise FetchError(f"페이지가 너무 큼 {url}")
             if clock() - start > PAGE_SECONDS:
                 raise FetchError(f"{PAGE_SECONDS}초 안에 다 못 받음 {url}")
+        if getattr(r, "length", None):      # read1은 Content-Length보다 덜 받고 끊겨도 조용히 끝난다
+            raise http.client.IncompleteRead(body, r.length)
     if body[:2] == GZIP_MAGIC:
-        body = zlib.decompressobj(31).decompress(body, PAGE_MAX + 1)
+        z = zlib.decompressobj(31)
+        body = z.decompress(body, PAGE_MAX + 1)
         if len(body) > PAGE_MAX:
             raise FetchError(f"페이지가 너무 큼 {url}")
+        if not z.eof:
+            raise FetchError(f"압축이 중간에 잘림 {url}")
     return body
 
 

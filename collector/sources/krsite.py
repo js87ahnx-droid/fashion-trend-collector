@@ -24,7 +24,8 @@ from .feeds import style_keep
 KST = timezone(timedelta(hours=9))
 MAX_AGE = timedelta(hours=48)
 PER_SITE = 6
-BAD_LIMIT = 3      # 첫 화면 방식에서 못 쓴 기사(받기 실패·제목이나 게시일 없음)가 이만큼이면 그 매체는 그만 연다
+FAIL_LIMIT = 3     # 기사 받기 실패가 이만큼이면 그 매체는 그 회차에 그만 연다(접속이 막힘)
+BLANK_LIMIT = 8    # 제목·게시일을 못 찾은 기사가 이만큼이면 그만 연다(안내 화면이거나 구조가 바뀜)
 
 
 @dataclass(frozen=True)
@@ -207,9 +208,11 @@ def fetch_site(site: Site, ctx: Context) -> list[dict]:
     links = site.links(doc)
     if not links and site.list_url == site.base + "/":      # 첫 화면에 기사가 없을 리 없다 — 차단 안내나 구조 변경
         raise http.FetchError("첫 화면에서 기사 링크를 찾지 못함(차단 페이지이거나 구조가 바뀜)")
-    out, bad = [], 0
+    if links and not any(rp.can_fetch(http.UA, url) for _, url in links):
+        raise http.FetchError("robots.txt가 기사 주소를 막음")
+    out, fails, blanks = [], 0, 0
     for num, url in links:
-        if len(out) >= PER_SITE or bad >= BAD_LIMIT:
+        if len(out) >= PER_SITE or fails >= FAIL_LIMIT or blanks >= BLANK_LIMIT:
             break
         id_ = f"kr-{site.key}-{num}"
         if id_ in ctx.known_ids or not rp.can_fetch(http.UA, url):
@@ -220,7 +223,7 @@ def fetch_site(site: Site, ctx: Context) -> list[dict]:
         try:
             page = http.get_text(url, timeout=25)
         except Exception as e:              # 기사 하나(삭제·시간 초과)가 매체 전체를 날리지 않게
-            bad += not str(e).startswith(("HTTP 404", "HTTP 410"))      # 지워진 글은 접속 문제가 아니다
+            fails += not str(e).startswith(("HTTP 404", "HTTP 410"))      # 지워진 글은 접속 문제가 아니다
             ctx.notes.setdefault("krsite_articles", []).append(f"{site.key} {num}: {e}"[:150])
             continue
         pub = site.date(page, {"date": listed_dates.get(num)})
@@ -228,13 +231,13 @@ def fetch_site(site: Site, ctx: Context) -> list[dict]:
         if pub and ctx.now - pub > MAX_AGE:
             break
         if not pub or not title:
-            bad += 1
+            blanks += 1
             ctx.notes.setdefault("krsite_articles", []).append(f"{site.key} {num}: 제목·게시일을 못 찾음")
             continue                        # 게시일·제목을 못 찾은 글은 버림
         out.append(raw(id=id_, title=title, url=url, source="krsite", region="kr", outlet=site.outlet,
                        excerpt=meta(page, "og:description"), published_at=pub.isoformat()))
-    if not out and bad >= BAD_LIMIT:
-        raise http.FetchError(f"기사 {bad}건을 잇달아 못 읽음(접속이 막혔거나 구조가 바뀜)")
+    if not out and (fails >= FAIL_LIMIT or blanks >= BLANK_LIMIT):
+        raise http.FetchError(f"기사를 못 읽음 — 받기 실패 {fails}건, 제목·게시일 없음 {blanks}건")
     return out
 
 

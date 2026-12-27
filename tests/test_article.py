@@ -84,7 +84,27 @@ def test_page_retries_only_temporary_errors():
         page(herr(503), herr(503))[1]()
 
 
+def test_cut_connection_is_not_a_full_page():
+    class Cut(Resp):
+        length = 50                       # Content-Length보다 50바이트 덜 받고 끊김
+    class Op(Opener):
+        def open(self, req, timeout=None):
+            self.reqs.append(req)
+            return self.answers.pop(0)
+    get = lambda *a: http.get_page(URL, opener=Op(*a), sleep=lambda s: None)
+    assert get(Cut(b"half"), Resp(b"whole")) == "whole"
+    with pytest.raises(http.FetchError, match="IncompleteRead"):
+        get(Cut(b"half"), Cut(b"half"))
+    with pytest.raises(http.FetchError, match="잘림"):
+        get(Resp(gzip.compress(PAGE.encode())[:-200]))
+
+
 # Q2
+def test_inline_tags_do_not_split_numbers():
+    body = "가" * 100 + " 매출 1,2<span>34</span>억<br>다음"
+    assert article.extract(f'<div id="x">{body}</div>', "x").endswith("매출 1,234억 다음")
+
+
 def test_extract_body_only():
     text = article.extract(PAGE, "article-view-content-div")
     assert text.startswith("첫 문단입니다.") and text.endswith("계획이라고 전했다.")
@@ -117,7 +137,7 @@ def web(monkeypatch, robots="User-agent: *\nDisallow: /admin/", body=PAGE):
 
 @pytest.mark.parametrize("robots", [
     *(f"User-agent: {b}\nDisallow: /" for b in ("fashion-trend-news", "ClaudeBot", "Claude-User", "Claude-SearchBot", "anthropic-ai", "*")),
-    "\n<!DOCTYPE html><title>403</title>", http.FetchError("HTTP 403 x"), http.FetchError("다른 곳으로 넘겨서")])
+    "\ufeffUser-agent: *\nDisallow: /", "\n<!DOCTYPE html><title>403</title>", http.FetchError("HTTP 403 x"), http.FetchError("다른 곳으로 넘겨서")])
 def test_robots_refusal_means_no_article_request(monkeypatch, robots):
     calls = web(monkeypatch, robots)
     with pytest.raises(http.FetchError, match="robots"):
@@ -247,11 +267,32 @@ def test_apparel_failure_rules(monkeypatch):
     assert apparel(monkeypatch, known=known[:-1], art=lambda n: "<html>")[0]           # 못 쓴 기사 1건뿐이면 정상
     ok, _, row = apparel(monkeypatch, home="<html>차단 안내</html>")
     assert not ok and "링크" in row["error"]
-    for bad in ("<html>안내</html>", http.FetchError("timed out"), ValueError("끊김")):
+    for bad, limit in (("<html>안내</html>", krsite.BLANK_LIMIT), (http.FetchError("timed out"), krsite.FAIL_LIMIT), (ValueError("끊김"), krsite.FAIL_LIMIT)):
         ok, calls, row = apparel(monkeypatch, art=lambda n: bad)
-        assert not ok and len(calls) == krsite.BAD_LIMIT and "error" in row
+        assert not ok and len(calls) == limit and "error" in row
+    ok, calls, _ = apparel(monkeypatch, art=lambda n: "<html>" if n > 116 else GOOD)      # 날짜 없는 글 3건이 맨 위에 남아 있어도
+    assert ok and len(calls) == 3 + krsite.PER_SITE
     ok, calls, _ = apparel(monkeypatch, art=lambda n: GOOD if n < 115 else http.FetchError("HTTP 404 x"))
     assert ok and len(calls) == 5 + krsite.PER_SITE                                    # 지워진 글은 세지 않음
+
+
+def test_blocked_run_falls_back_to_google_news(monkeypatch):
+    """krsite → gnews를 한 회차처럼 잇는다."""
+    for down in (False, True):
+        asked = []
+
+        def get_text(url, **kw):
+            if "news.google" in url:
+                asked.append(url)
+                return "<rss><channel></channel></rss>"
+            if down and "apparelnews" in url:
+                raise http.FetchError("timed out")
+            return "User-agent: *\nDisallow: /admin/" if url.endswith("robots.txt") else HOME if url.endswith(".kr/") else GOOD
+        monkeypatch.setattr(http, "get_text", get_text)
+        monkeypatch.setattr(krsite, "SITES", (krsite.APPAREL, krsite.Site("x", "다른곳", "https://x.kr", "https://x.kr/", lambda d: [("1", "https://x.kr/a")], krsite._date_jsonld)))
+        ctx = Context(now=NOW)
+        krsite.fetch(ctx), gnews.fetch(ctx)
+        assert any("apparelnews" in u for u in asked) is down
 
 
 def test_krsite_robots_html_rejected(monkeypatch):

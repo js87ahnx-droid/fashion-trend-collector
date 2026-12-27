@@ -17,6 +17,7 @@ from . import http
 BODY_ID = {"www.ktnews.com": "article-view-content-div"}   # 호스트 → 본문 칸의 id
 SKIP_TAGS = {"script", "style", "figure"}
 SKIP_CLASSES = {"tag-group", "view-copyright", "view-editors"}   # 태그 목록·저작권·기자 소개
+INLINE = {"span", "b", "strong", "i", "em", "u", "a", "font", "sup", "sub", "mark", "small"}   # 낱말·숫자 가운데에 올 수 있어 띄우지 않는다
 ARTICLE_MAX = 12000
 ARTICLE_MIN = 100
 BOTS = (http.UA, "ClaudeBot", "Claude-User", "Claude-SearchBot", "anthropic-ai")   # 하나라도 막혀 있으면 읽지 않는다
@@ -44,7 +45,8 @@ class _Body(HTMLParser):
             self.skip_depth += tag == self.skip
         elif tag in SKIP_TAGS or tag == "div" and SKIP_CLASSES & set((a.get("class") or "").split()):
             self.skip, self.skip_depth = tag, 1
-        self.parts.append(" ")
+        if tag not in INLINE:
+            self.parts.append(" ")
 
     def handle_endtag(self, tag):
         if not self.depth:
@@ -55,7 +57,8 @@ class _Body(HTMLParser):
             self.skip_depth -= 1
             if not self.skip_depth:
                 self.skip = ""
-        self.parts.append(" ")
+        if tag not in INLINE:
+            self.parts.append(" ")
 
     def handle_data(self, data):
         if self.depth and not self.skip:
@@ -64,8 +67,11 @@ class _Body(HTMLParser):
 
 def extract(page: str, id_: str) -> str:
     p = _Body(id_)
-    p.feed(page)
-    p.close()
+    try:
+        p.feed(page)
+        p.close()
+    except (AssertionError, ValueError) as e:       # 이상한 선언(<![foo bar]>)에 html.parser가 내는 오류
+        raise http.FetchError(f"HTML을 읽지 못함: {e}") from e
     text = re.sub(r"\s+", " ", "".join(p.parts)).strip()
     if len(text) < ARTICLE_MIN:
         raise http.FetchError(f"본문 칸이 없거나 너무 짧음({len(text)}자)")

@@ -100,7 +100,7 @@ def test_old_or_undated_articles_dropped(monkeypatch):
     assert sum("news_view" in c for c in calls) == 1                     # 첫 글이 오래됐으면 더 받지 않음
     undated = read("kr_apparel_article.html").replace("datePublished", "dateX")
     monkeypatch.setattr(http, "get_text", fake_web([], article=undated))
-    with pytest.raises(http.FetchError, match="잇달아"):                   # v7 — 3건 잇달아 못 쓰면 매체 오류
+    with pytest.raises(http.FetchError, match="기사를 못 읽음"):            # v7 — 여러 건을 못 쓰면 매체 오류
         krsite.fetch_site(SITE["apparel"], Context(now=NOW))
 
 
@@ -119,7 +119,8 @@ def test_robots_disallowed_paths_not_fetched(monkeypatch):
     """S3 AC① — robots.txt에서 막힌 경로는 읽지 않는다."""
     calls = []
     monkeypatch.setattr(http, "get_text", fake_web(calls, robots="User-agent: *\nDisallow: /news/news_view/\n"))
-    assert krsite.fetch_site(SITE["apparel"], Context(now=NOW)) == []
+    with pytest.raises(http.FetchError, match="기사 주소를 막음"):
+        krsite.fetch_site(SITE["apparel"], Context(now=NOW))
     assert not any("news_view" in c for c in calls)
     monkeypatch.setattr(http, "get_text", fake_web([], robots="User-agent: *\nDisallow: /\n"))
     with pytest.raises(http.FetchError, match="robots"):
