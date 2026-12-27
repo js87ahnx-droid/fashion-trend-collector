@@ -2,279 +2,6 @@
  "schema": 2,
  "items": [
   {
-   "id": "kr-fashionbiz-231994",
-   "title": "[인터뷰] 손석봉 인랩 대표 \"사람과 상생의 가치로 글로벌 제조기업 발돋움\"",
-   "url": "https://fashionbiz.co.kr/article/231994",
-   "source": "krsite",
-   "region": "kr",
-   "outlet": "패션비즈",
-   "cat": "people",
-   "headline": "손석봉 인랩 대표 \"상생 가치로 글로벌 제조기업 될 것\"",
-   "tag": "인터뷰",
-   "detail": {
-    "points": [
-     "인랩은 대학 굿즈·단체복·보호복을 서울 성북구에서 기획부터 출고까지 직접 만들어요.",
-     "다품종 소량생산이 강점이고, 긴급 주문을 하루 이틀 만에 납품한 사례도 있어요.",
-     "2026년 직접 수출을 시작했고, 2027년 1월 인도네시아 법인을 본격 운영해요."
-    ],
-    "so_what": [
-     "소량·단납기 생산을 원하는 브랜드는 국내 소규모 제조사의 자동화·직거래 구조를 협력 모델로 참고할 수 있어요.",
-     "해외에서 한국산 관심은 높아도 주문은 가격과 품질에 달려 있어요. 국내 생산 단가를 어떻게 맞출지가 과제일 수 있어요."
-    ],
-    "extra": "인랩은 2020년 5월 설립됐어요. 2026년 특허 2건을 등록했고, 2026 대한민국 패션대상 패션봉제(제조)산업인상을 받았어요. 기사에 매출 수치는 나오지 않아요.",
-    "figure": {
-     "type": "flow",
-     "title": "인랩의 해외 진출 계획",
-     "steps": [
-      "2026 직접 수출",
-      "현지 대학 계약",
-      "2027.1 인니 법인",
-      "한국·인니 생산 검토"
-     ]
-    },
-    "terms": [
-     {
-      "term": "ERP",
-      "meaning": "주문·생산·정산 등 회사 업무를 한 시스템으로 관리하는 프로그램이에요."
-     },
-     {
-      "term": "OEM",
-      "meaning": "다른 회사 브랜드 제품을 주문받아 대신 만들어 주는 생산 방식이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-20T17:19:48Z",
-   "why": "K-패션을 받치는 국내 제조업체가 어떤 전략을 쓰는지 소싱 담당자가 참고할 만해요.",
-   "pick": 4
-  },
-  {
-   "id": "hypebeast-e38c8a603f",
-   "title": "Palace and Oakley Are Heading Back to the Slopes",
-   "url": "https://hypebeast.com/2026/12/palace-skateboards-oakley-snow-camo-puffer-winter-2026-teaser",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Hypebeast",
-   "cat": "market",
-   "headline": "팰리스×오클리, 카모 푸퍼로 스노 협업 재개 예고",
-   "tag": "협업",
-   "detail": {
-    "points": [
-     "팰리스와 오클리가 다음 협업을 사진 한 장으로 예고했어요.",
-     "티저에는 카모 패턴 푸퍼 재킷과 짝을 이루는 스노 팬츠가 담겼어요.",
-     "출시일과 가격은 12월 20일 티저에서 공개되지 않았어요."
-    ],
-    "so_what": [
-     "스트리트 브랜드와 스포츠 브랜드의 시즌 협업이 이어지고 있어요. 겨울 아우터 기획 때 참고할 수 있어요.",
-     "카모 패턴과 올리브 계열 색 조합이 겨울 아우터 소재로 쓰였어요. 색상 기획의 참고가 될 수 있어요."
-    ],
-    "extra": "두 브랜드는 2024년에 첫 스노보드 컬렉션을 냈어요. 당시에는 낮과 밤의 하늘 그래픽을 푸퍼와 팬츠 통풍구에 넣었어요.",
-    "figure": {
-     "type": "compare",
-     "title": "첫 협업과 이번 티저 비교",
-     "before": "2024년: 낮과 밤 하늘 그래픽을 푸퍼와 팬츠 통풍구에 사용",
-     "after": "이번 티저: 올리브와 러스트·탠·브라운 카모를 푸퍼와 팬츠에 번갈아 사용",
-     "before_label": "2024 첫 컬렉션",
-     "after_label": "이번 티저"
-    },
-    "terms": [
-     {
-      "term": "푸퍼",
-      "meaning": "충전재를 넣어 도톰하게 만든 패딩 재킷이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-20T17:19:48Z",
-   "why": "스트리트 브랜드와 아웃도어 장비 브랜드의 겨울 협업 사례로 볼 만해요.",
-   "pick": 3
-  },
-  {
-   "id": "wwd-4dae744ecf",
-   "title": "Nike’s Classic Air Max 90 Sneaker Is Getting a New Supreme Collaboration",
-   "url": "https://wwd.com/footwear-news/sneaker-news/supreme-nike-air-max-90-release-date-iz5604-001-1239507107/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "WWD",
-   "cat": "market",
-   "headline": "나이키 에어맥스 90, 슈프림과 새 협업 나온다",
-   "tag": "협업",
-   "detail": {
-    "points": [
-     "나이키 에어맥스 90이 슈프림과 새 협업 제품으로 나온다는 소식이에요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-20T17:19:48Z",
-   "why": "대형 스포츠 브랜드와 스트리트 브랜드가 대표 모델로 하는 협업이라 흐름을 볼 만해요.",
-   "brief": true
-  },
-  {
-   "id": "wwd-ca7f7c8342",
-   "title": "Christopher King Creates a Showcase for Ultra Luxury",
-   "url": "https://wwd.com/business-news/retail/christopher-king-townhouse-ultra-luxury-1239502771/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "WWD",
-   "cat": "retail",
-   "headline": "크리스토퍼 킹, 맨해튼 타운하우스에 초고가 쇼룸 열어",
-   "tag": "쇼룸",
-   "detail": {
-    "points": [
-     "크리스토퍼 킹이 초고가 럭셔리를 보여주는 공간을 만들었어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "이탈리아 장인정신, 골동품, 천연 소재에 대한 그의 관심이 맨해튼 타운하우스에서 구현됐어요. 이 공간은 이번 달 문을 열었어요."
-    }
-   },
-   "collected_at": "2026-12-20T17:19:48Z",
-   "why": "집처럼 꾸민 공간에서 장인 제작 상품을 보여주는 초고가 판매 방식을 참고할 수 있어요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-d12700c9c4",
-   "title": "La situation est très préoccupante » : malgré la sécurité renforcée, les clients désertent les boutiques à la veille de Noël",
-   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNdTNvTm1faXh3ajR0TzJrVHlfelR4RGpEZ2lpUWFyUFBOeTdFN0FlbzVwT2k0ejE2cXFCQXI0d3Y1OHE2djB0SmcydWlxMkRkZy0xWE5vaGJpdkVkYXAzazBualFMOHhKOXhNYURXV3NQMnJJV2p6U3ltUVRnNUZfcU1RcVV6eUZ2TlJDUGFiQTZ6Z29id0ZLYnNYVW5PSWNCSURCaDJ4NjVqblZwYWFMU3JWd0paR25NZUlaV0x1MFdGTmItY010ZldUZ3Rrd3MzRUYzSnZNeVBmVHEyR1Y3N3Bfa2tTYlRkOHpJeXV0enV3OFVtSXZkdFYycXFIM0V5QXN1c3BRUFR4VzkyMklDQm8tQVZidjBa?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "Les Echos (FR)",
-   "cat": "retail",
-   "headline": "성탄 앞두고 보안 강화에도 매장 손님 발길 줄어",
-   "tag": "매장",
-   "detail": {
-    "points": [
-     "Les Echos는 보안을 강화했는데도 크리스마스 직전 고객들이 매장을 찾지 않고 있고 상황이 매우 우려스럽다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-20T17:19:48Z",
-   "why": "연말 대목에도 오프라인 매장 손님이 줄고 있다는 해외 현장 분위기를 볼 수 있어요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-1aa750e55b",
-   "title": "도프제이슨, 가죽 전문성 기반 객단가 높이기",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KdHlmOFBOV3hDLWthbEx2WTEyZ21xTXoxS09CeTM3Y1lMaDhaaUViejJ3VEdDRklzdWlSZ0FMVWttZ1pobHBVU0ZrU2RSOGJQTzZCUDhwV2xlOHRYM1IwbUJMZ2tlWHVIMDF6RWxOeUxKSEo3LWc?oc=5",
-   "source": "gnews",
-   "region": "kr",
-   "outlet": "어패럴뉴스",
-   "cat": "brand",
-   "headline": "도프제이슨, 가죽 전문성 앞세워 객단가 높인다",
-   "tag": "전략",
-   "detail": {
-    "points": [
-     "어패럴뉴스는 도프제이슨이 가죽 전문성을 바탕으로 객단가를 높이려 한다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-20T17:19:48Z",
-   "why": "전문 소재 경쟁력을 살려 객단가를 올리려는 국내 브랜드 전략을 참고할 수 있어요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-0911109c7c",
-   "title": "올해 핸드백 리세일 가치 유지율 1위는 '고야드'",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xOGVCaUlycGJ5OEN3bG41ZEVRaXdYU1FrYVplR2NLU3FuMUJPOVlhVVEyMlFLYUxpbktWcWF5RjZldVphY1JXR2kwZjdKcUNPX21SQUIzWDhacHlEc2haM1FMUHdxSkhNc0d5SHVGMmJFTmh6RVE?oc=5",
-   "source": "gnews",
-   "region": "kr",
-   "outlet": "어패럴뉴스",
-   "cat": "market",
-   "headline": "올해 핸드백 리세일 가치 유지율 1위는 고야드",
-   "tag": "리세일",
-   "detail": {
-    "points": [
-     "어패럴뉴스는 올해 핸드백 리세일 가치 유지율 1위가 고야드라고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-20T17:19:48Z",
-   "why": "중고 시장에서 어떤 브랜드의 가치가 유지되는지는 잡화 기획에 참고가 돼요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-28bceaf7b7",
-   "title": "엘칸토의 프리미엄 스니커즈 '딥' 유통망 확대",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yTENPYWtJRGR4bE5ZVzczR2ZnZkRjdnU2SmtxUU95eEZEcEJwR0J2MllHQUthaGVGMGU5SzU2aENiNVB0LXB0MUh0eFNERFVzdXB6YlUzMWU5bnRaZEJ3emYzLTlGNFhPQ19VMFpYZmFDbEtENHc?oc=5",
-   "source": "gnews",
-   "region": "kr",
-   "outlet": "어패럴뉴스",
-   "cat": "retail",
-   "headline": "엘칸토 프리미엄 스니커즈 '딥', 유통망 넓힌다",
-   "tag": "유통",
-   "detail": {
-    "points": [
-     "어패럴뉴스는 엘칸토가 프리미엄 스니커즈 '딥'의 유통망을 확대한다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-20T17:19:48Z",
-   "why": "국내 제화 브랜드가 프리미엄 스니커즈 판매 채널을 어떻게 넓히는지 볼 수 있어요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-e56f53b559",
-   "title": "네이버, 물류 인프라에 1조 투자",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mbmV5cUg3UnpYRExucDRCWWtVaFBDOTNmeXFDOFJIR1RZX3M2RWprUGpYMXRIb2FDUkoxZ0c0VXVBN3gtUVJCR3g0UEg5N2xLa3BhMmJmdUFuelRtT18wNVhOU0M2X0lUN0NCUnJvVHZfZDF3akE?oc=5",
-   "source": "gnews",
-   "region": "kr",
-   "outlet": "어패럴뉴스",
-   "cat": "retail",
-   "headline": "네이버, 물류 인프라에 1조 투자",
-   "tag": "물류",
-   "detail": {
-    "points": [
-     "어패럴뉴스는 네이버가 물류 인프라에 1조를 투자한다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-20T17:19:48Z",
-   "why": "네이버에 입점한 패션 브랜드의 배송 경쟁력과 판매 채널 전략에 영향을 줄 수 있어요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-296fa567db",
-   "title": "에이피알 '메디큐브', 약국 유통 확대",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kQkRBLVV6ODUwTjlybmloR3lONUR2bWI4Z0QxeFdSZVhEOEo2V2Q1YVpWcllHWklmbWc0c1UzeTROOFNvazRWTl9uVHVBWGFOb3FFVXM0a3YtbGlwakd4U2ZNSmNEMTZzZURMWUZBWjg5RHBvOGc?oc=5",
-   "source": "gnews",
-   "region": "kr",
-   "outlet": "어패럴뉴스",
-   "cat": "retail",
-   "headline": "에이피알 메디큐브, 약국 유통 확대",
-   "tag": "유통",
-   "detail": {
-    "points": [
-     "어패럴뉴스는 에이피알의 '메디큐브'가 약국 유통을 확대한다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-20T17:19:48Z",
-   "why": "뷰티 브랜드가 약국이라는 새 판매 채널로 넓혀 가는 흐름을 볼 수 있어요.",
-   "brief": true
-  },
-  {
    "id": "fashionunited_it-e499523560",
    "title": "Inditex supera LVMH per valore di mercato con metà dei ricavi",
    "url": "https://fashionunited.it/news/business/inditex-supera-lvmh-per-valore-di-mercato-con-la-meta-del-fatturato/2026122032599",
@@ -6226,6 +5953,255 @@
    },
    "collected_at": "2026-12-27T13:12:35Z",
    "why": "합성 다이아몬드가 늘면서 주얼리 가격과 소싱 구조가 흔들리고 있어요.",
+   "brief": true
+  },
+  {
+   "id": "kr-fashionbiz-232115",
+   "title": "[월요기획] K2그룹ㆍF&Fㆍ이랜드 등 '사고 팔고 합치고' M&A 러시",
+   "url": "https://fashionbiz.co.kr/article/232115",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션비즈",
+   "cat": "brand",
+   "headline": "2026년 패션 M&A, 확장·선택과 집중·재조립",
+   "tag": "M&A",
+   "detail": {
+    "points": [
+     "K2그룹은 네파를, 배럴은 컴포트랩(592억원)을, ABC마트코리아는 폴더를 가져왔어요.",
+     "F&F는 디스커버리익스페디션 상표권을 8000만달러에 사 로열티 부담을 덜었어요.",
+     "이랜드는 폴더를, 신세계인터내셔날은 '자주'를 넘기고 주력 사업에 집중했어요."
+    ],
+    "so_what": [
+     "라이선스로 키운 브랜드는 본사 직진출 위험이 있어요. F&F처럼 상표권을 직접 확보하는 흐름이 더 늘 수 있어요.",
+     "내수 정체와 비용 부담으로 새 브랜드를 키우기보다 검증된 브랜드를 사 오는 선택이 늘 수 있어요.",
+     "사모펀드가 인수한 브랜드는 단기 현금흐름에 치우치면 브랜드 투자가 줄 수 있다고 기사는 경고해요."
+    ],
+    "extra": "기사는 2025년이 '정리'의 해였다면 2026년은 '재조립'의 해라고 봐요. 마뗑킴이 모회사 하고하우스를 흡수한 역합병, 무신사의 무신사트레이딩 합병, 베인캐피탈의 에코마케팅(안다르) 인수도 이 흐름에 있어요. 사모펀드가 투자금을 회수하는 엑시트 매물도 늘었어요.",
+    "figure": null,
+    "terms": [
+     {
+      "term": "역합병",
+      "meaning": "자회사나 규모가 작은 쪽이 모회사를 흡수해 존속하는 합병 방식이에요."
+     },
+     {
+      "term": "사모펀드",
+      "meaning": "투자자를 모아 기업을 사들이고, 가치를 키운 뒤 되파는 펀드예요."
+     },
+     {
+      "term": "엑시트",
+      "meaning": "투자한 회사의 지분을 팔아 투자금을 회수하는 일이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-27T18:52:10Z",
+   "why": "국내 주요 기업이 브랜드를 사고팔고 합친 흐름을 보면 내년 포트폴리오 전략을 가늠할 수 있어요",
+   "pick": 7
+  },
+  {
+   "id": "kr-fashionbiz-232100",
+   "title": "헌터키즈, 어떤 날씨에도 아이는 자유롭게··· 내년 1월 21일 론칭",
+   "url": "https://fashionbiz.co.kr/article/232100",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션비즈",
+   "cat": "brand",
+   "headline": "헌터키즈코리아, 키즈 브랜드 '헌터키즈' 1월 21일 론칭",
+   "tag": "론칭",
+   "detail": {
+    "points": [
+     "헌터키즈코리아(대표 류선아)가 2027년 1월 21일 '헌터키즈'를 론칭해요.",
+     "3~10세 대상 데일리 플레이웨어로, 27 S/S 63개 스타일을 선보여요.",
+     "무신사키즈·29CM키즈·자사몰에서 팔고, 의류는 5만 9,000~19만 9,000원이에요."
+    ],
+    "so_what": [
+     "레인부츠 헤리티지에 아웃도어급 기능성을 더한 키즈 브랜드가 들어와, 기능성 아동복 경쟁이 더 세질 수 있어요.",
+     "온라인에 익숙한 30대 중반~40대 부모와 선물 수요를 겨냥해, 무신사키즈·29CM키즈 같은 온라인 키즈 채널 경쟁도 커질 수 있어요."
+    ],
+    "extra": "헌터는 1856년 스코틀랜드 에든버러에서 시작한 영국 브랜드로, 1956년 '오리지널 그린 웰링턴 부츠'를 내놓았어요. 헌터키즈는 1~4월 론칭 캠페인과 봄 장마 프로모션, 6~8월 라이브커머스, 8월 말 27 F/W 공개를 계획하고 있어요.",
+    "figure": {
+     "type": "flow",
+     "title": "헌터키즈 2027년 일정",
+     "steps": [
+      "1/21 론칭",
+      "1~4월 캠페인",
+      "6~8월 라이브",
+      "8월 말 F/W 공개"
+     ]
+    },
+    "terms": [
+     {
+      "term": "S/S",
+      "meaning": "봄·여름 시즌 상품을 뜻해요. F/W는 가을·겨울 시즌이에요."
+     },
+     {
+      "term": "미니미 룩",
+      "meaning": "부모와 아이가 비슷하게 맞춰 입는 스타일이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-27T18:52:10Z",
+   "why": "레인부츠로 유명한 브랜드가 국내 키즈 시장에 들어와 아동복 경쟁 구도를 볼 만해요",
+   "pick": 4
+  },
+  {
+   "id": "gnews-44e43d4c2b",
+   "title": "Cadeaux de Noël : la revente démarre, sur fond de pouvoir d'achat en berne",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ1M2OFFlVHl2cWRVYVVOQ1N5b2JZdEdnY0ZmUEVHQzdfa19hZ2w4anhna1JvNUp6MlNjbjlpaUVuRVpXeldqVWw3b2lyc29kbTFjUGlGYjI3aTB6b1ZoY3VuVDVmaTVyT0prNkl5dTNhYmgwTy1wNTNVd0p2cFFIQ05HY084TGE3bmduZ2dFX1dEMUpocHUwRGt3Rk5CY0FTRnl0SmY5Z2VpTlI3RHJPaUVzdjZvYmhkbzJn?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (FR)",
+   "cat": "market",
+   "headline": "佛, 성탄 선물 되팔기 시작…구매력 약화 속",
+   "tag": "리세일",
+   "detail": {
+    "points": [
+     "FashionNetwork 프랑스판은 구매력이 약해진 상황에서 크리스마스 선물 되팔기가 시작됐다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-27T18:52:10Z",
+   "why": "구매력이 약해지면서 중고 재판매가 늘어나는 소비 흐름을 확인할 수 있어요",
+   "brief": true
+  },
+  {
+   "id": "gnews-05e946bba9",
+   "title": "대구시, '패션 제조 소싱 플랫폼(FAMP)' 서비스 개시",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fUUpKZ0ljbUN1N29XMm5jLVJtRXhlZEw4VjI4NC1zS3ZwREltbk1GLXBBUUQzQjdfb3loY1pDOU8xeUJzMzB6NENpMnVLQnFKTFZxcXZscjgwQXNHNWFwQ0hKdmN5SGZlci1KVTFBcllYLWNMZkE?oc=5",
+   "source": "gnews",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "material",
+   "headline": "대구시, 패션 제조 소싱 플랫폼 'FAMP' 서비스 시작",
+   "tag": "소싱",
+   "detail": {
+    "points": [
+     "어패럴뉴스는 대구시가 패션 제조 소싱 플랫폼 'FAMP'의 서비스를 시작했다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-27T18:52:10Z",
+   "why": "국내 생산처를 찾는 브랜드가 새로운 소싱 창구로 쓸 수 있는지 살펴볼 만해요",
+   "brief": true
+  },
+  {
+   "id": "gnews-b7f737c414",
+   "title": "'올다무' 가는 곳에 매장 낸다…가두점 출점 공식 바뀔까",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDUU5ocTc2aWh5dW1haFE5ZGJyZndzN0VaRS1uUF81T1VRVHg1Vk1uQ0V4aHBfRk1aNzI4OWNUZ1hnUmphMmhfNUs5Ri15R09rU3dNQUFMT25sblU0c3luSkdrUERHNmM5WUlvZDVjeWJwN0l3V2c?oc=5",
+   "source": "gnews",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "retail",
+   "headline": "'올다무' 가는 곳에 매장…가두점 출점 공식 바뀌나",
+   "tag": "출점",
+   "detail": {
+    "points": [
+     "어패럴뉴스는 '올다무'가 들어가는 곳에 매장을 내는 흐름이 나타나 가두점 출점 공식이 바뀔지 주목된다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-27T18:52:10Z",
+   "why": "올리브영·다이소·무신사 주변으로 상권이 바뀌고 있어 가두점 출점 전략에 참고가 돼요",
+   "brief": true
+  },
+  {
+   "id": "gnews-25dc001f32",
+   "title": "바래온, 해외 직진출에 브랜드 다각화…보폭 넓힌다",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE13VlV5MDFuTU5hSDRHSkdUUkktWUMtbFRycmYtZ2JKRzhySnR3VjNsWmd5a212UEpoRTBVRnVRNG91a3pfLWJ5VGJqRFZDTVUzTThmQl9TNldmMDJVWVlkUkJLb1BVck5kcjNGU01Wbng0MTJFOGc?oc=5",
+   "source": "gnews",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "brand",
+   "headline": "바래온, 해외 직진출·브랜드 다각화로 사업 확대",
+   "tag": "사업전략",
+   "detail": {
+    "points": [
+     "어패럴뉴스는 바래온이 해외 직진출과 브랜드 다각화로 사업 보폭을 넓힌다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-27T18:52:10Z",
+   "why": "중견 브랜드가 해외에 직접 진출하고 브랜드를 늘리는 방식을 참고할 만해요",
+   "brief": true
+  },
+  {
+   "id": "gnews-0b606bba22",
+   "title": "삼성패션, 'AI 대전환' 속도 낸다",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHTTczTERnaHd5LW5VVkVVTjhFM1VjY1pDdGRvelIzSUV3aGJDWEJhbTJHNHN0VnowcEZoZ19fZ3dkWjJGSlBVMng4dUNVNEZMNUlfYU95SDFmczJzZ1VVdkc3bWtTcEpOMWxlbUttSFYzemlWS1E?oc=5",
+   "source": "gnews",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "brand",
+   "headline": "삼성패션, 'AI 대전환'에 속도 낸다",
+   "tag": "AI",
+   "detail": {
+    "points": [
+     "어패럴뉴스는 삼성패션이 'AI 대전환'에 속도를 낸다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-27T18:52:10Z",
+   "why": "국내 대형 패션사의 AI 도입 방향은 업계 전반의 디지털 전환 기준이 될 수 있어요",
+   "brief": true
+  },
+  {
+   "id": "gnews-43a9a75c42",
+   "title": "마리끌레르, 상품 경쟁력 강화…내년 30% 신장 목표",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uMUg0a2ZIUEJpbl9WV3NNaDdrT1g3OUhoMzFiVlo3clU2RjFiNG5HWGxNUWExTjlQakJiLVlZOFItMkVJNWU0a1FHYnVFbXk4S1I0OWc2OFc5UFhRMjgwZzhxcjVXUlo3SDYxSC12cHhsRXVwSXc?oc=5",
+   "source": "gnews",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "brand",
+   "headline": "마리끌레르, 상품 경쟁력 높여 내년 30% 성장 목표",
+   "tag": "사업전략",
+   "detail": {
+    "points": [
+     "어패럴뉴스는 마리끌레르가 상품 경쟁력을 강화해 내년 30% 신장을 목표로 한다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-27T18:52:10Z",
+   "why": "라이선스 브랜드가 상품력을 키워 성장 목표를 세운 전략을 참고할 만해요",
+   "brief": true
+  },
+  {
+   "id": "gnews-4321fb2e55",
+   "title": "파렌, 2년 만에 매장 38개 구축",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5JelJ5QVBMLWRuc0FFaVc1MmcwNjgtY2lHeTNZbzhTcTQ3VHJ5LVdtQ0MtWjk4dDZmUWdrc0hjdlVOMWlhNTFBMmJwZE5VeDJkUmdfWUVfVFhvcy1xWUZkUWk0NDVBV2pnOEFmaU1FU2ZWN1RreGc?oc=5",
+   "source": "gnews",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "retail",
+   "headline": "파렌, 2년 만에 매장 38개 구축",
+   "tag": "유통망",
+   "detail": {
+    "points": [
+     "어패럴뉴스는 파렌이 2년 만에 매장 38개를 구축했다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-27T18:52:10Z",
+   "why": "신생 브랜드가 짧은 기간에 오프라인 유통망을 넓힌 사례로 볼 만해요",
    "brief": true
   }
  ]
