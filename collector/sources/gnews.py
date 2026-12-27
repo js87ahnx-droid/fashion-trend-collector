@@ -1,9 +1,10 @@
 """구글 뉴스 RSS 검색으로 새 글만 찾는 매체 — 자체 RSS가 막혔거나 수집기를 막은 곳.
 
 - BoF: RSS 403, robots.txt가 다수 수집기를 막고 AI 학습 거부, 유료 기사
-- FashionNetwork 프랑스·이탈리아: RSS 403, robots.txt가 Claude 수집기 일부를 막음 (2026-11-14 확인)
+- FashionNetwork 프랑스·이탈리아: 서버가 자동 접속을 Cloudflare 확인 화면(403)으로 막는다 — 우리 수집기도 WebFetch도 안 열림.
+  robots.txt는 Claude-User·Claude-SearchBot을 허용하고 ClaudeBot·anthropic-ai를 막는다 (2026-12-28 확인). 우회하지 않는다
 - Les Echos(럭셔리): RSS 403, 유료 기사
-- 어패럴뉴스: 해외 IP 접속을 막아 GitHub 서버에서 열리지 않음(2026-11-14 진단) — region="kr"
+- 어패럴뉴스: 직접 읽는다(krsite.py). 그 회차에 접속이 막혔을 때만 여기서 제목을 받는다 — region="kr"
 (Vogue Business는 구글 뉴스 결과에 제목이 비어 와서 쓰지 않고, Vogue RSS의 Business 분류로 받는다 — feeds.py)
 
 기사 페이지와 구글 링크는 열지 않는다. 제목·매체·날짜만 쓰는 brief 글이다. 링크는 구글 뉴스 주소 그대로.
@@ -38,7 +39,7 @@ QUERIES: tuple[Query, ...] = (
     Query("site:fr.fashionnetwork.com when:2d", "FashionNetwork (FR)", "fr", "FR", 4),
     Query("site:lesechos.fr luxe when:2d", "Les Echos (FR)", "fr", "FR", 3),
     Query("site:it.fashionnetwork.com when:2d", "FashionNetwork (IT)", "it", "IT", 4),
-    # 어패럴뉴스는 해외 IP(GitHub 서버) 접속을 막아 직접 읽을 수 없다(2026-11-14 진단) → 구글 뉴스로 제목만.
+    # 직접 읽기(krsite)가 실패한 회차의 예비 — ctx.notes["direct_ok"]에 있으면 묻지 않는다.
     Query("site:apparelnews.co.kr when:2d", "어패럴뉴스", "ko", "KR", 6, "kr"),
 )
 
@@ -90,7 +91,8 @@ def fetch_query(query: Query, ctx: Context) -> list[dict]:
 def fetch(ctx: Context) -> list[dict]:
     out, errors = [], []
     outlets = ctx.notes.setdefault("outlets", {}).setdefault("gnews", {})
-    for query in QUERIES:
+    queries = [q for q in QUERIES if q.outlet not in ctx.notes.get("direct_ok", ())]
+    for query in queries:
         try:
             got = fetch_query(query, ctx)
             out += got
@@ -98,7 +100,7 @@ def fetch(ctx: Context) -> list[dict]:
         except Exception as e:
             errors.append(f"{query.outlet}: {e}")
             outlets[query.outlet] = {"fetched": 0, "error": f"{type(e).__name__}: {e}"[:200]}
-    if errors and len(errors) == len(QUERIES):
+    if errors and len(errors) == len(queries):
         raise http.FetchError("; ".join(errors))
     ctx.notes["gnews"] = errors
     return out

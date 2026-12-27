@@ -12,8 +12,8 @@ from collector.sources.base import Context
 
 FX = Path(__file__).parent / "fixtures"
 NOW = datetime(2026, 11, 13, 1, 0, tzinfo=timezone.utc)
-SITE = {s.key: s for s in krsite.SITES + (krsite.APPAREL,)}
-ALL_SITES = krsite.SITES + (krsite.APPAREL,)   # 국내에서 돌릴 때 — 예약 실행 목록엔 어패럴뉴스가 없다
+SITE = {s.key: s for s in krsite.SITES}
+ALL_SITES = krsite.SITES
 
 
 def read(name):
@@ -100,7 +100,8 @@ def test_old_or_undated_articles_dropped(monkeypatch):
     assert sum("news_view" in c for c in calls) == 1                     # 첫 글이 오래됐으면 더 받지 않음
     undated = read("kr_apparel_article.html").replace("datePublished", "dateX")
     monkeypatch.setattr(http, "get_text", fake_web([], article=undated))
-    assert krsite.fetch_site(SITE["apparel"], Context(now=NOW)) == []
+    with pytest.raises(http.FetchError, match="잇달아"):                   # v7 — 3건 잇달아 못 쓰면 매체 오류
+        krsite.fetch_site(SITE["apparel"], Context(now=NOW))
 
 
 def test_fashionbiz_uses_sitemap_date_and_skips_old_without_fetching(monkeypatch):
@@ -245,7 +246,7 @@ def test_eu_queries_language_outlet_and_title_tail(monkeypatch):
 
 
 def test_apparelnews_via_google_news_is_korean_brief(monkeypatch):
-    """어패럴뉴스는 해외 IP를 막아 구글 뉴스(한국어판)로 제목만 — 국내(kr)·원문 미확인, 꼬리 ' - 어패럴뉴스' 뗌."""
+    """어패럴뉴스 직접 읽기가 막힌 회차의 예비 — 구글 뉴스(한국어판)로 제목만 — 국내(kr)·원문 미확인, 꼬리 ' - 어패럴뉴스' 뗌."""
     calls = []
     q = next(q for q in gnews.QUERIES if q.outlet == "어패럴뉴스")
     monkeypatch.setattr(http, "get_text", lambda url, **kw: calls.append(url) or read("gnews_apparel.xml"))
@@ -253,7 +254,7 @@ def test_apparelnews_via_google_news_is_korean_brief(monkeypatch):
     assert "hl=ko&gl=KR&ceid=KR:ko" in calls[0] and "site:apparelnews.co.kr" in unquote(calls[0])
     assert got and all(r["region"] == "kr" and r["brief"] is True and r["outlet"] == "어패럴뉴스" for r in got)
     assert not any(r["title"].endswith("어패럴뉴스") for r in got)
-    assert krsite.APPAREL not in krsite.SITES                                   # 예약 실행에선 직접 읽지 않음
+    assert krsite.APPAREL in krsite.SITES                                       # 평소엔 직접 읽는다(v7)
 
 
 # --- v2 E2: 아이즈매거진(뉴스 사이트맵, 스타일 필터) ---

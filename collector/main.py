@@ -33,7 +33,7 @@ def pick_for_detail(labeled: list[dict], n: int) -> list[dict]:
     take_b = min(BRIEF_SLOTS, len(briefs), max(0, n - (DETAIL_PER_RUN - BRIEF_SLOTS)))
     take_n = min(n - take_b, len(normal))
     take_b = min(len(briefs), n - take_n)
-    # brief 자리의 절반(올림)까지는 국내 글(어패럴뉴스 등)에 먼저 — 해외 brief 매체가 많아 국내 소식이 밀리지 않게
+    # brief 자리의 절반(올림)까지는 국내 글(보그코리아·W코리아, 접속이 막힌 회차의 어패럴뉴스)에 먼저 — 해외 brief 매체가 많아 국내 소식이 밀리지 않게
     # (2026-11-14 사용자 결정 "2자리 중 1자리"를 12-09 4자리로 늘리며 같은 비율로). 해외가 모자라면 남은 국내로 채운다.
     kr = [c for c in briefs if c.get("region") == "kr"]
     gl = [c for c in briefs if c.get("region") != "kr"]

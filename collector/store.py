@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import re
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -136,16 +137,27 @@ def valid_item(item: dict) -> bool:
             and item["region"] in REGIONS)
 
 
+def _same_story_key(it: dict) -> tuple[str, str]:
+    return it.get("outlet") or "", re.sub(r"[\W_]+", "", it.get("title") or "").lower()
+
+
 def dedupe_candidates(candidates: list[dict], existing: list[dict]) -> list[dict]:
-    """기존 id는 건너뛰고, 같은 URL은 점수 높은 쪽 하나만 남긴다 (기존 글에 같은 URL이 있으면 버림)."""
+    """기존 id는 건너뛰고, 같은 URL은 점수 높은 쪽 하나만 남긴다 (기존 글에 같은 URL이 있으면 버림).
+    매체·제목이 같은데 source만 다른 글(어패럴뉴스 직접 읽기 ↔ 구글 뉴스)도 같은 기사로 보고 버린다.
+    저장된 쪽이 brief이고 후보가 원문을 읽을 글이면 남긴다 — 분류가 대체로 표시할 수 있게."""
     seen_ids = {it["id"] for it in existing}
     seen_urls = {normalize_url(it["url"]) for it in existing}
+    stories: dict[tuple, list[dict]] = {}
+    for it in existing:
+        stories.setdefault(_same_story_key(it), []).append(it)
     best: dict[str, dict] = {}
     for c in candidates:
         if c["id"] in seen_ids:
             continue
         key = normalize_url(c["url"])
         if key in seen_urls:
+            continue
+        if any(it["source"] != c["source"] and (c.get("brief") or not it.get("brief")) for it in stories.get(_same_story_key(c), [])):
             continue
         cur = best.get(key)
         if cur is None or (c.get("score") or 0) > (cur.get("score") or 0):

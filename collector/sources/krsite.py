@@ -1,7 +1,7 @@
 """국내 패션 산업지(RSS 없음) — 첫 화면·뉴스 사이트맵에서 기사 주소를 얻고, 기사 페이지의 메타(제목·설명·게시일)만 읽는다.
 
 - 어패럴뉴스: 첫 화면의 /news/news_view/?idx= 링크, 게시일은 기사 페이지 JSON-LD datePublished
-  (해외 IP를 막아 GitHub 예약 실행에선 쓰지 않음 — APPAREL 참고)
+  (11-14엔 GitHub 서버 접속이 막혔지만 12-28 7대 모두 열림. 다시 막힌 회차엔 gnews.py가 구글 뉴스 제목으로 대신함)
 - 패션엔: 첫 화면의 /board/read_new.php?table=&number= 링크, 게시일은 DC.date.issued 메타(날짜만)
 - 패션비즈: 첫 화면이 자바스크립트로 그려져 링크가 없음 → robots.txt가 알려 주는 뉴스 사이트맵(server-sitemap.xml)
 - 아이즈매거진(v2, 2026-11-15): 뉴스 사이트맵(sitemap-news.xml.gz, 최근 이틀치)에 주소·제목·게시 시각이 다 있다.
@@ -24,6 +24,7 @@ from .feeds import style_keep
 KST = timezone(timedelta(hours=9))
 MAX_AGE = timedelta(hours=48)
 PER_SITE = 6
+BAD_LIMIT = 3      # 첫 화면 방식에서 못 쓴 기사(받기 실패·제목이나 게시일 없음)가 이만큼이면 그 매체는 그만 연다
 
 
 @dataclass(frozen=True)
@@ -111,8 +112,7 @@ def _date_listed(page: str, listed: dict) -> datetime | None:
     return _date(listed.get("date"))
 
 
-# 어패럴뉴스는 해외 IP 접속을 받지 않는다(2026-11-14 GitHub 서버(미국)에서 연결 시간 초과, 국내 PC에선 열림).
-# 그래서 예약 실행 목록(SITES)에서는 빼고 구글 뉴스로 제목만 받는다(gnews.py). 국내에서 돌릴 때를 위해 정의는 남긴다.
+# 2026-11-14엔 GitHub 서버에서 연결 시간 초과였으나 2026-12-28 서버 7대에서 모두 열려 직접 읽기로 되돌림(사용자 결정).
 APPAREL = Site("apparel", "어패럴뉴스", "https://www.apparelnews.co.kr", "https://www.apparelnews.co.kr/",
                _apparel_links, _date_jsonld)
 
@@ -121,6 +121,7 @@ EYESMAG = Site("eyesmag", "아이즈매거진", "https://www.eyesmag.com", "http
                kind="news_sitemap", style=True)
 
 SITES: tuple[Site, ...] = (
+    APPAREL,
     Site("fashionn", "패션엔", "https://www.fashionn.com", "https://www.fashionn.com/", _fashionn_links, _date_dc),
     Site("fashionbiz", "패션비즈", "https://fashionbiz.co.kr", "https://fashionbiz.co.kr/server-sitemap.xml",
          _fashionbiz_links, _date_listed),
@@ -161,7 +162,7 @@ def robots_for(site: Site) -> urllib.robotparser.RobotFileParser:
     """robots.txt가 없으면(404) 막힌 곳 없음. 그 밖의 이유로 못 받으면(403·5xx·시간 초과) 보수적으로 그 회차는 읽지 않는다."""
     rp = urllib.robotparser.RobotFileParser()
     try:
-        rp.parse(http.get_text(f"{site.base}/robots.txt", timeout=15).splitlines())
+        rp.parse(http.robots_lines(http.get_text(f"{site.base}/robots.txt", timeout=15)))
     except http.FetchError as e:
         if "HTTP 404" not in str(e):
             raise http.FetchError(f"robots.txt를 못 받아 건너뜀: {e}") from e
@@ -203,9 +204,12 @@ def fetch_site(site: Site, ctx: Context) -> list[dict]:
     if site.kind == "news_sitemap":
         return fetch_news_sitemap(site, ctx, rp, doc)
     listed_dates = _fashionbiz_sitemap_dates(doc) if site.key == "fashionbiz" else {}
-    out = []
-    for num, url in site.links(doc):
-        if len(out) >= PER_SITE:
+    links = site.links(doc)
+    if not links and site.list_url == site.base + "/":      # 첫 화면에 기사가 없을 리 없다 — 차단 안내나 구조 변경
+        raise http.FetchError("첫 화면에서 기사 링크를 찾지 못함(차단 페이지이거나 구조가 바뀜)")
+    out, bad = [], 0
+    for num, url in links:
+        if len(out) >= PER_SITE or bad >= BAD_LIMIT:
             break
         id_ = f"kr-{site.key}-{num}"
         if id_ in ctx.known_ids or not rp.can_fetch(http.UA, url):
@@ -215,7 +219,8 @@ def fetch_site(site: Site, ctx: Context) -> list[dict]:
             break                           # 번호 순(최신 먼저)이라 뒤는 더 오래됨
         try:
             page = http.get_text(url, timeout=25)
-        except http.FetchError as e:        # 기사 하나(삭제·시간 초과)가 매체 전체를 날리지 않게
+        except Exception as e:              # 기사 하나(삭제·시간 초과)가 매체 전체를 날리지 않게
+            bad += not str(e).startswith(("HTTP 404", "HTTP 410"))      # 지워진 글은 접속 문제가 아니다
             ctx.notes.setdefault("krsite_articles", []).append(f"{site.key} {num}: {e}"[:150])
             continue
         pub = site.date(page, {"date": listed_dates.get(num)})
@@ -223,9 +228,13 @@ def fetch_site(site: Site, ctx: Context) -> list[dict]:
         if pub and ctx.now - pub > MAX_AGE:
             break
         if not pub or not title:
+            bad += 1
+            ctx.notes.setdefault("krsite_articles", []).append(f"{site.key} {num}: 제목·게시일을 못 찾음")
             continue                        # 게시일·제목을 못 찾은 글은 버림
         out.append(raw(id=id_, title=title, url=url, source="krsite", region="kr", outlet=site.outlet,
                        excerpt=meta(page, "og:description"), published_at=pub.isoformat()))
+    if not out and bad >= BAD_LIMIT:
+        raise http.FetchError(f"기사 {bad}건을 잇달아 못 읽음(접속이 막혔거나 구조가 바뀜)")
     return out
 
 
@@ -238,6 +247,7 @@ def fetch(ctx: Context) -> list[dict]:
             got = fetch_site(site, ctx)
             out += got
             outlets[site.outlet] = {"fetched": len(got)}
+            ctx.notes.setdefault("direct_ok", set()).add(site.outlet)     # gnews.py가 이 매체의 질의를 건너뛴다
             if site.style:              # 스타일 매체만 "N건 중 M건" (패션엔·패션비즈는 그대로)
                 outlets[site.outlet]["before_filter"] = ctx.notes.get("krsite_before_filter", {}).pop(site.outlet, 0)
         except Exception as e:
