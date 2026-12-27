@@ -2,55 +2,6 @@
  "schema": 2,
  "items": [
   {
-   "id": "wwd-14e04cee5d",
-   "title": "Debi Mazar Fronts Taller Marmo’s Holiday Campaign",
-   "url": "https://wwd.com/fashion-news/fashion-scoops/debi-mazar-taller-marmos-holiday-pre-spring-campaign-1239505694/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "WWD",
-   "cat": "market",
-   "headline": "탈레르 마르모, 배우 데비 마자르 앞세워 2027 프리스프링 캠페인",
-   "tag": "캠페인",
-   "detail": {
-    "points": [
-     "탈레르 마르모가 배우 데비 마자르를 모델로 내세운 홀리데이 캠페인을 공개했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "배우 데비 마자르가 화려하고 축제 분위기를 내세우는 탈레르 마르모의 2027 프리스프링 캠페인에 등장해요."
-    }
-   },
-   "collected_at": "2026-12-20T04:56:53Z",
-   "why": "중소 럭셔리 브랜드가 중견 배우를 모델로 쓰는 사례로, 연말 시즌 모델 발탁 전략을 짤 때 참고할 만해요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-c67576cb94",
-   "title": "인터파크, 3분기 매출 8,021억∙∙∙영업적자폭 감소",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WVVE4czRnR0t6TDZMSmtnaEk4SlJ6Q0JsTlFqVFk0alNBLWg2TkJncktqbzM3V29zbThPOWt6VWoyRjEySmNYNGpDM0xUcHFNamxjR2ZjU2R2WVJkSkN2T1FybXFBd3c0UG9iNG9fTUVISVpXeUE?oc=5",
-   "source": "gnews",
-   "region": "kr",
-   "outlet": "어패럴뉴스",
-   "cat": "brand",
-   "headline": "인터파크, 3분기 매출 8,021억…영업적자 폭 줄여",
-   "tag": "실적",
-   "detail": {
-    "points": [
-     "어패럴뉴스는 인터파크가 3분기 매출 8,021억을 냈고 영업적자 폭이 줄었다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-20T04:56:53Z",
-   "why": "커머스 플랫폼의 수익성 흐름을 보여 줘서 온라인 유통 채널 전략을 짤 때 참고할 수 있어요.",
-   "brief": true
-  },
-  {
    "id": "hypebeast-ad27b79b3e",
    "title": "Gallery HBX Puts Archival Raf Simons and Maison Martin Margiela Side by Side in Hong Kong",
    "url": "https://hypebeast.com/2026/12/gallery-hbx-belowground-hong-kong-raf-simons-maison-martin-margiela-archive",
@@ -6224,6 +6175,69 @@
    "collected_at": "2026-12-26T18:51:19Z",
    "why": "국내 디자이너 브랜드가 성수·한남 밖 종로에 플래그십을 낸 사례라 상권 선택을 참고할 만해요.",
    "brief": true
+  },
+  {
+   "id": "wwd-28d6fb2ed3",
+   "title": "Everybody Wants a Bite of the Big Apple",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/everybody-wants-a-bite-of-the-big-apple-in-fashion-2026-1239510806/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "WWD",
+   "cat": "market",
+   "headline": "Lyst \"뉴욕이 패션 수도 자리 되찾았다\"",
+   "tag": "트렌드",
+   "detail": {
+    "points": [
+     "패션 검색·쇼핑 플랫폼 Lyst가 뉴욕이 패션 수도 자리를 되찾았다고 봤어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "Lyst에 따르면 뉴욕은 기념할 일이 많았던 한 해 동안 패션 수도 자리를 되찾았어요."
+    }
+   },
+   "collected_at": "2026-12-27T05:41:40Z",
+   "why": "글로벌 패션 관심이 어느 도시로 쏠리는지 보여 줘 해외 진출·마케팅 지역을 고를 때 참고할 만해요",
+   "brief": true
+  },
+  {
+   "id": "kr-fashionn-63631",
+   "title": "2027 F/W 여성복 런웨이...뉴욕·런던·밀라노·파리·도쿄 패션위크 스케줄",
+   "url": "https://www.fashionn.com/board/read_new.php?table=1025&number=63631",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션엔",
+   "cat": "market",
+   "headline": "2027 F/W 여성복 패션위크 일정 공개…내년 2~3월 6개 도시",
+   "tag": "일정",
+   "detail": {
+    "points": [
+     "코펜하겐이 2월 2~4일로 가장 먼저 열려요.",
+     "뉴욕은 2월 중순, 런던은 2월 18~22일, 밀라노는 2월 23일부터 3월 1일까지예요.",
+     "파리는 3월 3~11일, 도쿄는 3월 15~20일이에요."
+    ],
+    "so_what": [
+     "내년 2~3월 해외 컬렉션 모니터링과 출장·바이어 미팅 일정을 이 순서에 맞춰 미리 잡아 둘 수 있어요."
+    ],
+    "extra": "파리는 패션쇼 68개와 프레젠테이션 33개가 예정된 것으로 소개됐어요. 기사 안에서 뉴욕 날짜와 밀라노 기간 표기가 서로 달라서, 확정 일정은 주최 측 공식 발표로 확인하는 게 좋아요.",
+    "figure": {
+     "type": "flow",
+     "title": "2027 F/W 여성복 패션위크 순서",
+     "steps": [
+      "코펜하겐 2/2~4",
+      "뉴욕 2월 중순",
+      "런던 2/18~22",
+      "밀라노 2/23~",
+      "파리 3/3~11"
+     ]
+    },
+    "terms": []
+   },
+   "collected_at": "2026-12-27T05:41:40Z",
+   "why": "해외 출장, 바잉 일정, 트렌드 리서치 계획을 미리 세우는 데 필요한 일정이에요",
+   "pick": 3
   }
  ]
 }
