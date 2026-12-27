@@ -2,9 +2,12 @@
 from __future__ import annotations
 
 import gzip
+import http.client
 import time
 import urllib.error
 import urllib.request
+import zlib
+from urllib.parse import urlparse
 
 # 이름에 "collector"가 들어가면 한국섬유신문 RSS가 403 페이지를 준다(2026-11-13 확인, 사용자 결정으로 이름만 바꿈).
 # 브라우저로 위장하지 않고 우리 이름·연락 주소는 그대로 밝힌다.
@@ -53,6 +56,73 @@ def ungzip(body: bytes) -> bytes:
             break
         body = gzip.decompress(body)
     return body
+
+
+def robots_lines(text: str) -> list[str]:
+    """robots.txt 글 → 줄 목록. HTML(차단·안내 페이지)이면 규칙이 없다고 읽히지 않게 오류로 본다."""
+    if text.lstrip("\ufeff \r\n\t").startswith("<"):
+        raise FetchError("robots.txt 대신 HTML이 옴(차단 페이지일 수 있음)")
+    return text.splitlines()
+
+
+def _host(url: str) -> str:
+    host = (urlparse(url).hostname or "").lower().rstrip(".")
+    return host[4:] if host.startswith("www.") else host
+
+
+class _SameHost(urllib.request.HTTPRedirectHandler):
+    """https로 같은 호스트(www 유무는 같게 봄) 안에서만 따라간다 — 다른 사이트로 넘기면 멈춘다(v5 보안 제한)."""
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        if not newurl.startswith("https://") or _host(newurl) != _host(req.full_url):
+            raise FetchError(f"다른 곳으로 넘겨서 열지 않음 {req.full_url} → {newurl[:100]}")
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
+PAGE_MAX = 2_000_000    # 바이트, 압축을 푼 뒤
+PAGE_SECONDS = 30       # 한 번 시도의 총시간(소켓 대기는 최대 10초)
+
+
+def _read_page(url: str, opener, clock) -> bytes:
+    start = clock()
+    with opener.open(urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Encoding": "identity"}), timeout=10) as r:
+        body = b""
+        while chunk := r.read1(65536):
+            body += chunk
+            if len(body) > PAGE_MAX:
+                raise FetchError(f"페이지가 너무 큼 {url}")
+            if clock() - start > PAGE_SECONDS:
+                raise FetchError(f"{PAGE_SECONDS}초 안에 다 못 받음 {url}")
+    if body[:2] == GZIP_MAGIC:
+        body = zlib.decompressobj(31).decompress(body, PAGE_MAX + 1)
+        if len(body) > PAGE_MAX:
+            raise FetchError(f"페이지가 너무 큼 {url}")
+    return body
+
+
+def get_page(url: str, *, opener=None, clock=time.monotonic, sleep=time.sleep) -> str:
+    """기사 페이지 하나를 글자로. 같은 호스트만, 크기·시간 상한 안에서. 일시 오류만 한 번 더 시도한다. 실패는 모두 FetchError."""
+    if not url.startswith("https://"):
+        raise FetchError(f"https 주소가 아님 {url}")
+    opener = opener or urllib.request.build_opener(_SameHost)
+    for attempt in range(2):
+        try:
+            body = _read_page(url, opener, clock)
+            break
+        except FetchError:
+            raise
+        except urllib.error.HTTPError as e:
+            err, again = f"HTTP {e.code} {url}", e.code in RETRY_STATUS
+        except (OSError, http.client.HTTPException) as e:    # 시간 초과·연결 끊김
+            err, again = f"{type(e).__name__} {url}: {e}", True
+        except (zlib.error, ValueError) as e:
+            err, again = f"{type(e).__name__} {url}: {e}", False
+        if not again or attempt:
+            raise FetchError(err)
+        sleep(2)
+    text = body.decode("utf-8", errors="replace")
+    if text.count("\ufffd") * 100 > len(text):
+        raise FetchError(f"글자가 깨짐(utf-8이 아님) {url}")
+    return text
 
 
 def get_text(url: str, **kw) -> str:
