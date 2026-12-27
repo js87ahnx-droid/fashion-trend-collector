@@ -161,6 +161,11 @@ def test_unclosed_body_is_not_a_full_article():
         article.extract(PAGE[:PAGE.index("마지막 문단")], "article-view-content-div")
 
 
+def test_unclosed_figure_is_not_a_full_article():
+    with pytest.raises(http.FetchError, match="끊김"):
+        article.extract('<div id="x"><p>' + "가" * 200 + "</p><figure><img><p>문단2</p></div>", "x")
+
+
 def test_only_listed_host_is_direct():
     assert article.direct(URL)
     for u in ("https://wwd.com/a", "http://www.ktnews.com/a", "https://www.ktnews.com.evil.com/a"):
@@ -182,6 +187,7 @@ def web(monkeypatch, robots="User-agent: *\nDisallow: /admin/", body=PAGE):
 
 @pytest.mark.parametrize("robots", [
     *(f"User-agent: {b}\nDisallow: /" for b in ("fashion-trend-news", "ClaudeBot", "Claude-User", "Claude-SearchBot", "anthropic-ai", "*")),
+    *(f"User-agent: *\n{r}" for r in ("Disallow: /*", "Disallow: *", "Disallow: /news/*.html", "Allow: /\nDisallow: /news/")),
     "\ufeffUser-agent: *\nDisallow: /", "\n<!DOCTYPE html><title>403</title>", http.FetchError("HTTP 403 x"), http.FetchError("HTTP 410 x"), http.FetchError("다른 곳으로 넘겨서")])
 def test_robots_refusal_means_no_article_request(monkeypatch, robots):
     calls = web(monkeypatch, robots)

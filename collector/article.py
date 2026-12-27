@@ -72,12 +72,27 @@ def extract(page: str, id_: str) -> str:
         p.close()
     except (AssertionError, ValueError) as e:       # 이상한 선언(<![foo bar]>)에 html.parser가 내는 오류
         raise http.FetchError(f"HTML을 읽지 못함: {e}") from e
-    if p.depth:                          # 본문 칸이 닫히기 전에 끝남 — 응답이 끊겼을 수 있어 전체로 보지 않는다
+    if p.depth or p.skip:                          # 본문 칸이 닫히기 전에 끝남 — 응답이 끊겼을 수 있어 전체로 보지 않는다
         raise http.FetchError("본문 칸이 끝나기 전에 페이지가 끊김")
     text = re.sub(r"\s+", " ", "".join(p.parts)).strip()
     if len(text) < ARTICLE_MIN:
         raise http.FetchError(f"본문 칸이 없거나 너무 짧음({len(text)}자)")
     return text[:ARTICLE_MAX]
+
+
+def strict_rules(lines: list[str]) -> list[str]:
+    """표준 robotparser는 `*`와 '가장 긴 규칙 우선'을 모른다. 막힌 것을 허용으로 읽지 않게 엄한 쪽으로 바꾼다:
+    Disallow는 `*` 앞까지만 남겨 넓게 막고, Allow 줄은 뺀다."""
+    out = []
+    for line in lines:
+        name, _, value = line.split("#")[0].partition(":")
+        name, value = name.strip().lower(), value.strip()
+        if name == "allow":
+            continue
+        if name == "disallow" and value:
+            line = "Disallow: " + (value.split("*")[0].rstrip("$") or "/")
+        out.append(line)
+    return out
 
 
 class Reader:
@@ -107,7 +122,7 @@ class Reader:
             if not str(e).startswith("HTTP 404 "):
                 raise
             text = ""
-        rp.parse(http.robots_lines(text))
+        rp.parse(strict_rules(http.robots_lines(text)))
         return rp
 
     def read(self, url: str) -> str:
