@@ -2,181 +2,6 @@
  "schema": 2,
  "items": [
   {
-   "id": "fashionunited_it-e499523560",
-   "title": "Inditex supera LVMH per valore di mercato con metà dei ricavi",
-   "url": "https://fashionunited.it/news/business/inditex-supera-lvmh-per-valore-di-mercato-con-la-meta-del-fatturato/2026122032599",
-   "source": "feed",
-   "region": "global",
-   "outlet": "FashionUnited (IT)",
-   "cat": "brand",
-   "headline": "인디텍스, 매출 절반으로 LVMH 시가총액 앞질러",
-   "tag": "시가총액",
-   "detail": {
-    "points": [
-     "12월 18일 종가 기준 인디텍스 시총이 196.56B달러로 LVMH 193.11B달러를 넘었어요.",
-     "LVMH 매출은 80.81B유로로 인디텍스 39.86B유로의 두 배 이상이에요.",
-     "LVMH 주가는 올해 42.9% 내렸고, 인디텍스 주가는 5% 올랐어요."
-    ],
-    "so_what": [
-     "명품은 중국 수요 둔화로 흔들린 반면 가성비·운영 효율을 갖춘 업체가 시장에서 높게 평가받는다고 볼 수 있어요.",
-     "인디텍스는 올해 1~9월 매출이 8.4% 늘어 성장세가 뚜렷해요. 규모와 속도를 앞세운 SPA 전략의 힘을 다시 확인할 수 있어요."
-    ],
-    "extra": "LVMH의 순이익은 여전히 인디텍스보다 75% 많아요. 다만 최근 회계연도 순이익은 인디텍스가 6% 늘고 LVMH가 13% 줄었어요. 인디텍스가 LVMH보다 높게 평가된 것은 2017년 4월 이후 처음이에요.",
-    "figure": {
-     "type": "bars",
-     "title": "시가총액 (2026.12.18 종가)",
-     "unit": "십억 달러",
-     "bars": [
-      {
-       "label": "인디텍스",
-       "value": 196.56
-      },
-      {
-       "label": "LVMH",
-       "value": 193.11
-      },
-      {
-       "label": "TJX",
-       "value": 153.2
-      },
-      {
-       "label": "Fast Retailing",
-       "value": 145.1
-      },
-      {
-       "label": "에르메스",
-       "value": 130.9
-      }
-     ]
-    },
-    "terms": [
-     {
-      "term": "시가총액",
-      "meaning": "주가에 발행 주식 수를 곱한, 시장이 매긴 회사의 전체 가치예요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-20T21:34:34Z",
-   "why": "패스트패션이 럭셔리보다 높게 평가받는 흐름이라 사업 방향을 잡을 때 참고할 만해요",
-   "pick": 7,
-   "buzz": true
-  },
-  {
-   "id": "gnews-5965ffb348",
-   "title": "Commerce : un dernier samedi avant Noël noir",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTFI3OFU0cXNsRmxEVnVrbWtwb25FS3ZsVG91SVB0UUl0dDJaaDlxeHVZQi1iMzcxamVkYU90RU1tZW5FUHN3d21hdmNSMEJCN3d3b3NqQnlSREoxekRyUlNBbWZXbTZzUHM3dFRPcjg3R1QyQXl2RlBSamFWem5tbGlCOVRTbzFTcllTQkxDcWhjSkJF?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (FR)",
-   "cat": "retail",
-   "headline": "프랑스 유통, 성탄 전 마지막 토요일 암울",
-   "tag": "연말상권",
-   "detail": {
-    "points": [
-     "FashionNetwork(FR)는 성탄절 전 마지막 토요일, 프랑스 상업 분위기가 어두웠다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-20T21:34:34Z",
-   "why": "유럽 연말 오프라인 소비가 얼마나 약한지 보여 주는 신호라 살펴볼 만해요",
-   "brief": true
-  },
-  {
-   "id": "gnews-cb8767e9fd",
-   "title": "한성에프아이, 내년에도 공격적인 사업 확장",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SMjJoNm4zT2F2ellkcFpnMmxGcUt1RmZmQTc1R2NuTEtpX28xV05RdlF3M0JpOHVMTnNVMlowN0RVVDdCbDNBeEFCVmlpRzg3dm5iYVpxc19wS2xhOXU3Z0JxdExNdw?oc=5",
-   "source": "gnews",
-   "region": "kr",
-   "outlet": "어패럴뉴스",
-   "cat": "brand",
-   "headline": "한성에프아이, 내년에도 공격적으로 사업 넓힌다",
-   "tag": "사업전략",
-   "detail": {
-    "points": [
-     "어패럴뉴스는 한성에프아이가 내년에도 공격적으로 사업을 확장한다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-20T21:34:34Z",
-   "why": "국내 중견 패션사의 내년 확장 계획이라 경쟁사 동향으로 볼 만해요",
-   "brief": true
-  },
-  {
-   "id": "gnews-dcdf238ae3",
-   "title": "겨울 아우터 판매 부진…캐주얼은 경량 아우터로 '선방'",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtRDRBM1V3VW52bnR5MlVHdl9CSTkzdGlfdnc5ZXduZDlDQjdRWXZSY1JGbUZVZFNaVXA4OEFOU3N6M1hQTzFJMUtqdEY0VHM1bVdsNmplQVZlRklYN1I5NDVTRWlNaWxHQlRqVDhnQW43UEQxTUE?oc=5",
-   "source": "gnews",
-   "region": "kr",
-   "outlet": "어패럴뉴스",
-   "cat": "market",
-   "headline": "겨울 아우터 판매 부진…캐주얼은 경량 아우터로 선방",
-   "tag": "판매동향",
-   "detail": {
-    "points": [
-     "어패럴뉴스는 겨울 아우터 판매가 부진한 가운데 캐주얼 부문은 경량 아우터로 선방했다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-20T21:34:34Z",
-   "why": "이번 겨울 아우터가 얼마나 팔리는지 보여 줘서 물량·리오더 판단에 바로 쓸 수 있어요",
-   "brief": true
-  },
-  {
-   "id": "gnews-537eb164be",
-   "title": "피플발란스, 펨테크 언더웨어 '스란' 런칭",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRkllVVpoWlZ3VEZRMkpLcGM4WGpOWTRSaHFKeGQ1ZVNrT1BoWkZBM2J5M3V2RHVnLU4wNVE5eHZxLXJGTFdGdndLR1hyZ1gwNXNza2NmU2wyVlRDODhzb0V4eVFYb1BmSXdtLXFFREdfNFVsc0pvd2R6ckVNQmlXcnQxUHA1ZmRuLVFrYWhBS1YwUzFuTzEtYXRCWW1Fdw?oc=5",
-   "source": "gnews",
-   "region": "kr",
-   "outlet": "어패럴뉴스",
-   "cat": "brand",
-   "headline": "피플발란스, 펨테크 언더웨어 '스란' 런칭",
-   "tag": "론칭",
-   "detail": {
-    "points": [
-     "어패럴뉴스는 피플발란스가 펨테크 언더웨어 '스란'을 런칭했다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-20T21:34:34Z",
-   "why": "펨테크 언더웨어라는 새 영역에 국내 브랜드가 들어와 이너웨어 기획에 참고할 만해요",
-   "brief": true
-  },
-  {
-   "id": "gnews-cdc5c22c7b",
-   "title": "네이버, 패션 전용 물류센터 가동…타 플랫폼 주문도 '네이버 물류'로",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FMDR4ZU5pTldpcU52YVdUQUNJMVB4TzQ4M2NMcVZQUDNabTlBdFlVb1MwZ2hJQkxLTU9SMTRaOTZvUjJ1a0o2SE9lRU1aVG0tVzVrcG0xZjB4d2F0WVR1cmRvYTYzTWs1aGd4eENtOG5pSHdSdlE?oc=5",
-   "source": "gnews",
-   "region": "kr",
-   "outlet": "어패럴뉴스",
-   "cat": "retail",
-   "headline": "네이버, 패션 전용 물류센터 가동…다른 플랫폼 주문도 처리",
-   "tag": "물류",
-   "detail": {
-    "points": [
-     "어패럴뉴스는 네이버가 패션 전용 물류센터를 가동했고, 다른 플랫폼 주문도 '네이버 물류'로 처리한다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-20T21:34:34Z",
-   "why": "패션 브랜드가 쓸 수 있는 물류 선택지가 늘어 온라인 배송 전략을 다시 볼 만해요",
-   "brief": true
-  },
-  {
    "id": "ktnews-5b020b01b8",
    "title": "무신사, 생산 협력사와 글로벌 경쟁력 키운다",
    "url": "https://www.ktnews.com/news/articleView.html?idxno=151062",
@@ -6203,6 +6028,90 @@
    "collected_at": "2026-12-27T18:52:10Z",
    "why": "신생 브랜드가 짧은 기간에 오프라인 유통망을 넓힌 사례로 볼 만해요",
    "brief": true
+  },
+  {
+   "id": "kr-apparel-229883",
+   "title": "[송년기획] 2026 올해의 제품",
+   "url": "https://www.apparelnews.co.kr/news/news_view/?idx=229883",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "market",
+   "headline": "2026 올해의 제품…몽벨 초경량 다운 등 4종 선정",
+   "tag": "결산",
+   "detail": {
+    "points": [
+     "몽벨 '플라즈마 1000'은 130g 수준 초경량 다운으로 초경량화 경쟁을 이끌었어요.",
+     "르무통 '메이트'는 메리노 울 슈즈로 출시 5년 만에 215만 족을 팔았어요.",
+     "치이카와 키링은 크림에서 정가의 10~16배에 거래되고, 에이지알 기기는 아마존 뷰티 63위에 올랐어요."
+    ],
+    "so_what": [
+     "초경량 다운은 아웃도어를 넘어 일상복 수요로 넓어졌어요. 다운 기획에서 무게와 휴대성을 앞세운 상품을 검토할 수 있어요.",
+     "르무통처럼 소재를 차별점으로 삼은 컴포트화가 재구매와 해외 판매로 이어졌어요. 소재 중심 상품 기획의 참고가 될 수 있어요.",
+     "캐릭터 굿즈는 한정판 희소성과 수집 문화가 리셀 가격을 키웠어요. IP 협업 물량과 판매 방식을 고민할 때 참고할 수 있어요."
+    ],
+    "extra": "어패럴뉴스가 송년기획으로 올해 주목받은 제품 4종을 꼽았어요. 패션 의류뿐 아니라 신발, 캐릭터 굿즈, 홈 뷰티 기기까지 폭넓게 다뤘어요.",
+    "figure": null,
+    "terms": [
+     {
+      "term": "필파워",
+      "meaning": "다운이 얼마나 잘 부풀어 보온력을 내는지 나타내는 수치예요."
+     },
+     {
+      "term": "데니어",
+      "meaning": "원사의 굵기 단위로, 숫자가 작을수록 얇고 가벼워요."
+     },
+     {
+      "term": "리셀",
+      "meaning": "한정판 상품을 구매한 뒤 웃돈을 붙여 다시 파는 거래예요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-27T22:42:37Z",
+   "why": "올해 히트 상품과 초경량 다운 흐름을 정리한 글이라 내년 상품 기획에 참고할 만해요",
+   "pick": 5
+  },
+  {
+   "id": "hypebeast-9a841a2f38",
+   "title": "Kiko Kostadinov Puts His ASICS Projects on Pause After a Decade",
+   "url": "https://hypebeast.com/2026/12/kiko-kostadinov-asics-partnership-pause-announcement",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Hypebeast",
+   "cat": "market",
+   "headline": "키코 코스타디노프, 10년 이어온 아식스 협업 잠정 중단",
+   "tag": "협업",
+   "detail": {
+    "points": [
+     "키코 코스타디노프가 12월 27일 인스타그램에 아식스 프로젝트를 잠시 멈춘다고 밝혔어요.",
+     "협업은 2018 봄·여름 런웨이에 오른 GEL-BURZ 1에서 시작됐어요.",
+     "중단 기간과 아식스 노발리스(NOVALIS) 라인 포함 여부는 밝히지 않았어요."
+    ],
+    "so_what": [
+     "아식스와 디자이너 협업 라인의 앞날이 불확실해졌어요. 협업 기반 신발을 기획하거나 발매 일정을 짜는 팀은 후속 발표를 지켜볼 수 있어요.",
+     "이번 가을에도 두 가지 러닝화가 나온 만큼, 러닝 스타일 시장에서 이 협업의 존재감이 컸음을 짐작할 수 있어요."
+    ],
+    "extra": "코스타디노프 스튜디오는 2020년부터 GEL-KAYANO 14를 시작으로 아식스 스포츠스타일 전체 라인 개발에도 참여했어요. 이번 가을에는 LYASA FF II와, 11월 노발리스의 GEL-TEREMOA II가 나왔어요.",
+    "figure": {
+     "type": "flow",
+     "title": "아식스 협업 10년 흐름",
+     "steps": [
+      "2018 SS GEL-BURZ 1",
+      "2020 GEL-KAYANO 14",
+      "2026 가을 두 신작",
+      "12월 잠정 중단"
+     ]
+    },
+    "terms": [
+     {
+      "term": "노발리스(NOVALIS)",
+      "meaning": "코스타디노프 스튜디오가 아식스와 선보이는 남녀공용 라인이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-27T22:42:37Z",
+   "why": "오래 이어진 디자이너·스포츠 브랜드 협업이 멈추는 사례라 협업 운영을 점검할 때 참고할 만해요",
+   "pick": 4
   }
  ]
 }
