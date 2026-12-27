@@ -22,7 +22,7 @@ jobs:
     permissions:
       contents: write   # 수집 데이터 커밋
       pages: read       # configure-pages
-    timeout-minutes: 40   # 최악: 분류 300초 + 상세 10건 4병렬 3묶음×300초 + 설치·테스트
+    timeout-minutes: 40   # 최악: 분류 300초 + 상세 10건 4병렬 3묶음×300초 + 설치·테스트 (직접 받는 본문·어패럴뉴스 접속은 몇 분 이내)
     steps:
       - uses: actions/checkout@v4
 
