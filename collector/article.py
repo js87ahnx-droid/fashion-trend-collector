@@ -72,6 +72,8 @@ def extract(page: str, id_: str) -> str:
         p.close()
     except (AssertionError, ValueError) as e:       # 이상한 선언(<![foo bar]>)에 html.parser가 내는 오류
         raise http.FetchError(f"HTML을 읽지 못함: {e}") from e
+    if p.depth:                          # 본문 칸이 닫히기 전에 끝남 — 응답이 끊겼을 수 있어 전체로 보지 않는다
+        raise http.FetchError("본문 칸이 끝나기 전에 페이지가 끊김")
     text = re.sub(r"\s+", " ", "".join(p.parts)).strip()
     if len(text) < ARTICLE_MIN:
         raise http.FetchError(f"본문 칸이 없거나 너무 짧음({len(text)}자)")
@@ -102,7 +104,7 @@ class Reader:
         try:
             text = http.get_page(f"https://{host}/robots.txt")
         except http.FetchError as e:
-            if not str(e).startswith(("HTTP 404 ", "HTTP 410 ")):
+            if not str(e).startswith("HTTP 404 "):
                 raise
             text = ""
         rp.parse(http.robots_lines(text))

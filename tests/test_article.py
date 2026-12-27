@@ -10,6 +10,7 @@ from pathlib import Path
 import pytest
 
 from collector import article, detail, http, main
+from collector import http as chttp
 from collector.sources import gnews, krsite
 from collector.sources.base import Context, raw
 from collector.store import dedupe_candidates
@@ -58,6 +59,45 @@ def test_redirect_only_inside_same_https_host(to, ok):
     else:
         with pytest.raises(http.FetchError, match="다른 곳"):
             http._SameHost().redirect_request(req, None, 302, "", {}, to)
+
+
+def test_redirect_body_not_read_and_followed():
+    """실제 소켓으로: 같은 호스트 넘김은 따라가되 넘김 응답의 본문은 기다리지 않는다(https 검사만 시험용으로 우회)."""
+    import http.server
+    import threading
+    import time
+
+    class H(http.server.BaseHTTPRequestHandler):
+        def do_GET(self):
+            if self.path == "/a":
+                self.send_response(302)
+                self.send_header("Location", "/b")
+                self.send_header("Content-Length", "1000")
+                self.end_headers()
+                self.wfile.flush()
+                time.sleep(3)
+            else:
+                self.send_response(200)
+                self.send_header("Content-Length", "2")
+                self.end_headers()
+                self.wfile.write(b"ok")
+
+        def log_message(self, *a):
+            pass
+    srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), H)
+    srv.daemon_threads = True
+    srv.block_on_close = False
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+
+    class Local(chttp._SameHost):
+        def redirect_request(self, req, fp, code, m, headers, newurl):
+            base = f"http://127.0.0.1:{srv.server_port}"
+            got = super().redirect_request(urllib.request.Request("https://127.0.0.1/a"), fp, code, m, headers, newurl.replace(base, "https://127.0.0.1"))
+            return urllib.request.Request(got.full_url.replace("https://127.0.0.1", base))
+    t = time.monotonic()
+    assert chttp._read_page(f"http://127.0.0.1:{srv.server_port}/a", urllib.request.build_opener(Local), time.monotonic) == b"ok"
+    assert time.monotonic() - t < 2.5
+    srv.shutdown()
 
 
 def test_page_limits_and_user_agent():
@@ -116,6 +156,11 @@ def test_extract_body_only():
             article.extract(bad, "article-view-content-div")
 
 
+def test_unclosed_body_is_not_a_full_article():
+    with pytest.raises(http.FetchError, match="끊김"):
+        article.extract(PAGE[:PAGE.index("마지막 문단")], "article-view-content-div")
+
+
 def test_only_listed_host_is_direct():
     assert article.direct(URL)
     for u in ("https://wwd.com/a", "http://www.ktnews.com/a", "https://www.ktnews.com.evil.com/a"):
@@ -137,7 +182,7 @@ def web(monkeypatch, robots="User-agent: *\nDisallow: /admin/", body=PAGE):
 
 @pytest.mark.parametrize("robots", [
     *(f"User-agent: {b}\nDisallow: /" for b in ("fashion-trend-news", "ClaudeBot", "Claude-User", "Claude-SearchBot", "anthropic-ai", "*")),
-    "\ufeffUser-agent: *\nDisallow: /", "\n<!DOCTYPE html><title>403</title>", http.FetchError("HTTP 403 x"), http.FetchError("다른 곳으로 넘겨서")])
+    "\ufeffUser-agent: *\nDisallow: /", "\n<!DOCTYPE html><title>403</title>", http.FetchError("HTTP 403 x"), http.FetchError("HTTP 410 x"), http.FetchError("다른 곳으로 넘겨서")])
 def test_robots_refusal_means_no_article_request(monkeypatch, robots):
     calls = web(monkeypatch, robots)
     with pytest.raises(http.FetchError, match="robots"):

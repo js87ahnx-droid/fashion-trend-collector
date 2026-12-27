@@ -76,6 +76,8 @@ class _SameHost(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, req, fp, code, msg, headers, newurl):
         if not newurl.startswith("https://") or _host(newurl) != _host(req.full_url):
             raise FetchError(f"다른 곳으로 넘겨서 열지 않음 {req.full_url} → {newurl[:100]}")
+        if fp:
+            fp.close()      # 표준 처리기가 넘김 응답의 본문을 상한 없이 끝까지 읽지 않게
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 
 
