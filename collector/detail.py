@@ -1,4 +1,5 @@
 """글 1건의 상세 — Claude Sonnet이 원문을 읽고 핵심·업계에 주는 의미·보강 설명·그래픽 명세를 쓴다.
+Claude의 WebFetch만 막는 매체(article.BODY_ID)는 수집기가 받은 본문을 넘기고 도구는 주지 않는다. 못 받으면 brief.
 brief 글(원문을 열지 않는 매체)은 도구 없이 제목·RSS 요약·RSS에 공개된 본문만으로 소개한다.
 원문을 다 읽지 못한 일반 글도 버리지 않고 brief로 바꿔, 본 데까지만 칸(summary·body)에 나눠 담는다."""
 from __future__ import annotations
@@ -9,7 +10,7 @@ import re
 from urllib.parse import urlparse
 from concurrent.futures import ThreadPoolExecutor
 
-from . import classify
+from . import article, classify, http
 from .sources.base import BODY_MAX, EXCERPT_MAX
 
 log = logging.getLogger("collector")
@@ -51,8 +52,7 @@ SEEN_RULE = """- 아래 '요약'과 '공개된 본문'은 매체가 공개한 �
 - 이때는 용어 풀이 칸이 없으니 어려운 말은 쉬운 말로 바꿔 쓴다.
 - 원문을 못 열었다는 말은 화면에 따로 나오니 쓰지 않는다."""
 
-PROMPT = """너는 국내 패션 회사 직장인을 위한 업계 뉴스 큐레이터다. 아래 기사의 원문을 web_fetch로 읽고
-(실패하면 '요약'과 '공개된 본문'만 사용) 독자가 원문을 열지 않고도 무슨 일인지, 우리 일에 무슨 뜻인지 알 수 있게 한국어로 정리하라.
+PROMPT = """너는 국내 패션 회사 직장인을 위한 업계 뉴스 큐레이터다. {how} 독자가 원문을 열지 않고도 무슨 일인지, 우리 일에 무슨 뜻인지 알 수 있게 한국어로 정리하라.
 
 {style}
 규칙:
@@ -89,6 +89,9 @@ access가 full이고 insufficient가 false일 때:
 - 요약: {summary}
 - 공개된 본문: {body}
 """
+
+HOW_FETCH = "아래 기사의 원문을 web_fetch로 읽고\n(실패하면 '요약'과 '공개된 본문'만 사용)"
+HOW_GIVEN = "아래 '공개된 본문'은 기사 페이지에서 가져온 글 전체다(잘렸다는 표시가 있으면 앞부분). 다른 곳을 열지 말고 이것만 읽고"
 
 BRIEF_PROMPT = """너는 국내 패션 회사 직장인을 위한 업계 뉴스 큐레이터다. 아래 기사는 원문을 열 수 없다(유료이거나 수집을 막은 매체).
 아래 '근거'(제목·매체·요약·공개된 본문)만 보고 무슨 소식인지 한국어로 소개하라.
@@ -175,6 +178,8 @@ PUBLIC_BODY_MIN = 600   # 공개된 글이 이보다 길어야 '본문'으로 �
 def evidence(item: dict) -> tuple[str, str]:
     """매체가 공개한 자료를 (요약, 본문)으로 나눈다. 없으면 빈 문자열."""
     body, excerpt = item.get("body") or "", item.get("excerpt") or ""
+    if full := item.get("article"):      # 수집기가 받은 기사 본문 — 짧아도 본문이다
+        return excerpt, full + (" …(여기서 잘림)" if len(full) >= article.ARTICLE_MAX else "")
     # 우리가 자른 자료는 잘렸다고 알린다 — 모델이 글 전체로 보지 않게
     if len(body) >= BODY_MAX:
         body += " …(여기서 잘림)"
@@ -207,17 +212,33 @@ def settle(item: dict, data: dict) -> dict:
     return out | {"brief": True, "detail": {"points": points[:1] or [headline], "seen": seen}}
 
 
-def write(item: dict, client, usage: classify.Usage | None = None) -> dict:
+def with_article(item: dict, reader: article.Reader) -> dict:
+    """직접 읽는 매체의 글이면 본문을 붙인다. 못 읽으면 brief — 원문을 봤는지를 모델 답에 맡기지 않는다.
+    저장된 글을 대체하려던 글은 brief로 바꿀 수 없으니 실패로 두어 다음 회차에 다시 시도한다."""
+    if item.get("brief") or not article.direct(item["url"]):
+        return item
+    try:
+        return item | {"article": reader.read(item["url"])}
+    except http.FetchError as e:
+        if item.get("replaces"):
+            raise
+        log.warning("본문을 못 받아 공개된 자료만 씀 %s: %s", item["id"], e)
+        return item | {"brief": True}
+
+
+def write(item: dict, client, usage: classify.Usage | None = None, reader: article.Reader | None = None) -> dict:
     """item에 detail을 붙여 반환. 서버 도구가 pause_turn으로 멈추면 이어서 요청(글 1건 = 상세 1회로 센다)."""
+    item = with_article(item, reader or article.Reader())
     summary, body = (x or "(없음)" for x in evidence(item))
     if item.get("brief"):        # 원문 페이지를 열지 않는다 — 도구 없음
         prompt = BRIEF_PROMPT.format(style=STYLE, title=item["title"], outlet=item.get("outlet", ""), summary=summary, body=body,
                                      headline=item["headline"], seen_rule=SEEN_RULE)
         tools = {}
     else:
-        prompt = PROMPT.format(style=STYLE, title=item["title"], outlet=item.get("outlet", ""), headline=item["headline"],
+        given = bool(item.get("article"))
+        prompt = PROMPT.format(how=HOW_GIVEN if given else HOW_FETCH, style=STYLE, title=item["title"], outlet=item.get("outlet", ""), headline=item["headline"],
                                cat=item["cat"], url=item["url"], summary=summary, body=body, seen_rule=SEEN_RULE)
-        tool = fetch_tool(item["url"])
+        tool = None if given else fetch_tool(item["url"])
         tools = {"tools": [tool]} if tool else {}   # 호스트가 이상하면 원문을 열지 않음
     messages = [{"role": "user", "content": prompt}]
     if usage:
@@ -244,9 +265,11 @@ def write_all(items: list[dict], client, usage: classify.Usage | None = None
               ) -> tuple[list[dict], list[str], list[str], list[str]]:
     """여러 글을 병렬로. (성공 목록, 실패 사유, 근거 부족 id, 실패 id).
     실패한 글은 다음 회차에 다시 시도되고(2번 실패하면 호출한 쪽이 건너뛴 글로 기억), 근거 부족 글은 바로 기억한다."""
+    reader = article.Reader()      # 회차마다 새로 — robots.txt를 글끼리 나눠 쓴다
+
     def one(it):
         try:
-            return write(it, client, usage), None
+            return write(it, client, usage, reader), None
         except Insufficient as e:
             log.info("근거 부족으로 건너뜀 %s: %s", it["id"], e)
             return None, ("insufficient", it["id"])
