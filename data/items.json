@@ -2,284 +2,6 @@
  "schema": 2,
  "items": [
   {
-   "id": "glossy-dff3738a75",
-   "title": "How Von Dutch’s new owners took the brand from $25 million to $350 million in 2 years",
-   "url": "https://www.glossy.co/fashion/how-von-dutchs-new-owners-have-taken-the-brand-from-25-million-to-350-million-in-2-years/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Glossy",
-   "cat": "brand",
-   "headline": "본더치, 새 주인 맞고 2년 만에 매출 2,500만→3.5억달러",
-   "tag": "브랜드재건",
-   "detail": {
-    "points": [
-     "WSG Brands가 2024년 인수한 본더치의 연매출이 약 2,500만달러에서 3억 5천만달러 넘게 커졌어요.",
-     "CEO 잭 체이카는 Y2K 이미지를 벗고 도매 확대, 신규 카테고리, 문화 협업을 추진했어요.",
-     "뉴욕에 첫 플래그십을 열었고, 12~18개월 안에 미국 매장을 더 늘릴 계획이에요."
-    ],
-    "so_what": [
-     "옛 인기 브랜드를 되살릴 때 향수에만 기대지 않고 라이프스타일 브랜드로 다시 자리 잡게 한 점은 참고할 만해요.",
-     "JD Sports, Snipes, Zumiez, Pacsun 같은 유통 확대로 자체 온라인·직영 비중이 줄었어요. 도매를 키우는 전략도 검토할 수 있어요.",
-     "코첼라 애프터파티, 협업 한정판, 홈·뷰티 라이선스는 젊은 층을 겨냥한 브랜드 운영 사례로 볼 수 있어요."
-    ],
-    "extra": "본더치는 2000년대 초 트러커 모자로 유명했어요. 2009년 Groupe Royer가 인수했고, 2024년 WSG Brands로 넘어갔어요. 인수 조건은 공개되지 않았어요. eBay 보고서에서는 본더치 검색량이 전년 대비 377% 늘었어요.",
-    "figure": {
-     "type": "bars",
-     "title": "본더치 연매출 (대략)",
-     "unit": "백만달러",
-     "bars": [
-      {
-       "label": "2024년",
-       "value": 25
-      },
-      {
-       "label": "현재",
-       "value": 350
-      }
-     ]
-    },
-    "terms": [
-     {
-      "term": "플래그십",
-      "meaning": "브랜드를 대표하는 큰 규모의 간판 매장이에요."
-     },
-     {
-      "term": "라이선스",
-      "meaning": "다른 회사가 브랜드 이름을 빌려 제품을 만들어 파는 계약이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-21T08:51:17Z",
-   "why": "잊혀진 Y2K 브랜드를 문화 행사·플래그십으로 되살린 사례라 라이선스·재건 전략에 참고돼요.",
-   "pick": 5
-  },
-  {
-   "id": "glossy-a3f6a539e5",
-   "title": "Land, air, sea and screen: Why Elemis was everywhere in 2026",
-   "url": "https://www.glossy.co/beauty/land-air-sea-screen-why-elemis-was-everywhere-in-2026/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Glossy",
-   "cat": "market",
-   "headline": "英 엘레미스, 제휴 확대로 미국 공략…타깃은 45세 여성",
-   "tag": "제휴",
-   "detail": {
-    "points": [
-     "영국 스킨케어 엘레미스가 2026년 호텔·F1·크루즈·구독박스 제휴로 미국 인지도를 넓혔어요.",
-     "미국은 가장 빨리 크는 시장이고, 제품을 직접 써보게 하는 데 집중하고 있어요.",
-     "Z세대 중심에서 40대 중반 도시 여성 중심으로 타깃을 좁혔어요."
-    ],
-    "so_what": [
-     "제휴를 장기 약속이 아닌 마케팅 비용으로 보고 시험하는 방식은 해외 진출 때 참고할 수 있어요.",
-     "호텔·크루즈 어메니티처럼 체험 접점을 넓히는 방식이 신규 브랜드의 샘플링 전략에 힌트가 될 수 있어요.",
-     "유행하는 젊은 층보다 구매력 있는 핵심 고객으로 타깃을 좁히는 판단도 눈여겨볼 만해요."
-    ],
-    "extra": "엘레미스는 1989년 런던에서 시작했고 2019년 록시땅이 인수했어요. 11월에 록시땅이 파이 파트너스에 매각하기로 합의했고, 2027년 1분기 마무리를 예상해요. 9년간 이어온 영국항공 어메니티 계약은 10월에 끝냈어요.",
-    "figure": {
-     "type": "compare",
-     "title": "엘레미스 타깃 변화",
-     "before": "코로나 때 크리에이터 콘텐츠로 키운 Z세대 중심",
-     "after": "도시에 사는 45세 전후 working 여성, 예방 스킨케어·웰니스에 지출",
-     "before_label": "이전",
-     "after_label": "현재"
-    },
-    "terms": [
-     {
-      "term": "어메니티",
-      "meaning": "호텔·항공·크루즈 등에서 고객에게 제공하는 세면·스킨케어 용품이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-21T08:51:17Z",
-   "why": "타깃 고객을 좁히고 업종 간 제휴로 접점을 넓힌 전략은 미국 진출 브랜드가 참고할 만해요.",
-   "pick": 4
-  },
-  {
-   "id": "wwd-062a932de2",
-   "title": "What Do Americans Want From Their Tailor? Richard and Molly Anderson Think They’ve Found the Answer",
-   "url": "https://wwd.com/menswear-news/mens-designer-luxury/savile-row-tailor-richard-anderson-knows-dress-americans-1239504266/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "WWD",
-   "cat": "people",
-   "headline": "英 새빌로 리처드 앤더슨 부녀가 본 미국 고객의 테일러링 취향",
-   "tag": "인터뷰",
-   "detail": {
-    "points": [
-     "새빌로 테일러 리처드 앤더슨의 부녀가 미국 고객이 테일러에게 바라는 것을 찾았다고 봅니다."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "부녀는 몇 달마다 미국을 찾아요. 남부에는 다채로운 체크, 트위드, 가벼운 세퍼레이츠를, 동부 권력층에는 어두운 색을 내놓습니다."
-    }
-   },
-   "collected_at": "2026-12-21T08:51:17Z",
-   "why": "해외 순회 수주로 지역별 색·소재를 달리하는 방식은 맞춤·수트 사업 해외 확장에 참고가 돼요.",
-   "brief": true
-  },
-  {
-   "id": "wwd-a739af5d74",
-   "title": "Bala Teams Up With Ulta Beauty",
-   "url": "https://wwd.com/beauty-industry-news/wellness/bala-teams-up-ulta-beauty-1239505877/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "WWD",
-   "cat": "retail",
-   "headline": "피트니스 소품 브랜드 발라, 얼타 뷰티 약 1천 개 매장 입점",
-   "tag": "입점",
-   "detail": {
-    "points": [
-     "피트니스 소품 브랜드 발라가 얼타 뷰티와 손잡고 제품을 선보여요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "발라 제품이 12월 26일부터 얼타 뷰티의 약 1,000개 매장과 온라인에서 판매돼요."
-    }
-   },
-   "collected_at": "2026-12-21T08:51:17Z",
-   "why": "뷰티 유통이 웰니스·피트니스로 구색을 넓히는 흐름이라 카테고리 확장 입점 기회를 볼 만해요.",
-   "brief": true
-  },
-  {
-   "id": "kr-fashionbiz-232014",
-   "title": "신성통상 탑텐, 스타필드마켓 광명점 오픈… 장보기·일상복 한곳에서",
-   "url": "https://fashionbiz.co.kr/article/232014",
-   "source": "krsite",
-   "region": "kr",
-   "outlet": "패션비즈",
-   "cat": "retail",
-   "headline": "탑텐, 스타필드마켓 광명점 오픈…장보기 동선에 일상복 매장",
-   "tag": "출점",
-   "detail": {
-    "points": [
-     "신성통상 탑텐이 12월 17일 스타필드마켓 광명점에 매장을 열었어요.",
-     "기존 1층 440㎡ 매장을 2층 522㎡로 옮겨 넓혔고, 3층엔 탑텐키즈가 있어요.",
-     "스타필드마켓 탑텐 매장은 4곳이 됐고, 10~12월 석 달 연속 신규 출점했어요."
-    ],
-    "so_what": [
-     "장보기 동선 안의 매장은 30~40대 가족 고객을 노린 전략이라, 마트형 복합몰 입점을 검토하는 브랜드에 참고가 될 수 있어요.",
-     "성인 매장과 키즈 매장을 층별로 나눠 패밀리룩 수요를 잡으려는 시도로, 유사 채널의 상품 구성에 힌트가 될 수 있어요."
-    ],
-    "extra": "스타필드마켓은 이마트 점포를 새단장한 공간이에요. 탑텐은 일산, 동탄, 경산점에 이어 광명점까지 열었고, 고객 생활 반경 안에서 오프라인 접점을 늘리겠다는 입장이에요.",
-    "figure": {
-     "type": "compare",
-     "title": "광명점 이전 확장",
-     "before": "1층 440㎡(약 133평)",
-     "after": "2층 522㎡(약 158평), 3층 키즈",
-     "before_label": "기존 매장",
-     "after_label": "새 매장"
-    },
-    "terms": []
-   },
-   "collected_at": "2026-12-21T08:51:17Z",
-   "why": "장보기 중심 복합몰에 SPA가 들어가는 출점 방식이라 생활 밀착형 유통 채널을 살펴볼 만해요.",
-   "pick": 3
-  },
-  {
-   "id": "ktnews-e247c90a95",
-   "title": "[현장] 송지오X김서현 작가, 유년의 기억 담은 개인전 ‘패신저스’",
-   "url": "https://www.ktnews.com/news/articleView.html?idxno=151086",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "한국섬유신문",
-   "cat": "market",
-   "headline": "송지오, 도산공원 '갤러리 느와'서 김서현 작가 개인전 열어",
-   "tag": "아트마케팅",
-   "detail": {
-    "points": [
-     "송지오가 김서현 작가와 함께 개인전 '패신저스'를 열었어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "송지오가 지난 18일 서울 도산공원 '갤러리 느와'에서 김서현 작가의 개인전 '패신저스'를 열었고, 내년 2월 28일까지 이어져요."
-    }
-   },
-   "collected_at": "2026-12-21T08:51:17Z",
-   "why": "브랜드 공간을 전시장 겸 작업실로 운영하는 아트 협업 사례로 공간 마케팅에 참고가 돼요.",
-   "brief": true
-  },
-  {
-   "id": "vogue-16a7fe27e2",
-   "title": "My First Job in Fashion: Manolo Blahnik",
-   "url": "https://www.vogue.com/article/my-first-job-in-fashion-manolo-blahnik",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Vogue Business",
-   "cat": "people",
-   "headline": "마놀로 블라닉의 첫 직장, 런던 부티크 '페더스' 조수 시절",
-   "tag": "인터뷰",
-   "detail": {
-    "points": [
-     "Vogue Business는 스페인 출신 슈즈 디자이너 마놀로 블라닉이 패션 업계 첫 직장 이야기를 풀어놨다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "블라닉은 조앤·시드니 버스타인 부부가 연 런던 부티크 페더스에서 조수로 일을 시작했어요. 그곳에서 판매 업무는 많이 하지 않았다고 해요."
-    }
-   },
-   "collected_at": "2026-12-21T08:51:17Z",
-   "why": "거장 디자이너의 출발점을 돌아보며 리테일 현장 경험이 남긴 의미를 엿볼 수 있어요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-b911f846d9",
-   "title": "Les marques chinoises désormais prisées par les centres commerciaux du pays",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTUUxNFpvM1ByR0NmYlZJM3lHWVgzVGUzT3hmZ212anFEcFRIZm9GMXh6M0ZYRGVpSnYzeGw3VF9FcVEtdTBEbGtTZGFUSnBNQnRlVkJLLW1nR1E5TVdGVTBiR2IwUngtVHV2R1pqdFZZSENGY0l6MlhZZGpTX1pMS3VXdE5wZk0zdGU5MlBxVjBRSG1oMlJfcVVYVVJfZElYRktIeUd0UjBUMVR1bDhmaEZSV21XOFA2X013S2UtaHU?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (FR)",
-   "cat": "retail",
-   "headline": "중국 쇼핑몰들, 이제 자국 브랜드를 선호",
-   "tag": "중국",
-   "detail": {
-    "points": [
-     "FashionNetwork(프랑스판)는 중국 쇼핑몰들이 이제 자국 브랜드를 더 선호하게 됐다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-21T08:51:17Z",
-   "why": "중국 유통에서 로컬 브랜드 선호가 커지면 현지 입점을 노리는 K브랜드의 전략도 바뀌어야 해요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-bf322f94a1",
-   "title": "에이유브랜즈, 일본 오사카에 첫 대형 플래그십 오픈",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeS1RTXdJbC1ycFRYSnFNQlhvMjNmU0lMcmJGWm1MZllPUG40Z2ItRjdwYWpUd1g3SmxSNndvMFJHTU42YWc3OTh3bTVhclJCUmNJZ0J4WDktN1dJdE5PU1c1WUUtZGxiYkY5S0FNZEV0UnV5YURvemtkWGo1Nnp4THFLME9NVDZHQ0ZEYWxKTmNybGczektua054SGY2UQ?oc=5",
-   "source": "gnews",
-   "region": "kr",
-   "outlet": "어패럴뉴스",
-   "cat": "retail",
-   "headline": "에이유브랜즈, 일본 오사카에 첫 대형 플래그십 오픈",
-   "tag": "해외출점",
-   "detail": {
-    "points": [
-     "어패럴뉴스는 에이유브랜즈가 일본 오사카에 첫 대형 플래그십 매장을 열었다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-21T08:51:17Z",
-   "why": "국내 브랜드의 일본 오프라인 진출 사례라 일본 시장을 노리는 회사가 참고할 만해요.",
-   "brief": true
-  },
-  {
    "id": "pambianco-94ba1afc91",
    "title": "Kering svaluta di 1,2 miliardi la sua quota in Valentino. Impatto sui conti 2026",
    "url": "https://www.pambianconews.com/2026/12/21/kering-svaluta-di-12-miliardi-la-sua-quota-in-valentino-impatto-sui-conti-2026-503861/",
@@ -3868,34 +3590,6 @@
    "brief": true
   },
   {
-   "id": "ktnews-e15377bf57",
-   "title": "무신사, 오프라인 편집숍 재편…핵심 상권 집중·전문 매장 확대",
-   "url": "https://www.ktnews.com/news/articleView.html?idxno=151169",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "한국섬유신문",
-   "cat": "retail",
-   "headline": "무신사, 강남·명동점 내년 1월 닫고 성수·홍대 집중",
-   "tag": "오프라인",
-   "detail": {
-    "points": [
-     "무신사가 오프라인 편집숍을 핵심 상권 중심으로 줄이고, 전문 매장은 늘리는 쪽으로 바꿔요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "외국인과 10·20대가 모이는 성수·홍대에 집중하고, 신발·뷰티·가방 전문 매장은 늘려요. 강남점과 명동점은 내년 1월 중 문을 닫아요."
-    }
-   },
-   "collected_at": "2026-12-24T22:51:25Z",
-   "why": "입점 브랜드의 오프라인 판로와 상권 전략에 직접 영향이 있어요.",
-   "brief": true,
-   "superseded_by": "kr-fashionbiz-232133",
-   "superseded_at": "2026-12-25T13:42:51Z"
-  },
-  {
    "id": "fashionunited_it-5593761e23",
    "title": "Riassetto Christian Dior: la famiglia Arnault offre 426 euro per azione",
    "url": "https://fashionunited.it/news/business/riassetto-christian-dior-la-famiglia-arnault-offre-426-euro-per-azione/2026122432637",
@@ -4609,8 +4303,7 @@
    "collected_at": "2026-12-25T13:42:51Z",
    "why": "국내 최대 플랫폼이 오프라인 전략을 바꿔 입점 브랜드의 매장 운영에도 영향이 있어요.",
    "pick": 7,
-   "buzz": true,
-   "replaces": "ktnews-e15377bf57"
+   "buzz": true
   },
   {
    "id": "ktnews-34e9f6f91a",
@@ -6467,6 +6160,368 @@
    },
    "collected_at": "2026-12-28T06:23:54Z",
    "why": "신임 디렉터가 브랜드를 어떻게 다시 살렸는지 엿볼 수 있어요",
+   "brief": true
+  },
+  {
+   "id": "kr-apparel-229904",
+   "title": "에잇세컨즈, 소재 고급화·팬덤 협업 성과",
+   "url": "https://www.apparelnews.co.kr/news/news_view/?idx=229904",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "brand",
+   "headline": "에잇세컨즈, 소재 고급화·삼성 라이온즈 협업 흥행",
+   "tag": "전략",
+   "detail": {
+    "points": [
+     "에잇세컨즈가 '올데이' 시리즈(크리즈·캐시미어·에어)로 상품군을 넓혔어요.",
+     "올데이 캐시미어 출시월인 9월, 브랜드 전체 매출이 전년 동월보다 약 30% 늘었어요.",
+     "8월 삼성 라이온즈 협업 약 20종은 평소 협업의 2~3배 물량도 완판됐어요."
+    ],
+    "so_what": [
+     "SPA도 소재를 앞세운 시그니처 상품이 매출을 끌어올릴 수 있어요. 실용적인 기본 아이템 소재 차별화를 검토해 볼 만해요.",
+     "구단 같은 팬덤 협업은 물량을 크게 잡아도 완판될 수 있어요. 다만 이번 사례의 매출액은 공개되지 않았어요."
+    ],
+    "extra": "에잇세컨즈는 삼성물산 패션부문이 운영하는 SPA 브랜드예요. 올데이 에어는 출시 초기(9월 15~30일) 신규 구매 고객의 약 70%가 2030 세대였어요.",
+    "figure": {
+     "type": "flow",
+     "title": "올데이 시리즈 구성",
+     "steps": [
+      "올데이 크리즈",
+      "올데이 캐시미어",
+      "올데이 에어"
+     ]
+    },
+    "terms": [
+     {
+      "term": "블록코어",
+      "meaning": "축구·야구 등 스포츠 저지를 일상복처럼 입는 패션 흐름이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-28T18:59:29Z",
+   "why": "SPA 브랜드가 가격 대신 소재·협업으로 차별화하는 전략을 볼 수 있어요",
+   "pick": 5
+  },
+  {
+   "id": "kr-fashionn-63642",
+   "title": "[결산] 흔들리는 명품시장! 2026년을 강타한 월드패션 핫이슈 TOP 10",
+   "url": "https://www.fashionn.com/board/read_new.php?table=1004&number=63642",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션엔",
+   "cat": "brand",
+   "headline": "인디텍스, LVMH 시총 추월…2026 해외 패션 10대 이슈",
+   "tag": "결산",
+   "detail": {
+    "points": [
+     "인디텍스가 시가총액에서 LVMH를 넘어 유럽 패션 기업 1위에 올랐어요.",
+     "LVMH는 마크 제이콥스 등 비핵심 사업을 팔고, 케링은 디자이너를 대거 바꿨어요.",
+     "프라다는 사명을 1913 그룹으로 바꿨고, 아르마니는 지분 15%를 팔았어요."
+    ],
+    "so_what": [
+     "명품 수요가 둔해진 해에 가격 접근성과 빠른 상품 기획을 갖춘 SPA가 높은 평가를 받았어요. 합리적 가격대 상품의 경쟁력을 다시 점검해 볼 수 있어요.",
+     "폭염과 따뜻한 겨울로 시즌 구분 기획이 흔들렸다고 해요. 실제 기온에 맞춘 탄력적 물량·출시 계획이 과제가 될 수 있어요.",
+     "중국 기업들이 자국 브랜드의 고급화에 나서고 있어요. 중국 시장을 보는 업체는 경쟁 구도 변화를 살펴볼 만해요."
+    ],
+    "extra": "인디텍스의 2026 회계연도 9개월(2월~10월) 매출은 305억 유로로 8.4% 늘었어요. 유럽 주요 럭셔리 10곳의 시가총액은 올해 3000억 유로 넘게 줄었다고 해요.",
+    "figure": null,
+    "terms": [
+     {
+      "term": "시가총액",
+      "meaning": "주가에 발행 주식 수를 곱한, 회사 전체의 시장 가치예요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-28T18:59:29Z",
+   "why": "명품 위상 약화 등 올해 글로벌 판도 변화를 한눈에 정리해 내년 계획에 쓸 수 있어요",
+   "pick": 5
+  },
+  {
+   "id": "kr-fashionn-63637",
+   "title": "[결산] 굿바이 2026년! 패션엔 선정 국내 패션시장 강타한 핫뉴스 TOP 10",
+   "url": "https://www.fashionn.com/board/read_new.php?table=1004&number=63637",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션엔",
+   "cat": "brand",
+   "headline": "패션엔이 꼽은 2026 국내 패션시장 10대 뉴스",
+   "tag": "결산",
+   "detail": {
+    "points": [
+     "1위는 고물가 속 시장 성장이에요. 상반기 8%대 증가가 3분기 2.9%로 둔화됐어요.",
+     "AI 활용이 일상이 됐고, 매장은 제품 대신 경험을 파는 플래그십으로 바뀌었어요.",
+     "외국인 쇼핑 관광객, 팬덤 소비, 스포츠 세분화, 직진출·M&A가 10대 뉴스에 올랐어요."
+    ],
+    "so_what": [
+     "하반기 소비 둔화(10월 소매판매 5.3% 감소)가 보여서, 재고와 할인 부담을 관리하는 계획이 중요해질 수 있어요.",
+     "외국인 매출 비중이 큰 브랜드가 늘고 있어요(헤지스 명동점 70%). 핵심 상권의 외국인 대응 서비스를 점검해 볼 수 있어요.",
+     "러닝·요가 등 종목별 수요가 커지고 있어요(29CM 러닝 거래액 130% 이상 증가). 라인을 세분화하는 기획을 검토할 수 있어요."
+    ],
+    "extra": "패션엔은 조회수, 검색 데이터, 독자 참여도를 분석해 10대 뉴스를 골랐어요. 삼성패션연구소는 2026년 시장이 3.6%, 2027년에는 2.2% 성장할 것으로 봤어요.",
+    "figure": {
+     "type": "bars",
+     "title": "2026년 국내 패션 소매판매 증가율(전년 대비)",
+     "unit": "%",
+     "bars": [
+      {
+       "label": "1·2분기(약)",
+       "value": 8
+      },
+      {
+       "label": "3분기",
+       "value": 2.9
+      }
+     ]
+    },
+    "terms": [
+     {
+      "term": "플래그십",
+      "meaning": "브랜드의 대표 매장으로, 세계관과 신제품을 가장 크게 보여주는 곳이에요."
+     },
+     {
+      "term": "M&A",
+      "meaning": "기업을 사고파는 인수·합병을 말해요."
+     },
+     {
+      "term": "제로클릭",
+      "meaning": "고객이 검색하지 않아도 AI가 먼저 상품을 추천하는 방식이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-28T18:59:29Z",
+   "why": "올해 국내 시장의 주요 사건을 되짚고 내년 전략을 점검하는 데 좋아요",
+   "pick": 5
+  },
+  {
+   "id": "ktnews-0add750968",
+   "title": "폐섬유 재활용 정밀도, AI로 높인다",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=151222",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "material",
+   "headline": "스페인 'MOIRA', AI로 폐섬유 유해물질 가려 재활용",
+   "tag": "재활용",
+   "detail": {
+    "points": [
+     "스페인 6개 기관·기업이 AI 기반 폐섬유 관리 연구 프로젝트 'MOIRA'를 추진해요.",
+     "광학 기술과 AI로 PFAS 같은 유해물질을 찾아내고, 자동 설비로 폐섬유를 분류·분리해요.",
+     "프로젝트는 2026년 7월부터 2027년 5월까지고, 데이터 확보와 검출 정확도가 과제예요."
+    ],
+    "so_what": [
+     "재생원료를 쓰는 브랜드는 혼용률만 보지 말고 화학물질 이력까지 확인하라는 요구가 커질 수 있어요.",
+     "재생소재 협력사를 고를 때 유해물질 검출·추적 능력을 따져 보는 기준이 될 수 있어요."
+    ],
+    "extra": "폐의류에는 여러 섬유가 섞여 있고 염료, 코팅제, 발수제 같은 화학물질도 쓰여요. 같은 혼용률이어도 처리 방식에 따라 재활용 적합성이 달라질 수 있어요. 아직 연구 단계라 상용화까지는 검증이 더 필요해요.",
+    "figure": {
+     "type": "flow",
+     "title": "MOIRA가 폐섬유를 처리하는 흐름",
+     "steps": [
+      "광학 데이터 확보",
+      "AI 오염 판별",
+      "자동 분류·분리",
+      "처리 경로 추천"
+     ]
+    },
+    "terms": [
+     {
+      "term": "PFAS",
+      "meaning": "물과 기름을 막는 가공에 쓰이는 과불화화합물로, 유해성이 우려되는 물질이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-28T18:59:29Z",
+   "why": "재생원료 안전성이 규제 쟁점이 되는 만큼 재활용 소재 기술 흐름을 알아둘 만해요",
+   "pick": 4
+  },
+  {
+   "id": "kr-fashionbiz-232166",
+   "title": "동광인터내셔날 숲몰, 빠른 배송 서비스 ‘슾싹배송’ 도입",
+   "url": "https://fashionbiz.co.kr/article/232166",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션비즈",
+   "cat": "retail",
+   "headline": "동광인터내셔날 숲몰, 빠른 배송 '슾싹배송' 도입",
+   "tag": "자사몰",
+   "detail": {
+    "points": [
+     "동광인터내셔날이 통합 온라인몰 숲몰에 빠른 배송 서비스 '슾-싹 배송'을 선보였어요.",
+     "평일 오전 8시 전에 주문하면 백화점 판매 상품을 당일 받을 수 있어요.",
+     "배송 속도로 차별화해 숲몰 이용과 구매 전환을 늘리려는 취지예요."
+    ],
+    "so_what": [
+     "배송 속도가 온라인 패션 구매의 주요 변수로 꼽히는 만큼, 자사몰을 운영하는 곳은 당일 배송 도입을 검토할 수 있어요.",
+     "백화점 판매 상품을 온라인 당일 배송과 연결한 점은 오프라인 재고를 온라인 판매에 활용하는 사례로 볼 수 있어요."
+    ],
+    "extra": "기사에는 배송 가능 지역, 시작일, 이용 실적 같은 구체적 정보가 나오지 않아요. 서비스 범위는 추가 확인이 필요해요.",
+    "figure": {
+     "type": "flow",
+     "title": "슾-싹 배송 이용 흐름",
+     "steps": [
+      "평일 오전 8시 전 주문",
+      "백화점 판매 상품",
+      "당일 수령"
+     ]
+    },
+    "terms": []
+   },
+   "collected_at": "2026-12-28T18:59:29Z",
+   "why": "패션 기업 자사몰이 배송 속도로 플랫폼과 경쟁하려는 흐름을 보여 줘요",
+   "pick": 4
+  },
+  {
+   "id": "kr-fashionn-63635",
+   "title": "불가리, 서울 부산 다시 서울로! 신세계 강남점에 ‘비제로원 익스피리언스’ 팝업 오픈",
+   "url": "https://www.fashionn.com/board/read_new.php?table=1006&number=63635",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션엔",
+   "cat": "retail",
+   "headline": "불가리, 신세계 강남점에 '비제로원' 체험 팝업",
+   "tag": "팝업",
+   "detail": {
+    "points": [
+     "불가리가 신세계백화점 강남점에서 12월 24일~1월 10일 비제로원 팝업을 열어요.",
+     "헤리티지 피스와 신제품, 옐로 골드 비제로원 홀리데이 룩을 선보여요.",
+     "AR로 링을 가상 착용하는 체험과 참여 이벤트를 함께 운영해요."
+    ],
+    "so_what": [
+     "럭셔리 브랜드가 한 컬렉션을 중심으로 전시와 디지털 체험을 묶어 순회하고 있어요. 팝업 기획 때 참고할 수 있어요.",
+     "연말 시즌에 백화점 팝업으로 고객 접점을 넓히는 흐름을 볼 수 있어요."
+    ],
+    "extra": "이번 팝업은 10월 송은 전시에서 시작해 롯데 에비뉴엘 월드타워점, 신세계 센텀시티점을 거쳐 강남점에서 마무리돼요. 오프닝에는 라이즈의 원빈이 참석했어요.",
+    "figure": {
+     "type": "flow",
+     "title": "비제로원 순회 일정",
+     "steps": [
+      "송은 전시",
+      "에비뉴엘 월드타워",
+      "센텀시티점",
+      "신세계 강남점"
+     ]
+    },
+    "terms": [
+     {
+      "term": "헤리티지 피스",
+      "meaning": "브랜드의 역사와 대표 디자인을 보여주는 과거 제품이에요."
+     },
+     {
+      "term": "AR 트라이온",
+      "meaning": "증강현실로 제품을 가상으로 착용해 보는 체험이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-28T18:59:29Z",
+   "why": "명품 주얼리가 연말 백화점에서 체험형 팝업을 순회하는 방식을 참고할 수 있어요",
+   "pick": 3
+  },
+  {
+   "id": "fashionista-de5b516ba0",
+   "title": "Which Fashion Jobs Pay the Most? (Best of 2026)",
+   "url": "https://fashionista.com/2026/12/fashion-jobs-highest-salary-pay-2026-2",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Fashionista",
+   "cat": "market",
+   "headline": "美 패션업계 500여 명 연봉 조사…직무별 평균 공개",
+   "tag": "연봉",
+   "detail": {
+    "points": [
+     "Fashionista가 2026년 1~5월 업계 종사자 500여 명에게 2025년 세전 연봉을 익명으로 물었어요.",
+     "전년보다 신입 평균은 약 $5,000, 경력 20년 이상은 약 $10,000 올랐지만 3~10년 차는 내렸어요.",
+     "$100K 이상 고연봉은 디자인 직군 비중이 가장 컸고, 기업·운영과 마케팅이 뒤를 이었어요."
+    ],
+    "so_what": [
+     "미국 기준 조사라 국내와 직접 비교는 어려워요. 다만 직무별 연봉 격차와 연차별 흐름을 가늠하는 참고 자료로 쓸 수 있어요.",
+     "3~10년 차 연봉이 줄었다는 점은 중간 연차 인력의 처우와 이직 흐름을 점검할 근거가 될 수 있어요."
+    ],
+    "extra": "이 글은 Fashionista가 7월에 낸 연봉 조사 기사를 연말 결산으로 다시 소개한 거예요. 응답자는 신입부터 임원까지, 디자인·마케팅·리테일·도매 등 여러 직군에 걸쳐 있어요. 일부 사례는 한 사람의 연봉이라 직무 전체를 대표하진 않아요.",
+    "figure": {
+     "type": "bars",
+     "title": "직군별 최상위 직급 평균 연봉",
+     "unit": "천 달러",
+     "bars": [
+      {
+       "label": "도매·바잉(세일즈 디렉터)",
+       "value": 185
+      },
+      {
+       "label": "미디어(편집장)",
+       "value": 175
+      },
+      {
+       "label": "제품개발·생산(VP)",
+       "value": 155
+      },
+      {
+       "label": "마케팅(디렉터·임원)",
+       "value": 147
+      },
+      {
+       "label": "디자인(크리에이티브 디렉터)",
+       "value": 133
+      },
+      {
+       "label": "리테일(점장·디렉터)",
+       "value": 95
+      }
+     ]
+    },
+    "terms": []
+   },
+   "collected_at": "2026-12-28T18:59:29Z",
+   "why": "해외 패션 직무별 보상 수준을 보고 채용·처우 기준을 잡는 데 참고할 수 있어요",
+   "pick": 2
+  },
+  {
+   "id": "sole24ore-698a050db7",
+   "title": "Acqua dell’Elba accelera sull’internazionalizzazione",
+   "url": "https://www.ilsole24ore.com/art/acqua-dell-elba-accelera-sull-internazionalizzazione-AJWBusyC",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Il Sole 24 Ore (IT)",
+   "cat": "brand",
+   "headline": "伊 향 브랜드 아쿠아 델엘바, 해외 진출 속도 낸다",
+   "tag": "해외진출",
+   "detail": {
+    "points": [
+     "Il Sole 24 Ore는 아쿠아 델엘바(Acqua dell’Elba)가 해외 진출에 속도를 내고 있다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "아쿠아 델엘바는 2027년을 앞두고 있어요. 이 해에 해외 성장, 신제품 출시, 조직 개편, 경영진 강화를 한꺼번에 추진할 계획이라고 해요."
+    }
+   },
+   "collected_at": "2026-12-28T18:59:29Z",
+   "why": "신제품·조직 개편·경영진 보강을 묶어 해외 성장을 노리는 사례예요",
+   "brief": true
+  },
+  {
+   "id": "gnews-de783c632a",
+   "title": "Beauté: quelles seront les tendances visuelles de la beauté en 2027",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdUJtaEJKMGRVbFhEdHVRN1NjaDZZX21Cc2FBd2w0eDBpSk51MEVqbkhWQ0dLaWVTOGRlTFM2dFFBc0FxWnpfUlcwVHJFY3hzajlMd0wyQTdkUTBZMlZOS2c3cWxyOWkxSHJtdm14UWliMWE5cG5IMFg3VjJUUjJ0TWt2aE9BdW1SVktjQjQ1WVZsTC0xVlRPTENnYi0xTVU0bnZpYjlTU3VPaUdzTVA1ZFRxV08?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (FR)",
+   "cat": "market",
+   "headline": "2027년 뷰티 비주얼 트렌드 전망",
+   "tag": "트렌드",
+   "detail": {
+    "points": [
+     "FashionNetwork 프랑스판은 2027년 뷰티 분야의 시각적 트렌드가 어떻게 될지를 다뤘다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-28T18:59:29Z",
+   "why": "내년 뷰티 비주얼 방향을 미리 보고 캠페인 기획에 참고할 수 있어요",
    "brief": true
   }
  ]
