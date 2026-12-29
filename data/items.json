@@ -2,553 +2,6 @@
  "schema": 2,
  "items": [
   {
-   "id": "pambianco-94ba1afc91",
-   "title": "Kering svaluta di 1,2 miliardi la sua quota in Valentino. Impatto sui conti 2026",
-   "url": "https://www.pambianconews.com/2026/12/21/kering-svaluta-di-12-miliardi-la-sua-quota-in-valentino-impatto-sui-conti-2026-503861/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Pambianco (IT)",
-   "cat": "brand",
-   "headline": "케링, 발렌티노 지분 30% 약 12억유로 상각…2026 실적 반영",
-   "tag": "실적",
-   "detail": {
-    "points": [
-     "케링이 발렌티노 지분 30%의 가치를 약 12억 유로 낮추기로 했어요.",
-     "장부가는 2026년 6월 말 16억 5,500만 유로에서 약 4억 5,500만 유로로 내려가요.",
-     "나머지 70% 풋옵션 평가도 다시 보며, 전체 영향은 2027년 2월 10일 연간 실적에서 밝혀요."
-    ],
-    "so_what": [
-     "발렌티노 브랜드 가치를 낮춰 본 것이어서, 이 브랜드의 사업 전망과 협상 환경이 달라질 수 있는지 지켜볼 만해요.",
-     "럭셔리 수요가 2026년 하반기에 둔화됐다는 분석이 함께 나와, 내년 해외 브랜드 물량·가격 정책을 보수적으로 볼 수 있어요."
-    ],
-    "extra": "케링은 2023년 11월 카타르 펀드 마유홀라에서 발렌티노 지분 30%를 17억 유로에 샀어요. 당시 발렌티노 전체 가치는 약 57억 유로로 평가됐어요. 같은 시기 구찌 관련 CEO 발언 논란도 나왔는데, 케링은 이를 FT 보도와 다르다고 반박했어요.",
-    "figure": {
-     "type": "compare",
-     "title": "발렌티노 지분 장부가",
-     "before": "2026년 6월 30일 기준 약 16억 5,500만 유로",
-     "after": "상각 후 약 4억 5,500만 유로",
-     "before_label": "상각 전",
-     "after_label": "상각 후"
-    },
-    "terms": [
-     {
-      "term": "상각",
-      "meaning": "자산의 장부상 가치를 낮춰 손실로 처리하는 회계 조치예요."
-     },
-     {
-      "term": "풋옵션",
-      "meaning": "정해진 시기에 정해진 조건으로 지분을 팔 수 있는 권리예요."
-     },
-     {
-      "term": "비현금성 조정",
-      "meaning": "실제 현금이 나가지 않고 장부에만 반영되는 조정이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-21T19:48:44Z",
-   "why": "케링의 발렌티노 인수 구도가 흔들리는 신호라 럭셔리 업계 재편 흐름을 볼 수 있어요.",
-   "pick": 8,
-   "buzz": true
-  },
-  {
-   "id": "ktnews-4c7afda2bc",
-   "title": "친환경 설계가 경쟁력…EU, 섬유패션 환경규제 3대 축 본격화",
-   "url": "https://www.ktnews.com/news/articleView.html?idxno=151087",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "한국섬유신문",
-   "cat": "material",
-   "headline": "EU, 에코디자인·EPR·PFAS 제한 등 섬유 환경규제 3대 축 본격화",
-   "tag": "환경규제",
-   "detail": {
-    "points": [
-     "EU가 섬유패션 환경규제를 설계·화학물질·폐기물 관리의 세 축으로 구체화하고 있어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "EU 집행위원회가 15일 섬유제품 에코디자인 요건 공개협의를 시작하고, 회원국별 생산자책임재활용제도 차이를 줄일 순환경제법 패키지를 발표했어요. 14일에는 유럽화학물질청이 PFAS 제한안의 최종 과학평가 의견서를 제출했어요."
-    }
-   },
-   "collected_at": "2026-12-21T19:48:44Z",
-   "why": "유럽 수출·소싱 기업은 설계·화학물질·폐기물 규제 대응을 지금부터 준비해야 해요.",
-   "buzz": true,
-   "brief": true
-  },
-  {
-   "id": "fashionunited_it-23f71085e2",
-   "title": "L'autorità di vigilanza finanziaria spiana la strada alla fusione tra Christian Dior e Agache",
-   "url": "https://fashionunited.it/news/business/lautorita-di-vigilanza-finanziaria-spiana-la-strada-alla-fusione-tra-christian-dior-e-agache/2026122132613",
-   "source": "feed",
-   "region": "global",
-   "outlet": "FashionUnited (IT)",
-   "cat": "brand",
-   "headline": "佛 금융당국, 디올·아가슈 합병 앞두고 공개매수 의무 면제",
-   "tag": "지배구조",
-   "detail": {
-    "points": [
-     "프랑스 AMF가 아르노 가문과 Christian Dior에 의무 공개매수 면제를 승인했어요.",
-     "Agache와 Christian Dior가 합병하면 Christian Dior는 Agache로 사명을 바꿔요.",
-     "합병 뒤 Agache는 LVMH 지분 49.8%, 의결권 65.6%를 직접 가져요."
-    ],
-    "so_what": [
-     "LVMH 최대주주 구조가 단순해질 뿐 사업 변화는 원문에 없어요. 브랜드 운영에 당장 영향은 크지 않을 수 있어요.",
-     "소수 주주 대상 현금 공개매수가 2027년 1분기에 시작될 전망이라 일정을 지켜볼 만해요."
-    ],
-    "extra": "아르노 가문은 9월에 LVMH 지배 구조를 한 회사로 모으는 계획을 발표했어요. 11월에는 공개매수 가격을 Christian Dior 순자산가치의 95%로 하겠다고 밝혔어요. 강제로 소수 주주를 내보내는 절차는 예정돼 있지 않아요.",
-    "figure": {
-     "type": "flow",
-     "title": "합병·공개매수 일정",
-     "steps": [
-      "AMF 면제 승인",
-      "12월 30일 임시총회",
-      "1월 계획서 제출",
-      "2027년 1분기 공개매수"
-     ]
-    },
-    "terms": [
-     {
-      "term": "공개매수",
-      "meaning": "주식을 시장 밖에서 정해진 가격에 공개적으로 사들이겠다고 제안하는 일이에요."
-     },
-     {
-      "term": "순자산가치",
-      "meaning": "회사가 가진 자산에서 빚을 뺀 가치를 말해요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-21T19:48:44Z",
-   "why": "아르노 가문의 LVMH 지배구조 개편이 진전돼 그룹 승계·운영 방향을 가늠할 수 있어요.",
-   "pick": 6,
-   "buzz": true
-  },
-  {
-   "id": "fashionunited_it-86d9d714f9",
-   "title": "Luca de Meo, ceo di Kering, ai dipendenti Gucci: \"vi spronerò sempre a fare meglio\"",
-   "url": "https://fashionunited.it/news/business/luca-de-meo-ceo-di-kering-ai-dipendenti-gucci-vi-spronero-sempre-a-fare-meglio/2026122132612",
-   "source": "feed",
-   "region": "global",
-   "outlet": "FashionUnited (IT)",
-   "cat": "brand",
-   "headline": "케링 CEO 데 메오, 구찌 직원에 이메일로 발언 취지 해명",
-   "tag": "경영",
-   "detail": {
-    "points": [
-     "데 메오 케링 CEO가 12월 21일 구찌 직원들에게 이메일을 보냈어요.",
-     "몇 주 전 피렌체 행사에서 한 발언이 SNS에서 논란이 된 데 대한 해명이에요.",
-     "직원을 탓할 뜻은 없었고 함께 브랜드를 되살릴 수 있다고 강조했어요."
-    ],
-    "so_what": [
-     "구찌가 어려운 시기를 지나는 만큼 경영진의 말 한마디가 사내 사기와 외부 평판에 바로 영향을 줄 수 있어요.",
-     "구찌와 협업하거나 납품하는 곳은 브랜드 쇄신 과정에서 조직 분위기가 어떤지 지켜볼 수 있어요."
-    ],
-    "extra": "이메일에서 데 메오는 구찌의 장인 기술, 창작 유산, 인재를 강점으로 꼽았어요. 이를 실제 성과로 바꾸는 것이 모두의 몫이라고 했어요. 상황이 어렵고 직원 사기에도 영향을 준다는 점은 인정했어요.",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-21T19:48:44Z",
-   "why": "구찌 재건을 이끄는 케링 수장의 내부 메시지라 럭셔리 조직 운영 방향을 엿볼 수 있어요.",
-   "pick": 5
-  },
-  {
-   "id": "fashionista-8c95bf84e0",
-   "title": "Inside Fashion’s 'Niche Cool Girl' Obsession (Best of 2026)",
-   "url": "https://fashionista.com/2026/12/niche-cool-girl-indie-fashion-trend-tiktok-2",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Fashionista",
-   "cat": "market",
-   "headline": "'니치 쿨걸' 영상 인기, 신진 브랜드 발견 방식 바꾸나",
-   "tag": "소비동향",
-   "detail": {
-    "points": [
-     "인스타그램·틱톡에서 잘 알려지지 않은 브랜드를 소개하는 '니치 쿨걸' 영상이 인기를 끌고 있어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "화제가 된 영상들이 숨은 브랜드를 소개하면서, 소비자가 독립 디자이너를 찾고 응원하는 방식이 달라질 수 있어요.",
-     "body": "WGSN은 짧게 유행하는 마이크로 트렌드의 시대가 지나고 개인 스타일을 중시하는 때가 왔다고 봤어요. 크리에이터 야그무르 톡은 터키 브랜드 소개로 시작해 독립·빈티지 브랜드로 넓혔고, 팔로워가 빈티지와 독립 브랜드를 더 사는 것을 확인했다고 해요. 영상에 소개된 LA 디자이너 리앤 후앙과 엘라 메이는 영상이 브랜드를 알리는 데 도움이 된다고 봤어요."
-    }
-   },
-   "collected_at": "2026-12-21T19:48:44Z",
-   "why": "숏폼 바이럴로 작은 브랜드를 찾는 소비 흐름이라 마케팅 채널 전략에 참고할 만해요.",
-   "brief": true
-  },
-  {
-   "id": "kr-fashionbiz-232031",
-   "title": "[르포] ‘층층이 다른 취향’ 하우스바이하우스 안국 스토어 현장 가보니",
-   "url": "https://fashionbiz.co.kr/article/232031",
-   "source": "krsite",
-   "region": "kr",
-   "outlet": "패션비즈",
-   "cat": "retail",
-   "headline": "하우스바이하우스 안국 스토어 오픈…층마다 다른 브랜드",
-   "tag": "매장",
-   "detail": {
-    "points": [
-     "하우스바이하우스가 12월 18일 서울 종로구 윤보선길에 안국 스토어를 열었어요.",
-     "1층 밀로아카이브, 2층 밀로우먼, 3층 에토아, 4층 카페 포스트텍스트로 꾸몄어요.",
-     "에토아는 올봄 론칭 후 이번에 첫 플래그십을 열었고, 카페는 이 회사의 첫 카페 브랜드예요."
-    ],
-    "so_what": [
-     "한 건물에 여러 브랜드와 카페를 묶으면 브랜드 세계관을 보여 주고 체류 시간을 늘리는 데 도움이 될 수 있어요.",
-     "아래층 구매 고객에게 카페 쿠폰을 줘 위층으로 이끄는 방식은 층간 동선 설계에 참고할 수 있어요."
-    ],
-    "extra": "매장은 안국역, 서울공예박물관, 국립현대미술관과 가까운 골목에 있고 한옥 담장이 이어져요. 1·2층은 브랜드의 새 장을 연다는 뜻으로 '챕터 스토어'라 불러요. 기사에 매출 등 실적 수치는 없어요.",
-    "figure": {
-     "type": "flow",
-     "title": "안국 스토어 층별 구성",
-     "steps": [
-      "1층 밀로아카이브",
-      "2층 밀로우먼",
-      "3층 에토아",
-      "4층 카페"
-     ]
-    },
-    "terms": [
-     {
-      "term": "플래그십",
-      "meaning": "브랜드를 대표하는 큰 규모의 핵심 매장이에요."
-     },
-     {
-      "term": "챕터 스토어",
-      "meaning": "하우스바이하우스가 1·2층 매장에 붙인 이름으로, 브랜드의 새 장을 뜻해요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-21T19:48:44Z",
-   "why": "멀티 브랜드와 카페를 엮은 오프라인 매장 구성 사례로 매장 기획에 참고할 만해요.",
-   "pick": 4
-  },
-  {
-   "id": "vogue-c9e4a2534f",
-   "title": "Where Fashion’s Supply Chain Stands at the End of 2026",
-   "url": "https://www.vogue.com/article/where-fashions-supply-chain-stands-at-the-end-of-2026",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Vogue Business",
-   "cat": "material",
-   "headline": "관세 변동 속 2026년 패션 공급망 결산",
-   "tag": "공급망",
-   "detail": {
-    "points": [
-     "Vogue Business는 2026년 말 기준 패션 공급망이 어떤 상황인지 짚는 기사를 냈다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "주문과 납품 사이에 관세가 바뀌고, 늦어진 물량을 만회하는 비용도 커졌어요. 올해 소싱 결정은 이런 불확실성에 얼마나 잘 적응하느냐에 달려 있었다고 전해요."
-    }
-   },
-   "collected_at": "2026-12-21T19:48:44Z",
-   "why": "관세가 수시로 바뀐 한 해의 소싱 판단을 돌아보고 내년 계획에 참고할 수 있어요.",
-   "brief": true
-  },
-  {
-   "id": "sole24ore-2936019088",
-   "title": "Rosa Vaia, l’arte di creare fragranze tra intuizione e ricerca",
-   "url": "https://www.ilsole24ore.com/art/rosa-vaia-l-arte-creare-fragranze-intuizione-e-ricerca-AJOh40mC",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Il Sole 24 Ore (IT)",
-   "cat": "people",
-   "headline": "조향사 로사 바이아가 말하는 직관과 연구 사이의 향 만들기",
-   "tag": "인터뷰",
-   "detail": {
-    "points": [
-     "Il Sole 24 Ore는 마스터 조향사 로사 바이아가 직관과 연구 사이에서 향을 만드는 방식을 다뤘다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "로사 바이아는 창작의 자유가 전문성과 함께 커진다고 봐요. 도구를 깊이 알아야 더 대담하고 분명한 의식을 갖고 쓸 수 있다는 생각이에요."
-    }
-   },
-   "collected_at": "2026-12-21T19:48:44Z",
-   "why": "향수 카테고리를 키우는 브랜드라면 조향 전문가의 창작 철학을 참고할 만해요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-70e0f9cf76",
-   "title": "H&M esce dalla startup di riciclo tessile Syre Impact",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWnJGQkE2SlRBYnJlUnhVZUtnSVRtZ2ZGakZ6ODBXN1ItSWJLM255Vy1QUzl4S01QTXh3d0FfaUhSdERKZUxDTjk3d1hhS1U0WlFrZXJYT2RCMEdCS0lRZ1hYUWVBUzdKR1Y4NkZTS1llR1hocmdNTmZXSXQ1clFtRkpRRUtZZEczTzZSdnlYSmlFaFdYNlp6N1pXUGpQeE1NdHFV?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (IT)",
-   "cat": "material",
-   "headline": "H&M, 섬유 재활용 스타트업 사이어 임팩트에서 빠져",
-   "tag": "재활용",
-   "detail": {
-    "points": [
-     "FashionNetwork 이탈리아판은 H&M이 섬유 재활용 스타트업 Syre Impact에서 빠진다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-21T19:48:44Z",
-   "why": "대형 SPA의 섬유 재활용 투자 방향 변화라 순환 소재 전략을 다시 볼 계기예요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-3a49c9a4e3",
-   "title": "슈마커, 유명 텀블러 '스탠리1913' 1호점 오픈",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xQXJXVkdnQllSSEZ1a3dtcFlTaThOZUVoTkRueXc4dVlQcTg5SlBxNnZlcjZMQ1ByQ1Nudm5DWGt6Wjd6X3V3NWpXVTMzLTJMdXdaNUtUSXdSV2ZtOGhIQXNhd3lDWW9ybDZkbVVMaWMzUEJtdmc?oc=5",
-   "source": "gnews",
-   "region": "kr",
-   "outlet": "어패럴뉴스",
-   "cat": "retail",
-   "headline": "슈마커, 텀블러 브랜드 '스탠리1913' 1호점 열어",
-   "tag": "매장",
-   "detail": {
-    "points": [
-     "어패럴뉴스는 슈마커가 텀블러로 유명한 '스탠리1913'의 1호점을 열었다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-21T19:48:44Z",
-   "why": "신발 유통사가 라이프스타일 브랜드 매장으로 영역을 넓히는 사례예요.",
-   "brief": true
-  },
-  {
-   "id": "ktnews-d7ff140933",
-   "title": "래코드X서도호, 한정 재킷 21점 소진…2차 협업 추진",
-   "url": "https://www.ktnews.com/news/articleView.html?idxno=151100",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "한국섬유신문",
-   "cat": "market",
-   "headline": "래코드×서도호 한정 재킷 21점 완판…내년 상반기 2차 협업",
-   "tag": "협업",
-   "detail": {
-    "points": [
-     "래코드가 서도호 작가와 만든 한정 재킷 21점이 모두 팔려 내년 2차 협업을 준비해요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "코오롱FnC의 업사이클링 브랜드 래코드가 서도호 작가와 낸 '움직이는 스튜디오' 캡슐 컬렉션에서 스페셜 에디션 재킷 21점이 모두 팔렸어요. 내년 상반기에 2차 캡슐 컬렉션을 선보일 계획이에요."
-    }
-   },
-   "collected_at": "2026-12-22T02:08:27Z",
-   "why": "업사이클링 브랜드가 작가 협업으로 판매 성과를 낸 사례라 협업 기획에 참고할 만해요.",
-   "brief": true
-  },
-  {
-   "id": "kr-fashionn-63576",
-   "title": "2027 F/W 밀라노 남성복 패션위크, 내년 1월 15일~19일까지 5일간 개최",
-   "url": "https://www.fashionn.com/board/read_new.php?table=1025&number=63576",
-   "source": "krsite",
-   "region": "kr",
-   "outlet": "패션엔",
-   "cat": "market",
-   "headline": "밀라노 남성복 패션위크 1월 15~19일…쇼 19개·프레젠테이션 37개",
-   "tag": "일정",
-   "detail": {
-    "points": [
-     "이탈리아 국립 패션협회가 2027 F/W 밀라노 남성복 패션위크를 1월 15~19일 연다고 발표했어요.",
-     "런웨이 쇼 19개, 프레젠테이션 37개에 디지털 쇼케이스 8개가 더해져요.",
-     "랄프 로렌과 디스퀘어드2가 돌아오고, 서울 기반 블루디 블루가 처음 참여해요."
-    ],
-    "so_what": [
-     "프라다·제냐·조르지오 아르마니 등 주요 하우스의 F/W 남성복 방향을 1월 중순에 한꺼번에 볼 수 있어요. 기획·MD는 이 시기에 맞춰 트렌드 자료를 준비할 수 있어요.",
-     "서울 기반 브랜드가 밀라노 프레젠테이션에 처음 참여해요. 국내 브랜드의 해외 진출 방식을 살펴볼 참고 사례가 될 수 있어요."
-    ],
-    "extra": "행사는 이탈리아 국립 패션협회가 밀라노 트리엔날레와 협력해 진행해요. 일부 디자이너 작품은 미술관 공간에서도 전시돼요. 랄프 로렌은 20년 공백 뒤 복귀해 이번이 세 번째 시즌이에요.",
-    "figure": {
-     "type": "bars",
-     "title": "2027 F/W 밀라노 남성복 패션위크 규모",
-     "unit": "개",
-     "bars": [
-      {
-       "label": "프레젠테이션",
-       "value": 37
-      },
-      {
-       "label": "런웨이 쇼",
-       "value": 19
-      },
-      {
-       "label": "디지털 쇼케이스",
-       "value": 8
-      }
-     ]
-    },
-    "terms": [
-     {
-      "term": "프레젠테이션",
-      "meaning": "런웨이 대신 전시나 공간 연출로 컬렉션을 보여주는 방식이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-22T02:08:27Z",
-   "why": "내년 초 해외 출장과 바잉 일정을 짜는 데 필요한 정보예요.",
-   "pick": 3
-  },
-  {
-   "id": "ktnews-c599d011b1",
-   "title": "휠라 언더웨어, 광발열 소재 적용한 경량 겨울 이너웨어",
-   "url": "https://www.ktnews.com/news/articleView.html?idxno=151099",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "한국섬유신문",
-   "cat": "material",
-   "headline": "휠라 언더웨어, 광발열 소재 쓴 경량 겨울 이너 '에어로히트' 출시",
-   "tag": "기능소재",
-   "detail": {
-    "points": [
-     "휠라 언더웨어가 광발열 소재를 적용한 가벼운 겨울 이너웨어를 선보였어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "미스토코리아가 전개하는 휠라 언더웨어가 '에어로히트' 라인을 냈어요. 여러 겹 입어도 부담이 적도록 보온성과 얇고 가벼운 착용감을 고려했고, 일상 스타일링용 디자인도 더했어요."
-    }
-   },
-   "collected_at": "2026-12-22T02:08:27Z",
-   "why": "따뜻한 겨울 전망 속에 얇고 가벼운 보온 소재 수요를 엿볼 수 있어요.",
-   "buzz": true,
-   "brief": true
-  },
-  {
-   "id": "vogue-840cbbf822",
-   "title": "The Vogue Business People Moves Tracker",
-   "url": "https://www.vogue.com/article/the-vogue-business-people-moves-tracker",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Vogue Business",
-   "cat": "people",
-   "headline": "보그 비즈니스, 업계 주요 인사 영입·퇴임 소식 모음",
-   "tag": "인사",
-   "detail": {
-    "points": [
-     "Vogue Business는 패션 업계의 최신 영입과 퇴임 인사를 모아 전하는 인사 이동 트래커라고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "새로 영입된 인물과 떠나는 인물을 정리하고, 앞으로 업계를 이끌 리더들을 짚어 준다고 소개했어요."
-    }
-   },
-   "collected_at": "2026-12-22T02:08:27Z",
-   "why": "글로벌 패션 업계 리더십 변화를 한눈에 훑어볼 수 있어요.",
-   "brief": true
-  },
-  {
-   "id": "sole24ore-6a1e9e20fb",
-   "title": "«Il poliestere rappresenta il 60% delle fibre prodotte nel mondo. Così proviamo a contenerlo»",
-   "url": "https://www.ilsole24ore.com/art/il-poliestere-rappresenta-60percento-fibre-prodotte-mondo-cosi-proviamo-contenerlo-AJL9f2sC",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Il Sole 24 Ore (IT)",
-   "cat": "people",
-   "headline": "텍스타일 익스체인지 \"폴리에스터가 섬유 60%…재활용으로 줄여야\"",
-   "tag": "인터뷰",
-   "detail": {
-    "points": [
-     "Il Sole 24 Ore는 폴리에스터가 전 세계 생산 섬유의 60%를 차지하며, 이를 줄이려는 시도를 소개했다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "텍스타일 익스체인지의 최고 임팩트 책임자 베스 젠슨은 섬유 생산이 앞으로 더 늘 것이라고 봐요. 그래서 직물 재활용에 힘쓰고 새로운 공급망을 만들어야 한다고 말해요."
-    }
-   },
-   "collected_at": "2026-12-22T02:08:27Z",
-   "why": "합성섬유 의존을 줄이라는 압박이 커지는 흐름이라 소재 전략에 참고할 만해요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-6c982cca5e",
-   "title": "Amazon to Allow Instinct AI Agent to Shop Its Store",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeGl5Mmgyc2RXcmJSOVdOWXluN3NWTndxWk9JcHA1cU1hTWthbUpGT25HMS0xX1F0b2p2TmVKSlNXWXduUXplTzRRbm1HbDR4NWVlLUtYaG1WYjFhZTlFVGNYaEN0MmozNXhiZEFOSDJ5ZFJwZ2haekJUQ21wellvOHV1WjBSMy1OcDZTcklhbnJOb2NYTnozbFFLT2xzZnZrTHZzRg?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "The Business of Fashion",
-   "cat": "retail",
-   "headline": "아마존, AI 에이전트 '인스팅트'의 자사몰 쇼핑 허용",
-   "tag": "AI쇼핑",
-   "detail": {
-    "points": [
-     "The Business of Fashion은 아마존이 AI 에이전트 '인스팅트'가 아마존 스토어에서 쇼핑하도록 허용한다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-22T02:08:27Z",
-   "why": "AI 에이전트가 대신 사는 쇼핑이 커지면 온라인 판매 전략도 바뀔 수 있어요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-eb51b4266c",
-   "title": "What’s Worth the Splurge for Gen Z",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcXc2Z2F5X2dLT3JyWW9wTjhIR2dKelFBTFROVHUtMkgtSjB4X2gxbklEWjduYk8tQmJLZG5HaFRvRHYxWHhxa3ZhdHFtVl81cU9JRDk3Y3h5WGEwMktHYU9BVkRiUG9tUDNhUHV6SmpEWm94cmhCelhGQm1HR2ctVWVqaHVsR0RnZDFnWVhBRW02bFZC?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "The Business of Fashion",
-   "cat": "market",
-   "headline": "Z세대가 기꺼이 큰돈 쓰는 품목은",
-   "tag": "소비동향",
-   "detail": {
-    "points": [
-     "The Business of Fashion은 Z세대가 큰돈을 쓸 만하다고 여기는 품목이 무엇인지를 다룬 글을 냈다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-22T02:08:27Z",
-   "why": "젊은 소비자가 어디에 지갑을 여는지 알면 상품 기획에 도움이 돼요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-8d45d90eec",
-   "title": "Marek Górecki assumerà la presidenza della Confederazione Europea delle Calzature",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTjUwVkJpM05xQnVPZ3pERlE2R2JhSll5cE5lak96QzFHOHVlSjEyNEZPeEc0UjNCa0tmLVA5RGwycm5KLWZ4d2s5Smp6ZklQSEREa1h3b2c1UFVMMHFkQWgwY2l5ZnNJZkY2bkRiZS1OZzA1elpPMkpxNy1tNUxEQWhaanhpMnNLWEZ4WTJtdXZOVUVyZF9DODAxT1l4cnpOMklpU0NWWktXdjBpcklqMzRfd093STY5UmhXMGNxWmd6a0E0angtTQ?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (IT)",
-   "cat": "people",
-   "headline": "마레크 구레츠키, 유럽신발연맹 회장 맡는다",
-   "tag": "인사",
-   "detail": {
-    "points": [
-     "FashionNetwork 이탈리아판은 마레크 구레츠키가 유럽신발연맹 회장을 맡게 된다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-22T02:08:27Z",
-   "why": "유럽 신발 업계 대표 단체의 수장이 바뀌는 소식이라 함께 알아두면 좋아요.",
-   "brief": true
-  },
-  {
    "id": "kr-fashionn-63588",
    "title": "이랜드, 글로벌 스포츠 호카 1월 스타트! 온라인 채널, 팝업, 플래그십스토어 순차적 오픈",
    "url": "https://www.fashionn.com/board/read_new.php?table=1006&number=63588",
@@ -3267,7 +2720,9 @@
    "collected_at": "2026-12-24T17:15:33Z",
    "why": "세계 최대 안경 기업이 북미 유통망을 넓혀요. 아이웨어 사업과 라이선스 구도를 볼 때 참고할 만합니다.",
    "buzz": true,
-   "brief": true
+   "brief": true,
+   "superseded_by": "fashionunited_it-6a6318b01e",
+   "superseded_at": "2026-12-29T02:57:18Z"
   },
   {
    "id": "pambianco-a791315405",
@@ -3720,7 +3175,9 @@
    },
    "collected_at": "2026-12-24T22:51:25Z",
    "why": "명품 가격 근거가 규제·여론의 표적이 되는 위험을 보여줘요.",
-   "brief": true
+   "brief": true,
+   "superseded_by": "fashionunited_it-87f5289589",
+   "superseded_at": "2026-12-29T02:57:18Z"
   },
   {
    "id": "hypebeast-876bcba570",
@@ -6523,6 +5980,438 @@
    "collected_at": "2026-12-28T18:59:29Z",
    "why": "내년 뷰티 비주얼 방향을 미리 보고 캠페인 기획에 참고할 수 있어요",
    "brief": true
+  },
+  {
+   "id": "kr-fashionn-63645",
+   "title": "신세계V, AI 쇼핑파트너 효과 톡톡! 검색 대신 대화 하니 구매전환율 2배로 껑충",
+   "url": "https://www.fashionn.com/board/read_new.php?table=1003&number=63645",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션엔",
+   "cat": "retail",
+   "headline": "신세계V, 대화형 AI 쇼핑파트너 한 달 만에 전환율 2배",
+   "tag": "AI커머스",
+   "detail": {
+    "points": [
+     "신세계V가 11월 선보인 AI 쇼핑파트너의 구매전환율이 일반 검색의 2배였어요.",
+     "대화 세션의 60%가 1분 이상 이어졌고, 두 번 이상 주고받은 비중은 55.8%예요.",
+     "구매 이력·찜한 상품·날씨·장소를 반영해 상황에 맞는 상품을 추천해요."
+    ],
+    "so_what": [
+     "키워드를 넣는 검색보다 대화로 물어볼 때 구매로 이어지는 비율이 높을 수 있어요. 자사몰 검색·추천 방식을 점검해볼 수 있어요.",
+     "고객 질문에 세일 상품, 향수·디퓨저, 패딩·코트, 사이즈, 선물이 많았어요. 상품 정보와 기획전을 이런 질문에 맞춰 정리해볼 수 있어요."
+    ],
+    "extra": "신세계인터내셔날이 대규모 언어모델(LLM)을 바탕으로 자체 개발했어요. 첫 한 달간 질문은 약 3천 건이었고, 2027년에는 내부 시스템 연동을 넓혀 기능을 높일 계획이에요.",
+    "figure": {
+     "type": "compare",
+     "title": "구매전환율 비교",
+     "before": "일반 검색을 쓴 고객의 구매전환율을 기준(1배)으로 봐요.",
+     "after": "AI 쇼핑파트너를 쓴 고객은 약 2배예요. 사이트 전체 방문 대비로는 약 4배예요.",
+     "before_label": "일반 검색",
+     "after_label": "AI 쇼핑파트너"
+    },
+    "terms": [
+     {
+      "term": "구매전환율",
+      "meaning": "사이트를 찾은 고객 중 실제로 구매까지 한 고객의 비율이에요."
+     },
+     {
+      "term": "LLM",
+      "meaning": "방대한 글을 학습해 사람처럼 대화하는 인공지능 언어모델이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-29T02:57:18Z",
+   "why": "검색 대신 대화형 추천이 전환율을 높인 국내 사례라 자사몰 전략에 바로 참고돼요.",
+   "pick": 7
+  },
+  {
+   "id": "fashionunited_it-87f5289589",
+   "title": "Bellettini (Gucci) dice \"abbiamo fregato il consumatore\" e il Codacons presenta un esposto all'Antitrust",
+   "url": "https://fashionunited.it/news/moda/bellettini-gucci-dice-abbiamo-fregato-il-consumatore-e-il-codacons-presenta-un-esposto-allantitrust/2026122832643",
+   "source": "feed",
+   "region": "global",
+   "outlet": "FashionUnited (IT)",
+   "cat": "brand",
+   "headline": "구찌 CEO '소비자 속였다' 발언 영상, 伊 소비자단체 신고",
+   "tag": "논란",
+   "detail": {
+    "points": [
+     "구찌 벨레티니 CEO의 사내 미팅 발언 영상이 퍼졌고, 마몬트 가방 가격과 품질 얘기가 담겼어요.",
+     "마몬트 가방은 약 1,700유로에서 약 2,300유로로 올랐고, 가죽 비용은 약 80유로에서 40유로로 내려갔다고 해요.",
+     "소비자단체 Codacons가 12월 24일 이탈리아 반독점 당국에 기만 광고 여부를 조사해 달라고 신고했어요."
+    ],
+    "so_what": [
+     "가격을 올리면서 소재 원가를 낮췄다는 인식이 퍼지면 브랜드 신뢰에 부담이 될 수 있어요. 가격 인상 때 품질 설명을 함께 준비할 필요가 있어요.",
+     "사내 발언이 영상으로 밖에 나올 수 있어요. 타운홀 같은 내부 행사의 발언과 자료 관리도 점검해 볼 만해요."
+    ],
+    "extra": "구찌 측은 영상이 12월 4일 피렌체 타운홀 미팅 중 일부만 잘라낸 것이라고 밝혔어요. 품질 개선 조치를 이미 진행 중이고, 당국 요청에는 성실히 응하겠다고 했어요. Codacons는 소비자법상 부당·기만적 상거래 관행 위반인지 확인해 달라고 요청했어요.",
+    "figure": {
+     "type": "compare",
+     "title": "마몬트 가방 가격과 가죽 비용",
+     "before": "출시 가격 약 1,700유로, 가죽 비용 약 80유로",
+     "after": "판매 가격 약 2,300유로, 가죽 비용 약 40유로",
+     "before_label": "이전",
+     "after_label": "이후"
+    },
+    "terms": [
+     {
+      "term": "Codacons",
+      "meaning": "이탈리아의 소비자 권리 보호 단체예요."
+     },
+     {
+      "term": "반독점 당국",
+      "meaning": "이탈리아에서 공정거래와 소비자 기만 광고를 감독하는 기관이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-29T02:57:18Z",
+   "why": "케링 핵심 브랜드의 가격 정책 논란이라 명품 가격 인상 흐름을 볼 때 짚어볼 만해요.",
+   "pick": 6,
+   "buzz": true,
+   "replaces": "wwd-1782a21793"
+  },
+  {
+   "id": "hypebeast-d5ec009a88",
+   "title": "Daidoh Plans to Buy the Group Behind #FR2 for ¥7.61 Billion JPY",
+   "url": "https://hypebeast.com/2026/12/daidoh-fr2-ceno-acquisition-japan-ryo-ishikawa",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Hypebeast",
+   "cat": "brand",
+   "headline": "日 다이도, #FR2 운영 그룹 76.1억엔에 인수 추진",
+   "tag": "인수",
+   "detail": {
+    "points": [
+     "일본 다이도가 #FR2를 운영하는 그룹 전체를 76.1억엔에 사겠다고 12월 28일 밝혔어요.",
+     "지분 98.89%는 계약을 마쳤어요. 투자 펀드가 68.89%, 창업자 이시카와 료가 30%를 팔아요.",
+     "나머지 지분은 협상 중이고, 거래는 2027년 1월 29일 마무리될 예정이에요."
+    ],
+    "so_what": [
+     "일본 스트리트 브랜드의 매출이 방일 관광객에 크게 기댈 수 있어요. 국내 브랜드도 관광 상권 전략을 점검해 볼 만해요.",
+     "인수 후에도 창작의 독립성을 지키며 협업·라이선스를 넓힐 계획이라, 협업 제안의 문이 더 열릴 수 있어요."
+    ],
+    "extra": "다이도는 일본에서 브룩스 브라더스를 운영하는 회사예요. #FR2는 2014년에 시작했고, 토끼 로고를 도시마다 다른 기념품처럼 만들어 왔어요. 올해 4월 요코하마 차이나타운에 #FR2 Kinryu 매장을 열었어요.",
+    "figure": {
+     "type": "bars",
+     "title": "#FR2 운영 그룹 지분 매각 구성",
+     "unit": "%",
+     "bars": [
+      {
+       "label": "펀드 매각 지분",
+       "value": 68.89
+      },
+      {
+       "label": "창업자 매각 지분",
+       "value": 30
+      },
+      {
+       "label": "계약 완료 합계",
+       "value": 98.89
+      }
+     ]
+    },
+    "terms": []
+   },
+   "collected_at": "2026-12-29T02:57:18Z",
+   "why": "브룩스브라더스 재팬 운영사가 스트리트웨어를 사들여 日 패션 M&A 방향을 보여줘요.",
+   "pick": 6
+  },
+  {
+   "id": "kr-fashionn-63646",
+   "title": "LF 히스 헤지스, 젊은 감성의 프리미엄 전략 통했다! 매출 전년대비 2.2배 성장",
+   "url": "https://www.fashionn.com/board/read_new.php?table=1006&number=63646",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션엔",
+   "cat": "brand",
+   "headline": "LF 히스 헤지스, 접근 가능한 프리미엄으로 매출 2.2배",
+   "tag": "실적",
+   "detail": {
+    "points": [
+     "히스 헤지스 올해 매출이 전년보다 약 2.2배 늘었어요(1월 1일~12월 27일 누적).",
+     "경량 다운 시리즈가 올해 1만 5천여 장 팔리며 대표 상품이 됐어요.",
+     "구매 고객은 111% 늘었고, 3년간 헤지스를 사지 않은 고객이 53%예요."
+    ],
+    "so_what": [
+     "서브라인에 전담 디렉터와 독립 팀을 붙여 정체성을 키우는 방식이 신규 고객 확보에 도움이 될 수 있어요.",
+     "가격보다 소재·디자인·품질로 승부하는 합리적 프리미엄이 2030 고객에게 통했을 수 있어요.",
+     "여성 라인이 매출의 약 25%를 차지해, 여성·유니섹스 확대가 성장 카드가 될 수 있어요."
+    ],
+    "extra": "히스 헤지스는 2021년 런칭한 헤지스의 서브라인이에요. 회사 발표 내용이며, 헤지스 글로벌 통합 매출은 지난해 1조 원 규모로 성장했다고 해요. 2027년에는 경량 다운·발마칸 코트 같은 핵심 상품을 더 다듬고 여성·유니섹스 컬렉션을 넓힐 계획이에요.",
+    "figure": {
+     "type": "bars",
+     "title": "히스 헤지스 주요 성장 지표",
+     "unit": "%",
+     "bars": [
+      {
+       "label": "구매 고객 증가율",
+       "value": 111
+      },
+      {
+       "label": "여성 구매 고객 증가율",
+       "value": 226
+      },
+      {
+       "label": "신규 고객 비중",
+       "value": 53
+      },
+      {
+       "label": "여성 라인 매출 비중",
+       "value": 25
+      }
+     ]
+    },
+    "terms": [
+     {
+      "term": "서브라인",
+      "meaning": "메인 브랜드에서 갈라져 나온, 다른 고객층을 겨냥한 별도 브랜드예요."
+     },
+     {
+      "term": "TFT",
+      "meaning": "특정 과제를 위해 꾸린 임시 전담팀이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-29T02:57:18Z",
+   "why": "초경량 다운 1만5천 장 판매 등 가성비 프리미엄 전략의 성과를 확인할 수 있어요.",
+   "pick": 5
+  },
+  {
+   "id": "fashionunited_it-6a6318b01e",
+   "title": "EssilorLuxottica punta ad acquisire il gruppo ottico canadese New Look Vision",
+   "url": "https://fashionunited.it/news/business/essilorluxottica-punta-ad-acquisire-il-gruppo-ottico-canadese-new-look-vision/2026122832646",
+   "source": "feed",
+   "region": "global",
+   "outlet": "FashionUnited (IT)",
+   "cat": "brand",
+   "headline": "에실로룩소티카, 캐나다 뉴룩비전 인수 계약",
+   "tag": "인수",
+   "detail": {
+    "points": [
+     "에실로룩소티카가 캐나다 안경 유통 그룹 New Look Vision Group 인수에 나섰어요.",
+     "New Look Vision은 캐나다·미국에 약 500개 매장을 두고 2025년 매출이 약 3억 8,000만 유로예요.",
+     "인수 금액은 비공개이고, 거래 종결은 2027년 하반기로 예정돼 있어요."
+    ],
+    "so_what": [
+     "안경 제조사가 직접 운영하는 매장을 북미에서 늘리고 있어요. 국내 안경·아이웨어 업계도 제조와 유통을 함께 가져가는 흐름을 눈여겨볼 수 있어요.",
+     "에실로룩소티카는 진단 경험, AI 임상 시스템, 웨어러블 기술을 매장에 접목하겠다고 해요. 안경 매장이 서비스와 기술 중심으로 바뀔 수 있어요."
+    ],
+    "extra": "두 회사는 이미 거래 관계로, 에실로룩소티카가 New Look Vision에 제품을 공급해 왔어요. 에실로룩소티카는 최근 태국 Top Charoen 진출 발표, 루마니아 Optical Investment Group 인수 등 광학 소매를 계속 넓히고 있어요.",
+    "figure": null,
+    "terms": [
+     {
+      "term": "거래 종결",
+      "meaning": "인수 계약 후 대금 지급과 소유권 이전이 실제로 끝나는 시점이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-29T02:57:18Z",
+   "why": "세계 최대 아이웨어 그룹이 북미 리테일을 넓히는 흐름이라 아이웨어 사업에 참고돼요.",
+   "pick": 5,
+   "buzz": true,
+   "replaces": "wwd-0463cb7b52"
+  },
+  {
+   "id": "kr-fashionn-63644",
+   "title": "기후 변화, AI확산, 소비 양극화! K2, 2027 아웃도어 시장 관통할 핵심 키워드 S.H.E.E.P 제시",
+   "url": "https://www.fashionn.com/board/read_new.php?table=1006&number=63644",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션엔",
+   "cat": "market",
+   "headline": "K2, 2027 아웃도어 키워드 'S.H.E.E.P'…기후·AI·양극화 반영",
+   "tag": "트렌드",
+   "detail": {
+    "points": [
+     "K2가 2027년 아웃도어 시장 키워드로 'S.H.E.E.P' 다섯 가지를 내놨어요.",
+     "기후 변화에 맞춰 시즌 대신 날씨·수요 중심으로 상품과 물량을 조정해요.",
+     "일상형 냉감 기능성, AI 활용, 검증된 기술력의 하이킹화를 강화해요."
+    ],
+    "so_what": [
+     "기온 변동이 커지면, 시즌 고정 기획보다 날씨·수요에 맞춘 물량 조정이 더 중요해질 수 있어요.",
+     "아웃도어 기능성이 출퇴근·여행 같은 일상복으로 넓어져, 냉감 소재 일상복 기획 수요가 커질 수 있어요.",
+     "가성비 소비와 확실한 가치 소비가 함께 나타나, 기술력·전문성을 보여 주는 상품 설명이 중요할 수 있어요."
+    ],
+    "extra": "2027년은 양의 해라서 키워드를 양(sheep)에 맞춰 만들었어요. K2는 상반기 냉감 의류와 여름 물량을 늘리고, 하반기에는 다운 제품군을 세분화할 계획이에요. 2027년에 창립 55주년도 맞아요.",
+    "figure": {
+     "type": "flow",
+     "title": "S.H.E.E.P 다섯 키워드",
+     "steps": [
+      "기후 유연 대응",
+      "자연과 사람 경험",
+      "일상 기능성",
+      "AI 전문성",
+      "검증된 가치"
+     ]
+    },
+    "terms": [
+     {
+      "term": "냉감",
+      "meaning": "입었을 때 시원한 느낌이 나도록 만든 소재나 기능이에요."
+     },
+     {
+      "term": "시어서커",
+      "meaning": "표면에 잔주름이 있어 피부에 덜 붙고 시원한 원단이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-29T02:57:18Z",
+   "why": "기후 변화와 소비 양극화가 아웃도어 기획에 미칠 영향을 내년 전략에 반영할 수 있어요.",
+   "pick": 5,
+   "buzz": true
+  },
+  {
+   "id": "kr-apparel-229916",
+   "title": "K패션 해외 진출 해법…'글로벌 커머스 서밋' 1월 6일 개최",
+   "url": "https://www.apparelnews.co.kr/news/news_view/?idx=229916",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "market",
+   "headline": "K패션 해외 진출 해법 찾는 '글로벌 커머스 서밋' 1월 6일 개최",
+   "tag": "행사",
+   "detail": {
+    "points": [
+     "2027년 1월 6일 오후 1시 30분, 서울 여의도 콘래드 서울에서 서밋이 열려요.",
+     "패션·잡화·뷰티 등 소비재 기업의 해외 판로를 넓히는 방안을 다뤄요.",
+     "할리우드 콘텐츠 IP, 인플루언서 팬덤, AI 커머스, 중국·동남아 플랫폼 전략이 주제예요."
+    ],
+    "so_what": [
+     "현지 법인이나 큰 초기 투자 없이 해외 반응을 시험해 볼 방법을 찾는 팀에 참고가 될 수 있어요.",
+     "할리우드 콘텐츠 기업과의 협업 사례나 틱톡샵 활용법을 들을 수 있어, 해외 마케팅 기획에 힌트가 될 수 있어요."
+    ],
+    "extra": "참관비는 무료이고 사전 등록제예요. 공식 홈페이지에서 신청하며, 약 40개국 외교사절과 400여 명이 참석할 예정이에요. 주최는 코리아타임스와 한국아태경제협회, 주관은 라라스테이션이에요.",
+    "figure": null,
+    "terms": [
+     {
+      "term": "IP",
+      "meaning": "캐릭터·영화·콘텐츠 등에 대한 지식재산권이에요."
+     },
+     {
+      "term": "엑스더리그",
+      "meaning": "브랜드·크리에이터·플랫폼을 이어 콘텐츠 제작부터 해외 판매까지 돕는 프로젝트예요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-29T02:57:18Z",
+   "why": "IP·인플루언서 팬덤을 활용한 해외 진출 전략과 파트너 발굴 기회를 얻을 수 있어요.",
+   "pick": 4
+  },
+  {
+   "id": "wwd-8c52bf7b2d",
+   "title": "Holiday Foot Traffic: The Ups and Downs",
+   "url": "https://wwd.com/business-news/real-estate/holiday-2026-foot-traffic-reports-1239513807/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "WWD",
+   "cat": "retail",
+   "headline": "美 연말 쇼핑몰, 쇼핑과 함께 외식·영화 즐기는 방문 두드러져",
+   "tag": "오프라인",
+   "detail": {
+    "points": [
+     "미국의 연말 쇼핑 시즌 매장 방문객 흐름이 오르내림을 보였다는 내용이에요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "미국 소비자들은 더 효율적으로 쇼핑했어요. 쇼핑몰, 아울렛, 라이프스타일센터에는 쇼핑뿐 아니라 영화, 외식, 가족·친구와의 시간을 위해서도 찾았어요."
+    }
+   },
+   "collected_at": "2026-12-29T02:57:18Z",
+   "why": "미국 소비자가 몰·아울렛을 놀이 공간으로 찾는 흐름이라 오프라인 매장 기획에 참고돼요.",
+   "brief": true
+  },
+  {
+   "id": "ktnews-839791ccc6",
+   "title": "다이텍, AI활용 어린이·고령자 맞춤형 안전의복 개발",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=151224",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "material",
+   "headline": "다이텍, AI로 어린이·고령자 맞춤 안전의복 개발 착수",
+   "tag": "R&D",
+   "detail": {
+    "points": [
+     "DYETEC연구원이 스마트쿱 등 3개 기업과 AI 활용 어린이·고령자용 안전의복 개발에 나섰어요.",
+     "행안부 재난안전 R&D 지원으로, KEIT가 전담해 진행해요.",
+     "보행 특성·도로·조명·날씨를 분석해 색상, 소재, 재귀반사 소재 위치와 면적을 사용자별로 맞춰요."
+    ],
+    "so_what": [
+     "AI 분석으로 색상·소재·반사 소재 배치를 맞추는 방식은 기능성 아동복·시니어 의류 기획에 참고가 될 수 있어요.",
+     "학교·지자체 등 공공 안전사업으로 확산을 추진해서, 단체 납품 같은 공공 수요가 생길 수 있어요."
+    ],
+    "extra": "참여기관은 역할을 나눴어요. 스마트쿱은 AI 분석·설계 플랫폼, DYETEC은 시인성 평가와 성능검증을 맡아요. 보광아이엔티는 시제품, 두진아이앤티는 현장실증과 안전교육 콘텐츠를 담당해요. 어린이 통학형, 고령자 생활형, 야간외출형 등을 개발할 계획이에요.",
+    "figure": {
+     "type": "flow",
+     "title": "참여기관별 역할",
+     "steps": [
+      "AI 분석·설계",
+      "시인성 평가",
+      "시제품 개발",
+      "현장실증·교육"
+     ]
+    },
+    "terms": [
+     {
+      "term": "재귀반사 소재",
+      "meaning": "빛이 들어온 방향으로 되돌아가게 해 어두운 곳에서도 눈에 잘 띄게 하는 소재예요."
+     },
+     {
+      "term": "시인성",
+      "meaning": "사물이나 사람이 눈에 얼마나 잘 보이는지를 뜻해요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-29T02:57:18Z",
+   "why": "AI 분석을 기능성 의류 설계에 접목한 국책 과제라 기능성 소재 기획에 참고할 만해요.",
+   "pick": 3
+  },
+  {
+   "id": "kr-fashionbiz-232181",
+   "title": "더네이쳐홀딩스, '차별없는 공정일터' 우수사업장 현판 걸었다",
+   "url": "https://fashionbiz.co.kr/article/232181",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션비즈",
+   "cat": "brand",
+   "headline": "더네이쳐홀딩스, 고용부 '차별없는 공정일터' 우수사업장 선정",
+   "tag": "조직문화",
+   "detail": {
+    "points": [
+     "더네이쳐홀딩스가 고용노동부 '차별없는 공정일터' 우수사업장 10곳에 들어 장관상을 받았어요.",
+     "28일 서울 용산 신사옥에서 현판식을 열고 공정·상생 문화 확산을 알렸어요.",
+     "계약직도 정규직과 같은 휴가·육아휴직을 쓰고, 육아휴직 뒤 같은 직무 복귀율은 100%예요."
+    ],
+    "so_what": [
+     "고용형태와 상관없는 복리후생과 정규직 전환 제도가 채용·인재 유지의 강점으로 꼽힐 수 있어요.",
+     "휴직 대체 인력을 정규직으로 전환한 방식은 다른 패션 회사의 인사제도 참고 사례가 될 수 있어요."
+    ],
+    "extra": "고용노동부는 12월 1일 우수사업장 10곳을 선정했어요. 더네이쳐홀딩스는 고용형태별 처우 격차를 줄이고 고용 안정을 지원한 점이 인정받았어요.",
+    "figure": {
+     "type": "bars",
+     "title": "더네이쳐홀딩스 인사제도 성과",
+     "unit": "%",
+     "bars": [
+      {
+       "label": "육아휴직 후 동일 직무 복귀율",
+       "value": 100
+      },
+      {
+       "label": "비정규직 정규직 전환율(직전 1년 입사자)",
+       "value": 86
+      }
+     ]
+    },
+    "terms": []
+   },
+   "collected_at": "2026-12-29T02:57:18Z",
+   "why": "고용 형태 차별 해소 등 패션사 인사·조직문화 개선 사례로 볼 만해요.",
+   "pick": 2,
+   "buzz": true
   }
  ]
 }
