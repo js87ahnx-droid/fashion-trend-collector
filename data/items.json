@@ -2,305 +2,6 @@
  "schema": 2,
  "items": [
   {
-   "id": "wwd-f26a895ceb",
-   "title": "Burmese Workers Win Right to Sue Tesco in London",
-   "url": "https://wwd.com/sourcing-journal/sustainability/tesco-vk-garment-lawsuit-burmese-workers-london-1239510456/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "WWD",
-   "cat": "material",
-   "headline": "미얀마 봉제 노동자, 런던서 테스코 상대 소송 가능",
-   "tag": "공급망",
-   "detail": {
-    "points": [
-     "미얀마 출신 봉제 노동자들이 영국 런던에서 테스코를 상대로 소송을 낼 수 있게 됐어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "영국 고등법원이 노동자 학대 주장 사건을 태국으로 옮겨 달라는 테스코의 요청을 받아들이지 않았어요."
-    }
-   },
-   "collected_at": "2026-12-22T23:03:25Z",
-   "why": "해외 협력공장의 노동 문제로 발주처가 본국에서 소송당할 수 있음을 보여줘요. 소싱 실사를 다시 점검할 때입니다.",
-   "brief": true
-  },
-  {
-   "id": "fashionunited_it-d57fbd0827",
-   "title": "Partecipazione aperta: la Commissione Ue avvia una consultazione sui requisiti di sostenibilità per i prodotti tessili",
-   "url": "https://fashionunited.it/news/business/partecipazione-aperta-la-commissione-ue-avvia-una-consultazione-sui-requisiti-di-sostenibilita-per-i-prodotti-tessili/2026122232620",
-   "source": "feed",
-   "region": "global",
-   "outlet": "FashionUnited (IT)",
-   "cat": "material",
-   "headline": "EU 집행위, 섬유제품 지속가능성 요건 의견수렴 시작",
-   "tag": "EU규제",
-   "detail": {
-    "points": [
-     "EU 집행위가 12월 15일 섬유제품 지속가능성 요건에 대한 공개 의견수렴을 시작했어요.",
-     "의견은 2027년 3월 9일까지 온라인 설문으로 낼 수 있고, EU 공식 언어 24개를 쓸 수 있어요.",
-     "내구성·수리 가능성·재활용 가능성을 중심으로 EU 전역에 통일된 요건을 만들려는 거예요."
-    ],
-    "so_what": [
-     "EU로 수출하거나 EU에서 파는 브랜드는 앞으로 제품의 내구성·수리·재활용 기준을 맞춰야 할 수 있어요.",
-     "마감 전에 협회나 거래처를 통해 의견을 낼 수 있어서, 소재·상품 기획 쪽에서 미리 동향을 챙겨 둘 만해요."
-    ],
-    "extra": "이 요건은 EU 지속가능한 제품 생태설계 규정(ESPR)에 따른 하위 법안으로 만들어져요. 섬유는 ESPR 2025~2030 작업계획의 우선 제품군이에요. 구체적인 기준 수치는 아직 나오지 않았어요.",
-    "figure": {
-     "type": "flow",
-     "title": "의견수렴 일정",
-     "steps": [
-      "12/15 개시",
-      "온라인 의견 제출",
-      "2027/3/9 마감",
-      "영향 평가",
-      "위임법 마련"
-     ]
-    },
-    "terms": [
-     {
-      "term": "위임법(delegated act)",
-      "meaning": "EU 기본 규정을 바탕으로 집행위가 세부 기준을 정하는 법이에요."
-     },
-     {
-      "term": "ESPR",
-      "meaning": "EU의 지속가능한 제품 생태설계 규정이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-22T23:03:25Z",
-   "why": "유럽에 수출하는 브랜드가 따라야 할 섬유 규제 기준이 만들어지는 단계예요. 기업도 의견을 낼 수 있습니다.",
-   "pick": 5
-  },
-  {
-   "id": "ktnews-143c8f7914",
-   "title": "외국인 매출 80% 마리끌레르, 성수에 두 번째 대형 플래그십",
-   "url": "https://www.ktnews.com/news/articleView.html?idxno=151116",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "한국섬유신문",
-   "cat": "retail",
-   "headline": "마리끌레르, 성수에 두 번째 플래그십 '성수 마르쉐' 오픈",
-   "tag": "플래그십",
-   "detail": {
-    "points": [
-     "마리끌레르가 성수동에 두 번째 대형 플래그십 스토어를 열었어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "퍼스트에프앤씨의 마리끌레르가 22일 서울 성수동에 80평 규모의 새 콘셉트 스토어 '성수 마르쉐'를 열었어요. 기존 성수 플래그십에 이은 두 번째 매장이에요."
-    }
-   },
-   "collected_at": "2026-12-22T23:03:25Z",
-   "why": "외국인 관광객 수요를 겨냥해 성수 매장을 늘리는 사례예요. 인바운드 상권 전략을 짤 때 참고할 만합니다.",
-   "brief": true
-  },
-  {
-   "id": "pambianco-5f9aa99e56",
-   "title": "Coin chiude per un anno in piazza Cinque Giornate. Riaprirà dimezzata",
-   "url": "https://www.pambianconews.com/2026/12/22/coin-chiude-per-un-anno-in-piazza-cinque-giornate-sciopero-la-vigilia-di-natale-504086/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Pambianco (IT)",
-   "cat": "retail",
-   "headline": "밀라노 코인 백화점 1월 말 휴점, 규모 40% 줄여 재개장 검토",
-   "tag": "백화점",
-   "detail": {
-    "points": [
-     "밀라노 친퀘조르나테 광장의 코인 백화점이 1월 31일 문을 닫고, 재고 정리 세일을 시작했어요.",
-     "건물주가 건물 리모델링을 추진해 공사에 약 1년이 걸리고, 코인은 재입점을 두고 협상 중이에요.",
-     "재개장하면 면적이 약 40% 줄어 3,000㎡가 되고, 노조는 고용 불안으로 12월 24일 파업을 해요."
-    ],
-    "so_what": [
-     "대형 백화점형 매장도 건물주의 개발 계획에 따라 면적이 줄거나 문을 닫을 수 있어요. 임대 조건과 입점 안정성을 점검해 볼 만해요.",
-     "코인 매장 안에 입점한 브랜드는 약 1년의 휴점 동안 매출 공백이 생길 수 있어요. 대체 채널을 미리 챙겨 볼 수 있어요."
-    ],
-    "extra": "코인은 지난 7월 밀라노 코르소 베르첼리 매장도 닫았어요. 노조는 회사의 정상화·재도약 계획에 불확실한 점이 많다고 우려해요. 9월 이후 이 매장에서는 점장 전원을 포함해 17명이 자발적으로 퇴직했어요.",
-    "figure": {
-     "type": "compare",
-     "title": "재개장 시 매장 규모(검토안)",
-     "before": "현재 5개 층 규모(Repubblica 보도 기준)",
-     "after": "3개 층, 약 3,000㎡로 축소. 나머지는 사무실·숙박·식당 가능성",
-     "before_label": "현재",
-     "after_label": "재개장안"
-    },
-    "terms": []
-   },
-   "collected_at": "2026-12-22T23:03:25Z",
-   "why": "건물주 리모델링으로 1월 31일 문을 닫는 밀라노 주요 백화점이에요. 이탈리아 유통 축소 흐름을 보여줍니다.",
-   "pick": 4
-  },
-  {
-   "id": "hypebeast-c9c051e709",
-   "title": "The Best (and Most Controversial) Watch Collaborations of 2026",
-   "url": "https://hypebeast.com/2026/12/the-best-and-most-controversial-watch-collaborations-of-2026",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Hypebeast",
-   "cat": "market",
-   "headline": "2026년 시계 협업 결산…밤샘 줄 세운 화제작과 논란",
-   "tag": "협업",
-   "detail": {
-    "points": [
-     "오데마 피게와 스와치의 로열 팝이 5월 16일 출시되자 전 세계 매장에 인파가 몰렸어요.",
-     "허블로트×제프 쿤스, 모저×리복 등 디자인과 작동 방식까지 바꾼 협업이 꼽혔어요.",
-     "지샥×코카콜라는 약 175달러로 부담 없는 가격의 협업도 통한다는 걸 보여줬어요."
-    ],
-    "so_what": [
-     "협업이 색상 변경이나 로고 병기에 그치지 않고 구조·작동에 이야기를 담을 때 화제성이 커졌어요. 우리 협업 기획에도 참고할 수 있어요.",
-     "로열 팝은 400~420달러대 가격으로 젊은 첫 구매층을 노렸어요. 저가 협업이 브랜드 입문 통로가 될 수 있어요. 다만 기존 팬 반발과 리셀 문제도 함께 따랐어요.",
-     "지샥×코카콜라처럼 소재와 디테일로 브랜드 서사를 풀면 고가가 아니어도 호평받을 수 있어요."
-    ],
-    "extra": "로열 팝은 스와치가 자기 그룹 밖 브랜드와 처음 만든 협업이에요. 오데마 피게는 수익금을 사라져 가는 시계 제작 기술 보존에 쓰겠다고 밝혔어요. 한국에서는 서울 AP 하우스에서 윤·버벌(AMBUSH)의 로열 오크 컨셉 협업품이 공개됐어요.",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-22T23:03:25Z",
-   "why": "오데마 피게 등 명품 시계도 대중 협업에 뛰어든 한 해였어요. 협업을 기획할 때 득과 실을 참고할 수 있습니다.",
-   "pick": 3
-  },
-  {
-   "id": "kr-fashionbiz-232072",
-   "title": "나날(NANAL), 롱제비티 뷰티 시장 겨냥… 프리미엄 스킨케어 브랜드 공식 론칭",
-   "url": "https://fashionbiz.co.kr/article/232072",
-   "source": "krsite",
-   "region": "kr",
-   "outlet": "패션비즈",
-   "cat": "brand",
-   "headline": "프리미엄 스킨케어 '나날' 론칭…롱제비티 겨냥",
-   "tag": "론칭",
-   "detail": {
-    "points": [
-     "스킨케어 브랜드 나날(NANAL)이 롱제비티·웰니스를 내세워 공식 론칭했어요.",
-     "첫 제품은 미백·주름개선 이중 기능성 '바쿠치올 PDRN 앰플'이에요.",
-     "앰플을 시작으로 제품군을 단계적으로 늘리고 국내외 유통을 넓힐 계획이에요."
-    ],
-    "so_what": [
-     "안티에이징에서 건강하게 나이드는 쪽으로 뷰티 관심이 옮겨 가고 있어요. 패션사가 뷰티·웰니스 사업을 볼 때 참고할 수 있어요.",
-     "가격과 유통 채널, 운영사는 공개되지 않았어요. 실제 판매 방식은 이후 소식을 더 봐야 해요."
-    ],
-    "extra": "브랜드명은 날이 쌓여가는 아름다움을 뜻하고, 슬로건은 'Better, day by day.'예요. 임지은 이사가 브랜드를 총괄해요.",
-    "figure": null,
-    "terms": [
-     {
-      "term": "롱제비티",
-      "meaning": "오래 건강하게 사는 것을 뜻해요. 뷰티에서는 건강하게 나이드는 관리를 말해요."
-     },
-     {
-      "term": "PDRN",
-      "meaning": "피부 재생과 보습 쪽으로 쓰이는 화장품 성분이에요."
-     },
-     {
-      "term": "앰플",
-      "meaning": "성분을 농축해 소량씩 쓰는 집중 케어 제품이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-22T23:03:25Z",
-   "why": "뷰티 시장의 관심이 안티에이징에서 '건강하게 나이 들기'로 옮겨가고 있어요. 신사업 방향을 잡는 데 참고가 됩니다.",
-   "pick": 3
-  },
-  {
-   "id": "sole24ore-4d584e26bd",
-   "title": "Diamanti, la grande corsa dei sintetici: ora servono anche per l’IA",
-   "url": "https://www.ilsole24ore.com/art/diamanti-grande-corsa-sintetici-ora-servono-anche-l-ia-AJcC69tC",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Il Sole 24 Ore (IT)",
-   "cat": "material",
-   "headline": "합성 다이아몬드 급성장…AI 등 새 용도로 확대",
-   "tag": "주얼리",
-   "detail": {
-    "points": [
-     "Il Sole 24 Ore는 합성 다이아몬드가 이제 AI 분야에도 쓰이게 됐다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "합성 다이아몬드는 1954년에 처음 만들어졌고, 주얼리 시장에는 훨씬 나중에 들어와 시장을 바꿔 놓았어요. 천연 다이아몬드와 경쟁하는 가운데 천연도 잘 버티고 있고, 합성은 새 용도로도 넓어지고 있어요."
-    }
-   },
-   "collected_at": "2026-12-22T23:03:25Z",
-   "why": "합성 다이아몬드가 주얼리 시장을 바꾸고 있어요. 주얼리 사업의 소재 전략을 짤 때 참고할 만합니다.",
-   "brief": true
-  },
-  {
-   "id": "gnews-e166186168",
-   "title": "The Defining Fashion Stories of 2026",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMU9BSzh5XzJmY0RYbmoyUGhRcktJSm5pSmpMb0Iyck1wMl9hSjhicFJucl9LbnlvMWxtb2NKcndreUZVUEtRM3hXSGtOS0xyWUNXeEdpYTJ4RHRPSkZaS3hmUklySDN4azVlMENWam9Hek40aFhhb1JmQ19fVVA1ZHRQMGhKNUI0aXVDZURrbFFjOUV1NVNUa0Vn?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "The Business of Fashion",
-   "cat": "market",
-   "headline": "BoF가 꼽은 2026년 패션계를 규정한 주요 뉴스",
-   "tag": "결산",
-   "detail": {
-    "points": [
-     "The Business of Fashion은 2026년 패션계를 규정한 주요 이야기들을 다룬 글을 냈다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-22T23:03:25Z",
-   "why": "해외 업계지가 올해 핵심 이슈를 정리한 글이에요. 내년 계획을 세우기 전에 훑어볼 만합니다.",
-   "brief": true
-  },
-  {
-   "id": "gnews-0064beb8e2",
-   "title": "Valentino: Iacopo Martini scelto come nuovo Chief Financial Officer",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbThUd3ZIWVBtX05qTVpUNW9lSXNqME9pREduVWFZZGJWWV82bHY5MkJHejhJcmxqLVFoUldYamhNSWV4LWlsQ3poQjZFckxDR3RsV0ttR2JUNjdFZHNveENCbVhwNW1rQTFQZ0NMbGZYVWdhWXZKbVcwU2R3TW1nbGp3VWFzY0tQcGs0cVFIajRvb0VJZEp3ZGpFaF9QbGg3ang5cUt4TU9vekNZOU9xcXBHbUk?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (IT)",
-   "cat": "brand",
-   "headline": "발렌티노, 새 CFO에 이아코포 마르티니 선임",
-   "tag": "인사",
-   "detail": {
-    "points": [
-     "FashionNetwork 이탈리아판은 발렌티노가 새 최고재무책임자(CFO)로 이아코포 마르티니를 선임했다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-22T23:03:25Z",
-   "why": "재무 책임자 교체는 브랜드의 재무·지배구조 변화를 가늠하는 신호예요. 발렌티노의 행보를 지켜볼 만합니다.",
-   "brief": true
-  },
-  {
-   "id": "gnews-570989c7ad",
-   "title": "Luxury’s Status Symbols Lose Their Grip",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPc3UxeDRLSXotSG9FS0FqR2Qyc292M0pMNXp5aHFka0ZOVUZxQ3dPT09uM1JsQ3F1WlppbTVoaG9ZeXVWREI2ckU3c2lQaGNVWUI1TnpWa1h0cFBESE5XVnE4STh6Q2ZNVnVhYXVCcmtpbFFvcEhCV3dpaHphZ3FnWktUSkRDZ2FRY3RJQnRKa0RkSGs?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "The Business of Fashion",
-   "cat": "market",
-   "headline": "BoF \"럭셔리 상징물, 예전 같은 힘 잃는다\"",
-   "tag": "럭셔리",
-   "detail": {
-    "points": [
-     "The Business of Fashion은 럭셔리 업계의 지위 상징물이 예전만큼 영향력을 갖지 못하고 있다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-22T23:03:25Z",
-   "why": "명품 로고·상징이 주던 지위 효과가 약해진다는 분석이에요. 프리미엄 브랜딩 전략을 다시 볼 만합니다.",
-   "brief": true
-  },
-  {
    "id": "wwd-c6f5807de3",
    "title": "The Marketplace Mambo: Luxury Fashion Starts Syncing With the Online Giants",
    "url": "https://wwd.com/business-news/business-features/luxury-fashion-marketplace-amazon-walmart-tiktok-1239509458/",
@@ -6495,6 +6196,352 @@
    "collected_at": "2026-12-29T21:11:48Z",
    "why": "동남아 뷰티 시장이 커지는 흐름이라 뷰티·라이프스타일 사업의 해외 진출지를 고를 때 참고가 돼요.",
    "brief": true
+  },
+  {
+   "id": "hypebeast-ac3feee7b3",
+   "title": "Kering CEO’s “Milk Like Cows” Remark Puts Luxury’s VIP Strategy Under Scrutiny",
+   "url": "https://hypebeast.com/2026/12/kering-ceo-luca-de-meo-gucci-vip-clients-milk-like-cows-video",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Hypebeast",
+   "cat": "brand",
+   "headline": "케링 CEO 영상 파문, 소수 VIP 의존 업계를 비판한 발언",
+   "tag": "논란",
+   "detail": {
+    "points": [
+     "12월 4일 피렌체 인근 구찌 직원 회의 영상이 12월 29일 공개됐어요.",
+     "루카 데 메오는 연 최대 €100,000을 쓰는 20~30명의 단골 고객을 거칠게 표현했어요.",
+     "측근은 소수 큰손에 기대는 업계를 비판한 말이라고 밝혔어요."
+    ],
+    "so_what": [
+     "큰손 고객 의존에 대한 비판이 커질 수 있어요. VIP 관리 방식과 말투를 점검해 볼 만해요.",
+     "꾸준히 재구매하는 일반 고객을 중시하는 흐름이 있어, 고객 구성을 함께 살펴볼 수 있어요."
+    ],
+    "extra": "영상은 전 케링 임원 카르미네 로톤다로가 공유했어요. 케링은 WWD에 답변을 거절했고, 회사 측근은 Il Fatto Quotidiano에 무단 공개라고 전했어요. 케링은 4월 투자자에게 최상위 고객 매출을 두 배로 늘리겠다고 밝혔어요. 같은 자리에서 불황에도 계속 사는 일반 고객을 사업의 뼈대로 꼽았어요.",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-30T02:41:15Z",
+   "why": "연 10만유로 쓰는 소수 VIP에 기대는 럭셔리 전략의 위험이 드러나 고객 전략을 점검할 만해요",
+   "pick": 7,
+   "buzz": true
+  },
+  {
+   "id": "fashionista-3fdf9b3c96",
+   "title": "Is The Future of Fashion Weeks… Sweat? (Best of 2026)",
+   "url": "https://fashionista.com/2026/12/fashion-week-heatwaves-climate-change-2026-2",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Fashionista",
+   "cat": "market",
+   "headline": "폭염 덮친 파리 패션위크, 일정 옮기기는 쉽지 않아요",
+   "tag": "기후",
+   "detail": {
+    "points": [
+     "올여름 파리 남성복·오트쿠튀르 패션위크가 기록적 폭염 속에 열려 기후 문제가 드러났어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "기록적 더위가 파리 남성복·쿠튀르 주간을 덮쳐, 지금 기후와 맞지 않는 패션 일정의 약점이 드러났어요. 다음은 뉴욕일 수 있다고 해요.",
+     "body": "파리 남성복 주간은 기온이 42°C까지 올라, 디올과 릭 오웬스 같은 브랜드가 쇼 시간을 아침으로 당겼어요. 루이 비통은 8m 높이 인공 폭포를 세워 자원 낭비라는 비판을 받았어요. 일정을 앞이나 뒤로 옮기는 방안은 준비 시간과 바잉 일정 때문에 이미 어렵다고 판단된 상태예요."
+    }
+   },
+   "collected_at": "2026-12-30T02:41:15Z",
+   "why": "기후 변화로 시즌 일정과 쇼 운영 방식이 바뀔 수 있어 기획 일정에 참고할 만해요",
+   "brief": true
+  },
+  {
+   "id": "kr-apparel-229933",
+   "title": "클리포드, 남성 캐주얼 '벨그라비아' 키운다",
+   "url": "https://www.apparelnews.co.kr/news/news_view/?idx=229933",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "brand",
+   "headline": "클리포드, 7년 만에 '벨그라비아' 재진출…성장 동력 육성",
+   "tag": "전략",
+   "detail": {
+    "points": [
+     "클리포드가 남성 캐주얼 '벨그라비아'를 중장기 성장 동력으로 키워요.",
+     "현대 무역센터점에 10평 매장을 열었고, 2019년 철수 이후 7년 만의 재진출이에요.",
+     "오픈 후 한 달이 안 돼 매출 8,000만 원을 냈고, 내년 추동엔 매장을 100% 이 브랜드로 채울 계획이에요."
+    ],
+    "so_what": [
+     "백화점 셔츠 시장이 줄면서 주력 브랜드 의존을 낮추려는 움직임이 이어질 수 있어요. 셔츠 외 상품 비중 확대가 하나의 대응 방식이에요.",
+     "중장년 고급 남성 캐주얼은 이탈리아 현지 생산과 높은 가격대(니트 90~100만 원대)로 공략하는 시장이라, 경쟁 브랜드의 가격·소재 전략을 비교해 볼 만해요."
+    ],
+    "extra": "클리포드는 주력 브랜드 '카운테스마라'에서 2024년부터 셔츠 외 상품 비중을 65%까지 늘려 왔어요. '벨그라비아'는 그동안 이 매장 안에서 니트·팬츠를 일부 함께 팔며 객단가를 높이는 역할을 했어요.",
+    "figure": {
+     "type": "flow",
+     "title": "무역센터점 '벨그라비아' 비중 계획",
+     "steps": [
+      "현재 50%",
+      "내년 춘하 70%",
+      "내년 추동 100%"
+     ]
+    },
+    "terms": [
+     {
+      "term": "객단가",
+      "meaning": "고객 한 명이 한 번에 쓰는 평균 구매 금액이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-30T02:41:15Z",
+   "why": "남성 캐주얼 시장에서 중견사의 브랜드 육성 전략을 참고할 수 있어요",
+   "pick": 4
+  },
+  {
+   "id": "kr-fashionn-63658",
+   "title": "하이엔드 스포츠 와이쓰리(Y-3), 롯데 에비뉴얼 잠실점에 장기 팝업스토어 오픈",
+   "url": "https://www.fashionn.com/board/read_new.php?table=1006&number=63658",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션엔",
+   "cat": "retail",
+   "headline": "Y-3, 롯데 에비뉴엘 잠실점에 장기 팝업 열어",
+   "tag": "팝업",
+   "detail": {
+    "points": [
+     "Y-3가 롯데백화점 에비뉴엘 잠실점 2층에 장기 팝업스토어를 열었어요.",
+     "2027 S/S 컬렉션과 아디오스 프로 5, 스탠 스미스 SQ 등을 선보여요.",
+     "서울에서 두 번째 Y-3 오프라인 거점으로, 국내 고객 접점을 넓히려는 목적이에요."
+    ],
+    "so_what": [
+     "하이엔드 스포츠 브랜드가 백화점 안에 장기 팝업으로 고객 접점을 늘리고 있어요. 비슷한 포지션 브랜드의 매장 전략을 살펴볼 만해요."
+    ],
+    "extra": "Y-3는 일본 디자이너 요지 야마모토와 아디다스가 협업해 만든 브랜드예요. 스포츠웨어 기능성에 아방가르드한 디자인을 더한 것이 특징이에요. 운영 종료일은 기사에 나와 있지 않아요.",
+    "figure": null,
+    "terms": [
+     {
+      "term": "팝업스토어",
+      "meaning": "짧거나 정해진 기간 동안 운영하는 임시 매장이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-30T02:41:15Z",
+   "why": "하이엔드 스포츠 브랜드의 백화점 장기 팝업 운영 방식을 볼 수 있어요",
+   "pick": 4
+  },
+  {
+   "id": "kr-fashionbiz-232207",
+   "title": "‘국내 매출 2조’ 유니클로, 한국 사회공헌 확대… 기부금 40% ↑",
+   "url": "https://fashionbiz.co.kr/article/232207",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션비즈",
+   "cat": "brand",
+   "headline": "국내 매출 2조 유니클로, 기부금 35억원으로 40% 늘렸어요",
+   "tag": "사회공헌",
+   "detail": {
+    "points": [
+     "유니클로는 2026 회계연도 국내 매출 2조187억원을 기록했어요.",
+     "같은 기간 기부금은 약 35억원으로 전년 25억원보다 약 40% 늘었어요.",
+     "느린학습 아동 지원, 히트텍 기부, 재난 구호 3가지 활동을 이어가고 있어요."
+    ],
+    "so_what": [
+     "매출 규모가 큰 브랜드일수록 지역사회 기여를 꾸준히 보여 주는 흐름이 있어요. 우리 브랜드의 사회공헌 방향도 점검해 볼 수 있어요.",
+     "상품(히트텍)을 직접 기부하는 방식은 브랜드 정체성과 연결되는 사례로 참고할 수 있어요."
+    ],
+    "extra": "유니클로 운영사는 에프알엘코리아예요. 올해 11월 한국PR대상 공익캠페인 부문 최우수상과 행정안전부 장관 표창을 받았어요.",
+    "figure": {
+     "type": "bars",
+     "title": "유니클로 한국 기부금",
+     "unit": "억원",
+     "bars": [
+      {
+       "label": "전년",
+       "value": 25
+      },
+      {
+       "label": "2026 회계연도",
+       "value": 35
+      }
+     ]
+    },
+    "terms": [
+     {
+      "term": "SPA",
+      "meaning": "기획부터 제조, 판매까지 한 회사가 맡는 의류 브랜드 방식이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-30T02:41:15Z",
+   "why": "국내 1위 SPA의 성장과 사회공헌 확대가 브랜드 이미지 전략에 참고가 됩니다",
+   "pick": 4
+  },
+  {
+   "id": "fashionista-19c3bee76f",
+   "title": "How Do Small Beauty Brands Compete in the Labor-Intensive World of Live Selling? (Best of 2026)",
+   "url": "https://fashionista.com/2026/12/live-shopping-indie-beauty-brands-2",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Fashionista",
+   "cat": "retail",
+   "headline": "인디 뷰티, 틱톡숍 라이브커머스서 커뮤니티·꾸준함으로 승부",
+   "tag": "라이브커머스",
+   "detail": {
+    "points": [
+     "작은 뷰티 브랜드는 틱톡숍 라이브에서 큰 회사와 돈으로 겨루기보다 커뮤니티와 직접 운영으로 경쟁해요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "인디 뷰티 브랜드는 마케팅 예산이 큰 대형 브랜드를 이기기 어려워, 커뮤니티와 꾸준함, 직접 뛰는 운영으로 틱톡숍 라이브에 대응해요.",
+     "body": "미국 라이브 커머스 매출은 2025년 146억 4천만 달러로 약 50% 늘었어요. 소셰 뷰티 등은 당일 매출보다 시청자 참여, 재방문, 제품 설명을 더 중요하게 봐요. 대행사는 비싸서 팀원이 직접 진행하고, 포인트오브뷰 뷰티는 전담 소셜커머스 매니저를 뽑았어요."
+    }
+   },
+   "collected_at": "2026-12-30T02:41:15Z",
+   "why": "광고비 경쟁이 어려운 작은 브랜드의 라이브 판매 전략을 참고할 수 있어요",
+   "brief": true
+  },
+  {
+   "id": "fashionunited_it-683187ac1f",
+   "title": "2026: l'anno in cui la moda si è fatta tattile",
+   "url": "https://fashionunited.it/news/moda/2026-lanno-in-cui-la-moda-si-e-fatta-tattile/2026122932657",
+   "source": "feed",
+   "region": "global",
+   "outlet": "FashionUnited (IT)",
+   "cat": "market",
+   "headline": "2026년 패션, 미니멀 대신 질감·볼륨·디테일이 주도",
+   "tag": "트렌드",
+   "detail": {
+    "points": [
+     "2026년엔 하나의 대세 없이 질감·볼륨·디테일이 주목받았어요.",
+     "퍼, 브러시드 소재, 반짝이는 코트 등 만졌을 때 느낌이 좋은 옷이 늘었어요.",
+     "2027 봄/여름은 스커트, 파스텔과 그린 등 색의 복귀, 단품 중심으로 흘렀어요."
+    ],
+    "so_what": [
+     "촉감이 구매 이유가 되는 만큼, 온라인 상세페이지에서 소재감을 눈에 보이게 담는 기획이 필요할 수 있어요.",
+     "코디 전체보다 믹스 매치하기 좋은 단품을 폭넓게 갖추는 편이 2027년 MD 전략에 도움이 될 수 있어요.",
+     "스커트 볼륨과 파스텔·그린 컬러 복귀를 다음 시즌 기획에서 점검해 볼 만해요."
+    ],
+    "extra": "한동안 패션은 무채색과 미니멀이 이끌었어요. 이번 기사는 그 흐름이 질감과 장식 쪽으로 옮겨 갔다고 봐요. 새 색상은 아직 스트리트에서 검증되는 단계라고 해요.",
+    "figure": {
+     "type": "bars",
+     "title": "촉감 경험을 구매에 중요하게 보는 밀레니얼·Z세대 비율 (Wgsn)",
+     "unit": "%",
+     "bars": [
+      {
+       "label": "중요하게 봄",
+       "value": 86
+      },
+      {
+       "label": "그 외",
+       "value": 14
+      }
+     ]
+    },
+    "terms": [
+     {
+      "term": "브러시드",
+      "meaning": "표면을 긁어 보풀을 일으켜 부드럽게 만든 소재 가공이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-30T02:41:15Z",
+   "why": "한 해 트렌드 흐름을 정리해 다음 시즌 소재·상품 기획에 참고할 만해요",
+   "pick": 3
+  },
+  {
+   "id": "kr-apparel-229932",
+   "title": "아리오씨오에스, 상권 읽고 매장 경쟁력 높인다",
+   "url": "https://www.apparelnews.co.kr/news/news_view/?idx=229932",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "retail",
+   "headline": "아리오씨오에스, 외국인 상권 맞춤 매장 운영 강화",
+   "tag": "매장운영",
+   "detail": {
+    "points": [
+     "아리오씨오에스는 매장 위탁운영과 HR 아웃소싱으로 300여 개 매장을 관리해요.",
+     "성수동·서울역·소격동 등 외국인 많은 상권에서 온라인 브랜드 매장을 운영해요.",
+     "외국인 비중이 높은 매장은 다국어 응대 인력을 전체의 50~60%로 꾸려요."
+    ],
+    "so_what": [
+     "온라인 브랜드가 오프라인 팝업이나 플래그십을 열 때는 상권별 외국인 고객 비중에 맞춰 인력 구성을 짜는 방안을 생각해 볼 수 있어요.",
+     "다국어 안내물, 세금 환급 안내, 국가별 결제 수단 안내 같은 기본 체계가 외국인 매장 경험의 기반이 될 수 있어요.",
+     "인플루언서 콘텐츠 공개 일정에 맞춘 재고 확보와 인력 배치 조율도 참고할 만해요."
+    ],
+    "extra": "문화체육관광부에 따르면 올해 1~10월 방한 외국인 관광객은 1,927만 명으로 전년 동기보다 21.8% 늘었어요. 11월 12일에는 연간 누적 기준 처음으로 2,000만 명을 넘었어요.",
+    "figure": null,
+    "terms": [
+     {
+      "term": "HR 아웃소싱",
+      "meaning": "채용·인력 관리 업무를 외부 전문 회사에 맡기는 것이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-30T02:41:15Z",
+   "why": "매장이 브랜딩 거점이 되면서 전문 운영 대행 수요를 살펴볼 수 있어요",
+   "pick": 3
+  },
+  {
+   "id": "ktnews-0a5ee9f6f3",
+   "title": "섬유패션산학협, 7회 섬유·패션디자인 콘테스트 성료",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=151228",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "people",
+   "headline": "섬유패션산학협 디자인 콘테스트, 37명 수상…AI 분야 확대",
+   "tag": "공모전",
+   "detail": {
+    "points": [
+     "한국섬유패션산학협회의 7회 디자인 콘테스트에 400여 점이 접수돼 신진 디자이너 37명이 수상했어요.",
+     "올해는 고급 맞춤복·기성복에 더해 일러스트레이션과 AI·디지털 디자인 분야까지 공모를 넓혔어요.",
+     "대상은 일본 보우트레일 패션 아카데미의 미유 후루카와가 받았고, 상금은 대상 100만원이에요."
+    ],
+    "so_what": [
+     "AI·3D 디자인 분야가 공모에 들어온 만큼, 신진 인력도 디지털 툴 활용 역량을 갖춘 경우가 늘 수 있어요.",
+     "국적·학교·개인정보를 가린 블라인드 심사였어요. 수상자 명단은 신진 디자이너 발굴이나 협업 후보를 찾을 때 참고할 수 있어요."
+    ],
+    "extra": "협회는 2004년에 창립했고, 교육과 산업을 잇는 산학협력을 해 왔어요. 2027년에는 산학협력과 국제교류를 더 강화하겠다고 밝혔어요. 시상식에는 업계 기업 임원들이 참석했고, 여러 기업이 후원했어요.",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-30T02:41:15Z",
+   "why": "AI·디지털 디자인 부문이 생겨 신진 디자이너 발굴 흐름을 살펴볼 수 있어요",
+   "pick": 2
+  },
+  {
+   "id": "ktnews-2d26af0ef3",
+   "title": "던필드그룹 서순희 회장, ‘2026 UN피스코 SDGs 대상’ 수상",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=151229",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "people",
+   "headline": "던필드그룹 서순희 회장, 2026 UN피스코 SDGs 대상 수상",
+   "tag": "수상",
+   "detail": {
+    "points": [
+     "서순희 던필드그룹 회장이 2026 UN피스코 SDGs 대상 중 산업혁신·인프라 구축 부문 대상을 받았어요.",
+     "섬유패션산업 경쟁력 강화, 생산·물류·유통 혁신, 협력업체 동반성장에 기여한 점이 인정됐어요.",
+     "위기 속에서도 정규직 고용을 유지하고 복지와 사회공헌을 이어온 점도 평가받았어요."
+    ],
+    "so_what": [
+     "기획부터 생산·물류·유통까지 묶는 통합 체계와 협력업체 상생이 평가 기준이 됐어요. 협업 방식을 점검할 때 참고할 수 있어요.",
+     "국내 원부자재·봉제 기반 유지와 디지털 생산 효율화가 함께 언급됐어요. 공급망 전략에서 비교해 볼 만해요."
+    ],
+    "extra": "시상식은 지난 28일 서울 여의도 국회박물관 대강당에서 열렸어요. 사단법인 UN한반도평화번영재단(UN피스코)이 유엔 지속가능발전목표(SDGs) 17개 분야를 기준으로 연 행사예요. 서 회장은 1993년 던필드그룹을 세웠고, 지난해엔 섬유의 날 은탑산업훈장도 받았어요.",
+    "figure": null,
+    "terms": [
+     {
+      "term": "SDGs",
+      "meaning": "유엔이 정한 2030년까지의 지속가능발전목표예요. 17개 분야로 이뤄져 있어요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-30T02:41:15Z",
+   "why": "국내 패션 기업 경영자의 ESG 관련 수상 소식이에요",
+   "pick": 1
   }
  ]
 }
