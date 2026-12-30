@@ -2,683 +2,6 @@
  "schema": 2,
  "items": [
   {
-   "id": "ktnews-940fe21e1a",
-   "title": "동대문 APM그룹, ‘주간 영업’ 전환…글로벌 패션 플랫폼 도약",
-   "url": "https://www.ktnews.com/news/articleView.html?idxno=151139",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "한국섬유신문",
-   "cat": "retail",
-   "headline": "동대문 APM 3개 상가, 3월부터 오후 2시~밤 11시 주5일 영업",
-   "tag": "동대문",
-   "detail": {
-    "points": [
-     "동대문 APM그룹이 3개 상가의 영업시간을 야간에서 낮 시간대로 바꾼다고 밝혔어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "에이피엠·에이피엠 플레이스·에이피엠 럭스는 내년 3월 1일부터 오후 2시~밤 11시에 문을 열어요. 월~금 주 5일 영업하고 토·일은 쉽니다."
-    }
-   },
-   "collected_at": "2026-12-23T13:44:57Z",
-   "why": "디오트에 이어 동대문 도매상가들이 낮 영업으로 바꾸고 있어서, 사입·생산 일정에 직접 영향을 줘요.",
-   "brief": true
-  },
-  {
-   "id": "pambianco-732e7aeb15",
-   "title": "Un 2027 prudente per l’alto di gamma. Trainano gioielli e Usa, moda debole",
-   "url": "https://www.pambianconews.com/2026/12/23/un-2027-prudente-per-il-lusso-trainano-gioielli-e-usa-moda-debole-503837/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Pambianco (IT)",
-   "cat": "market",
-   "headline": "2027 럭셔리 완만한 회복 전망…주얼리·미국이 끌고 패션은 약세",
-   "tag": "전망",
-   "detail": {
-    "points": [
-     "Altagamma는 2027년 명품 개인용품 시장이 0~4% 성장할 것으로 봤어요.",
-     "주얼리(+6%)와 화장품(+5%)이 끌고, 지역은 인도·북미가 강하며 중국은 +1%예요.",
-     "Barclays는 업계 전망을 '부정적'으로 낮추고 루이 비통·에르메스 전망도 깎았어요."
-    ],
-    "so_what": [
-     "명품 성장이 주얼리·화장품과 미국·인도 쪽으로 쏠릴 수 있어요. 패션·가죽 제품 중심 브랜드는 목표를 보수적으로 잡는 편이 나을 수 있어요.",
-     "중국과 서유럽 수요가 약하다는 전망이라, 이 지역 비중이 큰 브랜드는 판매 계획을 다시 살펴볼 수 있어요.",
-     "원문은 제품 혁신, 가격대 세분화, 여러 도시를 오가는 고액 고객 공략이 승부처라고 봐요. 상품·가격 전략에 참고할 만해요."
-    ],
-    "extra": "명품 업계는 2년간 성장이 둔해졌고, 2026년은 대체로 안정된 해였어요. 루이 비통은 2027년 1월 1일부터 새 CEO 다미앵 베르트랑이 이끌어요. Barclays는 가격 부담, 중고 시장 확대, 중국 수요 둔화를 루이 비통의 부담으로 꼽았어요.",
-    "figure": {
-     "type": "bars",
-     "title": "2027 명품 지역별 성장률 전망 (Altagamma)",
-     "unit": "%",
-     "bars": [
-      {
-       "label": "인도",
-       "value": 6
-      },
-      {
-       "label": "북미",
-       "value": 5
-      },
-      {
-       "label": "중동",
-       "value": 4.5
-      },
-      {
-       "label": "중국 제외 아시아",
-       "value": 4
-      },
-      {
-       "label": "유럽",
-       "value": 3
-      },
-      {
-       "label": "중국",
-       "value": 1
-      }
-     ]
-    },
-    "terms": []
-   },
-   "collected_at": "2026-12-23T13:44:57Z",
-   "why": "내년 럭셔리 시장이 품목·지역별로 갈린다는 전망이 모였어요. 수입 브랜드 운영과 상품 계획에 참고할 만해요.",
-   "pick": 6
-  },
-  {
-   "id": "kr-fashionn-63598",
-   "title": "올 겨울은 패딩 보다 코트! 확 달라진 요즘 아우터 트렌드 따뜻한 날씨에 코트 존재감 껑충",
-   "url": "https://www.fashionn.com/board/read_new.php?table=1006&number=63598",
-   "source": "krsite",
-   "region": "kr",
-   "outlet": "패션엔",
-   "cat": "market",
-   "headline": "따뜻한 겨울에 패딩 대신 코트…닥스 재킷형 코트 매출 3배",
-   "tag": "아우터",
-   "detail": {
-    "points": [
-     "포근한 겨울 날씨로 두꺼운 패딩 대신 코트를 입는 기간이 길어졌어요.",
-     "닥스 여성 재킷형 코트 매출은 약 3배, 질스튜어트뉴욕 남성 코트는 64% 늘었어요.",
-     "짧은 재킷형·미디·맥시 등 기장이 다양해지고 캐시미어 소재가 넓어졌어요."
-    ],
-    "so_what": [
-     "날씨가 따뜻하면 패딩보다 코트 수요가 커질 수 있어요. 다음 시즌 아우터 물량 배분에 참고할 만해요.",
-     "기본 테일러드 코트에 더해 짧은 기장·밝은 컬러·다양한 기장을 함께 기획하면 반응이 좋을 수 있어요.",
-     "캐시미어 소재가 캐주얼 코트까지 퍼지고 있어 소재 차별화가 상품 경쟁력이 될 수 있어요."
-    ],
-    "extra": "매출은 2026년 10월 1일~12월 22일 기간을 전년 같은 기간과 비교한 수치예요. 기사에는 브랜드별 매출·판매율 설명만 있고 인터뷰는 없어요.",
-    "figure": {
-     "type": "bars",
-     "title": "브랜드별 코트 매출 증가율(전년 동기 대비)",
-     "unit": "%",
-     "bars": [
-      {
-       "label": "질스튜어트뉴욕 남성",
-       "value": 64
-      },
-      {
-       "label": "마에스트로",
-       "value": 20
-      },
-      {
-       "label": "알레그리 핸드메이드",
-       "value": 20
-      }
-     ]
-    },
-    "terms": [
-     {
-      "term": "리오더",
-      "meaning": "잘 팔리는 상품을 추가로 생산해 다시 들이는 일이에요."
-     },
-     {
-      "term": "셋인 코트",
-      "meaning": "어깨선에 소매를 따로 달아 붙인 일반적인 구조의 코트예요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-23T13:44:57Z",
-   "why": "따뜻한 겨울 때문에 아우터 수요가 코트 쪽으로 옮겨가고 있어서, 겨울 물량과 상품 구성을 다시 볼 때예요.",
-   "pick": 5
-  },
-  {
-   "id": "pambianco-6981a8e038",
-   "title": "Big in tour. Così le fashion week si riposizionano",
-   "url": "https://www.pambianconews.com/2026/12/23/big-in-tour-cosi-le-fashion-week-si-riposizionano-503911/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Pambianco (IT)",
-   "cat": "market",
-   "headline": "샤넬·디올·LV 순회 쇼 일상화…패션위크 위상 재편",
-   "tag": "패션위크",
-   "detail": {
-    "points": [
-     "샤넬·디올·루이비통, 제냐·구찌까지 패션위크 밖 순회 쇼를 정례화했어요.",
-     "순회 쇼 개최지는 최상위 고객을 초대하기 좋은 곳으로 골라요. 이들이 개인 명품 구매의 약 48%를 차지해요.",
-     "파리는 정규 쇼에 순회 쇼를 더하고, 밀라노는 큰 브랜드가 빠진 자리를 신진·해외 브랜드가 채워요."
-    ],
-    "so_what": [
-     "큰 브랜드는 자체 이벤트에 투자하고 작은 브랜드는 정규 일정에 남아, 브랜드 간 노출 격차가 더 벌어질 수 있어요.",
-     "밀라노는 알려지고 싶은 브랜드의 무대가 될 수 있어요. 다만 일정이 알아보기 쉽고 바이어가 와야 효과가 나요."
-    ],
-    "extra": "순회 쇼 자체는 새롭지 않아요. 2007년 펜디의 만리장성 쇼가 대표 사례였지만, 당시엔 드문 일이었어요. 지금은 대형 브랜드 대부분이 매년 하나씩 열어요. 원문은 박람회에서 대형사가 공동 행사를 떠나 단독 행사를 여는 흐름과 비슷하다고 봐요.",
-    "figure": {
-     "type": "compare",
-     "title": "파리와 밀라노의 순회 쇼 활용",
-     "before": "정규 일정을 유지하면서 순회 쇼를 추가해요. 발렌티노도 10월에 파리로 돌아왔어요.",
-     "after": "특별한 계기가 있을 때만 순회 쇼를 하고, 이후 일정에 복귀하기도 해요. 제냐가 한 예예요.",
-     "before_label": "파리",
-     "after_label": "밀라노(특히 남성복)"
-    },
-    "terms": [
-     {
-      "term": "탑 클라이언트",
-      "meaning": "브랜드 매출에서 구매 비중이 가장 큰 최상위 고객층이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-23T13:44:57Z",
-   "why": "큰 브랜드들이 패션위크 밖에서 쇼를 열면서 쇼 일정과 마케팅 계획 짜는 법이 달라지고 있어요.",
-   "pick": 4
-  },
-  {
-   "id": "kr-fashionbiz-232093",
-   "title": "위고페어 ”K-브랜드 보호, 중국·동남아 넘어 중남미도 주목해야”",
-   "url": "https://fashionbiz.co.kr/article/232093",
-   "source": "krsite",
-   "region": "kr",
-   "outlet": "패션비즈",
-   "cat": "material",
-   "headline": "위고페어 \"K브랜드 위조품 신고, 중남미가 중국 수준\"",
-   "tag": "위조품",
-   "detail": {
-    "points": [
-     "브라질·멕시코의 해외 위조 신고 비중은 합쳐서 11.2%로, 중국(11.3%)과 비슷해요.",
-     "신고가 가장 많은 곳은 동남아 6개국으로, 전체 해외 신고의 62.2%예요.",
-     "2027년 온라인 위조상품 차단 지원사업 1차 모집이 2027년 1월 13일까지예요."
-    ],
-    "so_what": [
-     "중국·동남아 중심이던 위조품 모니터링 범위에 브라질·멕시코 등 중남미 플랫폼을 넣을지 점검해 볼 수 있어요.",
-     "브랜드별 최대 5,000만 원까지 지원되는 정부 사업이라, 상표 보호 예산이 부담이면 신청을 검토할 수 있어요."
-    ],
-    "extra": "이 수치는 위고페어가 자사 해외 온라인 플랫폼 신고 데이터를 2026년 12월 기준으로 분석한 결과예요. 위고페어는 2027년 지원사업 수행기관으로 참여해요. 지식재산처는 이달 10일 반복 판매자와 제조·유통망 단속을 강화하는 대책을 냈어요.",
-    "figure": {
-     "type": "bars",
-     "title": "해외 온라인 위조 신고 비중",
-     "unit": "%",
-     "bars": [
-      {
-       "label": "동남아 6개국",
-       "value": 62.2
-      },
-      {
-       "label": "중국",
-       "value": 11.3
-      },
-      {
-       "label": "브라질·멕시코",
-       "value": 11.2
-      }
-     ]
-    },
-    "terms": []
-   },
-   "collected_at": "2026-12-23T13:44:57Z",
-   "why": "중남미 위조품 신고가 중국에 맞먹을 만큼 늘었다고 해요. 해외로 나가는 브랜드는 상표권 대응을 미리 챙겨야 해요.",
-   "pick": 4
-  },
-  {
-   "id": "kr-fashionbiz-232092",
-   "title": "와디즈, 2027년 펀딩 트렌드 전망… ‘딴짓 브랜딩’ 등 5대 키워드 제시",
-   "url": "https://fashionbiz.co.kr/article/232092",
-   "source": "krsite",
-   "region": "kr",
-   "outlet": "패션비즈",
-   "cat": "market",
-   "headline": "와디즈, 2027 펀딩 트렌드 '딴짓 브랜딩' 등 5대 키워드",
-   "tag": "트렌드",
-   "detail": {
-    "points": [
-     "와디즈가 2026년 오픈 펀딩 1만 4,273개를 분석해 2027년 5대 키워드를 냈어요.",
-     "키워드는 딴짓 브랜딩, 완전판 컬렉터, 포켓 AI, 키링 라이프, K-힙트로예요.",
-     "키링 참여는 전년의 2.6배, K-힙트로 펀딩액은 66% 늘었어요."
-    ],
-    "so_what": [
-     "키링은 패션을 포함한 8개 카테고리에서 고르게 늘었어요. 기능을 더한 잡화·액세서리 기획에 참고할 수 있어요.",
-     "전통을 현대적으로 푼 주얼리와 시계가 성과를 냈어요. 국내 전통 소재를 쓰는 협업 아이디어로 이어질 수 있어요.",
-     "식품 브랜드 굿즈가 상위권이었어요. 익숙한 브랜드를 다른 제품에 접목하는 협업 기획을 살펴볼 수 있어요."
-    ],
-    "extra": "분석 기간은 2026년 1월 1일~12월 18일이에요. 캐릭터·굿즈 펀딩액은 전년 동기 대비 65% 늘었어요. 국내산 백옥 주얼리 컬렉션은 6억 2,000만 원, 로만손 자개 시계 시리즈는 총 3억 5,000만 원을 모았어요.",
-    "figure": {
-     "type": "bars",
-     "title": "2026년 와디즈 주요 분야 전년 대비 증가",
-     "unit": "배(전년 대비)",
-     "bars": [
-      {
-       "label": "도서 합본·전집",
-       "value": 2.8
-      },
-      {
-       "label": "키링 참여 건수",
-       "value": 2.6
-      },
-      {
-       "label": "포켓 AI 프로젝트",
-       "value": 2.4
-      }
-     ]
-    },
-    "terms": [
-     {
-      "term": "K-힙트로",
-      "meaning": "전통을 현대적 감각으로 다시 풀어 즐기는 소비 흐름이에요."
-     },
-     {
-      "term": "포켓 AI",
-      "meaning": "AI가 일상·자기계발·부업까지 퍼지는 흐름을 말해요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-23T13:44:57Z",
-   "why": "올해 펀딩 데이터로 뽑은 소비 키워드라, 신규 브랜드와 상품 기획 방향을 잡는 데 참고할 만해요.",
-   "pick": 4
-  },
-  {
-   "id": "fashionista-1d17734d12",
-   "title": "Can Indie Sun-Care Brands Reach ‘Tanmaxxing’ Gen Zs? (Best of 2026)",
-   "url": "https://fashionista.com/2026/12/gen-z-tanning-culture-independent-sun-care-brands-dermatologists-2",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Fashionista",
-   "cat": "market",
-   "headline": "인디 선케어, 겁주기 대신 진정성 메시지로 Z세대 공략",
-   "tag": "Z세대",
-   "detail": {
-    "points": [
-     "인디 선케어 브랜드들이 태닝에 빠진 Z세대에게 겁주기 대신 진정성 있는 메시지로 다가가고 있어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "선크림과 셀프태닝 브랜드들이 젊은 세대를 잡기 위해 공포 마케팅을 버리고, 진정성 있는 메시지와 한층 나아진 제형을 내세워요.",
-     "body": "2024년 미국피부과학회 조사에서 Z세대 응답자의 28%가 피부암 예방보다 태닝이 더 중요하다고 답했어요. Bask와 Spooge는 훈계 대신 유머와 눈에 띄는 비주얼로 소비자와 같은 눈높이에서 말해요. Naked Sundays는 SPF가 들어간 메이크업·스킨케어 겸용 제품을 내놓고 있어요."
-    }
-   },
-   "collected_at": "2026-12-23T13:44:57Z",
-   "why": "공포 마케팅을 버리고 진정성 있는 메시지로 바꾼 사례라, 젊은 층을 노리는 뷰티 마케팅에 참고할 만해요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-563cce2b84",
-   "title": "Nike valuta di interrompere la collaborazione con LeBron James",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeklHWFNDRmZXZDNqazEwc3doN0VJT2txY1d1TVBEdUt5dmlhWXNvWldEU1RtbWx3eXVoYnpWUERwUndiYllVTGNuejA1REluRzFfS3k2RUJlYmk1RkNCRmIxdEUtR3B1QUR0S2tGcy1UNHJsb2c0cjNHeFQ4b29Ba1pXWFMtMWZGT0NORFFrTzhfLTVhbVlkMmFDVENLRHQxVF9saGFxdi1Ub0RQZEFn?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (IT)",
-   "cat": "market",
-   "headline": "나이키, 르브론 제임스와 협업 중단 검토",
-   "tag": "후원",
-   "detail": {
-    "points": [
-     "FashionNetwork(IT)는 나이키가 르브론 제임스와의 협업을 중단하는 방안을 검토하고 있다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-23T13:44:57Z",
-   "why": "나이키가 간판 선수와의 관계를 다시 따져보고 있어서, 스포츠 마케팅 흐름을 볼 때 참고할 만해요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-d477bfb8c4",
-   "title": "트렉스타, 중국서 프리미엄 아웃도어로 런칭",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9icmJHd0VNQy1GS2lmektlQWVxaS1jU3BBR2JpbkNpRmsyVEN2STcwMUdLd0l4VnpoTGE2MzFKa2VwaGY4Tml5X0VPZ3lKcFAwMXkxSFBjS3pjMXBtTC1mc0EwSFpBM0hMZ3RTRENheUNUcXNhYUE?oc=5",
-   "source": "gnews",
-   "region": "kr",
-   "outlet": "어패럴뉴스",
-   "cat": "brand",
-   "headline": "트렉스타, 중국에서 프리미엄 아웃도어로 런칭",
-   "tag": "중국진출",
-   "detail": {
-    "points": [
-     "어패럴뉴스는 트렉스타가 중국에서 프리미엄 아웃도어 브랜드로 런칭한다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-23T13:44:57Z",
-   "why": "국내 아웃도어 브랜드가 중국에 프리미엄으로 들어간 사례라, 중국 진출 전략에 참고할 만해요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-cab7a4aea3",
-   "title": "L'action Kering à son plus bas depuis 10 ans",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdm9DaExhZUJoTjdnWlFRelZ4RDYwTnkwRlgxbFRNRy1aXy1IZ19KVmtpbGhzcHZTNFZaWHFqSWxQQjFfX3BSZ01qUm9fVFl0YXFyZngweTFGSTh2ZjVjSkNneFktMktmN1ducVMyZkoyTFlNU0pFN2Y4SWZtVlYzSXlwX0NJb1MyQ0VEMW1oLVlFS3pFcmFr?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (FR)",
-   "cat": "brand",
-   "headline": "케링 주가, 10년 만에 최저",
-   "tag": "주가",
-   "detail": {
-    "points": [
-     "FashionNetwork 프랑스판은 케링 주가가 10년 만에 가장 낮은 수준으로 떨어졌다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-23T13:44:57Z",
-   "why": "구찌 모회사 케링의 주가 흐름은 럭셔리 업황을 보여주는 신호라, 수입 브랜드 전략에 참고할 만해요.",
-   "brief": true
-  },
-  {
-   "id": "pambianco-782336064b",
-   "title": "Frasers Group avanza in Burberry: sale all’8,1% e diventa il primo azionista",
-   "url": "https://www.pambianconews.com/2026/12/23/frasers-group-avanza-in-burberry-sale-all81-e-diventa-il-primo-azionista-504193/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Pambianco (IT)",
-   "cat": "brand",
-   "headline": "프레이저스, 버버리 지분 노출 8.1%로 확대해 1대 주주",
-   "tag": "지분",
-   "detail": {
-    "points": [
-     "프레이저스 그룹이 버버리 의결권 기준 잠재 지분을 6.05%에서 8.1%로 늘렸어요.",
-     "지분은 주식 매입이 아니라 팔아둔 풋옵션으로 쌓았고, 지금 의결권은 직접 행사하지 않아요.",
-     "이번 증가로 블랙록과 MFS를 제치고 버버리 최대주주가 됐어요."
-    ],
-    "so_what": [
-     "프레이저스가 럭셔리 비중을 키우고 있어요. 버버리를 비롯한 영국 럭셔리 브랜드의 유통·협업 구도에 변화가 생길 수 있어요.",
-     "주가는 이번 공시에 거의 반응하지 않았어요. 시장은 이미 단계적 지분 확대를 소화한 것으로 보여요."
-    ],
-    "extra": "프레이저스는 마이크 애슐리가 이끄는 영국 그룹이에요. 10월에 플란넬스, 하비 니콜스, 더 웹스터를 묶어 프레이저스 그룹 럭셔리 부문을 만들었어요. 같은 달 휴고 보스 지분도 50%를 넘겨 자회사로 만들었어요.",
-    "figure": {
-     "type": "flow",
-     "title": "프레이저스의 버버리 지분 확대",
-     "steps": [
-      "7월 4.2%",
-      "10월 7.4%",
-      "12월 8.1%",
-      "최대주주 등극"
-     ]
-    },
-    "terms": [
-     {
-      "term": "풋옵션",
-      "meaning": "정해진 가격에 주식을 살 의무를 지는 대신 대가를 받는 계약이에요. 여기서는 프레이저스가 팔았어요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-23T19:57:59Z",
-   "why": "마이크 애슐리의 프레이저스가 럭셔리 지분을 늘리고 있어요. 버버리 경영 방향이 바뀔 수 있어 지켜볼 만합니다.",
-   "pick": 7
-  },
-  {
-   "id": "fashionunited_it-e2f73c1c8e",
-   "title": "Voci: 21 Invest potrebbe cedere Gianni Chiarini",
-   "url": "https://fashionunited.it/news/business/voci-21-invest-potrebbe-cedere-gianni-chiarini/2026122332633",
-   "source": "feed",
-   "region": "global",
-   "outlet": "FashionUnited (IT)",
-   "cat": "brand",
-   "headline": "21인베스트, 伊 가방 브랜드 잔니 키아리니 매각 추진설",
-   "tag": "매각",
-   "detail": {
-    "points": [
-     "투자펀드 21 Invest가 가방 브랜드 Gianni Chiarini를 팔 구매자를 찾는다는 소문이에요.",
-     "21 Invest는 피렌체 기반 이 그룹의 지분 69%를 갖고 있어요.",
-     "Il Sole 24 Ore는 첫 구속력 없는 인수 제안이 1월 말까지 나올 수 있다고 전했어요."
-    ],
-    "so_what": [
-     "아직 소문 단계라 확정된 사실은 아니에요. 브랜드와 펀드 모두 논평하지 않았으니 이후 공식 발표를 지켜봐야 해요.",
-     "이탈리아 가방 브랜드의 주인이 바뀌면 유통·협업 전략이 달라질 수 있어요. 거래 중이라면 향후 방향을 확인해 두면 좋아요."
-    ],
-    "extra": "21 Invest는 2017년 3월 Gianni Chiarini를 인수하며 지분 69%를 확보했어요. 당시 공동 창업 파트너 Alessandro Benetton은 이 브랜드가 글로벌 가방·액세서리 시장에서 성장 잠재력이 크다고 봤어요. 구속력 없는 제안은 법적 의무가 없는 초기 의향 제시 단계예요.",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-23T19:57:59Z",
-   "why": "지분 69%를 가진 펀드가 매수자를 찾는다는 보도예요. 이탈리아 중소 가방 브랜드 M&A 흐름을 읽을 수 있습니다.",
-   "pick": 4
-  },
-  {
-   "id": "wwd-ea0bd941d9",
-   "title": "Material World: Spinnova Delays US IPO, Unifi Refinances Debt",
-   "url": "https://wwd.com/sourcing-journal/sustainability/spinnova-ipo-unifi-next-level-sedex-1239509666/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "WWD",
-   "cat": "material",
-   "headline": "섬유 개발사 스피노바, 美 나스닥 상장 2027년으로 미뤄",
-   "tag": "소재기업",
-   "detail": {
-    "points": [
-     "핀란드 섬유 개발사 스피노바가 미국 상장을 미뤘고, 유니파이는 부채를 재조정했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "핀란드 섬유 개발사 스피노바가 계획한 나스닥 상장을 2027년으로 미뤘어요. 넥스트 레벨 어패럴은 세덱스(Sedex)에 가입했어요."
-    }
-   },
-   "collected_at": "2026-12-23T19:57:59Z",
-   "why": "차세대 섬유 기업들의 자금 조달이 쉽지 않다는 신호예요. 신소재를 도입하려는 브랜드가 알아 둘 만합니다.",
-   "brief": true
-  },
-  {
-   "id": "pambianco-17cf4c5b4b",
-   "title": "Pattern completa l’integrazione di Dyloan Bond Factory e Umbria Verde Mattioli",
-   "url": "https://www.pambianconews.com/2026/12/23/pattern-completa-lintegrazione-di-dyloan-bond-factory-e-umbria-verde-mattioli-504197/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Pambianco (IT)",
-   "cat": "brand",
-   "headline": "패턴, 딜로안은 본사에 합병·움브리아 베르데는 자회사로 통합",
-   "tag": "합병",
-   "detail": {
-    "points": [
-     "이탈리아 럭셔리 생산그룹 패턴이 합병 두 건의 절차를 마쳤어요.",
-     "아브루초의 딜로안 본드 팩토리는 패턴 본사에 합쳐지고, 법적 효력은 12월 31일부터예요.",
-     "움브리아의 니트 업체 움브리아 베르데 마테올리는 자회사 SMT에 합쳐졌어요."
-    ],
-    "so_what": [
-     "명품 브랜드 생산을 맡는 이탈리아 업체들이 규모를 키우고 있어요. 해외 생산처를 고를 때 협력사 구조가 바뀌는지 살펴볼 수 있어요.",
-     "의류와 가죽제품 모두 매출이 늘었어요. 고급 제품 주문이 이어지는지 참고할 수 있어요."
-    ],
-    "extra": "패턴은 토리노에 본사를 두고, 고급 의류와 가죽제품의 설계와 생산을 맡는 그룹이에요. 이번 합병은 회사 구조를 정리하고 생산 역량을 더 긴밀하게 묶으려는 조치예요. 딜로안 합병은 9~10월에 이미 알려졌어요.",
-    "figure": {
-     "type": "bars",
-     "title": "패턴 연결 매출 (1~9월 누계)",
-     "unit": "백만 유로",
-     "bars": [
-      {
-       "label": "2025년",
-       "value": 85.4
-      },
-      {
-       "label": "2026년",
-       "value": 86.9
-      }
-     ]
-    },
-    "terms": []
-   },
-   "collected_at": "2026-12-23T19:57:59Z",
-   "why": "명품 브랜드에 의류·가죽 제품을 만들어 주는 이탈리아 생산기업들이 하나로 묶이는 흐름을 보여 줘요.",
-   "pick": 4
-  },
-  {
-   "id": "ktnews-173fffbf63",
-   "title": "‘AiDA 글로벌 디자인 어워드’ 11개국 1,640명 참가",
-   "url": "https://www.ktnews.com/news/articleView.html?idxno=151138",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "한국섬유신문",
-   "cat": "market",
-   "headline": "AI 디자인 플랫폼 'AiDA' 첫 글로벌 어워드, 11개국 1,640명 참가",
-   "tag": "AI디자인",
-   "detail": {
-    "points": [
-     "제1회 AiDA 글로벌 디자인 어워드에 11개국 1,640명이 참가했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "패션 AI 기업 코드크리에이트가 연 공모전이 11월 12일 홍콩과학원 내 AiDLab에서 시상식을 열고 끝났어요. 참가자는 AiDA로 4개 착장 포트폴리오와 1분 제작 영상을 냈어요."
-    }
-   },
-   "collected_at": "2026-12-23T19:57:59Z",
-   "why": "AI 디자인 도구를 써 본 디자이너가 그만큼 많다는 뜻이에요. 기획 실무에 AI를 들이는 흐름을 볼 수 있습니다.",
-   "brief": true
-  },
-  {
-   "id": "hypebeast-a9424b681e",
-   "title": "Vivienne Westwood Puts Its Orb on Ladurée Cookies for Valentine’s Day",
-   "url": "https://hypebeast.com/2026/12/vivienne-westwood-laduree-orb-cookie-tin-japan-release-info",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Hypebeast",
-   "cat": "market",
-   "headline": "비비안 웨스트우드×라뒤레 첫 협업 쿠키, 日 이세탄서 먼저 판매",
-   "tag": "협업",
-   "detail": {
-    "points": [
-     "비비안 웨스트우드와 라뒤레가 첫 협업으로 발렌타인 쿠키 틴을 일본에서 내놓아요.",
-     "틴 하나에 사블레 19개가 들어 있고, 가격은 세금 포함 ¥5,400이에요.",
-     "2027년 2월 4일 이세탄 신주쿠와 온라인몰에서 먼저 팔고, 2월 5일 일부 매장에서 판매해요."
-    ],
-    "so_what": [
-     "패션 브랜드가 옷이 아닌 디저트 같은 먹거리로 로고와 상징을 알리는 방식이에요. 시즌 행사에 맞춘 협업 상품 기획에 참고할 수 있어요.",
-     "백화점 매장과 온라인몰에서 하루 먼저 판매하는 방식은 유통사와 함께 신제품 관심을 모으는 방법으로 볼 수 있어요."
-    ],
-    "extra": "오브(Orb)는 비비안 웨스트우드를 대표하는 구체 모양 로고예요. 이번 상품은 라뒤레의 대표 상품인 마카롱 대신 사블레(버터 쿠키)로 구성한 점이 눈에 띄어요. 일본 외 지역 판매 계획은 원문에 나오지 않아요.",
-    "figure": {
-     "type": "flow",
-     "title": "일본 판매 일정",
-     "steps": [
-      "2/4 오전 10시 선판매",
-      "이세탄 신주쿠·온라인",
-      "2/5 일부 매장 판매",
-      "아오야마점 제외"
-     ]
-    },
-    "terms": [
-     {
-      "term": "사블레",
-      "meaning": "버터를 많이 넣어 바삭하게 구운 프랑스식 쿠키예요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-23T19:57:59Z",
-   "why": "패션 브랜드가 디저트로 시즌 선물 수요를 잡는 사례예요. 백화점 선판매 방식도 참고할 만합니다.",
-   "pick": 3
-  },
-  {
-   "id": "gnews-2314782cb4",
-   "title": "What Does It Cost to Fight a Dupe?",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTHUtNTR6d3N5MzNsNVlvaWk1Ujdrd19rWU5sUDVVX0d3VjEtS2N2MjdmVkhvUFlTd19vVm1xSloyRzRHWEI4elZsM1kxcFl4LVRQUi1PTGxCSi03UlJaZ3VaUC1CSGw0UTJoQmprbm9DWTAzWHpxM1NqcTJxUHpMR2RQaDRpdmdrWGRVYw?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "The Business of Fashion",
-   "cat": "material",
-   "headline": "BoF, 모조품(듀프)과 싸우는 데 드는 비용은",
-   "tag": "듀프",
-   "detail": {
-    "points": [
-     "The Business of Fashion은 모조품(듀프)에 맞서 싸우는 데 어떤 비용이 드는지를 다룬 기사를 냈다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-23T19:57:59Z",
-   "why": "듀프 상품이 늘어나 디자인 보호 비용을 따져 봐야 하는 브랜드가 참고할 만한 주제예요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-507805714a",
-   "title": "Schiaparelli, Snipes, Bottega Veneta, ... les États-Unis confirment leur dynamique retail",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWTlBQTNpNDF6MlZJWXBYN3hxT1dUNkdiQ1dwMWdlbVFyWWlORzcyc2hQenJ4V0JMZ0JuZnAwZVdRRDFTUXlSalVBVVJ4OC0tc1RqTnRxSHJrWUhJVjdpcGNpbHVlcHBkM013MHBQeGtKSnd6YU5UaEJjQTBManlfUUtRV3pTVHB4TjZXbGwtTmRqRFFzY3Fsem9Tblo1QUZhZWx2RG1HaU5YbHdOa0FYbFFuMTZfdDNrdkF0UW5sQnpMSEYxcnFlSjhn?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (FR)",
-   "cat": "retail",
-   "headline": "스키아파렐리·스나입스·보테가 베네타, 미국 리테일 확장",
-   "tag": "미국매장",
-   "detail": {
-    "points": [
-     "FashionNetwork 프랑스판은 스키아파렐리, 스나입스, 보테가 베네타 등을 예로 들며 미국에서 리테일 확장 흐름이 이어진다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-23T19:57:59Z",
-   "why": "해외 브랜드들이 미국 오프라인 매장을 계속 늘리고 있어요. 미국 진출을 검토하는 회사라면 볼 만합니다.",
-   "brief": true
-  },
-  {
-   "id": "gnews-810af19978",
-   "title": "Bouche-à-oreille et « chinamaxxing » : Pane, ces baskets rétro chinoises qui font le buzz",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObHEwaGdZcjhkTzdBbHpLaU16WEZ3Z1FMVDFmRllxaDNEOFdHOTllMHdmZE91T3REM1M2Q0tjdmRfOFBPOHZrZEwtVTVmUVhWUFZTbVBUdlR5Y29KMjI2ZzVLak95T3RfTElpUlFJbFdmb2ZRcXgzWHo5S1lEc040WjVOLU96Y2FWNWRNbnVIbGhuVzZPbGM1WF9FcGhNaEhDbVNGWEZLWjNVdDZNM3ZIeEd2MUl6S0ZjRHlMNTl4MUoydllWLXdYU3Q1aWJocjVNVkFvaGRvdlN6TjQ?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "Les Echos (FR)",
-   "cat": "market",
-   "headline": "입소문과 '차이나맥싱'으로 뜬 중국 레트로 스니커즈 '파네'",
-   "tag": "중국브랜드",
-   "detail": {
-    "points": [
-     "프랑스 매체 레제코(Les Echos)는 입소문과 '차이나맥싱' 흐름을 타고 중국 레트로 스니커즈 파네(Pane)가 화제라고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-23T19:57:59Z",
-   "why": "중국 신생 신발 브랜드가 입소문으로 유럽에서 화제가 된 사례예요. 중국 브랜드가 얼마나 빨리 크는지 보여 줍니다.",
-   "brief": true
-  },
-  {
-   "id": "gnews-72390351e6",
-   "title": "Saudi Arabia’s Fashion and Beauty Sales to Top $40 Billion by 2030",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSjBCQk44cWlGRVFMaHZQc1NDU0x2SEFDZmlRYTBuanBTNmgwRFlEaXBTZ0RmT091bExVNXh0VExBbS1USC1jMkV0d0RSOXpqUFZ6bW5nNWN0WTNTeVBQVHk3UVdvMVdIWGhaWHFmYkg3STBSVUFTbjJ4MUJWR3RjZWRCdS1xUTJTcjJTS2FMbV9raHdWRnVBYkI5blA2NkRLVmxxY0UxYmlGbmtSSzNuUWJSVFQ3ZU5NVl9N?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "The Business of Fashion",
-   "cat": "market",
-   "headline": "사우디 패션·뷰티 매출, 2030년 400억달러 넘을 전망",
-   "tag": "중동",
-   "detail": {
-    "points": [
-     "The Business of Fashion은 사우디아라비아의 패션·뷰티 매출이 2030년까지 400억달러를 넘을 것이라고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-23T19:57:59Z",
-   "why": "중동 시장이 빠르게 크고 있다는 전망이에요. 해외 진출 후보지를 고를 때 참고할 수 있습니다.",
-   "brief": true
-  },
-  {
    "id": "ktnews-f2b27d96a3",
    "title": "삼성패션연구소, 2027년 시장전망... 키워드는 ‘힘찬도약(STRIDE)’",
    "url": "https://www.ktnews.com/news/articleView.html?idxno=151135",
@@ -6502,6 +5825,347 @@
    },
    "collected_at": "2026-12-30T11:51:16Z",
    "why": "올해 창작자 인터뷰에서 나온 말들을 모았어요. 기획 영감을 얻는 데 참고할 만합니다",
+   "brief": true
+  },
+  {
+   "id": "fashionunited_it-ee37463c6b",
+   "title": "Agenti Ia per lo shopping: cosa può fare ora l'ecommerce moda",
+   "url": "https://fashionunited.it/news/business/agenti-ia-per-lo-shopping-cosa-puo-fare-ora-lecommerce-moda/2026123032684",
+   "source": "feed",
+   "region": "global",
+   "outlet": "FashionUnited (IT)",
+   "cat": "retail",
+   "headline": "블프 쇼핑객 49%가 AI 썼지만 패션몰 유입은 0.1%",
+   "tag": "AI커머스",
+   "detail": {
+    "points": [
+     "미국·영국·프랑스·독일 블프 온라인 쇼핑객 2,471명 중 약 49%가 AI 비서를 일부 썼어요.",
+     "그런데 상위 500개 패션 사이트 방문 중 AI 비서 유입은 0.1%에 그쳤어요.",
+     "Zalando, Asos 등은 사이즈·재고 데이터 정비와 가상 피팅 등으로 먼저 대응하고 있어요."
+    ],
+    "so_what": [
+     "AI 유입은 아직 작지만 빠르게 늘고 있어요. 먼저 사이즈별 재고와 최신 가격을 AI가 읽을 수 있게 정비하는 일이 현실적인 첫걸음일 수 있어요.",
+     "ChatGPT·Gemini 등이 우리 브랜드를 어떻게 설명하는지 점검하고, 오류를 고칠 담당을 정해 둘 필요가 있을 수 있어요.",
+     "AI 유입 매출 비중과 전환율을 따로 재야 해요. 보고된 성과는 대부분 기업·공급업체 발표라서 대조군 비교로 확인하는 편이 안전해요."
+    ],
+    "extra": "이 기사는 FashionUnited의 'AI 활용' 시리즈 5편이에요. 한국의 신세계인터내셔날은 2025년 11월 자체 쇼핑 어시스턴트를 내놨고, 전환율이 일반 검색의 2배라고 해요. Zalando는 외부 AI 유입이 1% 미만이라고 밝혔어요.",
+    "figure": {
+     "type": "compare",
+     "title": "AI 이용은 많은데 유입은 작아요",
+     "before": "블프 온라인 쇼핑객 중 AI 비서를 일부라도 쓴 비율은 약 49%예요.",
+     "after": "세계 상위 500개 패션 사이트 방문 중 AI 비서·AI 모드 비율은 0.1%예요.",
+     "before_label": "AI 이용 쇼핑객",
+     "after_label": "패션 사이트 유입"
+    },
+    "terms": []
+   },
+   "collected_at": "2026-12-30T23:03:22Z",
+   "why": "AI 쇼핑 비서가 빠르게 퍼지고 있어 자사몰 상품 정보·검색 정비가 필요해요",
+   "pick": 5
+  },
+  {
+   "id": "fashionunited_it-5bf3c9f1d1",
+   "title": "Analisi: Zegna cresce mentre i titoli del lusso crollano",
+   "url": "https://fashionunited.it/news/business/analisi-zegna-cresce-mentre-i-titoli-del-lusso-crollano/2026123032682",
+   "source": "feed",
+   "region": "global",
+   "outlet": "FashionUnited (IT)",
+   "cat": "brand",
+   "headline": "제냐, 9개월 매출 약 9% 늘었지만 주가는 한 달 새 29% 하락",
+   "tag": "실적",
+   "detail": {
+    "points": [
+     "제냐그룹의 2026년 1~9월 매출은 14.2억 유로로, 환율 효과를 빼면 약 9% 늘었어요.",
+     "주력 제냐 브랜드는 12.0% 늘었지만 톰 브라운은 5.0% 줄었어요.",
+     "럭셔리 업종 전반의 매도세와 톰 브라운 부진 탓에 주가는 한 달 새 29% 내렸어요."
+    ],
+    "so_what": [
+     "같은 그룹 안에서도 브랜드별 성과가 크게 갈려요. 제냐 브랜드가 성장을 끌고, 도매를 줄인 톰 브라운은 부진했어요.",
+     "미주(+14.7%)와 대중국권(+6.6%)이 모두 성장했어요. 해외 수요가 완전히 꺾인 것은 아니라는 신호일 수 있어요.",
+     "주가 하락에는 실적보다 업종 분위기와 수익성 우려가 크게 작용했어요. 럭셔리 시장 심리가 약해진 점은 참고할 만해요."
+    ],
+    "extra": "제냐는 2027년 매출 목표를 22~24억 유로로 잡았고, 경영진은 그중 하단을 목표로 한다고 밝혔어요. 기사는 상반기 영업이익률이 7.5%로 경쟁사(약 17%)의 절반 이하라는 점도 약점으로 짚어요.",
+    "figure": {
+     "type": "bars",
+     "title": "브랜드별 2026년 1~9월 매출 증감률",
+     "unit": "%",
+     "bars": [
+      {
+       "label": "제냐",
+       "value": 12
+      },
+      {
+       "label": "톰 포드 패션",
+       "value": 3.5
+      }
+     ]
+    },
+    "terms": []
+   },
+   "collected_at": "2026-12-30T23:03:22Z",
+   "why": "실적이 좋아도 명품 주가가 같이 빠지는 분위기라 업황 판단에 참고할 만해요",
+   "pick": 5
+  },
+  {
+   "id": "kr-apparel-229953",
+   "title": "비비안, 윤의식 신임 대표 선임",
+   "url": "https://www.apparelnews.co.kr/news/news_view/?idx=229953",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "brand",
+   "headline": "란제리 기업 비비안, 윤의식 신임 대표 선임",
+   "tag": "인사",
+   "detail": {
+    "points": [
+     "비비안이 30일 본사에서 임시주주총회를 열고 대표이사 선임과 정관 일부 변경을 가결했어요.",
+     "신임 대표 윤의식 씨는 손영섭 대표의 후임이고, 비비안 부사장과 쌍방울 대표를 지냈어요.",
+     "쌍방울 대표에는 이형석 관리 총괄이사가 복귀해요. 2023년 11월~2025년 2월 대표를 맡았던 인물이에요."
+    ],
+    "so_what": [
+     "비비안과 쌍방울 모두 대표가 바뀌는 만큼, 두 회사의 앞으로 운영 방향과 영업 방침이 달라질지 지켜볼 수 있어요."
+    ],
+    "extra": "기사에는 선임 배경과 경영 방향, 정관의 구체적 변경 내용이 나오지 않아요. 손영섭 대표의 퇴임 사유와 윤 대표의 취임일도 언급이 없어요.",
+    "figure": null,
+    "terms": [
+     {
+      "term": "정관",
+      "meaning": "회사의 이름, 목적, 운영 방식 등 기본 규칙을 적은 문서예요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-30T23:03:22Z",
+   "why": "이너웨어 대표 기업의 대표 교체로 사업 방향 변화를 지켜볼 만해요",
+   "pick": 5
+  },
+  {
+   "id": "glossy-8ed5ee80f7",
+   "title": "How Urban Outfitters is transforming its beauty floor",
+   "url": "https://www.glossy.co/beauty/how-urban-outfitters-is-transforming-its-beauty-floor/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Glossy",
+   "cat": "retail",
+   "headline": "어반아웃피터스, Z세대 겨냥해 뷰티를 '발견' 중심으로 재편",
+   "tag": "매장",
+   "detail": {
+    "points": [
+     "어반아웃피터스 뷰티는 물량보다 Z세대에 맞춘 엄선된 구성으로 승부해요.",
+     "유명 브랜드(솔 데 자네이루, 엘프 등)와 신생 브랜드(예스데이, 플라워노즈)를 섞어 팔아요.",
+     "내년에는 독립·신생 브랜드를 대거 들여올 계획이에요."
+    ],
+    "so_what": [
+     "뷰티 전문점과 품목 수로 겨루기 어렵다면, 고객층에 맞춘 엄선과 새 브랜드 발굴이 차별점이 될 수 있어요.",
+     "뷰티가 방문 이유가 아닌 매장에서는 일상 루틴에 끼는 상품이나 웰니스 상품이 접점이 될 수 있어요."
+    ],
+    "extra": "기사는 글로시 2026 '글로시 50' 선정 특집의 일부예요. 매출·성장률 같은 수치는 나와 있지 않아요. 담당자는 비의류 부문 머천다이징 총괄 카렌 부커예요.",
+    "figure": {
+     "type": "compare",
+     "title": "어반아웃피터스 뷰티 전략",
+     "before": "경쟁사: 훨씬 넓은 뷰티 상품 구성",
+     "after": "UO: Z세대만 겨냥한 엄선 구성, 발견 중심",
+     "before_label": "경쟁 뷰티 리테일러",
+     "after_label": "어반아웃피터스"
+    },
+    "terms": [
+     {
+      "term": "머천다이징",
+      "meaning": "어떤 상품을 얼마나, 어떻게 구성해 팔지 정하는 일이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-30T23:03:22Z",
+   "why": "의류 매장 안에 뷰티를 넣는 편집 전략을 국내 매장 구성에 참고할 만해요",
+   "pick": 4
+  },
+  {
+   "id": "kr-fashionbiz-232213",
+   "title": "[칼럼] 이재경 l 변호사·건국대 교수 \"신사의 무품격? 무신사의 반격?\"",
+   "url": "https://fashionbiz.co.kr/article/232213",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션비즈",
+   "cat": "people",
+   "headline": "무신사 경쟁사 저격 마케팅, 변호사 칼럼 \"무조건 비난할 일 아냐\"",
+   "tag": "칼럼",
+   "detail": {
+    "points": [
+     "무신사가 유니클로·지그재그·올리브영을 겨냥한 도발적 마케팅을 잇달아 벌였어요.",
+     "지그재그가 10% 쿠폰으로 맞서자, 무신사는 20% 할인 코드로 대응했어요.",
+     "필자는 비교 표시 광고 규정을 넘지 않으면 문제없다고 봐요."
+    ],
+    "so_what": [
+     "경쟁사를 직접 언급하는 마케팅이 플랫폼 업계에서 늘 수 있어요. 비교 표시 광고 규정 점검이 더 중요해질 수 있어요.",
+     "경쟁사 이용 인증에 쿠폰을 주는 식의 '갈아타기' 캠페인이 고객 확보 수단으로 쓰일 수 있어요."
+    ],
+    "extra": "필자는 이재경 변호사(건국대 교수)예요. 최근 CJ 측의 입점 방해 의혹을 두고 무신사와 상대 측 공방이 커진 상황이 배경이에요. 필자는 누구 말이 맞는지는 단정하지 않았어요.",
+    "figure": {
+     "type": "compare",
+     "title": "쿠폰 할인율 맞대응",
+     "before": "지그재그 '무쉰사' 쿠폰 코드: 10% 할인",
+     "after": "무신사 '지긁재긁' 코드: 20% 할인",
+     "before_label": "지그재그",
+     "after_label": "무신사"
+    },
+    "terms": [
+     {
+      "term": "비교 표시 광고",
+      "meaning": "자사 상품을 경쟁사 상품과 견줘 알리는 광고예요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-30T23:03:22Z",
+   "why": "무신사를 둘러싼 이슈를 법률 전문가 시각으로 짚어 업계 흐름을 이해하는 데 도움돼요",
+   "pick": 4
+  },
+  {
+   "id": "wwd-23a5c1e56a",
+   "title": "Sidney Kimmel, Founder of Jones New York, Film Producer and Philanthropist, Dies at 98",
+   "url": "https://wwd.com/business-news/markets/sidney-kimmel-founder-chairman-ceo-of-jones-new-york-dies-98-1236242300/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "WWD",
+   "cat": "people",
+   "headline": "존스 뉴욕 창업자 시드니 킴멜 별세…향년 98세",
+   "tag": "부고",
+   "detail": {
+    "points": [
+     "존스 뉴욕을 세운 시드니 킴멜이 98세에 세상을 떠났어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "킴멜은 이후 영화 제작으로 두 번째 커리어를 쌓았어요. 시드니 킴멜 엔터테인먼트(현 SK 글로벌 엔터테인먼트)를 세워 이끌었어요."
+    }
+   },
+   "collected_at": "2026-12-30T23:03:22Z",
+   "why": "미국 여성복 대표 브랜드를 일군 창업자의 별세로 업계 역사를 돌아볼 만해요",
+   "brief": true
+  },
+  {
+   "id": "hypebeast-daaf11e1f8",
+   "title": "OHTNYC’s T1 Windbreaker Reveals Flames Under a Camera Flash",
+   "url": "https://hypebeast.com/2026/12/t1-ohtnyc-starbound-triples-overdrive-windbreaker-seoul-pop-up",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Hypebeast",
+   "cat": "market",
+   "headline": "우진솔의 OHTNYC, e스포츠팀 T1과 첫 협업 윈드브레이커",
+   "tag": "협업",
+   "detail": {
+    "points": [
+     "뉴욕 브랜드 OHTNYC가 T1과 첫 협업 컬렉션 'STARBOUND'를 냈어요.",
+     "윈드브레이커 2종은 플래시나 열에 반응해 T1의 불꽃 그래픽이 드러나요.",
+     "팝업은 12월 31일부터 1월 6일까지 더현대 서울 B2에서 열려요."
+    ],
+    "so_what": [
+     "게임·e스포츠 팀과 협업할 때 옷 기능으로 놀라움을 주는 방식이 참고가 될 수 있어요. 손목 패드처럼 게임에 맞춘 디테일도 눈에 띄어요.",
+     "선수 5명을 담은 펜던트를 후디, 티셔츠, 목걸이에 달 수 있게 했어요. 팬덤 상품을 단품 위주로 기획할 때 참고할 수 있어요."
+    ],
+    "extra": "OHTNYC는 우진솔이 이끄는 뉴욕 기반 브랜드예요. T1은 리그 오브 레전드로 알려진 한국 e스포츠팀이에요. 룩북 모델로는 걸그룹 tripleS의 멤버 4명이 나왔어요.",
+    "figure": {
+     "type": "compare",
+     "title": "윈드브레이커 2종 비교",
+     "before": "블랙 오버드라이브: 카메라 플래시를 받으면 T1 불꽃 그래픽이 드러나요.",
+     "after": "써멀 레드: 원단이 따뜻해지면 T1 시그니처 레드가 드러나요.",
+     "before_label": "블랙(빛)",
+     "after_label": "써멀 레드(열)"
+    },
+    "terms": []
+   },
+   "collected_at": "2026-12-30T23:03:22Z",
+   "why": "e스포츠 팬층을 겨냥한 기능성 소재 협업 사례로 콜라보 기획에 참고돼요",
+   "pick": 3
+  },
+  {
+   "id": "ktnews-bad0d7dd74",
+   "title": "PID 2027, AI 시대 섬유산업의 미래 경쟁력 제시한다",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=151239",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "material",
+   "headline": "2027 대구국제섬유박람회 PID, 3월 3~5일 엑스코서 개최",
+   "tag": "전시회",
+   "detail": {
+    "points": [
+     "2027 대구국제섬유박람회 프리뷰 인 대구(PID)가 3월 3~5일 대구 엑스코 서관에서 열려요.",
+     "AI, 스마트섬유, 지속가능한 소재, 글로벌 공급망 연결에 초점을 맞췄어요.",
+     "참가기업 모집은 1월 31일까지 선착순이고, 조기 신청 기한은 2026년 11월 30일이었어요."
+    ],
+    "so_what": [
+     "원사·직물·부자재 등 소재 소싱처를 한자리에서 볼 수 있어, 내년 시즌 소재 발굴 일정에 넣어 볼 수 있어요.",
+     "친환경 바이오 소재와 스마트 텍스타일 전시가 있어, 기능성·지속가능 상품 기획의 참고가 될 수 있어요.",
+     "소재기업과 디자이너 패션쇼, 트렌드 세미나가 함께 열려 소재 트렌드를 파악하는 기회가 될 수 있어요."
+    ],
+    "extra": "대구시와 경북도가 주최하고 대구경북섬유산업연합회가 주관해요. 해외 바이어와 참가기업의 일대일 수출상담회가 중심 프로그램이에요.",
+    "figure": null,
+    "terms": [
+     {
+      "term": "AX DX",
+      "meaning": "AX는 AI 전환, DX는 디지털 전환으로, 업무와 사업 방식을 바꾸는 일이에요."
+     },
+     {
+      "term": "DTP",
+      "meaning": "디지털 텍스타일 프린팅으로, 원단에 디지털 방식으로 무늬를 찍는 기술이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-30T23:03:22Z",
+   "why": "국내 섬유 소재 업체를 만날 수 있는 박람회 일정이라 소싱 계획에 참고하세요",
+   "pick": 3
+  },
+  {
+   "id": "vogue-4099a8b4c4",
+   "title": "Kering CEO Luca de Meo Apologizes Following Leaked Videos",
+   "url": "https://www.vogue.com/article/kering-ceo-luca-de-meo-apologizes-following-leaked-videos",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Vogue Business",
+   "cat": "brand",
+   "headline": "케링 CEO 루카 데 메오, 유출 영상 속 고객·구찌 관련 발언 사과",
+   "tag": "리더십",
+   "detail": {
+    "points": [
+     "Vogue Business는 케링 CEO 루카 데 메오가 유출된 영상들과 관련해 사과했다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "수요일에 루카 데 메오 CEO가 자신의 소셜미디어에 영상을 올렸어요. 고객과 구찌 팀을 언급한 발언을 중심으로 자신의 말에 대해 사과했어요."
+    }
+   },
+   "collected_at": "2026-12-30T23:03:22Z",
+   "why": "케링의 리더십 논란이 구찌 회복 전략과 명품 업계 분위기에 영향을 줄 수 있어요",
+   "buzz": true,
+   "brief": true
+  },
+  {
+   "id": "gnews-22924af9eb",
+   "title": "LVMH Settles Legal Dispute With Hermès Heir Nicolas Puech",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQUVkN3hGS2lKQlNRZmtVZm5vNmZNYjc3emtsc0syblNEX2otbW9YcTkxQ3haX2dqLVV6QThiUERxeDYwSHltcXptcmVXX1lqbG11Y1FjLWxvWl8wTXJVVjFKVHFuby01QXBRZ1o4ZTk5QVhvZXMwNFFMY19xNUdjb2o1Z1dIeVQwaTdMaWpYMU9OeS1hQ3l3dWtWNzNmeW0zOEZCYXdTWQ?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "The Business of Fashion",
+   "cat": "brand",
+   "headline": "LVMH, 에르메스 상속인 니콜라 퓌에슈와 법적 분쟁 합의",
+   "tag": "분쟁",
+   "detail": {
+    "points": [
+     "The Business of Fashion은 LVMH가 에르메스 상속인 니콜라 퓌에슈와의 법적 분쟁을 합의로 마무리했다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-30T23:03:22Z",
+   "why": "LVMH와 에르메스 지분을 둘러싼 오랜 분쟁의 마무리여서 지켜볼 만해요",
+   "buzz": true,
    "brief": true
   }
  ]
