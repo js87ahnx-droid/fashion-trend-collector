@@ -2,344 +2,6 @@
  "schema": 2,
  "items": [
   {
-   "id": "ktnews-f2b27d96a3",
-   "title": "삼성패션연구소, 2027년 시장전망... 키워드는 ‘힘찬도약(STRIDE)’",
-   "url": "https://www.ktnews.com/news/articleView.html?idxno=151135",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "한국섬유신문",
-   "cat": "market",
-   "headline": "삼성패션연구소, 2027 패션시장 키워드 '힘찬 도약(STRIDE)' 제시",
-   "tag": "전망",
-   "detail": {
-    "points": [
-     "삼성패션연구소가 '힘찬 도약(STRIDE)'을 키워드로 2027년 패션시장 전망을 내놨어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "삼성패션연구소가 '힘찬 도약(STRIDE)'을 키워드로 2027년 패션시장 전망을 발표했어요."
-    }
-   },
-   "collected_at": "2026-12-24T00:19:37Z",
-   "why": "내년 사업계획을 세우는 시기라 국내 대표 연구소의 시장 전망을 꼭 볼 만해요",
-   "brief": true
-  },
-  {
-   "id": "fashionunited_it-26fd358855",
-   "title": "L'Ia per pianificazione, acquisti e pricing: cosa fare subito",
-   "url": "https://fashionunited.it/news/business/lia-per-pianificazione-acquisti-e-pricing-cosa-fare-subito/2026122332629",
-   "source": "feed",
-   "region": "global",
-   "outlet": "FashionUnited (IT)",
-   "cat": "brand",
-   "headline": "패션사 AI 활용, 가격·재고 배분서 성과…데이터 정비가 먼저",
-   "tag": "AI",
-   "detail": {
-    "points": [
-     "McKinsey 조사에서 패션 경영진은 2027년 마진 방어책 1순위로 재고 관리를 꼽았어요.",
-     "Hunkemöller는 AI 가격 책정으로 세일 이익이 12.5% 늘고 평균 할인율은 4~5%p 낮았어요.",
-     "Tecovas, Guess, Shoeby, Tamaris도 AI로 재고 배분·가격에서 성과를 냈지만 데이터 정비가 먼저예요."
-    ],
-    "so_what": [
-     "세일 할인율을 일괄이 아닌 품목별로 정하고 대조군과 비교해 보면, 할인율을 낮추고도 판매량을 지킬 수 있어요.",
-     "시즌 초 물량을 전부 배분하지 않고 일부 남겨 두는 방식을 검토할 수 있어요. 구매 약정 규모는 경영진의 결정이 필요해요.",
-     "AI 도입 전에 흩어진 데이터를 통합해야 해요. 평가는 초반 2주가 아니라 시즌 끝까지 길게 보는 편이 좋아요."
-    ],
-    "extra": "McKinsey 조사에서 41%가 올해 시즌 상품 판매가 기대에 못 미쳤다고 답했어요. 11월 23일 핀란드 Relex Solutions는 런던의 Autone을 인수해 구매 계획부터 최종 할인까지 한 시스템으로 제공하려 해요. McKinsey는 패션 AI 프로젝트의 약 90%가 파일럿에서 멈춘다고 봤어요.",
-    "figure": {
-     "type": "bars",
-     "title": "AI 도입 후 성과 변화",
-     "unit": "%",
-     "bars": [
-      {
-       "label": "Hunkemöller 세일 이익",
-       "value": 12.5
-      },
-      {
-       "label": "Tecovas AI 카테고리 매출",
-       "value": 9.6
-      },
-      {
-       "label": "Zara 시즌 말 매출(2008)",
-       "value": 6
-      },
-      {
-       "label": "Shoeby 재보충 재고 매출",
-       "value": 3
-      }
-     ]
-    },
-    "terms": [
-     {
-      "term": "대조군 테스트",
-      "meaning": "AI 적용 그룹과 기존 방식 그룹을 나란히 두고 결과를 비교하는 실험이에요."
-     },
-     {
-      "term": "sell-through",
-      "meaning": "입고한 물량 중 실제로 팔린 비율(판매율)이에요."
-     },
-     {
-      "term": "머천다이저",
-      "meaning": "상품 구성·구매·물량·가격을 맡는 MD예요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-24T00:19:37Z",
-   "why": "재고 관리가 내년 마진 핵심이라 MD·기획 부서의 AI 도입 우선순위 판단에 도움돼요",
-   "pick": 6
-  },
-  {
-   "id": "glossy-5ba00e1dc0",
-   "title": "How the week after Christmas became a sales period that rivals Black Friday",
-   "url": "https://www.glossy.co/fashion/how-the-week-after-christmas-became-a-sales-period-that-rivals-black-friday/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Glossy",
-   "cat": "retail",
-   "headline": "성탄~연말 한 주, 블프 맞먹는 세일 대목 'Q5'로 부상",
-   "tag": "세일",
-   "detail": {
-    "points": [
-     "LTK 자료로 지난해 연말 시즌 매출의 약 3분의 2가 블프·사이버먼데이 주간 밖에서 나왔어요.",
-     "성탄 이후 연말까지 매출이 시즌 전체의 약 30%로, 블프 주간에 거의 맞먹었어요.",
-     "선물받은 현금·상품권과 반품 환불금이 자기 선물 소비로 이어지고, 12월 말에 반품도 몰려요."
-    ],
-    "so_what": [
-     "연말 프로모션을 성탄 전에 끝내지 않고 12월 말까지 이어가면 매출 기회를 더 살릴 수 있어요.",
-     "메시지를 선물용에서 '나를 위한 보상' 중심으로 바꾸면 상품권·현금 선물을 받은 고객에게 더 잘 닿을 수 있어요.",
-     "반품·교환 고객을 재구매로 이끄는 장치와 성탄 후 크리에이터 협업을 준비해 볼 수 있어요."
-    ],
-    "extra": "미국 시장 기준 자료예요. 브랜드들은 성탄 직후부터 연말·1월 초까지 큰 폭의 할인을 이어가고 있어요. 예를 들어 Good American은 12월 21~31일에 50~80% 할인을 단계별로 열어요. Pandora는 1월 6일까지 50% 할인을 해요.",
-    "figure": {
-     "type": "bars",
-     "title": "지난해 연말 시즌 매출 비중 (LTK 자료)",
-     "unit": "%",
-     "bars": [
-      {
-       "label": "블프 주간 밖 매출(약)",
-       "value": 67
-      },
-      {
-       "label": "성탄 후~연말 매출(약)",
-       "value": 30
-      }
-     ]
-    },
-    "terms": [
-     {
-      "term": "BFCM",
-      "meaning": "블랙프라이데이와 사이버먼데이를 묶은 미국 최대 세일 주간이에요."
-     },
-     {
-      "term": "Q5",
-      "meaning": "4분기 뒤에 붙는 다섯 번째 분기라는 뜻으로, 성탄~연말 한 주를 가리키는 말이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-24T00:19:37Z",
-   "why": "연말 재고 소진과 프로모션 일정을 짤 때 참고할 만한 해외 흐름이에요",
-   "pick": 5
-  },
-  {
-   "id": "pambianco-57abf6e259",
-   "title": "Il brand di orologi Maurice Lacroix passa ai turchi di Saat&Saat per 17 mln CHF",
-   "url": "https://www.pambianconews.com/2026/12/23/il-brand-di-orologi-maurice-lacroix-passa-ai-turchi-di-saatsaat-per-17-mln-chf-504185/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Pambianco (IT)",
-   "cat": "brand",
-   "headline": "시계 브랜드 모리스 라크로아, 터키 사트앤사트에 1,700만 스위스프랑에 매각",
-   "tag": "인수",
-   "detail": {
-    "points": [
-     "스위스 DKSH가 모리스 라크로아 지분 100%를 터키 사트앤사트에 1,700만 스위스프랑에 팔기로 했어요.",
-     "거래는 2027년 1분기 말쯤 마무리될 예정이며, 사업 분리 등 통상 조건을 거쳐야 해요.",
-     "생산 시설(스위스 생니레지에)과 직원 약 150명이 함께 넘어가요."
-    ],
-    "so_what": [
-     "유통사가 브랜드를 직접 인수하는 흐름이에요. 해외 브랜드 총판·리테일 파트너도 소유주가 바뀔 수 있다는 점을 염두에 둘 만해요.",
-     "국내에서 이 브랜드를 다루는 곳이라면 새 주인의 해외 확장 방침에 따라 공급·가격 정책이 달라질 수 있어요."
-    ],
-    "extra": "모리스 라크로아는 1975년에 만들어졌고 2011년부터 DKSH 소속이었어요. 2025년 순매출은 약 3,300만 스위스프랑이에요. 대표 컬렉션 '아이콘(Aikon)'이 이끌며 접근 가능한 럭셔리 구간에서 입지를 키웠어요. DKSH는 2015년에도 매각을 시도했고, 핵심 사업 집중을 이유로 이번에 매각을 결정했어요.",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-24T00:19:37Z",
-   "why": "유통사가 브랜드를 사들이는 흐름으로, 유통·브랜드 결합 전략에 참고가 돼요",
-   "pick": 4
-  },
-  {
-   "id": "kr-fashionbiz-232122",
-   "title": "트리밍버드 · 마뗑킴, K팝 스타 착용 효과에 판매량 증가",
-   "url": "https://fashionbiz.co.kr/article/232122",
-   "source": "krsite",
-   "region": "kr",
-   "outlet": "패션비즈",
-   "cat": "market",
-   "headline": "트리밍버드·마뗑킴, K팝 스타 착용 후 판매 급증",
-   "tag": "셀럽효과",
-   "detail": {
-    "points": [
-     "장원영이 입은 트리밍버드 니트의 버건디 색은 이미지 공개 직후 완판됐어요.",
-     "같은 니트의 블랙·아이보리도 직전 주보다 30% 이상 더 팔렸어요.",
-     "마뗑킴 니트는 김채원 화보 공개 후 직전 주의 2.5배 팔렸어요."
-    ],
-    "so_what": [
-     "아티스트 착용이 무대 의상뿐 아니라 일상 사진·화보에서도 구매로 이어질 수 있어요. 협찬 컷의 노출 방식을 다시 살펴볼 만해요.",
-     "착용 컷에 나온 색상이 완판되면 다른 색상 수요도 함께 늘 수 있어요. 색상별 재고와 추가 생산 계획이 중요해질 수 있어요.",
-     "오프라인 매장에도 문의가 이어졌어요. 온라인 반응에 맞춰 매장 재고와 응대 준비도 필요할 수 있어요."
-    ],
-    "extra": "기사에는 절대 판매량이 없고 직전 주 대비 증가율만 나와요. 트리밍버드는 모노톤 위주였는데 이번 홀리데이 시즌에 버건디를 처음 선보였어요. 제니, 아이브 레이 등이 입은 팬츠도 인기예요.",
-    "figure": {
-     "type": "bars",
-     "title": "착용 이미지 공개 후 판매 증가(직전 주 대비)",
-     "unit": "배",
-     "bars": [
-      {
-       "label": "마뗑킴 듀얼 톤 니트",
-       "value": 2.5
-      },
-      {
-       "label": "트리밍버드 로우 컷 팬츠",
-       "value": 3
-      }
-     ]
-    },
-    "terms": []
-   },
-   "collected_at": "2026-12-24T00:19:37Z",
-   "why": "K팝 아티스트 착용이 실제 판매로 이어진 사례라 셀럽 마케팅 판단에 도움돼요",
-   "pick": 4
-  },
-  {
-   "id": "hypebeast-49efa0d029",
-   "title": "ALPHA DRIVE ONE Suits Up in Bold Camo for AAPE’s Festive Winter Campaign",
-   "url": "https://hypebeast.com/2026/12/alpha-drive-one-suits-up-in-bold-camo-for-aapes-festive-winter-campaign",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Hypebeast",
-   "cat": "market",
-   "headline": "에이프, 신인 K팝 그룹 알파드라이브원 앞세워 겨울 캠페인",
-   "tag": "모델",
-   "detail": {
-    "points": [
-     "AAPE가 7인조 K팝 그룹 ALPHA DRIVE ONE을 모델로 연말 캠페인을 열었어요.",
-     "여유로운 핏의 집업 후디를 중심에 두고 빨강·파랑·회색 카모 스타일링을 보여줘요.",
-     "12월 15일 상하이 신규 플래그십 오픈 행사에 멤버 4명이 참석했어요."
-    ],
-    "so_what": [
-     "K팝 신인 그룹을 모델로 쓰는 협업이 중국 매장 오픈과 이어진 점은 참고할 만해요. 팬덤을 매장 행사로 연결하는 방식으로 볼 수 있어요.",
-     "구매 고객에게 멤버 사진 엽서를 주는 방식은 판촉과 소장 욕구를 함께 노린 사례로 볼 수 있어요."
-    ],
-    "extra": "그룹은 AAA와 MAMA AWARDS에서 수상 이력을 쌓았고, 2027년 1월 데뷔 1주년을 앞두고 있어요. 상품은 AAPE 공식 사이트와 일부 매장에서 판매 중이에요.",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-24T00:19:37Z",
-   "why": "해외 브랜드의 신인 K팝 모델 기용 사례로, 모델 섭외 전략에 참고가 돼요",
-   "pick": 3
-  },
-  {
-   "id": "hypebeast-7e1adba267",
-   "title": "Hiromichi Ochiai Appointed as Team Japan's Fashion Director for the 2028 Olympics",
-   "url": "https://hypebeast.com/2026/12/hiromichi-ochiai-appointed-as-team-japan-fashion-director-2028-los-angeles-olympics",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Hypebeast",
-   "cat": "people",
-   "headline": "FACETASM 오치아이 히로미치, 일본 대표팀 첫 패션 디렉터로",
-   "tag": "인사",
-   "detail": {
-    "points": [
-     "일본올림픽위원회(JOC)가 2028 LA 올림픽 일본 대표팀의 첫 패션 디렉터를 뽑았어요.",
-     "FACETASM 창업자이자 패밀리마트 Convenience Wear 크리에이티브 디렉터인 오치아이 히로미치가 맡아요.",
-     "공식 의류, 특히 단복의 콘셉트 기획과 디자인 감수를 맡고 선수위원회와 협업해요."
-    ],
-    "so_what": [
-     "국가대표 단복에 패션 디자이너를 전담 디렉터로 세우는 흐름이 보여요. 스포츠 협업 기획 때 참고할 만해요.",
-     "편의점 브랜드 협업으로 대중 인지도를 쌓은 디자이너가 대표팀 자리까지 간 사례예요. 협업 파트너를 고를 때 단서가 될 수 있어요."
-    ],
-    "extra": "오치아이는 1977년생으로 2007년 FACETASM을 만들었어요. 2016년 매일패션대상 그랑프리를 받았고, 2016 리우 올림픽 폐회식 깃발 인수 퍼포먼스 의상도 디자인했어요. 단복 콘셉트와 디자인은 개발이 진행되면서 단계적으로 공개돼요.",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-24T00:19:37Z",
-   "why": "디자이너가 국가대표 단복을 총괄하는 사례로, 스포츠 이벤트 협업 기획에 참고돼요",
-   "pick": 3
-  },
-  {
-   "id": "gnews-a823465ce7",
-   "title": "Les lunettes connectées de Meta bientôt interdites aux Pays-Bas?",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUGRHWGFLSWFuazlsclh2SHp4SkNGWDM2WVdycy1zQTF6bzZjSWRGRVlBaU9EMTd6cHRVYWFKQm8tZ1BBY2E0MnZUVEZTOWlid21jc2w1NENNUXdpRFhSM24yRllvSUdEZkxkcTJ3WHNkYzJQNzdrakNHVm1xQmJRUlViWGhtWGU0WUFjSGZQY0YxRElEaTlVNVJKRExYbTE2eFUzTkhIWEMxcnpqcU5JbFdB?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (FR)",
-   "cat": "brand",
-   "headline": "메타 스마트 안경, 네덜란드서 금지될 수도",
-   "tag": "규제",
-   "detail": {
-    "points": [
-     "FashionNetwork 프랑스판은 메타의 스마트 안경이 네덜란드에서 곧 금지될 수도 있다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-24T00:19:37Z",
-   "why": "스마트 아이웨어 규제 움직임이라 안경·웨어러블 사업을 하는 회사는 지켜볼 만해요",
-   "brief": true
-  },
-  {
-   "id": "gnews-050289be06",
-   "title": "Mytheresa installe sa Maison hivernale à Courchevel",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaXNzUmVNTTJQODVEZjQtUUlxRkFEQVBZdEdMZ0k4cjd1WW9PbklCb1FncVVLdzQ3Ymh1Z0c5dzdNOEl6ZlJBbUp3cXNhMXdod3dBSmQ0MTBYWDN5ZEl1LUtoSjcyZjlYNHduWHBHbW5wZTJTRENsdHFDVnl5clVyOXZHdkItMGNFckliTDBlNm0zSjh0TC1WcVhvMHEwVEtU?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (FR)",
-   "cat": "retail",
-   "headline": "마이테레사, 쿠르슈벨에 겨울 '메종' 연다",
-   "tag": "팝업",
-   "detail": {
-    "points": [
-     "FashionNetwork(프랑스판)는 마이테레사가 프랑스 쿠르슈벨에 겨울 시즌용 '메종'을 연다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-24T00:19:37Z",
-   "why": "온라인 럭셔리 플랫폼의 휴양지 오프라인 거점 사례로 팝업 기획에 참고돼요",
-   "brief": true
-  },
-  {
-   "id": "gnews-59f16dbf06",
-   "title": "Jefferies passe en revue le secteur du luxe en France, Citi fait de même dans le BTP avec Eiffage et Vinci : les recommandations des analystes",
-   "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQSkJwMTM0LXNhVXU0WkJzMlZyRVBiZ3lRQVFHS2hRMExlQTZnSlJJRlFHbzdGOUQtanNBV2pyMEtUX2hlWVdsbml4WXVOVm9DMTd1TzdxT3NEVGJWMlNNaWRlYlc1VmR5RGZfbnJna2l5THUxLVp1OV9YZnNsaENMaVNpdkpHQWozUWVKYm13R1JOUy1iU3dmazljMHpOcVk3aGdwQmFQcUZxUk9mTzE1NmtBQkpwTWUyNzRfMDBkM1JJTzJOTDBJb3VnbGZiQUJ5dXM4ZGVFeVJVWldxWmFZVFc1dS03Z1Q1SHRPS3RnbWJ5X05CLWllY3pDejNaZDFkeWhEZDd1VHp6V1JsbVhCZ3pOSnAzTWlrTEh0OFlSREl4Tm5pUnFsWUtCaEVkMTRSSHA1Y3YxSXc5MkhGdS04dW1uWk5GMkFl?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "Les Echos (FR)",
-   "cat": "brand",
-   "headline": "제프리스, 프랑스 럭셔리 업종 투자의견 점검",
-   "tag": "증권가",
-   "detail": {
-    "points": [
-     "Les Echos는 제프리스가 프랑스 럭셔리 업종을 점검했고, 씨티는 건설 업종의 에파주와 방시를 다뤘다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-24T00:19:37Z",
-   "why": "증권가의 럭셔리 업종 시각은 업황 판단에 참고할 지표가 됩니다",
-   "brief": true
-  },
-  {
    "id": "ktnews-9ffc9e11e0",
    "title": "[상하이 현지 르포] 헤지스, 20년 투자로 증명한 ‘글로벌 1조’ 경쟁력",
    "url": "https://www.ktnews.com/news/articleView.html?idxno=151171",
@@ -6166,6 +5828,358 @@
    "collected_at": "2026-12-30T23:03:22Z",
    "why": "LVMH와 에르메스 지분을 둘러싼 오랜 분쟁의 마무리여서 지켜볼 만해요",
    "buzz": true,
+   "brief": true
+  },
+  {
+   "id": "kr-fashionbiz-232184",
+   "title": "코오롱스포츠 등 해외로 눈 돌린 K-아웃도어, 중국서 진검승부",
+   "url": "https://fashionbiz.co.kr/article/232184",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션비즈",
+   "cat": "brand",
+   "headline": "코오롱스포츠 등 K-아웃도어, 중국 시장서 정면 승부",
+   "tag": "해외진출",
+   "detail": {
+    "points": [
+     "코오롱스포츠·블랙야크·아이더 등 K-아웃도어가 중국 현지 업체와 손잡고 재도전해요.",
+     "중국 아웃도어 의류·신발 시장은 2026년 약 864억위안으로, 2022년의 2.25배예요.",
+     "온라인에서 반응을 보고 1선 도시 대형 매장으로 넓히며, 경량 다운이 주력이에요."
+    ],
+    "so_what": [
+     "중국 현지 유통사·자본과 손잡는 방식이 대세예요. 해외 진출을 검토한다면 파트너 선정이 핵심일 수 있어요.",
+     "티몰·샤오훙슈로 반응을 먼저 보고 오프라인을 여는 순서가 반복돼요. 소규모 테스트 후 확장하는 방식을 참고할 수 있어요.",
+     "로컬 브랜드와 저가 상품이 늘고 지역별 기후·취향이 달라, 현지화 없이는 성과가 목표에 못 미칠 수 있어요."
+    ],
+    "extra": "블랙야크(1998년)와 코오롱스포츠(2006년)는 일찍 중국에 들어갔지만 현지 적응에 실패했어요. 코오롱스포츠는 2017년 안타그룹과 합작법인을 세워 재정비했어요. 내셔널지오그래픽은 매장 600개 목표에 현재 17개로 더딘 사례예요.",
+    "figure": {
+     "type": "bars",
+     "title": "중국 아웃도어 의류·신발 소매 시장",
+     "unit": "억위안",
+     "bars": [
+      {
+       "label": "2022년",
+       "value": 384
+      },
+      {
+       "label": "2026년(추정)",
+       "value": 864
+      }
+     ]
+    },
+    "terms": [
+     {
+      "term": "합작법인",
+      "meaning": "두 회사가 함께 자본을 내 세운 별도 회사예요."
+     },
+     {
+      "term": "1선 도시",
+      "meaning": "상하이·베이징처럼 중국에서 가장 큰 대도시를 말해요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-31T01:01:57Z",
+   "why": "국내 아웃도어 브랜드들의 중국 공략이 본격화돼 해외 전략 점검에 유용해요",
+   "pick": 7
+  },
+  {
+   "id": "fashionunited_it-798499744d",
+   "title": "Il titolo Kering scivola dopo le dichiarazioni sui top client di Gucci",
+   "url": "https://fashionunited.it/news/business/il-titolo-kering-scivola-dopo-le-dichiarazioni-sui-top-client-di-gucci/2026123032679",
+   "source": "feed",
+   "region": "global",
+   "outlet": "FashionUnited (IT)",
+   "cat": "brand",
+   "headline": "구찌 VIP 고객 발언 파문에 케링 주가 4% 하락",
+   "tag": "주가",
+   "detail": {
+    "points": [
+     "케링 CEO가 구찌 직원 회의에서 최상위 고객을 두고 거친 표현을 쓴 영상이 퍼졌어요.",
+     "구찌 CEO는 GG 마몬트 백 관련 발언으로 사과했고, 소비자단체는 당국에 신고했어요.",
+     "파리 증시에서 케링 주가는 전날 종가보다 약 4% 내린 144유로대에 거래됐어요."
+    ],
+    "so_what": [
+     "최상위 고객을 대하는 내부 발언이 영상으로 퍼지면 브랜드 신뢰와 주가에 바로 영향을 줄 수 있어요.",
+     "제품 품질·가격 설명이 소비자 신뢰 문제로 번질 수 있어, 리뉴얼 제품의 소재·가격 커뮤니케이션을 점검할 필요가 있어요."
+    ],
+    "extra": "루카 데 메오는 전 르노 CEO로 2025년부터 케링의 회생을 이끌고 있어요. 케링 연매출은 2022년 약 204억 유로에서 2025년 147억 유로로 줄었어요. 구찌는 해당 영상이 회의 취지를 제대로 담지 못했다고 밝혔어요.",
+    "figure": {
+     "type": "bars",
+     "title": "케링 연매출",
+     "unit": "억 유로",
+     "bars": [
+      {
+       "label": "2022년",
+       "value": 204
+      },
+      {
+       "label": "2025년",
+       "value": 147
+      }
+     ]
+    },
+    "terms": []
+   },
+   "collected_at": "2026-12-31T01:01:57Z",
+   "why": "경영진 발언 하나가 주가로 이어진 사례라 대외 커뮤니케이션 관리에 시사점이 있어요",
+   "pick": 6,
+   "buzz": true
+  },
+  {
+   "id": "kr-fashionn-63666",
+   "title": "자주, 한파에 기능성 내의 판매량 최대 165% 증가 겨울용 방한 용품 인기만점",
+   "url": "https://www.fashionn.com/board/read_new.php?table=1006&number=63666",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션엔",
+   "cat": "market",
+   "headline": "자주, 한파에 남성 히트 타이즈 판매 164.5% 늘어",
+   "tag": "판매동향",
+   "detail": {
+    "points": [
+     "크리스마스 연휴 한파로 자주의 겨울 내의·언더웨어 매출이 늘었어요.",
+     "자주 히트 중 남성 타이즈가 164.5%로 가장 많이 늘었고, 여성 레깅스는 87.3%였어요.",
+     "밍크 플리스 파자마는 100%, 겨울 침구 전체는 31.4% 늘었어요."
+    ],
+    "so_what": [
+     "기온이 갑자기 떨어지면 속에 껴입는 내의류가 먼저 팔릴 수 있어요. 한파 예보에 맞춰 재고와 노출을 조정할 필요가 있어요.",
+     "집에서 보내는 연휴에는 파자마와 침구도 함께 늘었어요. 이너웨어와 홈 제품을 묶어 제안해 볼 수 있어요."
+    ],
+    "extra": "분석 기간은 12월 21~27일이에요. 26일 서울 아침 최저기온은 영하 12.9℃로, 24일보다 13.4℃ 내려갔어요. 비교 기준은 직전 주와 그 전 주(12/7~12/13, 낮 최고 12℃)예요. 품목별 증가율의 정확한 기준 주는 기사 요약 기준 2주 전으로 보여요.",
+    "figure": null,
+    "terms": [
+     {
+      "term": "흡습발열",
+      "meaning": "몸의 수분을 흡수해 열로 바꿔 따뜻하게 만드는 소재 기능이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-31T01:01:57Z",
+   "why": "한파 수요가 빠르게 반응한 품목을 보여 줘 겨울 물량 운영에 참고돼요",
+   "pick": 4
+  },
+  {
+   "id": "fashionista-bde5c62f51",
+   "title": "The New Era of Pop Star Fragrances Is Upon Us (Best of 2026)",
+   "url": "https://fashionista.com/2026/12/pop-star-celebrity-fragrance-new-era-trend-2",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Fashionista",
+   "cat": "market",
+   "headline": "메건 디 스탤리언·아이스 스파이스까지, 팝스타 향수 새 물결",
+   "tag": "향수",
+   "detail": {
+    "points": [
+     "팝스타 향수가 새 물결을 맞았고, 이제는 이름값만으로는 통하지 않아요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "메건 디 스탤리언, 아이스 스파이스 같은 스타가 향수 시장에 들어왔어요. 요즘 소비자는 스타 향수에 더 많은 것을 바라요.",
+     "body": "올해 아이스 스파이스, 메건 디 스탤리언, 메건 모로니, 엘라 랭글리가 첫 향수를 냈어요. 울타 뷰티는 스타 향수가 단순 라이선스 사업에서 프레스티지 향수의 한 축으로 컸다고 봐요. 아리아나 그란데 향수 라인은 글로벌 소매 매출이 10억 달러를 넘었어요. 성공 조건으로 스타의 직접 참여, 스타다운 향, 소장하고 싶은 패키지가 꼽혀요."
+    }
+   },
+   "collected_at": "2026-12-31T01:01:57Z",
+   "why": "셀럽 향수를 바라보는 소비자 눈높이가 높아져 뷰티 확장 전략에 참고돼요",
+   "brief": true
+  },
+  {
+   "id": "fashionunited_it-a99ff34379",
+   "title": "Pantaloni con pinces guidano i trend moda donna di dicembre",
+   "url": "https://fashionunited.it/news/moda/pantaloni-con-pinces-guidano-i-trend-moda-donna-di-dicembre/2026123032680",
+   "source": "feed",
+   "region": "global",
+   "outlet": "FashionUnited (IT)",
+   "cat": "market",
+   "headline": "허리 주름 바지, 12월 유럽 여성복에서 가장 빠르게 성장",
+   "tag": "트렌드",
+   "detail": {
+    "points": [
+     "Heuritech 12월 보고서에서 허리 깊은 주름 바지가 유럽 여성복 최고 성장 아이템이에요.",
+     "성장률은 147%이고, 향후 12개월 전망은 9%로 완만해요.",
+     "카모플라주 프린트 133%, 빅토리안 부츠 90% 등도 유럽에서 올랐어요."
+    ],
+    "so_what": [
+     "청바지를 대체할 하의로 꼽히니, 내년 봄·가을 바지 기획에서 허리 주름 실루엣 비중을 점검해 볼 수 있어요.",
+     "단기 급등 뒤 완만한 성장이 예상돼 한 시즌 유행보다 기본 라인으로 접근하는 편이 나을 수 있어요.",
+     "미국 성장률이 높고 중국은 마이너스라, 수출 지역별로 반응이 다를 수 있어요."
+    ],
+    "extra": "Heuritech는 파리의 트렌드 예측 회사예요. 147%는 지난 한 달 실적과 2026년 4분기 전망을 합친 수치예요. 이 바지는 2026 봄/여름 Stella McCartney와 Dior 런웨이에서 시작됐고, Cos도 가을/겨울에 선보였어요.",
+    "figure": {
+     "type": "bars",
+     "title": "유럽 여성 상승 트렌드 성장률",
+     "unit": "%",
+     "bars": [
+      {
+       "label": "허리 주름 바지",
+       "value": 147
+      },
+      {
+       "label": "카모플라주 프린트",
+       "value": 133
+      },
+      {
+       "label": "빅토리안 부츠",
+       "value": 90
+      },
+      {
+       "label": "가지색",
+       "value": 28
+      },
+      {
+       "label": "페이즐리·반다나",
+       "value": 28
+      }
+     ]
+    },
+    "terms": []
+   },
+   "collected_at": "2026-12-31T01:01:57Z",
+   "why": "예측 업체 데이터 기반 트렌드라 다음 시즌 여성복 팬츠 기획에 참고할 만해요",
+   "pick": 3
+  },
+  {
+   "id": "kr-apparel-229952",
+   "title": "뷰티 디바이스 '톰', 유럽으로 보폭 키운다",
+   "url": "https://www.apparelnews.co.kr/news/news_view/?idx=229952",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "brand",
+   "headline": "앳홈 뷰티 디바이스 '톰', 미국 이어 유럽 공략",
+   "tag": "해외진출",
+   "detail": {
+    "points": [
+     "앳홈 '톰'이 올해 올리브영·세포라로 미국에, 모이다로 영국에 들어갔어요.",
+     "미국 매출이 9월에 전년 같은 달보다 800% 늘었고, 10~11월 해외 매출이 국내를 넘었어요.",
+     "약국용 더마 화장품과 디바이스를 묶고, 내년엔 영국 부츠·유럽 세포라 입점을 노려요."
+    ],
+    "so_what": [
+     "미국 오프라인 유통(세포라 약 580개 매장)이 해외 매출 성장의 바탕이 됐어요. 해외 진출 때 현지 매장 확보가 중요할 수 있어요.",
+     "기기와 함께 쓰는 앰플·세럼을 묶어 파는 전략은 패션사의 뷰티 신사업에도 참고가 될 수 있어요."
+    ],
+    "extra": "모이다는 실리콘투가 운영하는 K뷰티 편집숍이에요. 톰은 모이다를 통해 프랑스·독일·이탈리아 등 다른 유럽 국가 진출도 논의 중이에요. 기사에 절대 매출 금액은 나오지 않아요.",
+    "figure": {
+     "type": "flow",
+     "title": "톰의 해외 진출 순서",
+     "steps": [
+      "5월 미국 올리브영",
+      "8월 미국 세포라",
+      "영국 모이다",
+      "2027 부츠·유럽 세포라"
+     ]
+    },
+    "terms": []
+   },
+   "collected_at": "2026-12-31T01:01:57Z",
+   "why": "디바이스와 화장품을 묶은 해외 확장 사례라 뷰티 사업 전략에 참고돼요",
+   "pick": 3
+  },
+  {
+   "id": "kr-apparel-229951",
+   "title": "[최석근] AI 대전환의 시대, 다시금 혁신의 시간이다",
+   "url": "https://www.apparelnews.co.kr/news/news_view/?idx=229951",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "어패럴뉴스",
+   "cat": "people",
+   "headline": "[최석근 칼럼] AI 써도 이익은 그대로, 일하는 방식 바꿔야",
+   "tag": "칼럼",
+   "detail": {
+    "points": [
+     "패션 기업 다수가 AI 도구를 쓰지만 업무 절차를 문서화한 곳은 드물어요.",
+     "맥킨지 조사에서 개인 생산성이 올랐다는 응답은 80%, 회사 EBIT 증가는 37%였어요.",
+     "필자는 AI가 발주 시점 같은 의사결정을 바꾸는 단계까지 가야 한다고 말해요."
+    ],
+    "so_what": [
+     "판매 분석이 빨라져도 리오더 회의가 그대로면 시간을 벌지 못할 수 있어요. 회의 일정과 MD 발주 권한부터 점검해 볼 만해요.",
+     "리오더는 정상가로 팔 수 있는 마지막 날부터 거꾸로 계산해 발주 마감을 정하는 방식을 시도해 볼 수 있어요.",
+     "AI 도입 성과는 아낀 시간이 아니라 제때 추가 판매한 이익과 안 만들어 줄인 손실로 따져 볼 수 있어요."
+    ],
+    "extra": "필자가 진단한 패션 기업의 약 90%가 AI 도구를 두 가지 이상 쓰고 있었어요. 그중 반복 업무 절차를 문서화한 곳은 두 곳뿐이었어요. 필자는 자사 ERP와 판매 채널의 상품 번호를 맞추는 일이 모델 성능 비교보다 먼저라고 봐요.",
+    "figure": {
+     "type": "bars",
+     "title": "맥킨지 AI 조사 응답 비율",
+     "unit": "%",
+     "bars": [
+      {
+       "label": "개인 생산성 향상",
+       "value": 80
+      },
+      {
+       "label": "회사 EBIT 증가 기여",
+       "value": 37
+      }
+     ]
+    },
+    "terms": [
+     {
+      "term": "EBIT",
+      "meaning": "이자와 세금을 내기 전 영업활동으로 번 이익이에요."
+     },
+     {
+      "term": "ERP",
+      "meaning": "재고·판매·회계 등 회사 전반의 정보를 묶어 관리하는 시스템이에요."
+     },
+     {
+      "term": "리오더",
+      "meaning": "잘 팔리는 상품을 추가로 주문해 생산하는 일이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-31T01:01:57Z",
+   "why": "패션 기업의 AI 전환 방향을 새해 전략과 함께 생각해 볼 수 있어요",
+   "pick": 3
+  },
+  {
+   "id": "wwd-f4ed05deec",
+   "title": "Carbitex Forms Customization Division",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/flexible-carbon-fiber-insole-customization-division-1239516443/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "WWD",
+   "cat": "brand",
+   "headline": "탄소섬유 인솔 업체 카비텍스, 맞춤 제작 사업부 신설",
+   "tag": "사업확장",
+   "detail": {
+    "points": [
+     "유연한 탄소섬유 인솔을 만드는 카비텍스가 맞춤 제작 사업부를 새로 만들었어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "유연한 탄소섬유 인솔을 만드는 카비텍스가 새 맞춤 제작 사업부를 통해 사업을 넓히고 있어요."
+    }
+   },
+   "collected_at": "2026-12-31T01:01:57Z",
+   "why": "신발 부자재가 맞춤형으로 넓어지는 흐름이라 슈즈 기획에 참고할 만해요",
+   "brief": true
+  },
+  {
+   "id": "gnews-d9619c77bf",
+   "title": "Les mannequins Manex habillent les vitrines du monde entier",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaE5pZ0tIcjYtemFtMlpESEw3ZjhoeUVWcVd3d0cxUENYOWFjSHlMUEN4UUZYR0hyNFByRjZWX3VMUExKamwzLXNDMTBWNU5YTDZHcTVhTHpxZFRPc2l1THEycUJTSkRqZHIyYmFVbmhuNjFSS1RseGtIYTlPamZoaEpRVTFncGFXOUJpWkNkOEFlLUsxazliN0ZvWmd3YWl1VUJGX0I4TWtYTVpNVS1pbFdUS0FQbmdRdHdWaVZXc01ORmRoY1dCWA?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "Les Echos (FR)",
+   "cat": "retail",
+   "headline": "마네킹 업체 마넥스, 전 세계 쇼윈도에 공급",
+   "tag": "VMD",
+   "detail": {
+    "points": [
+     "Les Echos는 마네킹 업체 마넥스(Manex)의 마네킹이 전 세계 매장 쇼윈도를 채우고 있다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-31T01:01:57Z",
+   "why": "매장 연출을 뒷받침하는 마네킹 업체 소식이라 VMD 담당자가 참고할 만해요",
    "brief": true
   }
  ]
