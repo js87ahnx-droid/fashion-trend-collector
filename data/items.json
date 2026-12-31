@@ -31,113 +31,6 @@
    "superseded_at": "2026-12-29T02:57:18Z"
   },
   {
-   "id": "fashionunited_it-5593761e23",
-   "title": "Riassetto Christian Dior: la famiglia Arnault offre 426 euro per azione",
-   "url": "https://fashionunited.it/news/business/riassetto-christian-dior-la-famiglia-arnault-offre-426-euro-per-azione/2026122432637",
-   "source": "feed",
-   "region": "global",
-   "outlet": "FashionUnited (IT)",
-   "cat": "brand",
-   "headline": "아르노 가문, 크리스챤 디올 주당 426유로 공개매수",
-   "tag": "지배구조",
-   "detail": {
-    "points": [
-     "아르노 가문 지주회사가 크리스챤 디올 주식을 주당 426유로 현금으로 사겠다고 밝혔어요.",
-     "가격은 LVMH 최근 한 달 평균 주가를 기준으로 했고, 8월 말 순자산가치의 95%예요.",
-     "12월 30일 주총에서 회사 형태 전환을 표결하고, 공개매수는 2027년 1분기에 시작할 예정이에요."
-    ],
-    "so_what": [
-     "아르노 가문이 지배 구조를 단순하게 정리하는 과정이라, LVMH 그룹 지배 구조 변화를 볼 때 참고할 수 있어요.",
-     "공개매수 뒤에도 강제 매수청구는 하지 않는다고 해서, 소액 주주가 남는 구조일 수 있어요."
-    ],
-    "extra": "크리스챤 디올은 아르노 가문이 LVMH를 지배하는 데 쓰는 지주회사로 알려져 있어요. 이번 공개매수는 그 구조를 단순화하는 큰 계획의 일부예요. 공개매수 시작은 프랑스 금융시장청(AMF) 승인이 먼저 필요해요.",
-    "figure": {
-     "type": "flow",
-     "title": "공개매수 진행 일정",
-     "steps": [
-      "12/23 발표",
-      "12/30 주총 표결",
-      "AMF 승인",
-      "2027 1분기 개시"
-     ]
-    },
-    "terms": [
-     {
-      "term": "공개매수",
-      "meaning": "주식을 시장 밖에서 정해진 가격에 공개적으로 사들이겠다고 제안하는 일이에요."
-     },
-     {
-      "term": "스퀴즈아웃",
-      "meaning": "대주주가 남은 소액 주주 주식을 강제로 사들이는 제도예요."
-     },
-     {
-      "term": "순자산가치",
-      "meaning": "회사가 가진 자산의 가치에서 빚을 뺀 금액이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-24T22:51:25Z",
-   "why": "LVMH 지배구조 단순화의 핵심 단계로 업계 관심이 커요.",
-   "pick": 7,
-   "buzz": true
-  },
-  {
-   "id": "fashionunited_it-4cb3b9a490",
-   "title": "Le azioni Shein perdono il 27% dall'Ipo di settembre",
-   "url": "https://fashionunited.it/news/business/le-azioni-shein-perdono-il-27-dallipo-di-settembre/2026122432638",
-   "source": "feed",
-   "region": "global",
-   "outlet": "FashionUnited (IT)",
-   "cat": "brand",
-   "headline": "쉬인 주가, 상장 후 27% 하락…유럽 매출 급감",
-   "tag": "주가",
-   "detail": {
-    "points": [
-     "쉬인 주가가 12월 23일 35.58홍콩달러로, 공모가보다 26.7% 낮아요.",
-     "상장 첫날부터 단 하루도 공모가 위에서 마감하지 못했어요.",
-     "3분기 유럽 매출은 27.6% 줄었지만, 마케팅비를 줄여 영업이익은 늘었어요."
-    ],
-    "so_what": [
-     "유럽의 소액 소포 관세 면제가 끝나면서 초저가 직구 모델이 흔들려요. 유럽 시장에서 쉬인과 겹치던 가격대의 경쟁 구도가 달라질 수 있어요.",
-     "쉬인이 광고비를 크게 줄이는 중이라, 온라인 광고 시장과 인플루언서 협업 단가에도 영향이 갈 수 있어요.",
-     "쉬인이 현지 물류센터 비중을 늘리고 있어요. 해외 직구 중심 경쟁사는 배송 속도 경쟁이 더 세질 수 있어요."
-    ],
-    "extra": "쉬인은 중국에서 출발해 싱가포르에 본사를 둔 패스트패션 업체예요. 9월 1일 홍콩 증시에 상장했어요. 경영진은 유럽 수요가 2027년 하반기부터 서서히 살아날 것으로 봐요. 2월 28일에는 기존 주주의 주식 매각 제한이 풀려요.",
-    "figure": {
-     "type": "bars",
-     "title": "상장 후 주가 변동(%)",
-     "unit": "%",
-     "bars": [
-      {
-       "label": "H&M",
-       "value": 0
-      },
-      {
-       "label": "인디텍스",
-       "value": 2.5
-      },
-      {
-       "label": "패스트리테일링",
-       "value": 5.3
-      }
-     ]
-    },
-    "terms": [
-     {
-      "term": "공모가",
-      "meaning": "상장할 때 투자자가 처음 주식을 산 가격이에요."
-     },
-     {
-      "term": "보호예수",
-      "meaning": "상장 직후 일정 기간 기존 주주가 주식을 팔지 못하게 묶는 제도예요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-24T22:51:25Z",
-   "why": "초저가 플랫폼에 대한 투자자 평가가 식고 있다는 신호예요.",
-   "pick": 6
-  },
-  {
    "id": "wwd-1782a21793",
    "title": "Italian Consumer Association Files Antitrust Complaint Over Gucci Bag Pricing",
    "url": "https://wwd.com/business-news/business-features/codacons-complaint-gucci-pricing-1239511903/",
@@ -164,189 +57,6 @@
    "brief": true,
    "superseded_by": "fashionunited_it-87f5289589",
    "superseded_at": "2026-12-29T02:57:18Z"
-  },
-  {
-   "id": "hypebeast-876bcba570",
-   "title": "Jaylen Brown Plans To Take 741 Global With ANTA While Keeping Full Ownership",
-   "url": "https://hypebeast.com/2026/12/jaylen-brown-anta-741-performance-ownership-partnership",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Hypebeast",
-   "cat": "market",
-   "headline": "제일런 브라운, 안타와 제휴 추진…741 소유권 100% 유지",
-   "tag": "협업",
-   "detail": {
-    "points": [
-     "NBA 제일런 브라운이 안타와 다년 제휴를 추진하고, 자기 브랜드 741 퍼포먼스 지분 100%를 지켜요.",
-     "741은 안타의 공장과 유통망을 빌려 전 세계에서 팔고, 브라운은 안타 농구의 최고혁신책임자를 맡아요.",
-     "첫 공동 제품은 2027년 중반이 목표예요. 세부 조건은 아직 조율 중이고 공동 신발도 공개 전이에요."
-    ],
-    "so_what": [
-     "선수가 브랜드 소유권을 지키면서 대형 제조·유통사와 손잡는 방식이 퍼질 수 있어요. 선수 협업 계약을 짤 때 참고할 만해요.",
-     "안타가 농구 카테고리에서 해외 확장을 키우려는 움직임으로 볼 수 있어요. 글로벌 농구화 시장의 경쟁 구도를 지켜볼 필요가 있어요."
-    ],
-    "extra": "브라운은 2024년 741을 만들 때 5,000만 달러(USD) 넘는 후원 제안을 거절했다고 해요. 창작 통제권을 지키려는 선택이었어요. 이번 내용은 ESPN 등 보도에 기댄 것이고, 최종 조건은 아직 확정되지 않았어요.",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-24T22:51:25Z",
-   "why": "선수가 브랜드 소유권을 지키며 대형사와 제휴하는 새 계약 모델이에요.",
-   "pick": 4
-  },
-  {
-   "id": "fashionunited_it-b10816447e",
-   "title": "Analisi: Groupe Dynamite alza le stime e riconquista gli investitori",
-   "url": "https://fashionunited.it/news/business/analisi-groupe-dynamite-alza-le-stime-e-riconquista-gli-investitori/2026122432636",
-   "source": "feed",
-   "region": "global",
-   "outlet": "FashionUnited (IT)",
-   "cat": "brand",
-   "headline": "캐나다 그룹 다이너마이트, 전망 상향에 4주 새 주가 39% 상승",
-   "tag": "실적",
-   "detail": {
-    "points": [
-     "주가가 4주간 38.8% 올라 C$51.82에서 C$71.94가 됐어요.",
-     "3분기(10월 31일 종료) 매출은 27.4% 늘어 C$4.625억이에요.",
-     "올해 매출 성장 전망을 25~27%에서 28~29%로 올렸어요."
-    ],
-    "so_what": [
-     "Garage는 미국에 매장을 늘리고 있어요. 신규 매장이 18개월 안에 투자금을 회수한다고 밝힌 만큼, 같은 방식의 오프라인 확장이 국내 SPA·여성복에도 참고가 될 수 있어요.",
-     "생산 리드타임이 짧아 인기 상품을 빠르게 다시 채우는 점이 마진을 지탱한다고 해요. 반응 생산 체계의 가치를 다시 볼 수 있어요."
-    ],
-    "extra": "Groupe Dynamite는 Gen Z·밀레니얼 여성 대상의 Garage와 Dynamite를 운영해요. 매장은 313개이고 미국이 3분기 매출의 62.5%를 차지해요. 회장이 의결권 97.8%를 쥔 지배구조와 공매도 업체의 문제 제기는 리스크로 꼽혀요.",
-    "figure": {
-     "type": "bars",
-     "title": "Groupe Dynamite 3분기 주요 지표",
-     "unit": "%",
-     "bars": [
-      {
-       "label": "매출 증가율",
-       "value": 27.4
-      },
-      {
-       "label": "동일 매장 매출 증가",
-       "value": 11.3
-      },
-      {
-       "label": "매출총이익률",
-       "value": 67.3
-      },
-      {
-       "label": "조정 EBITDA 마진",
-       "value": 43.2
-      }
-     ]
-    },
-    "terms": [
-     {
-      "term": "EBITDA",
-      "meaning": "이자·세금·감가상각 전 영업 이익으로, 본업의 수익력을 보는 지표예요."
-     },
-     {
-      "term": "동일 매장 매출",
-      "meaning": "기존 매장만 비교한 매출 증가율이에요."
-     },
-     {
-      "term": "특별배당",
-      "meaning": "정기 배당과 별도로 한 번 더 주는 배당이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-24T22:51:25Z",
-   "why": "불황에도 성장하는 중저가 여성복 기업의 전략을 볼 수 있어요.",
-   "pick": 4
-  },
-  {
-   "id": "gnews-67c59db2de",
-   "title": "Arabie saoudite: une année 2026 placée sous le signe de l’essor du retail et d'une montée en puissance industrielle",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMUl6a1VDSURTTzdaZ1pjcTVMX2EzVzkwbzBNWmdpQmdaMlFaUVZGYmlyZnA0d2M5MmtDZ2FIRHdBaDh0ekY4V3poYzY4SWtHZG0yelVfYWdiQy1JS2tYbm04c3JDdnFBS2Q3c3VCX0xRSXRTSTdoRjNQejQxLUFRUzJWU3N5d3AyYUdCNnF6N1dzUmE1SDdVUlV3QzlQZkJBTzllaHN4UWVsbGFnLXJCVE9paVduUUkxb3JaeVNkQ3RVbUVyXzRaNzN5czRxS2dwaTM0SUpfMkRYdDhvSFFlUkE5YUotU2NBUHEwNDA4cS1SdmMy?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (FR)",
-   "cat": "market",
-   "headline": "사우디, 2026년은 리테일 성장·산업 역량 강화의 해",
-   "tag": "중동",
-   "detail": {
-    "points": [
-     "FashionNetwork(프랑스어판)는 사우디아라비아의 2026년이 리테일 성장과 산업 역량 강화를 중심으로 흘러간다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-24T22:51:25Z",
-   "why": "중동 진출을 검토하는 브랜드라면 시장 흐름을 살펴볼 만해요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-fb2ccbc5a8",
-   "title": "Sodalis Group compra Laboratoire Native coi marchi Phyto, Lierac e Roger & Gallet",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYkk4U3hQYXZQN1BhTWI3V3JZR2U1MVFnWlNRSVpLdndjaGJHSjJmOG10SHV2Y003LUNaNXpZc3lxQlRuSWh4N2U4QnZfVUNYb0ZzTkVBOHpfV05CdDQyT1BFZk9wNmZ4RVd3QzdveERRY3o4MjFVVjA2enVFamM5NkE4SElQN0poektwbEZJaENEMFRyaDBZYlc0M3NYajZhYjFtemxSbi1JUzBHcjlsemRwYnhWamlPcHNOcjNtOGZjMFVi?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (IT)",
-   "cat": "brand",
-   "headline": "소달리스 그룹, 피토·리어락·로제갈레 보유 나티브 인수",
-   "tag": "인수",
-   "detail": {
-    "points": [
-     "FashionNetwork 이탈리아판은 소달리스 그룹이 피토, 리어락, 로제갈레 브랜드를 가진 라보라트와르 나티브를 인수한다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-24T22:51:25Z",
-   "why": "유럽 더마·헤어 뷰티 브랜드 재편 흐름을 보여줘요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-706c6f8457",
-   "title": "펜디(FENDI), 롯데 에비뉴엘월드타워점 이전 오픈",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGbzNfZDllLW5UX3gwYzFrdUU2N3ZRSmNzSVljZGptRndNS1hVTm9GcFRHajVscFZCLTh1QkZiTVp3OWdwN3hSSXdsX2p0c0hYZ3BsLTZ5ekJvUnZPN1BYdmtSS3VVQWtfaTc5emVseE9hRUFkaFE?oc=5",
-   "source": "gnews",
-   "region": "kr",
-   "outlet": "어패럴뉴스",
-   "cat": "retail",
-   "headline": "펜디, 롯데 에비뉴엘 월드타워점 이전 오픈",
-   "tag": "매장",
-   "detail": {
-    "points": [
-     "어패럴뉴스는 펜디(FENDI)가 롯데 에비뉴엘 월드타워점으로 이전해 문을 열었다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-24T22:51:25Z",
-   "why": "국내 백화점 명품 매장 재배치 흐름을 확인할 수 있어요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-f77b1b5f08",
-   "title": "중고나라, AI 사기 위험 사전 판단 기술 특허 등록",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85WnhGZjRERzgxNEQtaElZNmlxWGpFNXoyWUxPbExUOWdRbTBkYnpmWjA5QkZ1ZHh4NjN3eW1vcmNzeFQwMF9nT0JjSmJMeXJBWjQ1WjAyMWFlX0NTdU5jTjJfTlVaUkpMbW4wNFRVRTF4WXkzQ3c?oc=5",
-   "source": "gnews",
-   "region": "kr",
-   "outlet": "어패럴뉴스",
-   "cat": "retail",
-   "headline": "중고나라, AI로 사기 위험 미리 판단하는 기술 특허 등록",
-   "tag": "리셀",
-   "detail": {
-    "points": [
-     "어패럴뉴스는 중고나라가 AI로 사기 위험을 사전에 판단하는 기술의 특허를 등록했다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-24T22:51:25Z",
-   "why": "중고거래 플랫폼의 신뢰 확보 경쟁을 보여줘요.",
-   "brief": true
   },
   {
    "id": "pambianco-497720d227",
@@ -6964,6 +6674,335 @@
    },
    "collected_at": "2026-12-31T17:53:27Z",
    "why": "명품 업종을 보는 투자자 시선이 식고 있어요. 럭셔리 경기를 가늠하는 신호예요",
+   "brief": true
+  },
+  {
+   "id": "fashionunited_it-c1e9e35177",
+   "title": "Sport, artigianalità e toni acquatici: i trend primavera estate 28 di Heuritech",
+   "url": "https://fashionunited.it/news/moda/sport-artigianalita-e-toni-acquatici-i-trend-pe28-di-heuritech/2026123132691",
+   "source": "feed",
+   "region": "global",
+   "outlet": "FashionUnited (IT)",
+   "cat": "market",
+   "headline": "휴리테크 2028 SS 전망…유럽 여성복 최고 성장 아이템은 야구 티셔츠",
+   "tag": "트렌드",
+   "detail": {
+    "points": [
+     "파리 기반 휴리테크가 트렌드 리포트 'The Human Touch'로 2028 SS 전망을 냈어요.",
+     "EU 여성 상의 중 야구 티셔츠가 2026년 2분기~2028년 2분기에 85% 성장하는 것으로 나왔어요.",
+     "터키석 색(49%)과 물빛 펄 드레스(41%) 등 물 느낌 소재·색과 프린지(28%)도 성장해요."
+    ],
+    "so_what": [
+     "야구 티셔츠는 16~25세와 트렌드세터가 이끈다고 해요. 젊은 여성 타깃 브랜드는 상의 라인업에 넣을지 검토해 볼 수 있어요.",
+     "터키석은 모든 연령대에서 늘어난다고 해요. 특정 라인이 아니라 컬렉션 전반의 포인트 색으로 쓸 수 있어요.",
+     "성장률이 낮아도 기반이 넓은 아이템(아쿠아마린 비치웨어, 농구 탱크톱)은 유지할 수 있어요."
+    ],
+    "extra": "성장률은 EU 남성 또는 여성 소비자 데이터를 바탕으로 했고, 전문가가 런웨이와 문화 신호로 검증했어요. 예측 기간은 최대 24개월이에요. 기사에는 12개 테마 중 일부만 나와요. 한국 시장 수치는 아니에요.",
+    "figure": {
+     "type": "bars",
+     "title": "EU 여성 아이템별 예상 성장률(2026년 2분기→2028년 2분기)",
+     "unit": "%",
+     "bars": [
+      {
+       "label": "야구 티셔츠",
+       "value": 85
+      },
+      {
+       "label": "카모플라주",
+       "value": 64
+      },
+      {
+       "label": "터키석",
+       "value": 49
+      },
+      {
+       "label": "워터 펄 드레스",
+       "value": 41
+      },
+      {
+       "label": "릴렉스 베이직 팬츠",
+       "value": 33
+      },
+      {
+       "label": "프린지",
+       "value": 28
+      }
+     ]
+    },
+    "terms": [
+     {
+      "term": "카모플라주",
+      "meaning": "군복 같은 얼룩덜룩한 위장 무늬예요."
+     },
+     {
+      "term": "프린지",
+      "meaning": "옷이나 가방 끝에 다는 술 장식이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-31T23:34:42Z",
+   "why": "스포츠·수공예·물빛 톤이 다음 시즌 키워드라 SS28 상품기획에 참고할 만해요.",
+   "pick": 5
+  },
+  {
+   "id": "wwd-457b77107a",
+   "title": "Gen Z’s Changing the Meaning of Active Culture",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/gen-z-movement-shoes-asics-adidas-adizero-hoka-active-1239516997/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "WWD",
+   "cat": "market",
+   "headline": "Z세대 러닝화 톱3는 아식스·아디다스·호카…'꾸준한 운동' 중시",
+   "tag": "소비동향",
+   "detail": {
+    "points": [
+     "Z세대가 운동하는 방식과 활동적인 문화의 의미를 바꾸고 있다는 내용이에요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "Z세대는 꾸준히 움직이는 것을 중시해요. 2026년 러닝화 톱3는 아식스 노바블라스트, 아디다스 아디제로 에보 SL, 호카 클리프톤이에요."
+    }
+   },
+   "collected_at": "2026-12-31T23:34:42Z",
+   "why": "Z세대 액티브 소비 기준이 바뀌고 있어 스포츠·러닝 상품기획에 참고할 만해요.",
+   "brief": true
+  },
+  {
+   "id": "fashionunited_it-c1a6aaadfb",
+   "title": "Accordo per il riassetto di Edizione: Giuliana Benetton liquidata dalla holding di famiglia",
+   "url": "https://fashionunited.it/news/business/accordo-per-il-riassetto-di-edizione-giuliana-benetton-liquidata-dalla-holding-di-famiglia/2026123132690",
+   "source": "feed",
+   "region": "global",
+   "outlet": "FashionUnited (IT)",
+   "cat": "brand",
+   "headline": "베네통 가문 지주사 에디치오네 재편…줄리아나 베네통 지분 정리",
+   "tag": "지배구조",
+   "detail": {
+    "points": [
+     "줄리아나 베네통이 가문 지주사 에디치오네에서 나가기로 합의했다고 코리에레 델라 세라가 전해요.",
+     "정리 대상에는 그가 속한 가족 지분 묶음 '에볼루치오네'(Evoluzione) 전체가 들어가고, 규모는 35억 유로로 보도됐어요.",
+     "탈퇴 주주총회와 새 산업 계획은 봄에 열릴 예정이고, 인프라·리테일·자산운용·보험 지분은 유지돼요."
+    ],
+    "so_what": [
+     "베네통 그룹의 최대주주 구조가 바뀌는 만큼, 브랜드 투자와 사업 방향에 영향이 있을지 새 산업 계획을 지켜볼 만해요.",
+     "에디치오네는 공항·고속도로, 여행 리테일, 자산운용, 보험 중심의 투자를 유지한다고 해요. 패션 본업 비중이 어떻게 달라질지는 아직 알 수 없어요."
+    ],
+    "extra": "에디치오네는 베네통 그룹을 거느린 가문 지주사예요. 보도에 따르면 Mundys(Adr·Abertis), Avolta, 21 Next, Generali 지분은 그대로 유지돼요. 지급 방식과 기한은 기사 안에서 명확하지 않아 옮기지 않았어요.",
+    "figure": null,
+    "terms": [
+     {
+      "term": "지주사",
+      "meaning": "여러 회사의 지분을 가지고 그룹을 지배하는 회사예요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-31T23:34:42Z",
+   "why": "베네통 그룹을 거느린 지주사의 소유 구조가 바뀌어 향후 경영 방향을 지켜볼 만해요.",
+   "pick": 4
+  },
+  {
+   "id": "wwd-24b8b853ae",
+   "title": "The Resale Market Will Continue to Impact Consumer Spending in 2027",
+   "url": "https://wwd.com/fashion-news/fashion-trends/resale-market-fashion-trends-poshmark-2027-1239517273/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "WWD",
+   "cat": "market",
+   "headline": "포시마크 \"2027년에도 리세일이 소비 지출 좌우\"",
+   "tag": "리세일",
+   "detail": {
+    "points": [
+     "리세일 시장이 2027년에도 소비자 지출에 영향을 줄 것이라는 내용이에요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "포시마크가 2026년 중고 패션 거래 데이터에서 읽은 흐름을 전해요. 이를 바탕으로 다음 해 트렌드를 좌우할 요인도 짚어요."
+    }
+   },
+   "collected_at": "2026-12-31T23:34:42Z",
+   "why": "중고 거래가 신상품 소비에 주는 영향이 커져 리세일 전략을 점검할 때예요.",
+   "brief": true
+  },
+  {
+   "id": "kr-fashionbiz-232206",
+   "title": "크런틴, 올리브영 해리포터 콜라보 캠페인 참여… 휘낭시에바 콜라보 에디션 출시",
+   "url": "https://fashionbiz.co.kr/article/232206",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션비즈",
+   "cat": "market",
+   "headline": "크런틴, 올리브영×해리포터 캠페인 합류…휘낭시에바 2종 출시",
+   "tag": "협업",
+   "detail": {
+    "points": [
+     "웰니스 브랜드 크런틴이 올리브영·워너브러더스의 해리포터 IP 콜라보 캠페인에 참여했어요.",
+     "'NO밀가루 휘낭시에바' 2종(펌킨파이, 레몬셔벗)을 콜라보 에디션으로 냈어요.",
+     "12월 31일부터 올리브영 온·오프라인에서 팔고, 1+1 프로모션도 해요."
+    ],
+    "so_what": [
+     "올리브영 대형 IP 캠페인에 중소 브랜드가 얹혀 노출을 늘리는 방식이에요. 협업 제안 때 참고할 수 있어요.",
+     "IP 세계관을 맛·패키지 콘셉트로 풀고 1+1을 묶은 구성은 한정판 기획의 사례가 될 수 있어요."
+    ],
+    "extra": "크런틴은 유어유니콘이 운영하는 브랜드예요. 기존 단백질바 형태에서 벗어나 베이커리형 단백질바로 라인업을 넓히고 있어요. 이번 제품은 1월 올영픽에도 선정됐다고 알렸어요.",
+    "figure": null,
+    "terms": [
+     {
+      "term": "올영픽",
+      "meaning": "올리브영이 월별로 고르는 추천 상품 선정이에요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-31T23:34:42Z",
+   "why": "올리브영이 IP 협업 캠페인에 여러 브랜드를 묶는 방식을 참고할 수 있어요.",
+   "pick": 2
+  },
+  {
+   "id": "fashionunited_it-79012f10eb",
+   "title": "A dicembre 2026 il clima di fiducia registra una divaricazione tra il comparto aziendale e le famiglie",
+   "url": "https://fashionunited.it/news/moda/a-dicembre-2026-il-clima-di-fiducia-registra-una-divaricazione-tra-il-comparto-aziendale-e-le-famiglie/2026123132689",
+   "source": "feed",
+   "region": "global",
+   "outlet": "FashionUnited (IT)",
+   "cat": "market",
+   "headline": "이탈리아 12월 기업 심리 개선, 소비자 심리는 악화",
+   "tag": "경기",
+   "detail": {
+    "points": [
+     "2026년 12월 이탈리아 기업 종합 신뢰지수는 93.9에서 95.0으로 올랐고, 소비자 지표는 91.3에서 89.8로 내렸어요.",
+     "소매업 지수는 99.3에서 102.0으로 뛰었지만, 제조업은 90.9에서 90.4로 두 달 연속 내렸어요.",
+     "소비자는 경제·개인·현재·미래 심리가 모두 나빠졌고, 가전·전자제품 같은 내구재 구매 의향만 늘었어요."
+    ],
+    "so_what": [
+     "이탈리아 소매 업황은 좋아졌지만 소비자는 신중해졌어요. 패션·럭셔리 수요가 곧바로 늘어난다고 보기는 어려울 수 있어요.",
+     "제조업은 수주 평가가 나빠졌어요. 이탈리아 생산처나 소재 공급처와 거래한다면 납기와 물량 협의에 영향이 있을 수 있어요."
+    ],
+    "extra": "이 수치는 이탈리아 통계청(Istat)이 발표한 신뢰지수예요. 제조업 지수는 두 달 연속 내렸지만, 2026년 전체 평균보다는 높은 수준이에요. 기사는 패션·럭셔리가 소매는 빠르게, 제조는 소폭 후퇴하는 '두 속도' 상황이라고 봤어요.",
+    "figure": {
+     "type": "compare",
+     "title": "2026년 12월 신뢰지수 변화",
+     "before": "기업 종합지수: 93.9에서 95.0으로 상승",
+     "after": "소비자 지표: 91.3에서 89.8로 하락",
+     "before_label": "기업",
+     "after_label": "소비자"
+    },
+    "terms": []
+   },
+   "collected_at": "2026-12-31T23:34:42Z",
+   "why": "기업 심리지수가 93.9에서 95.0으로 오른 유럽 주요 소비시장의 분위기를 볼 수 있어요.",
+   "pick": 2
+  },
+  {
+   "id": "fashionunited_it-9c580518c7",
+   "title": "Filpucci affida all’artista Desire Moheb-Zandi l’opera celebrativa per i 60 anni",
+   "url": "https://fashionunited.it/news/moda/filpucci-affida-allartista-desire-moheb-zandi-lopera-celebrativa-per-i-60-anni/2026123132688",
+   "source": "feed",
+   "region": "global",
+   "outlet": "FashionUnited (IT)",
+   "cat": "material",
+   "headline": "필푸치, 60주년 기념 4×5m 텍스타일 작품을 작가에 의뢰",
+   "tag": "원사",
+   "detail": {
+    "points": [
+     "이탈리아 실 업체 필푸치가 데지레 모헤브잔디에게 가로 4m, 세로 5m 텍스타일 작품을 의뢰했어요.",
+     "회사 설립 60주년은 2027년이고, 작품은 2027년 2월 파리 전시 공간에서 공개돼요.",
+     "작가는 11월에 카팔레 본사에서 직접 실을 골랐고, 그 실로 작품을 만들어요."
+    ],
+    "so_what": [
+     "실 업체가 예술가와 협업해 브랜드 이야기를 만드는 방식이 소재 영업에서 차별점이 될 수 있어요.",
+     "원사 회사가 파리 전시 공간을 쓰는 점은 소재 홍보와 바이어 접점 전략의 참고가 될 수 있어요."
+    ],
+    "extra": "필푸치는 토스카나 카팔레에 있고, 고급 니트웨어와 니들워크에 쓰는 패션 원사를 만들어요. 회장 페데리코 괄티에리는 앤디 워홀, 올리비에로 토스카니, 아르날도 포모도로 등과 협업해 온 이력을 언급했어요.",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-31T23:34:42Z",
+   "why": "소재 기업이 예술 협업으로 브랜드 가치를 알리는 방식을 볼 수 있어요.",
+   "pick": 2
+  },
+  {
+   "id": "ktnews-23338a607d",
+   "title": "한국소잉산업진흥원, 사회적가치지표(SVI) “우수” 등급",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=151248",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "material",
+   "headline": "한국소잉산업진흥원, 사회적가치지표(SVI) '우수' 등급 받아",
+   "tag": "봉제",
+   "detail": {
+    "points": [
+     "한국소잉산업진흥원이 한국사회적기업진흥원의 사회적가치지표(SVI) 평가에서 우수 등급을 받았어요.",
+     "전국 5천4백여 사회적기업 가운데 우수 이상(우수·탁월) 등급은 8%예요.",
+     "취약계층 일자리 교육과 소잉디자이너의 역량 강화·소득 창출에 기여한 점이 평가를 받았어요."
+    ],
+    "so_what": [
+     "정부가 SVI 결과를 공공구매·세제혜택과 연계하고 있어, 우수 등급 기관과의 협업은 ESG 활동의 근거가 될 수 있어요.",
+     "패션 기업은 재고 원단 새활용이나 소잉 콘텐츠 나눔 활동을 진흥원과 함께 하는 방안을 살펴볼 수 있어요."
+    ],
+    "extra": "진흥원은 2015년에 설립됐어요. 소잉디자이너 교육·양성·자격검정을 하고, 산하 한국소잉디자이너협회에는 전국 1,500여 명의 소잉디자이너가 활동해요. 올 4월에는 고용노동부 인증사회적기업 자격도 취득했어요.",
+    "figure": null,
+    "terms": [
+     {
+      "term": "사회적가치지표(SVI)",
+      "meaning": "사회적경제기업이 만드는 사회적·경제적·혁신 성과를 14개 지표로 재는 평가예요."
+     }
+    ]
+   },
+   "collected_at": "2026-12-31T23:34:42Z",
+   "why": "상위 8%만 받는 등급으로, 봉제 산업 지원기관의 활동을 확인할 수 있어요.",
+   "pick": 1
+  },
+  {
+   "id": "gnews-843154a81e",
+   "title": "The Great Retail Shakeup",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcE12OFY3cFNzWDlhcVgzcGZUYlJmTERFWHkzejNBeExaSGxidE85NEZISklYQ04xbHdUaDhDLVlYZlVtY0c2aDRFRk9PSy12VE1iWk1OOTB5cXVnWWtBWnBGNUgwd2lKTURnZzhqTlpfTnExZ0UtT3ozS0FDdXB6aA?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "The Business of Fashion",
+   "cat": "retail",
+   "headline": "BoF, 리테일 업계의 '대격변'을 짚다",
+   "tag": "유통",
+   "detail": {
+    "points": [
+     "The Business of Fashion은 'The Great Retail Shakeup'이라는 제목으로 리테일 업계의 큰 변화를 다뤘다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-31T23:34:42Z",
+   "why": "유통 구조가 바뀌는 흐름을 다룬 글로 보여 채널 전략에 참고할 수 있어요.",
+   "brief": true
+  },
+  {
+   "id": "gnews-0cd488152f",
+   "title": "LVMH: nouveau pas vers la simplification et le renforcement du contrôle par la famille Arnault",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNFlrdjJGX1FteXJtekQ0bWlsWE1QMnQtSEtoeWQ2X3pNZkpBRWluUjhGeFh1dThfSXJLdUs3dVpzZHdxQUdqdU5xS0hGOGFwSmZhNHhCQ2hlQm9RWnhXZzl6VkU5c1BVVU5kbjlmQlQ5QzJFbW9wbmpUMXZwRDBhT0JZYVNzVVNFM2wtYTdxWk5rYkJtY0I1eXhPdm1SS1E1V3ZBRzIxVDJYSXZ0ZTM3SE11VFQyUjZaRkV5VlRYaVN6M2RCdkdVUTV6OWJDRjdzclQ1TmxENjQ?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (FR)",
+   "cat": "brand",
+   "headline": "LVMH, 구조 단순화·아르노 가문 지배력 강화 한 걸음 더",
+   "tag": "지배구조",
+   "detail": {
+    "points": [
+     "FashionNetwork 프랑스판은 LVMH가 구조 단순화와 아르노 가문의 지배력 강화를 향해 또 한 걸음 나아갔다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2026-12-31T23:34:42Z",
+   "why": "세계 최대 명품 그룹의 지배구조 변화라 럭셔리 업계 흐름을 읽는 데 중요해요.",
+   "buzz": true,
    "brief": true
   }
  ]
