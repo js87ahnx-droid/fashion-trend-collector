@@ -23,4 +23,5 @@ def test_year_and_computed_number_rules_reach_the_model(brief):
     detail.write(item | ({"brief": True} if brief else {}), client)
     assert len(sent) == 1
     assert '"2024년"을 "지난해"로 바꾸거나 "지난해"를 특정 연도로 바꾸지 않는다' in sent[0]
+    assert '때가 적혀 있지 않으면 "올해"·"지난해"·"최근" 같은 말을 덧붙이지 않는다' in sent[0]
     assert "빼기·더하기·나누기로 만들어 쓰지 않는다" in sent[0]
