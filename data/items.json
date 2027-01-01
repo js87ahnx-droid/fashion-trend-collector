@@ -2,406 +2,6 @@
  "schema": 2,
  "items": [
   {
-   "id": "wwd-0463cb7b52",
-   "title": "EssilorLuxottica Agrees to Acquire New Look Vision Group",
-   "url": "https://wwd.com/business-news/mergers-acquisitions/essilorluxottica-acquiring-new-look-vision-group-1239511898/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "WWD",
-   "cat": "brand",
-   "headline": "에실로룩소티카, 뉴룩비전그룹 인수 합의…북미 확대",
-   "tag": "인수",
-   "detail": {
-    "points": [
-     "에실로룩소티카가 뉴룩비전그룹(New Look Vision Group)을 인수하기로 합의했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "이번 거래로 이 안경 업계 대기업의 북미 사업 기반이 더 넓어져요."
-    }
-   },
-   "collected_at": "2026-12-24T17:15:33Z",
-   "why": "세계 최대 안경 기업이 북미 유통망을 넓혀요. 아이웨어 사업과 라이선스 구도를 볼 때 참고할 만합니다.",
-   "buzz": true,
-   "brief": true,
-   "superseded_by": "fashionunited_it-6a6318b01e",
-   "superseded_at": "2026-12-29T02:57:18Z"
-  },
-  {
-   "id": "wwd-1782a21793",
-   "title": "Italian Consumer Association Files Antitrust Complaint Over Gucci Bag Pricing",
-   "url": "https://wwd.com/business-news/business-features/codacons-complaint-gucci-pricing-1239511903/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "WWD",
-   "cat": "brand",
-   "headline": "伊 소비자단체, 구찌 마몽 가방 가격 문제로 당국에 신고",
-   "tag": "가격 논란",
-   "detail": {
-    "points": [
-     "이탈리아 소비자단체가 구찌 가방 가격 문제로 반독점 당국에 신고했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "이탈리아 소비자단체 코다콘스가 구찌의 가격과 제품 설명이 소비자를 오도했는지 조사해 달라고 당국에 요청했어요. 구찌 CEO가 GG 마몽 가방의 가격과 가죽 원가를 말한 영상이 계기예요."
-    }
-   },
-   "collected_at": "2026-12-24T22:51:25Z",
-   "why": "명품 가격 근거가 규제·여론의 표적이 되는 위험을 보여줘요.",
-   "brief": true,
-   "superseded_by": "fashionunited_it-87f5289589",
-   "superseded_at": "2026-12-29T02:57:18Z"
-  },
-  {
-   "id": "pambianco-497720d227",
-   "title": "Shopping nel Quadrilatero: Fide rileva un palazzo per 70 milioni",
-   "url": "https://www.pambianconews.com/2026/12/23/shopping-nel-quadrilatero-fide-rileva-un-palazzo-per-70-milioni-504130/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Pambianco (IT)",
-   "cat": "retail",
-   "headline": "피데 그룹, 몬테나폴레오네 인근 건물 약 7천만유로에 인수",
-   "tag": "부동산",
-   "detail": {
-    "points": [
-     "피데 그룹이 투자자들과 함께 밀라노 패션 거리 건물을 약 7천만유로에 샀어요.",
-     "매도자는 제네랄리 부동산이고, 약 10년 전 약 5천만유로 안팎에 샀던 건물이에요.",
-     "8층, 연면적 약 5천㎡ 건물로 사무실과 소매 공간, 일부 이탈리아 브랜드 쇼룸이 들어 있어요."
-    ],
-    "so_what": [
-     "밀라노 중심 패션 상권의 건물값이 오르고 있어서, 이 일대 매장·쇼룸 임대료 협상에 영향을 줄 수 있어요.",
-     "사모 투자자 자금이 밀라노 부동산으로 몰리고 있어요. 현지에 거점을 두려는 회사는 건물주가 바뀌는 흐름을 살펴볼 만해요."
-    ],
-    "extra": "피데 그룹은 개인 투자자와 패밀리 오피스를 모아 공동 투자하는 방식(클럽 딜)으로 이번 건물을 샀어요. 건물 운영과 가치 높이기도 피데가 맡아요. 같은 기사에 따르면 12월 밀라노 사무실 시장 거래도 6억 유로에 육박했어요.",
-    "figure": {
-     "type": "bars",
-     "title": "이탈리아 민간 부동산 투자 규모",
-     "unit": "십억 유로",
-     "bars": [
-      {
-       "label": "2021년",
-       "value": 1.6
-      },
-      {
-       "label": "2025년",
-       "value": 5.2
-      }
-     ]
-    },
-    "terms": [
-     {
-      "term": "클럽 딜",
-      "meaning": "여러 투자자가 돈을 모아 한 건의 투자를 함께 하는 방식이에요."
-     },
-     {
-      "term": "패밀리 오피스",
-      "meaning": "부유한 가문의 자산을 대신 운용하는 투자 조직이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-25T05:57:38Z",
-   "why": "밀라노 명품 거리 상권에 투자자 돈이 계속 몰리고 있음을 보여줘요",
-   "pick": 3
-  },
-  {
-   "id": "hypebeast-c9a3bc8f39",
-   "title": "Kith and Columbia Sportswear Celebrate 40 Years of the Bugaboo Jacket",
-   "url": "https://hypebeast.com/2026/12/kith-columbia-sportswear-celebrate-40-years-bugaboo-jacket-collaboration-release-info",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Hypebeast",
-   "cat": "market",
-   "headline": "키스×컬럼비아, 부가부 재킷 40주년 협업…2026 에디션 공개",
-   "tag": "협업",
-   "detail": {
-    "points": [
-     "키스와 컬럼비아가 1986년 출시된 부가부 재킷의 40주년 컬렉션을 냈어요.",
-     "1986·1990·2000·2010년대 복각 4종과 키스가 디자인한 2026 에디션이 나와요.",
-     "12월 27일 맨해튼 팝업에서 먼저 열고, 12월 28일 키스 매장과 온라인에서 판매해요."
-    ],
-    "so_what": [
-     "오래된 아웃도어 대표 제품을 연대별로 다시 내는 방식은 브랜드 유산을 살리는 협업 기획에 참고할 수 있어요.",
-     "재킷 외에 장갑·모자·더플백·부츠까지 넓혀 구성해, 한 제품을 중심으로 상품군을 확장하는 예로 볼 수 있어요.",
-     "팝업 선공개와 선착순 혜택(zine, 조식)은 출시 전 화제를 만드는 방법으로 참고할 수 있어요."
-    ],
-    "extra": "부가부 재킷은 1986년 나온 컬럼비아의 3-in-1 재킷이에요. 플리스 안감을 지퍼와 단추로 겉옷에 붙였다 뗄 수 있어요. 키스는 오랜 협업 파트너이고, 이번엔 2026 재킷의 공식 첫 파트너로 참여했어요.",
-    "figure": {
-     "type": "flow",
-     "title": "부가부 재킷 40년, 이번 컬렉션 구성",
-     "steps": [
-      "1986 복각",
-      "1990년대 버전",
-      "2000년대 버전",
-      "2010년대 버전",
-      "2026 키스 에디션"
-     ]
-    },
-    "terms": []
-   },
-   "collected_at": "2026-12-25T05:57:38Z",
-   "why": "아카이브 아우터를 협업으로 다시 내놓는 방식을 참고할 만해요",
-   "pick": 3
-  },
-  {
-   "id": "ktnews-36b0dc3c11",
-   "title": "스마트에프앤씨, 100% 국내 맞춤모자·러닝캡 시장 확대",
-   "url": "https://www.ktnews.com/news/articleView.html?idxno=151173",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "한국섬유신문",
-   "cat": "material",
-   "headline": "스마트에프앤씨, 안양 공장서 100% 국내생산 맞춤모자·러닝캡 확대",
-   "tag": "국내생산",
-   "detail": {
-    "points": [
-     "스마트에프앤씨가 100% 국내 생산을 내세워 맞춤모자와 러닝캡 시장을 넓히고 있어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "경기도 안양에 공장을 둔 모자 제조사 스마트에프앤씨(대표 신영훈)가 기획부터 생산, 품질 관리까지 직접 맡아요. 재단, 레이저 타공, 자수, 봉제, 성형, 검수까지 전 공정을 안양 공장에서 해요."
-    }
-   },
-   "collected_at": "2026-12-25T05:57:38Z",
-   "why": "러닝 수요 속 국내 일괄 생산 업체를 소싱처로 검토해 볼 만해요",
-   "brief": true
-  },
-  {
-   "id": "kr-fashionn-63618",
-   "title": "폴햄, 이탈리아 거장 ‘조르조 모란디’ 전시 협업 이벤트! 해피투게더 브랜드 가치 확장",
-   "url": "https://www.fashionn.com/board/read_new.php?table=1003&number=63618",
-   "source": "krsite",
-   "region": "kr",
-   "outlet": "패션엔",
-   "cat": "market",
-   "headline": "폴햄, 조르조 모란디 전시 협업…스태프 의류 지원·티켓 이벤트",
-   "tag": "협업",
-   "detail": {
-    "points": [
-     "폴햄이 더현대 서울 ALT.1의 조르조 모란디 전시와 협업했어요.",
-     "전시장 스태프에게 니트 카디건, 와이드 슬랙스 등 겨울 옷을 지원했어요.",
-     "인스타그램 태그 이벤트로 10명에게 전시 티켓을 2매씩 줘요."
-    ],
-    "so_what": [
-     "전시와 협업해 브랜드 이미지를 높이는 방식은 큰 비용 없이 시도할 수 있는 마케팅 사례로 볼 수 있어요.",
-     "모란디 컬러(회색·베이지 계열)가 패션에서 꾸준히 주목받는 만큼, 차분한 색 상품 기획에 참고할 수 있어요."
-    ],
-    "extra": "전시는 2027년 3월 1일까지 더현대 서울 6층 ALT.1에서 열려요. 원작 80여 점을 선보이는 국내 최대 규모 모란디 전시예요. 폴햄은 에이션패션의 캐주얼 브랜드예요.",
-    "figure": {
-     "type": "flow",
-     "title": "티켓 이벤트 진행 순서",
-     "steps": [
-      "게시물에 지인 태그",
-      "12월 27일 마감",
-      "12월 28일 발표",
-      "10명에 티켓 2매"
-     ]
-    },
-    "terms": []
-   },
-   "collected_at": "2026-12-25T05:57:38Z",
-   "why": "캐주얼 브랜드가 전시 협업으로 브랜드 이미지를 넓히는 사례예요",
-   "pick": 3,
-   "buzz": true
-  },
-  {
-   "id": "pambianco-4e3bafec70",
-   "title": "Gas Milano 1984 affida l’underwear del brand Gas a Rise",
-   "url": "https://www.pambianconews.com/2026/12/23/gas-milano-1984-affida-lunderwear-del-brand-gas-a-rise-504125/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Pambianco (IT)",
-   "cat": "brand",
-   "headline": "가스 밀라노 1984, 가스 언더웨어 라이선스를 라이즈에 맡겨",
-   "tag": "라이선스",
-   "detail": {
-    "points": [
-     "가스 밀라노 1984가 라이즈(Rise Srl)와 가스 언더웨어 라이선스 계약을 맺었어요.",
-     "라이즈는 가스 속옷 제품의 유일한 공식 유통사가 돼요.",
-     "가스는 남성 속옷 중심으로 '접근 가능한 프리미엄' 포지션을 강화하려 해요."
-    ],
-    "so_what": [
-     "유통사를 하나로 모으면 정품 관리가 쉬워져요. 모조품이 고민인 브랜드는 참고할 수 있어요.",
-     "가스는 신발·여행용품·아동복·잡화로도 라이선스를 넓히고 있어요. 라이선스로 카테고리를 키우는 방식을 살펴볼 만해요."
-    ],
-    "extra": "가스는 이탈리아 캐주얼·데님 브랜드로, 남성복과 스포츠 감성이 강점이에요. 이번 계약은 브랜드가 진행 중인 라이선스 확대 계획의 일부예요.",
-    "figure": null,
-    "terms": [
-     {
-      "term": "라이선스",
-      "meaning": "브랜드 이름을 빌려주고 다른 회사가 제품을 만들어 파는 계약이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-25T05:57:38Z",
-   "why": "브랜드 라이선스로 카테고리를 넓히는 전략을 참고할 수 있어요",
-   "pick": 3
-  },
-  {
-   "id": "fashionunited_it-6543d3ef54",
-   "title": "Solo il 10% degli italiani sogna di trovare un abito firmato sotto l'albero",
-   "url": "https://fashionunited.it/news/moda/solo-il-10-degli-italiani-sogna-di-trovare-un-abito-firmato-sotto-lalbero/2026122432634",
-   "source": "feed",
-   "region": "global",
-   "outlet": "FashionUnited (IT)",
-   "cat": "market",
-   "headline": "이탈리아인 10.8%만 성탄 선물로 고가품 원해…경제 안정 우선",
-   "tag": "소비조사",
-   "detail": {
-    "points": [
-     "이탈리아인의 연말 최대 소망은 경제적 안정(26.6%)이고 건강(21.6%)이 뒤를 이어요.",
-     "자동차·보석·명품 의류 같은 고가품을 바라는 사람은 10.8%예요.",
-     "연말 지출은 식음료가 72.2%로 압도적이고 패션은 11.3%로 2위예요."
-    ],
-    "so_what": [
-     "소비자가 안정과 실속을 앞세우는 분위기라, 연말 프로모션에서 가격 대비 가치를 강조하는 편이 맞을 수 있어요.",
-     "패션이 연말 지출 2위여도 비중은 11.3%예요. 식음료와 예산을 나눠 쓰는 점을 감안해야 할 수 있어요."
-    ],
-    "extra": "고가품은 자동차, 보석, 명품 의류를 묶은 항목이에요. 조사 기관과 표본 규모는 기사에 나오지 않아요. 13월급은 이탈리아에서 연말에 받는 추가 월급이에요.",
-    "figure": {
-     "type": "bars",
-     "title": "연말 지출 중 가장 큰 항목 비중",
-     "unit": "%",
-     "bars": [
-      {
-       "label": "식음료",
-       "value": 72.2
-      },
-      {
-       "label": "패션",
-       "value": 11.3
-      },
-      {
-       "label": "이벤트·오락",
-       "value": 9
-      },
-      {
-       "label": "집 장식",
-       "value": 7.4
-      }
-     ]
-    },
-    "terms": [
-     {
-      "term": "13월급",
-      "meaning": "이탈리아에서 연말에 받는 추가 월급(tredicesima)이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-25T05:57:38Z",
-   "why": "유럽 소비자가 명품보다 안정을 택하는 흐름을 보여줘요",
-   "pick": 3
-  },
-  {
-   "id": "fashionunited_it-51142070cb",
-   "title": "Gutteridge apre un nuovo punto vendita a Napoli, in piazza Trieste e Trento",
-   "url": "https://fashionunited.it/news/retail/gutteridge-apre-un-nuovo-punto-vendita-a-napoli-in-piazza-trieste-e-trento/2026122432635",
-   "source": "feed",
-   "region": "global",
-   "outlet": "FashionUnited (IT)",
-   "cat": "retail",
-   "headline": "구테리지, 나폴리 트리에스테 에 트렌토 광장에 새 매장",
-   "tag": "매장",
-   "detail": {
-    "points": [
-     "구테리지가 12월 24일 나폴리 트리에스테 에 트렌토 광장에 새 매장을 열었어요.",
-     "매장 안에 전담 재단사가 있는 테일러링 코너를 함께 마련했어요.",
-     "1878년부터 나폴리에서 영업한 본거지 시장에 계속 투자한다는 전략의 일부예요."
-    ],
-    "so_what": [
-     "매장 안에 맞춤 수선·재단 서비스를 두는 방식은 고객 응대와 상품 경쟁력을 함께 높이려는 시도일 수 있어요.",
-     "오래된 브랜드가 본거지 도시에서 매장을 늘리는 흐름은 핵심 시장 투자를 다시 살피는 참고가 될 수 있어요."
-    ],
-    "extra": "Gruppo Capri의 파트너이자 경영진인 마리안나 콜렐라는 나폴리가 회사의 뿌리이자 가족사의 일부라고 밝혔어요. 매장 면적, 투자액, 전체 매장 수는 기사에 나오지 않아요.",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-25T05:57:38Z",
-   "why": "이탈리아 남성복 브랜드가 지방 핵심 상권에 매장을 늘리는 사례예요",
-   "pick": 2
-  },
-  {
-   "id": "voguekr-67e83d7029",
-   "title": "2027 뷰티 취향을 바꿀 5가지 트렌드",
-   "url": "https://www.vogue.co.kr/2026/12/25/2027-%eb%b7%b0%ed%8b%b0-%ec%b7%a8%ed%96%a5%ec%9d%84-%eb%b0%94%ea%bf%80-5%ea%b0%80%ec%a7%80-%ed%8a%b8%eb%a0%8c%eb%93%9c/",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "보그코리아",
-   "cat": "market",
-   "headline": "보그코리아, 2027년 뷰티 취향 바꿀 5가지 트렌드",
-   "tag": "트렌드",
-   "detail": {
-    "points": [
-     "보그코리아는 2027년 뷰티 취향을 바꿀 다섯 가지 트렌드를 소개했다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "새해에는 뷰티 제품을 고르는 이유부터 달라질 전망이에요. 색은 더 대담하게, 피부 관리는 더 세심하게 하는 흐름을 짚었어요.",
-     "body": "다섯 가지 흐름은 개성 있는 색조 메이크업, 향과 촉감으로 쉬어 가는 루틴, 내 피부 고민에 맞춘 AI 개인화 쇼핑, 운동할 때 피부를 지키는 '스킨 아머', 매장에서 직접 경험하는 뷰티예요. 보그 비즈니스의 전망을 바탕으로 했고, 흐름마다 어울리는 제품도 함께 골라 소개했어요. 매장 경험 쪽에서는 헤라, 조 말론 런던, 킬리안, 랑콤의 맞춤 서비스를 예로 들었어요."
-    }
-   },
-   "collected_at": "2026-12-25T05:57:38Z",
-   "why": "새해 뷰티 소비 흐름을 미리 짚어 기획에 참고할 수 있어요",
-   "brief": true
-  },
-  {
-   "id": "gnews-4c5034922a",
-   "title": "Puig mise sur une émission télévisée pour renouveler la visibilité de L'Artisan Parfumeur",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZmNtbS1YRUg1MWtPa3lpRlpCbzNHbTIwdlByNHdJenhZY3pnZGdFSW9pazM1NW5BZFlCUzV0Z0RhYzJGanVGdEhTaWZlM2U1eVVoTXVXQkxrU2dWVXFxSXZNeXRLcGFZV3dRMTJaRGtTd0JaMmpBdUZyT0VQY0RwbmFScUJLUllUSUZnVlI4eW1xb1dCa2IxWHdWRTVnMkotLTNoYVo2LUNISlRMdE9YUW9fQWM4ckMwb3h6bi1HRW1oUjRKbzRyM2cxWFZUUVJJNFpj?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (FR)",
-   "cat": "market",
-   "headline": "푸치, TV 프로그램으로 라티잔 파르퓌머 인지도 높인다",
-   "tag": "마케팅",
-   "detail": {
-    "points": [
-     "FashionNetwork(프랑스판)는 푸치가 TV 프로그램을 통해 라티잔 파르퓌머의 노출을 다시 키우려 한다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-25T05:57:38Z",
-   "why": "니치 향수 브랜드를 TV 방송으로 다시 알리려는 시도예요",
-   "brief": true
-  },
-  {
-   "id": "gnews-1917abc69b",
-   "title": "A cinque anni dalla sua scomparsa, New York celebra l’eredità di Virgil Abloh",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUGVaZE1sajdjS21BcUVBcFhRREpSbHM5cmk4MWxIdmQ0ak1FcWJ1Rm40MklHbWlreW9nczh6TnFhbThydTlTbnR5VDN1ZDhINXhlemQwVzh2Tm9QOWlQMnh5LVFOMk1SNHNqX1dXUEx1aUFibm14Wk1hX2pyS1FIcmlqZ3RJeHR0RG11d19sSE1Eb2xoa1BERHlldG42M3RiV3MtakJVYzRiUkVySFlRUG05NTROdE05Sy13UDlXN2xDQQ?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (IT)",
-   "cat": "people",
-   "headline": "버질 아블로 별세 5년, 뉴욕서 그의 유산 기린다",
-   "tag": "인물",
-   "detail": {
-    "points": [
-     "FashionNetwork 이탈리아판은 버질 아블로가 세상을 떠난 지 5년이 되어 뉴욕이 그의 유산을 기린다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-25T05:57:38Z",
-   "why": "스트리트와 럭셔리를 이은 디자이너의 영향력을 다시 짚어 볼 수 있어요",
-   "brief": true
-  },
-  {
    "id": "kr-fashionbiz-232133",
    "title": "무신사, 강남·명동 스토어 문 닫는다… 전문 매장 중심 재편",
    "url": "https://fashionbiz.co.kr/article/232133",
@@ -2766,8 +2366,7 @@
    "collected_at": "2026-12-29T02:57:18Z",
    "why": "케링 핵심 브랜드의 가격 정책 논란이라 명품 가격 인상 흐름을 볼 때 짚어볼 만해요.",
    "pick": 6,
-   "buzz": true,
-   "replaces": "wwd-1782a21793"
+   "buzz": true
   },
   {
    "id": "hypebeast-d5ec009a88",
@@ -2907,8 +2506,7 @@
    "collected_at": "2026-12-29T02:57:18Z",
    "why": "세계 최대 아이웨어 그룹이 북미 리테일을 넓히는 흐름이라 아이웨어 사업에 참고돼요.",
    "pick": 5,
-   "buzz": true,
-   "replaces": "wwd-0463cb7b52"
+   "buzz": true
   },
   {
    "id": "kr-fashionn-63644",
@@ -7002,6 +6600,261 @@
    },
    "collected_at": "2026-12-31T23:34:42Z",
    "why": "세계 최대 명품 그룹의 지배구조 변화라 럭셔리 업계 흐름을 읽는 데 중요해요.",
+   "buzz": true,
+   "brief": true
+  },
+  {
+   "id": "ktnews-0b60833906",
+   "title": "무신사, 2026년 일본 팝업에 23만명 방문…K패션 브랜드 160여 곳 해외 판로 확대",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=151251",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "retail",
+   "headline": "무신사 日 팝업 4회에 23만명…K브랜드 160여 곳 판로 지원",
+   "tag": "팝업",
+   "detail": {
+    "points": [
+     "무신사가 2026년 일본에서 팝업스토어를 네 번 열어 약 23만명이 방문했어요.",
+     "국내 패션·뷰티 브랜드 160여 곳이 참여했고, 이 중 47곳은 일본 오프라인에 처음 진출했어요.",
+     "무신사 글로벌 스토어의 일본 거래액은 82%, 신규 회원은 74% 늘었고, 2027년 오프라인을 더 넓힐 계획이에요."
+    ],
+    "so_what": [
+     "일본 진출을 고민하는 브랜드라면 온라인 구매 데이터로 수요를 확인한 뒤 팝업으로 넓히는 방식을 참고할 수 있어요.",
+     "정부·유관기관 지원사업을 플랫폼과 연계하면 중소·신진 브랜드의 해외 진입 부담을 줄일 수 있어요.",
+     "무신사가 2027년 일본에 상시 유통 기반을 만들 계획이라, 입점이나 협업 기회를 살펴볼 수 있어요."
+    ],
+    "extra": "도쿄 시부야 팝업(도큐플라자, 2026년 12월 27일 종료)에는 98개 브랜드가 참여해 13일간 4만3000여명이 찾았어요. 행사 기간 참여 브랜드 거래액은 전년 동기 대비 약 3.5배로 늘었어요. 일본 거래액 상위 10개 브랜드 중 7개가 참여했어요.",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2027-01-01T06:50:13Z",
+   "why": "일본 진출을 고민하는 브랜드라면 무신사 팝업 활용법을 볼 만해요.",
+   "pick": 7
+  },
+  {
+   "id": "kr-fashionn-63674",
+   "title": "[전망] AI 확산과 반작용! 2027년 대한민국 패션시장을 관통할 패션 키워드 10",
+   "url": "https://www.fashionn.com/board/read_new.php?table=1004&number=63674",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션엔",
+   "cat": "market",
+   "headline": "AI 쇼핑 양극화·영점소비 등 2027 국내 패션 키워드 10",
+   "tag": "트렌드",
+   "detail": {
+    "points": [
+     "2027년 국내 패션시장은 하이엔드·SPA 중심 양극화 속에 1~2%대 저성장이 전망돼요.",
+     "AI가 생필품 구매를 맡고, 소비자는 취향과 경험에 돈을 쓰는 흐름이 커진다고 봐요.",
+     "스포티와 클래식을 섞는 스타일, H라인 미디스커트, 올해의 컬러 아쿠아 스플래시가 꼽혔어요."
+    ],
+    "so_what": [
+     "성장이 둔해도 럭셔리, 초가성비 SPA, 러닝·애슬레저는 더 큰 성장이 예상돼요. 자사 카테고리 비중을 점검해 볼 수 있어요.",
+     "AI 추천이 늘수록 손길·진정성 같은 사람 냄새와 취향 맞춤 제안이 차별점이 될 수 있어요.",
+     "40~50대 X세대의 건강·활력 관심과 세대 교차 착장을 고려해 타깃 나누는 방식을 다시 볼 수 있어요."
+    ],
+    "extra": "패션엔이 국내외 경제, 패션시장 환경, 최근 소비 트렌드를 분석해 정리한 전망 기사예요. 하프시그널은 트렌드 코리아 2027, 크로스젠은 지그재그, 아쿠아 스플래시는 팬톤이 제시한 키워드예요.",
+    "figure": {
+     "type": "bars",
+     "title": "국내 패션시장 성장률",
+     "unit": "%",
+     "bars": [
+      {
+       "label": "2026년 반등세(추정)",
+       "value": 3.6
+      },
+      {
+       "label": "2027년 전망(삼성패션연구소)",
+       "value": 2.2
+      }
+     ]
+    },
+    "terms": [
+     {
+      "term": "영점소비",
+      "meaning": "실패를 줄이려고 내 취향에 딱 맞는 하나에 집중해 쓰는 소비예요."
+     }
+    ]
+   },
+   "collected_at": "2027-01-01T06:50:13Z",
+   "why": "새해 기획·마케팅 방향을 잡을 때 소비 키워드를 점검하기 좋아요.",
+   "pick": 6
+  },
+  {
+   "id": "glossy-1876e9fb7b",
+   "title": "Glossy Podcast: From AI agents to live shopping, here’s how fashion shopping is set to change in 2027",
+   "url": "https://www.glossy.co/podcasts/glossy-podcast-from-ai-agents-to-live-shopping-heres-how-fashion-shopping-is-set-to-change-in-2027/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "feed",
+   "region": "global",
+   "outlet": "Glossy",
+   "cat": "retail",
+   "headline": "AI 에이전트·라이브커머스·리세일, 2027년 쇼핑 바꾼다",
+   "tag": "커머스",
+   "detail": {
+    "points": [
+     "Glossy 팟캐스트는 2027년 패션 쇼핑 변화로 AI 에이전트, 라이브 쇼핑, 리세일을 꼽았어요.",
+     "AI는 상품 추천을 넘어 가격을 추적·비교해 주는 도구가 커질 전망이고, 직접 결제는 더디게 퍼질 거라고 봐요.",
+     "Whatnot은 블랙프라이데이 주말 라이브 판매가 2억 7천만 달러를 넘었고, 리세일은 신상품을 알리는 채널이 됐어요."
+    ],
+    "so_what": [
+     "소비자가 AI에게 무엇을 살지 묻는 일이 늘고 있어요. 상품 정보와 가격이 AI 추천·비교에 잘 잡히는지 점검해 볼 수 있어요.",
+     "라이브 쇼핑은 제3자 판매자와 리셀러가 대부분이에요. 브랜드가 직접 진행할 여지가 있는지 검토해 볼 수 있어요.",
+     "리세일이 브랜드 발견 경로가 되고 있어요. 중고 시세가 신상품 가격과 나란히 보이는 흐름에 대비할 수 있어요."
+    ],
+    "extra": "이 내용은 미국 중심의 업계 전망이에요. 2026년에 라이브 쇼핑이 기록을 세우고 소비자용 AI 도구가 나왔으며, 리세일이 의류의 주류 채널이 됐다는 평가가 배경이에요.",
+    "figure": {
+     "type": "bars",
+     "title": "라이브 쇼핑·리세일 관련 수치",
+     "unit": "%",
+     "bars": [
+      {
+       "label": "Whatnot 블랙프라이데이 주말 라이브 판",
+       "value": 70
+      },
+      {
+       "label": "라이브 쇼핑 매출 증가율(2025→2026,",
+       "value": 35
+      },
+      {
+       "label": "온라인 중고 쇼핑 미국인 비율(RealRea",
+       "value": 93
+      }
+     ]
+    },
+    "terms": [
+     {
+      "term": "에이전트 쇼핑",
+      "meaning": "AI가 소비자를 대신해 상품을 찾고 비교하고 살 수 있게 돕는 방식이에요."
+     },
+     {
+      "term": "리세일",
+      "meaning": "한 번 쓴 옷을 다시 사고파는 중고 거래예요."
+     }
+    ]
+   },
+   "collected_at": "2027-01-01T06:50:13Z",
+   "why": "내년 온라인 판매 채널 전략을 짤 때 참고할 만한 흐름이에요.",
+   "pick": 5
+  },
+  {
+   "id": "wwd-38f86db016",
+   "title": "GloRilla’s Plan to Make GloVerse the ‘DoorDash’ of Beauty Service Bookings",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/glorilla-beauty-brand-launch-gloverse-bookings-1239517147/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "WWD",
+   "cat": "retail",
+   "headline": "래퍼 글로릴라, 뷰티 시술 예약 플랫폼 '글로버스' 출시",
+   "tag": "플랫폼",
+   "detail": {
+    "points": [
+     "래퍼 글로릴라가 뷰티 시술 예약 플랫폼 '글로버스(GloVerse)'를 선보여요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "테네시 출신 래퍼의 새 플랫폼이 금요일 정식 출시돼요. 고객이 뷰티 시술자를 찾고 예약하는 과정을 더 간단하게 만드는 것이 목표예요."
+    }
+   },
+   "collected_at": "2027-01-01T06:50:13Z",
+   "why": "셀럽이 뷰티 서비스 중개 플랫폼에 뛰어드는 흐름을 보여줘요.",
+   "brief": true
+  },
+  {
+   "id": "wwd-7c304046df",
+   "title": "EXCLUSIVE: Chaumet Celebrates Chinese New Year in Joséphine’s Garden",
+   "url": "https://wwd.com/accessories-news/jewelry/chaumet-chinese-new-year-josephines-garden-1239514405/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "WWD",
+   "cat": "market",
+   "headline": "LVMH 쇼메, 중국 설 앞두고 애니메이션 단편 공개",
+   "tag": "캠페인",
+   "detail": {
+    "points": [
+     "LVMH 소속 주얼리 브랜드 쇼메가 중국 설을 맞아 조세핀의 정원을 배경으로 한 애니메이션 단편을 선보였어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "브랜드 대변인 Yosh Yu와 프랑스 아티스트 Jeanne Detallante가 함께 만든 쇼메의 새 애니메이션 단편이에요. 중국 설을 앞두고 나왔어요."
+    }
+   },
+   "collected_at": "2027-01-01T06:50:13Z",
+   "why": "명품 브랜드가 중국 설 시즌 마케팅을 어떻게 하는지 참고할 만해요.",
+   "brief": true
+  },
+  {
+   "id": "ktnews-9137606bdc",
+   "title": "한국소잉산업진흥원, ‘소상공인 AI+ 페스타’ 교육기관 우수상",
+   "url": "https://www.ktnews.com/news/articleView.html?idxno=151240",
+   "source": "feed",
+   "region": "kr",
+   "outlet": "한국섬유신문",
+   "cat": "material",
+   "headline": "한국소잉산업진흥원, 소상공인 AI+ 페스타 교육기관 우수상",
+   "tag": "수상",
+   "detail": {
+    "points": [
+     "한국소잉산업진흥원이 12월 22일 소상공인 AI 플러스 페스타에서 교육기관 부문 우수상을 받았어요.",
+     "올해 업종전문기술교육 사업에 참여한 120개 교육기관 중 4개 기관이 수상했고, 진흥원은 우수상이에요.",
+     "7월에는 반려동물 상품 제작, 9월에는 AI 활용 강의교안과 소잉강좌 운영을 다뤘어요."
+    ],
+    "so_what": [
+     "온라인 판매 경쟁으로 상품 판매만으로 버티기 어려워, 소잉공방이 강좌 운영을 새 수익 모델로 찾고 있어요. 소잉 부자재·원단 수요에도 영향을 줄 수 있어요.",
+     "반려동물 관련 상품이 현장에서 수요가 가장 많은 아이템으로 꼽혔어요. 소잉 소재·부자재 기획에 참고할 수 있어요."
+    ],
+    "extra": "소상공인시장진흥공단의 업종전문기술교육 사업에 선정된 교육기관이 소상공인을 가르치는 사업이에요. 진흥원은 한국소잉디자이너협회 소속 공방 운영자 수요조사로 교육 아이템을 골랐어요.",
+    "figure": {
+     "type": "bars",
+     "title": "올해 업종전문기술교육 수상 기관 수",
+     "unit": "개 기관",
+     "bars": [
+      {
+       "label": "대상",
+       "value": 1
+      },
+      {
+       "label": "최우수상",
+       "value": 1
+      },
+      {
+       "label": "우수상",
+       "value": 2
+      }
+     ]
+    },
+    "terms": []
+   },
+   "collected_at": "2027-01-01T06:50:13Z",
+   "why": "봉제·소잉 분야 소상공인 교육 지원 현황을 알 수 있어요.",
+   "pick": 1
+  },
+  {
+   "id": "gnews-d0aeddf67c",
+   "title": "Some Gucci VICs Boycott Brand as Kering Backs De Meo",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVEtFa2Q0Vzk3ZVE1NzVZM2xZTGFqRDJKTFpqb1Q0Z3RUUFV6YjZreWNpdE1kMjlucEFncnhjUUd1c0F2OUhhLWttYWpJY3E3eXg5WFBxbnBXQmFWcGZOMW14eG92MFM5MmlKOUVCWHIyR1RPMVlhbGxSWEtRYUEtM1pTNjdqTk92SDRTQWd5WjhKbUdmVHR1R2RwLUY2Sk9OWWtnQV93?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "The Business of Fashion",
+   "cat": "brand",
+   "headline": "일부 구찌 VIC 고객 불매…케링은 데 메오 지지",
+   "tag": "논란",
+   "detail": {
+    "points": [
+     "The Business of Fashion은 일부 구찌 VIC 고객이 브랜드 불매에 나섰고, 케링은 데 메오 대표를 계속 지지한다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2027-01-01T06:50:13Z",
+   "why": "대표 발언이 VIP 고객 이탈로 번질 수 있다는 걸 보여줘요.",
    "buzz": true,
    "brief": true
   }

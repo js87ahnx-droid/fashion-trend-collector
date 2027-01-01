@@ -1,14 +1,14 @@
 {
- "last_run": "2026-12-31T23:34:42Z",
+ "last_run": "2027-01-01T06:50:13Z",
  "sources": {
   "feeds": {
-   "fetched": 14,
+   "fetched": 8,
    "outlets": {
     "WWD": {
-     "fetched": 5
+     "fetched": 2
     },
     "Glossy": {
-     "fetched": 0
+     "fetched": 1
     },
     "Fashionista": {
      "fetched": 0
@@ -21,15 +21,15 @@
      "fetched": 0
     },
     "FashionUnited (IT)": {
-     "fetched": 5,
-     "before_filter": 8
+     "fetched": 0,
+     "before_filter": 0
     },
     "Il Sole 24 Ore (IT)": {
      "fetched": 0
     },
     "Hypebeast": {
      "fetched": 0,
-     "before_filter": 16
+     "before_filter": 17
     },
     "한국섬유신문": {
      "fetched": 4
@@ -39,7 +39,7 @@
      "before_filter": 10
     },
     "W코리아": {
-     "fetched": 0,
+     "fetched": 1,
      "before_filter": 10
     },
     "바자코리아": {
@@ -47,35 +47,35 @@
      "before_filter": 13
     }
    },
-   "kept": 7
+   "kept": 5
   },
   "krsite": {
-   "fetched": 1,
+   "fetched": 2,
    "outlets": {
     "어패럴뉴스": {
      "fetched": 0
     },
     "패션엔": {
-     "fetched": 0
+     "fetched": 2
     },
     "패션비즈": {
-     "fetched": 1
+     "fetched": 0
     },
     "아이즈매거진": {
      "fetched": 0,
-     "before_filter": 13
+     "before_filter": 8
     }
    },
    "kept": 1
   },
   "gnews": {
-   "fetched": 13,
+   "fetched": 11,
    "outlets": {
     "The Business of Fashion": {
      "fetched": 6
     },
     "FashionNetwork (FR)": {
-     "fetched": 3
+     "fetched": 1
     },
     "Les Echos (FR)": {
      "fetched": 3
@@ -84,47 +84,37 @@
      "fetched": 1
     }
    },
-   "kept": 2
+   "kept": 1
   }
  },
  "run": {
-  "candidates": 28,
-  "ad_filtered": 28,
-  "new": 25,
-  "labeled": 12,
-  "deferred": 2,
-  "added": 10,
-  "total": 201,
-  "skip_memory": 353,
+  "candidates": 21,
+  "ad_filtered": 21,
+  "new": 21,
+  "labeled": 7,
+  "deferred": 0,
+  "added": 7,
+  "total": 196,
+  "skip_memory": 355,
   "usage": {
    "classify_calls": 1,
-   "detail_items": 10,
-   "api_requests": 11,
+   "detail_items": 7,
+   "api_requests": 8,
    "web_fetches": 0,
    "by_model": {
     "claude-opus-5-5": {
-     "input_tokens": 16817,
-     "output_tokens": 4583
+     "input_tokens": 16407,
+     "output_tokens": 3558
     },
     "claude-sonnet-5-5": {
-     "input_tokens": 72211,
-     "output_tokens": 9784
+     "input_tokens": 56490,
+     "output_tokens": 6743
     }
    },
-   "cost_usd": 0.4994
+   "cost_usd": 0.4156
   }
  },
  "detail_calls": [
-  "2026-12-31T01:01:57Z",
-  "2026-12-31T01:01:57Z",
-  "2026-12-31T01:01:57Z",
-  "2026-12-31T01:01:57Z",
-  "2026-12-31T01:01:57Z",
-  "2026-12-31T01:01:57Z",
-  "2026-12-31T01:01:57Z",
-  "2026-12-31T01:01:57Z",
-  "2026-12-31T01:01:57Z",
-  "2026-12-31T01:01:57Z",
   "2026-12-31T08:23:01Z",
   "2026-12-31T08:23:01Z",
   "2026-12-31T08:23:01Z",
@@ -174,29 +164,16 @@
   "2026-12-31T23:34:42Z",
   "2026-12-31T23:34:42Z",
   "2026-12-31T23:34:42Z",
-  "2026-12-31T23:34:42Z"
+  "2026-12-31T23:34:42Z",
+  "2027-01-01T06:50:13Z",
+  "2027-01-01T06:50:13Z",
+  "2027-01-01T06:50:13Z",
+  "2027-01-01T06:50:13Z",
+  "2027-01-01T06:50:13Z",
+  "2027-01-01T06:50:13Z",
+  "2027-01-01T06:50:13Z"
  ],
  "usage_24h": [
-  {
-   "at": "2026-12-31T01:01:57Z",
-   "usage": {
-    "classify_calls": 1,
-    "detail_items": 10,
-    "api_requests": 11,
-    "web_fetches": 0,
-    "by_model": {
-     "claude-opus-5-5": {
-      "input_tokens": 15762,
-      "output_tokens": 4713
-     },
-     "claude-sonnet-5-5": {
-      "input_tokens": 95977,
-      "output_tokens": 9933
-     }
-    },
-    "cost_usd": 0.5349
-   }
-  },
   {
    "at": "2026-12-31T08:23:01Z",
    "usage": {
@@ -295,6 +272,26 @@
      }
     },
     "cost_usd": 0.4994
+   }
+  },
+  {
+   "at": "2027-01-01T06:50:13Z",
+   "usage": {
+    "classify_calls": 1,
+    "detail_items": 7,
+    "api_requests": 8,
+    "web_fetches": 0,
+    "by_model": {
+     "claude-opus-5-5": {
+      "input_tokens": 16407,
+      "output_tokens": 3558
+     },
+     "claude-sonnet-5-5": {
+      "input_tokens": 56490,
+      "output_tokens": 6743
+     }
+    },
+    "cost_usd": 0.4156
    }
   }
  ]
