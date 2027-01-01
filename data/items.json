@@ -2,311 +2,6 @@
  "schema": 2,
  "items": [
   {
-   "id": "kr-fashionbiz-232133",
-   "title": "무신사, 강남·명동 스토어 문 닫는다… 전문 매장 중심 재편",
-   "url": "https://fashionbiz.co.kr/article/232133",
-   "source": "krsite",
-   "region": "kr",
-   "outlet": "패션비즈",
-   "cat": "retail",
-   "headline": "무신사, 강남·명동 스토어 2027년 1월 폐점…전문 매장 중심 재편",
-   "tag": "매장재편",
-   "detail": {
-    "points": [
-     "무신사스토어 강남점과 명동점이 2027년 1월에 운영을 끝내요.",
-     "편집숍은 성수·홍대 등 핵심 상권에 모으고, 카테고리 전문 매장은 늘려요.",
-     "직영 편집숍 21곳 합산 거래액이 올해 1월~12월 20일 전년 동기보다 161% 늘었어요."
-    ],
-    "so_what": [
-     "오프라인은 매장 수보다 상권별 역할이 중요해지고 있어요. 외국인·1020이 모이는 상권에 체험과 단독 발매 기능을 두는 흐름이에요.",
-     "슈즈·뷰티처럼 한 카테고리에 집중한 매장이 성과를 내고 있어요. 종합 편집숍보다 전문 매장이 유리할 수 있어요.",
-     "외국인 거래액 비중이 높아 입점·협업 브랜드는 외국인 고객을 고려한 팝업과 상품 구성을 짤 수 있어요."
-    ],
-    "extra": "무신사는 2023년 첫 편집숍을 연 뒤 3년간 상권별로 맞는 매장 형태를 시험해 왔어요. 이번 재편은 '오프라인 스토어 2.0' 전략의 일부예요. 2027년 1월에는 제주 탑동에 스탠다드·킥스·뷰티를 한 건물에 모은 복합 매장도 열어요.",
-    "figure": {
-     "type": "bars",
-     "title": "무신사 전문 매장 성과",
-     "unit": "외국인 거래액 비중(%",
-     "bars": [
-      {
-       "label": "직영 편집숍 전체",
-       "value": 40
-      },
-      {
-       "label": "무신사킥스 홍대",
-       "value": 63
-      },
-      {
-       "label": "무신사킥스 성수",
-       "value": 69
-      }
-     ]
-    },
-    "terms": [
-     {
-      "term": "거래액",
-      "meaning": "고객이 매장·앱에서 실제로 결제한 금액의 합계예요."
-     },
-     {
-      "term": "IP 팝업",
-      "meaning": "캐릭터·콘텐츠 등 지식재산을 내세워 잠깐 여는 체험형 매장이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-25T13:42:51Z",
-   "why": "국내 최대 플랫폼이 오프라인 전략을 바꿔 입점 브랜드의 매장 운영에도 영향이 있어요.",
-   "pick": 7,
-   "buzz": true
-  },
-  {
-   "id": "ktnews-34e9f6f91a",
-   "title": "29CM, 스타일링 콘텐츠 통했다…FW 소개 상품 거래액 86% 증가",
-   "url": "https://www.ktnews.com/news/articleView.html?idxno=151165",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "한국섬유신문",
-   "cat": "retail",
-   "headline": "29CM 스타일링 콘텐츠, FW 소개 상품 거래액 86% 늘려",
-   "tag": "콘텐츠커머스",
-   "detail": {
-    "points": [
-     "29CM의 스타일링 콘텐츠에 소개된 FW 시즌 상품의 거래액이 크게 늘었어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "29CM가 올해 1~11월 '29 스타일 레시피'에 소개한 상품은 공개 후 2주간 거래액이 전년 같은 기간보다 56% 늘었어요. 9~11월 FW 콘텐츠 3편의 소개 상품은 86% 이상 늘었어요."
-    }
-   },
-   "collected_at": "2026-12-25T13:42:51Z",
-   "why": "플랫폼 콘텐츠가 입점 브랜드의 매출로 이어진다는 수치라 입점 마케팅에 쓸 만해요.",
-   "brief": true
-  },
-  {
-   "id": "ktnews-2ae14dce13",
-   "title": "스노우피크 어패럴, 겨울 추위에 ‘헤비 다운’ 라인업 강화",
-   "url": "https://www.ktnews.com/news/articleView.html?idxno=151167",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "한국섬유신문",
-   "cat": "market",
-   "headline": "스노우피크 어패럴, 추위에 맞춰 헤비 다운 라인업 강화",
-   "tag": "아우터",
-   "detail": {
-    "points": [
-     "스노우피크 어패럴이 겨울 추위에 맞춰 헤비 다운 라인업을 강화했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "감성코퍼레이션의 스노우피크 어패럴이 보온성과 스타일을 갖춘 헤비 다운을 늘렸어요. 초겨울엔 경량·미들 다운이 인기였지만, 기온이 내려가며 헤비 다운으로 관심이 넓어졌다고 해요."
-    }
-   },
-   "collected_at": "2026-12-25T13:42:51Z",
-   "why": "온화한 초겨울 뒤 한파로 바뀐 아우터 수요 흐름을 재고·물량 계획에 참고할 만해요.",
-   "brief": true
-  },
-  {
-   "id": "wwd-66af06d234",
-   "title": "Massive Storm Doesn’t Dampen Positive Holiday Outlook",
-   "url": "https://wwd.com/business-news/retail/massive-storm-positive-holiday-outlook-christmas-retail-1239511761/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "WWD",
-   "cat": "market",
-   "headline": "폭풍 아라벨라 피해에도 연말 소매 매출 전망은 긍정적",
-   "tag": "소비동향",
-   "detail": {
-    "points": [
-     "큰 폭풍이 왔지만 연말 소매 시장의 긍정적인 전망은 꺾이지 않았어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "폭풍 아라벨라로 홍수와 정전이 생기고 교통이 큰 혼란을 겪었어요. 그래도 연말 소매 매출 전체에는 영향이 작을 것으로 봐요."
-    }
-   },
-   "collected_at": "2026-12-25T13:42:51Z",
-   "why": "악천후에도 연말 소비가 버틴다는 해외 전망이라 시즌 판매 계획에 참고할 만해요.",
-   "brief": true
-  },
-  {
-   "id": "hypebeast-2a3bee3794",
-   "title": "BALMUDA Plans To Pause North American Sales in April",
-   "url": "https://hypebeast.com/2026/12/balmuda-north-america-sales-pause-april-2027-service",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Hypebeast",
-   "cat": "material",
-   "headline": "발뮤다, 원가·미국 관세 부담에 2027년 4월 북미 판매 중단",
-   "tag": "관세",
-   "detail": {
-    "points": [
-     "발뮤다가 2027년 4월 말쯤 북미 가전 판매를 멈출 계획이에요.",
-     "재료비 상승과 미국 관세 정책 때문에 수요가 있어도 꾸준한 이익을 내기 어려웠어요.",
-     "이미 판 제품의 사후 서비스는 계속하고, 앞으로는 일본과 아시아에 집중해요."
-    ],
-    "so_what": [
-     "북미 매출이 늘어도 원가와 관세 부담이 크면 이익을 내기 어렵다는 사례예요. 미국 진출·확대 계획이 있다면 관세를 반영한 가격과 마진을 미리 따져볼 수 있어요.",
-     "가격을 이미 한 번 올렸는데도 철수를 택했어요. 가격 인상만으로는 관세 부담을 감당하기 어려울 수 있어요."
-    ],
-    "extra": "발뮤다는 일본의 가전 브랜드로, 스팀 토스터가 대표 제품이에요. 중단 대상은 주방 가전 중심의 9개 제품이에요. 판매 상황에 따라 시점이 바뀔 수 있고, 재개 가능성도 열어 뒀지만 재개 날짜는 정하지 않았어요.",
-    "figure": {
-     "type": "bars",
-     "title": "발뮤다 북미 매출",
-     "unit": "백만 엔",
-     "bars": [
-      {
-       "label": "2025년 연간",
-       "value": 716
-      },
-      {
-       "label": "2026년 1~9월",
-       "value": 697
-      }
-     ]
-    },
-    "terms": []
-   },
-   "collected_at": "2026-12-25T13:42:51Z",
-   "why": "미국 관세 때문에 판매를 접는 사례라 미국 진출 브랜드가 수익성을 점검할 때 참고돼요.",
-   "pick": 3
-  },
-  {
-   "id": "kr-fashionbiz-232136",
-   "title": "디어테일, 스타필드 수원서 연말 팝업스토어 운영… 오프라인 고객 접점 확대",
-   "url": "https://fashionbiz.co.kr/article/232136",
-   "source": "krsite",
-   "region": "kr",
-   "outlet": "패션비즈",
-   "cat": "retail",
-   "headline": "반려동물 플랫폼 디어테일, 스타필드 수원서 연말 팝업",
-   "tag": "팝업",
-   "detail": {
-    "points": [
-     "페치의 디어테일이 12월 24~31일 8일간 스타필드 수원 1층에서 팝업을 열어요.",
-     "스캠퍼, 티어하우스 등 6개 브랜드의 의류·산책·리빙·간식 상품을 최대 70% 할인해요.",
-     "5만원 이상 사면 신세계 상품권, 매장 음료 할인권, 앱 쿠폰을 줘요."
-    ],
-    "so_what": [
-     "온라인 중심 브랜드가 플랫폼 팝업으로 오프라인 접점을 넓히는 방식을 참고할 수 있어요.",
-     "반려동물 패션 브랜드는 이런 편집형 팝업을 새 판로로 검토해 볼 수 있어요."
-    ],
-    "extra": "디어테일은 스타필드 수원 8층에 플래그십 스토어도 운영해요. 플래그십, 팝업, 온라인 플랫폼을 이어 쇼핑 경험을 넓히려는 전략이에요. 매출이나 방문객 같은 성과 수치는 기사에 없어요.",
-    "figure": null,
-    "terms": [
-     {
-      "term": "플래그십 스토어",
-      "meaning": "브랜드나 플랫폼의 대표 매장이에요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-25T13:42:51Z",
-   "why": "펫 패션 플랫폼이 복합몰 팝업으로 오프라인 고객을 늘리려는 사례예요.",
-   "pick": 2
-  },
-  {
-   "id": "ktnews-a3ee25eeb7",
-   "title": "K2, 아이슬란드 트레킹부터 중남미 종단까지…‘어썸도어’ 도전 성공",
-   "url": "https://www.ktnews.com/news/articleView.html?idxno=151166",
-   "source": "feed",
-   "region": "kr",
-   "outlet": "한국섬유신문",
-   "cat": "market",
-   "headline": "K2, 아웃도어 활동가 후원 캠페인 '어썸도어' 2026년 시즌 마무리",
-   "tag": "캠페인",
-   "detail": {
-    "points": [
-     "K2가 아이슬란드 트레킹과 중남미 종단 도전을 끝으로 '2026 어썸도어' 캠페인을 마쳤어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "K2가 아이슬란드 트레킹과 중남미 종단에 나선 활동가 2인의 도전을 마무리하고 '2026 어썸도어'를 마쳤다고 24일 밝혔어요. 2014년 시작한 이 후원 캠페인에는 지금까지 총 40개 팀이 참여했어요."
-    }
-   },
-   "collected_at": "2026-12-25T13:42:51Z",
-   "why": "2014년부터 이어 온 후원형 캠페인으로 브랜드 진정성을 쌓는 마케팅 사례예요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-08d3f3acf0",
-   "title": "Risultati Valentino",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5wMENvYkZMUzgxVm5uXzg4Rk9nYVU5WWVPaXBvbk9TUlF1VVd4LWpYM0dySVM2dTZRRDdFOVZWS0VZbUtHX09IS29fdm0xNWtwSEZVMHdoTQ?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (IT)",
-   "cat": "brand",
-   "headline": "발렌티노 실적 발표",
-   "tag": "실적",
-   "detail": {
-    "points": [
-     "FashionNetwork 이탈리아판은 발렌티노의 실적을 다룬 기사를 냈다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-25T13:42:51Z",
-   "why": "케링이 지분을 가진 발렌티노의 실적 흐름은 럭셔리 업황을 가늠하는 데 참고돼요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-132ea52cd1",
-   "title": "Lusso italiano: in 3 anni giù le valutazioni di Gucci, Armani e Valentino, ma altri big tengono",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZmdKeXBZYklXbm8zV2JBOW9WQTFZM3BaVk5HckMyRWdDM0NqbXRwRlN1b3JCaThVRzJtdVFJU1FjT2YtSVpxU3NIZ2Q2LWpHb1NRQ1Q5b3N2QW5lTEwyOG5ZdlpfUXIweHJTeG0tWnhQalo1cEFhVDhiektsYXVOVXlXS2FPN0w3ZHBqVnFaMFp4M2JoRmJ0MHBxeng5ZGUwSDZyclFRS1NobDdyV0dUSDZBSFBPY2ZVY1NUTnA2MHZZUmw3RTJPY05LdTBZeXh0Q25yMUx2OA?oc=5",
-   "source": "gnews",
-   "region": "global",
-   "outlet": "FashionNetwork (IT)",
-   "cat": "brand",
-   "headline": "이탈리아 럭셔리, 3년 새 구찌·아르마니·발렌티노 가치 하락",
-   "tag": "기업가치",
-   "detail": {
-    "points": [
-     "FashionNetwork 이탈리아판은 최근 3년 사이 구찌, 아르마니, 발렌티노의 평가 가치는 내려갔지만 다른 대형 브랜드는 버티고 있다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-25T13:42:51Z",
-   "why": "다른 대형 브랜드는 버틴다는 내용이라 럭셔리 브랜드 간 격차를 파악할 수 있어요.",
-   "brief": true
-  },
-  {
-   "id": "gnews-32402ec11f",
-   "title": "지그재그, ‘직잭뷰티’ 선론칭 거래액 40% 증가",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzUURBV2hfcmZqWTdwNnJ5c1YyMHFmWWdIaEQ0dmpSUnpGN0RKalZKWURDc0haRkdjRmE0dWJ5MnZFWldNZzkwSXBFRlliLTN5YzIzRkZ0ZC1XaG83U1BibklwUnVxSWYzY1BvS2xZSmZLNzJNN3c?oc=5",
-   "source": "gnews",
-   "region": "kr",
-   "outlet": "어패럴뉴스",
-   "cat": "retail",
-   "headline": "지그재그 '직잭뷰티' 선론칭, 거래액 40% 증가",
-   "tag": "플랫폼",
-   "detail": {
-    "points": [
-     "어패럴뉴스는 지그재그가 '직잭뷰티'를 먼저 선보인 뒤 거래액이 40% 늘었다고 전했어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": []
-   },
-   "collected_at": "2026-12-25T13:42:51Z",
-   "why": "패션 플랫폼이 뷰티로 넓히는 흐름이라 입점·카테고리 전략에 참고돼요.",
-   "brief": true
-  },
-  {
    "id": "ktnews-2791769faf",
    "title": "기후위기가 뒤흔든 패션산업…계절상품 시대는 끝났다",
    "url": "https://www.ktnews.com/news/articleView.html?idxno=151161",
@@ -6856,6 +6551,214 @@
    "collected_at": "2027-01-01T06:50:13Z",
    "why": "대표 발언이 VIP 고객 이탈로 번질 수 있다는 걸 보여줘요.",
    "buzz": true,
+   "brief": true
+  },
+  {
+   "id": "fashionunited_it-5c4f0bfaa5",
+   "title": "Jimmy Choo nel mirino di Nexroc Group e Svcv per un potenziale buyout",
+   "url": "https://fashionunited.it/news/business/jimmy-choo-nel-mirino-di-nexroc-group-e-svcv-per-un-potenziale-buyout/2026123132686",
+   "source": "feed",
+   "region": "global",
+   "outlet": "FashionUnited (IT)",
+   "cat": "brand",
+   "headline": "넥스록·SVCV, 지미추와 일본 인피니티유나이티드 인수 제안",
+   "tag": "인수",
+   "detail": {
+    "points": [
+     "Nexroc Group과 Svcv가 Infinity United와 지미추 인수를 위한 예비 제안서·의향서를 냈어요.",
+     "Nexroc는 일본·홍콩·미국에 거점을 둔 자본 솔루션 회사, Svcv는 도쿄의 소비재·엔터 지주회사예요.",
+     "대상 기업 이사회 답신 기한은 2027년 1월 25일, 수락·거절 통보 예상일은 2월 15일이에요."
+    ],
+    "so_what": [
+     "지미추 소유주가 바뀔 가능성이 있어요. 다만 아직 예비 제안 단계라 성사 여부는 알 수 없어요.",
+     "거래가 진행되면 지미추 운영 방향이나 아시아 전략이 달라질 수 있어 협업·유통 계획을 지켜볼 만해요."
+    ],
+    "extra": "지미추는 현재 미국 럭셔리 그룹 Capri Holdings 소유예요. Infinity United는 의류 그룹 World와 Tsi Holdings를 포함한 일본 지주회사예요. 기사에는 인수 금액이 나오지 않아요. 제안은 협상, 실사, 이사회 검토, 주주 승인을 거쳐야 하고 성사 보장은 없어요.",
+    "figure": {
+     "type": "flow",
+     "title": "인수 제안 이후 일정",
+     "steps": [
+      "예비 제안서 제출",
+      "1/25 이사회 답신",
+      "2/15 수락·거절 통보",
+      "공개매수 가능"
+     ]
+    },
+    "terms": [
+     {
+      "term": "의향서",
+      "meaning": "인수 의사를 공식적으로 밝히는 문서로, 최종 계약 전 단계예요."
+     },
+     {
+      "term": "실사",
+      "meaning": "인수 전에 대상 회사의 재무·사업 상태를 꼼꼼히 확인하는 절차예요."
+     },
+     {
+      "term": "공개매수",
+      "meaning": "주식을 사겠다고 공개적으로 제안해 주주에게서 사들이는 방식이에요."
+     }
+    ]
+   },
+   "collected_at": "2027-01-01T16:40:18Z",
+   "why": "아시아 자본이 유럽 명품 브랜드 인수에 나선 사례라 명품 M&A와 브랜드 지형 변화를 볼 수 있어요",
+   "pick": 6
+  },
+  {
+   "id": "wwd-ac199cb1f7",
+   "title": "Shoppers Trust AI Agents More Than Retailers, New Holiday Poll Finds",
+   "url": "https://wwd.com/sourcing-journal/industry-news/shoppers-trust-ai-agents-more-than-retailers-1239516202/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "WWD",
+   "cat": "market",
+   "headline": "연말 쇼핑객, 유통사보다 AI 에이전트 더 믿어…Z·밀레니얼이 AI 쇼핑 주도",
+   "tag": "AI쇼핑",
+   "detail": {
+    "points": [
+     "연말 쇼핑 설문에서 쇼핑객이 유통사보다 AI 에이전트를 더 신뢰한다는 결과가 나왔어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "Parloa와 Dynata의 설문에서 Z세대와 밀레니얼 세대가 AI의 도움을 받는 연말 쇼핑 증가를 이끌었어요."
+    }
+   },
+   "collected_at": "2027-01-01T16:40:18Z",
+   "why": "AI 쇼핑 도우미가 구매 경로를 바꾸고 있어 자사몰·플랫폼의 AI 대응 전략을 점검할 때예요",
+   "brief": true
+  },
+  {
+   "id": "wwd-19c1790f32",
+   "title": "Personal Style Beats Trends in Shein Survey",
+   "url": "https://wwd.com/sourcing-journal/industry-news/personal-style-beats-fashion-trends-in-shein-survey-1239516996/",
+   "source": "feed",
+   "region": "global",
+   "outlet": "WWD",
+   "cat": "market",
+   "headline": "쉬인 소비자 조사, 반짝 유행보다 저가 기본템 선호",
+   "tag": "소비조사",
+   "detail": {
+    "points": [
+     "쉬인의 새 소비자 데이터에서 개성 있는 스타일이 유행보다 중요하게 나타났어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": [],
+    "seen": {
+     "summary": "쉬인이 공개한 새 소비자 데이터에 따르면, 소비자는 잠깐 뜨는 유행을 멀리하고 합리적인 가격의 기본 아이템을 선택하는 경향을 보여요."
+    }
+   },
+   "collected_at": "2027-01-01T16:40:18Z",
+   "why": "유행 상품보다 기본템 수요가 커진다는 신호라 내년 상품 구성 비중을 정할 때 참고할 만해요",
+   "brief": true
+  },
+  {
+   "id": "fashionunited_it-e738bd5a2e",
+   "title": "Mimit: contributi fino a 150mila euro per promuovere all'estero i marchi collettivi e di certificazione",
+   "url": "https://fashionunited.it/news/business/mimit-contributi-fino-a-150mila-euro-per-promuovere-allestero-i-marchi-collettivi-e-di-certificazione/2026123132687",
+   "source": "feed",
+   "region": "global",
+   "outlet": "FashionUnited (IT)",
+   "cat": "material",
+   "headline": "伊 정부, 단체·인증 상표 해외 홍보에 최대 15만유로 지원",
+   "tag": "수출지원",
+   "detail": {
+    "points": [
+     "이탈리아 기업·메이드인이탈리아부(Mimit)가 약 170만 유로의 지원 예산을 마련했어요.",
+     "등록된 단체상표·인증상표의 해외 홍보 사업에 건당 최대 15만 유로를 갚을 필요 없이 줘요.",
+     "인정된 비용의 70%를 지원하고, 신청은 2027년 1월 13일~2월 10일 Unioncamere에서 받아요."
+    ],
+    "so_what": [
+     "이탈리아 단체·인증 상표를 쓰는 소재·제품을 다룬다면, 해외 박람회와 바이어 행사가 더 늘 수 있어요.",
+     "국내에서도 공동 브랜드나 인증 마크로 해외 홍보를 하는 경우 참고할 만한 지원 방식일 수 있어요."
+    ],
+    "extra": "2026년도 공고로, 2025년 12월 29일자 담당국장령으로 채택됐어요. 지원을 받으면 6개월 안에 사업을 마쳐야 해요. 대상은 생산 협회, 원산지 보호 컨소시엄, 기타 협회·협동조합 같은 단체예요.",
+    "figure": null,
+    "terms": [
+     {
+      "term": "단체상표",
+      "meaning": "협회 같은 단체가 등록해 소속 회원들이 함께 쓰는 상표예요."
+     },
+     {
+      "term": "인증상표",
+      "meaning": "원산지나 품질 같은 기준을 충족한 제품에 쓰도록 인증하는 상표예요."
+     }
+    ]
+   },
+   "collected_at": "2027-01-01T16:40:18Z",
+   "why": "이탈리아가 메이드 인 이탈리아 상표의 해외 홍보를 돕는 방식이라 K패션 수출 지원 정책과 비교해 볼 만해요",
+   "pick": 2
+  },
+  {
+   "id": "gnews-1618147360",
+   "title": "« Roboshops » et versions « secrètes » : Pop Mart cherche la recette magique pour relancer ses ventes après le krach des Labubu",
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOd3MwZ3kyMW4xRDNrTXo0eS1LR2M5b09SS1luRm5KZXlid1FCNmxqNVhBOEFmVTNFUDZGVWpjVk9XU0tVX3QxRDdDRWZySnI5Tm82dllLZ1hFWm1NV0RnMHpOUTJpZzlIZFFPNHphTnJxa3otTllxaG9xX05pNkpIVkxRMVQtNThJb0pNLURxY2RrZlNRZ0hTNkhIMk5NZ01ScjZNT0hNeWh6Q3c5aWo3VWp6bGQ5QTJ4RzMtUHJYT3BDNDljQmVKcy1DRWZ0eGl2V3NxTmtRY2lIWGt1ZnlrdDlEeVhlMHo2amItSUt4eUNkWFg1LXdJdHhOdzBFcnRJdjJtVlFhbzR3djI1d2dXekN5UmE4UQ?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "Les Echos (FR)",
+   "cat": "brand",
+   "headline": "팝마트, 라부부 열풍 꺼진 뒤 '로보숍'·시크릿 버전 모색",
+   "tag": "전략",
+   "detail": {
+    "points": [
+     "Les Echos는 팝마트가 라부부 열풍이 꺼진 뒤 로보숍과 시크릿 버전으로 판매를 되살릴 방법을 찾고 있다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2027-01-01T16:40:18Z",
+   "why": "캐릭터 굿즈 붐이 꺼진 뒤 판매를 되살리는 방법이라 IP 협업 상품을 기획할 때 참고할 만해요",
+   "brief": true
+  },
+  {
+   "id": "gnews-95de708096",
+   "title": "Genesco nomme l'ancien directeur du numérique de Crocs à son conseil d'administration",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcmZ3QmNSbVo0LVpHY003MlZKVE5VbFpOZ3JUTUNYLW85WEhGaGl0TFlTTUdBSFJsaDB3cWhkOG92Uno5Ym90Njg3TjRlNWtxSmw1Q2JwSm1NaklUczJDWWt3VUhaazR3MmtwUV9CZktGNjBfWG5saFJDNDE5aWZ3QWl6aFlRWmNnTGpRWmNySDgzTG9YUGdPbHVBTzl1V3laOHBMYUlsX2Y0N0k0NDFuNE9YLVhleF9uLWhHeVpNeU9ENnFjWWRlbElFdG42dw?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "FashionNetwork (FR)",
+   "cat": "brand",
+   "headline": "제네스코, 크록스 전 디지털 책임자를 이사회에 영입",
+   "tag": "인사",
+   "detail": {
+    "points": [
+     "FashionNetwork(프랑스판)는 제네스코가 크록스의 전 디지털 책임자를 이사회 이사로 영입했다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2027-01-01T16:40:18Z",
+   "why": "신발 유통 기업이 디지털 경험이 있는 인물을 이사회에 들인 사례라 디지털 전환 흐름을 볼 수 있어요",
+   "brief": true
+  },
+  {
+   "id": "gnews-0a13392dac",
+   "title": "Westfield Group devient l'unique propriétaire du centre commercial californien Topanga",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMVZsTXFyX3lqeDRreFdnUDBIVnI1V1JHUWFiUngtWkpkQjhhLWh0MWszTUN0bUthTjZkaENZeE5qX2NvbEVYR1F4WkxldXdYWktMbUJySnM5OXVVMmVoaThnN3Q1MVRaU0l0WWc3Y1l5cHg5RlA3bDd3NzJhV0U1Um9pc0drVHpIMEJ2QXJQY0hIRFBYbEZ5Y3ZSTE1hU0pwSTltYUtjMlhSdFZLVUF2aUxQVk1JNUpDaUdTN3JfWk51VF9hSGNDU1A4UUgxV3BrUDNHTm5Pb2dpMnJIdXp0UHJ2NzgzcnJKLTVISWxLYw?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "Les Echos (FR)",
+   "cat": "retail",
+   "headline": "웨스트필드, 美 캘리포니아 토팡가 쇼핑몰 단독 소유",
+   "tag": "쇼핑몰",
+   "detail": {
+    "points": [
+     "프랑스 매체 레제코(Les Echos)는 웨스트필드 그룹이 미국 캘리포니아의 토팡가 쇼핑몰을 단독으로 소유하게 됐다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2027-01-01T16:40:18Z",
+   "why": "미국 대형 쇼핑몰 소유 구조가 바뀌는 흐름이라 현지 입점을 검토하는 브랜드라면 참고할 만해요",
    "brief": true
   }
  ]
