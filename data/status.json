@@ -1,5 +1,5 @@
 {
- "last_run": "2027-01-01T16:40:18Z",
+ "last_run": "2027-01-01T23:34:55Z",
  "sources": {
   "feeds": {
    "fetched": 7,
@@ -8,35 +8,35 @@
      "fetched": 2
     },
     "Glossy": {
-     "fetched": 1
+     "fetched": 0
     },
     "Fashionista": {
      "fetched": 0
     },
     "Vogue Business": {
      "fetched": 0,
-     "before_filter": 24
+     "before_filter": 25
     },
     "Pambianco (IT)": {
      "fetched": 0
     },
     "FashionUnited (IT)": {
-     "fetched": 3,
-     "before_filter": 4
+     "fetched": 4,
+     "before_filter": 5
     },
     "Il Sole 24 Ore (IT)": {
      "fetched": 0
     },
     "Hypebeast": {
-     "fetched": 0,
+     "fetched": 1,
      "before_filter": 18
     },
     "한국섬유신문": {
      "fetched": 0
     },
     "보그코리아": {
-     "fetched": 1,
-     "before_filter": 10
+     "fetched": 0,
+     "before_filter": 9
     },
     "W코리아": {
      "fetched": 0,
@@ -44,7 +44,7 @@
     },
     "바자코리아": {
      "fetched": 0,
-     "before_filter": 4
+     "before_filter": 2
     }
    },
    "kept": 4
@@ -69,13 +69,13 @@
    "kept": 0
   },
   "gnews": {
-   "fetched": 12,
+   "fetched": 10,
    "outlets": {
     "The Business of Fashion": {
      "fetched": 6
     },
     "FashionNetwork (FR)": {
-     "fetched": 2
+     "fetched": 0
     },
     "Les Echos (FR)": {
      "fetched": 3
@@ -84,57 +84,37 @@
      "fetched": 1
     }
    },
-   "kept": 3
+   "kept": 1
   }
  },
  "run": {
-  "candidates": 19,
-  "ad_filtered": 19,
-  "new": 19,
-  "labeled": 8,
+  "candidates": 17,
+  "ad_filtered": 17,
+  "new": 17,
+  "labeled": 5,
   "deferred": 0,
-  "added": 7,
-  "total": 193,
-  "skip_memory": 353,
+  "added": 5,
+  "total": 187,
+  "skip_memory": 344,
   "usage": {
    "classify_calls": 1,
-   "detail_items": 8,
-   "api_requests": 9,
+   "detail_items": 5,
+   "api_requests": 6,
    "web_fetches": 0,
    "by_model": {
     "claude-opus-5-5": {
-     "input_tokens": 14830,
-     "output_tokens": 3353
+     "input_tokens": 14512,
+     "output_tokens": 3437
     },
     "claude-sonnet-5-5": {
-     "input_tokens": 59790,
-     "output_tokens": 6460
+     "input_tokens": 48576,
+     "output_tokens": 5040
     }
    },
-   "cost_usd": 0.3859
+   "cost_usd": 0.3463
   }
  },
  "detail_calls": [
-  "2026-12-31T17:53:27Z",
-  "2026-12-31T17:53:27Z",
-  "2026-12-31T17:53:27Z",
-  "2026-12-31T17:53:27Z",
-  "2026-12-31T17:53:27Z",
-  "2026-12-31T17:53:27Z",
-  "2026-12-31T17:53:27Z",
-  "2026-12-31T17:53:27Z",
-  "2026-12-31T17:53:27Z",
-  "2026-12-31T17:53:27Z",
-  "2026-12-31T23:34:42Z",
-  "2026-12-31T23:34:42Z",
-  "2026-12-31T23:34:42Z",
-  "2026-12-31T23:34:42Z",
-  "2026-12-31T23:34:42Z",
-  "2026-12-31T23:34:42Z",
-  "2026-12-31T23:34:42Z",
-  "2026-12-31T23:34:42Z",
-  "2026-12-31T23:34:42Z",
-  "2026-12-31T23:34:42Z",
   "2027-01-01T06:50:13Z",
   "2027-01-01T06:50:13Z",
   "2027-01-01T06:50:13Z",
@@ -149,49 +129,14 @@
   "2027-01-01T16:40:18Z",
   "2027-01-01T16:40:18Z",
   "2027-01-01T16:40:18Z",
-  "2027-01-01T16:40:18Z"
+  "2027-01-01T16:40:18Z",
+  "2027-01-01T23:34:55Z",
+  "2027-01-01T23:34:55Z",
+  "2027-01-01T23:34:55Z",
+  "2027-01-01T23:34:55Z",
+  "2027-01-01T23:34:55Z"
  ],
  "usage_24h": [
-  {
-   "at": "2026-12-31T17:53:27Z",
-   "usage": {
-    "classify_calls": 1,
-    "detail_items": 10,
-    "api_requests": 11,
-    "web_fetches": 0,
-    "by_model": {
-     "claude-opus-5-5": {
-      "input_tokens": 16662,
-      "output_tokens": 4687
-     },
-     "claude-sonnet-5-5": {
-      "input_tokens": 79156,
-      "output_tokens": 8106
-     }
-    },
-    "cost_usd": 0.4884
-   }
-  },
-  {
-   "at": "2026-12-31T23:34:42Z",
-   "usage": {
-    "classify_calls": 1,
-    "detail_items": 10,
-    "api_requests": 11,
-    "web_fetches": 0,
-    "by_model": {
-     "claude-opus-5-5": {
-      "input_tokens": 16817,
-      "output_tokens": 4583
-     },
-     "claude-sonnet-5-5": {
-      "input_tokens": 72211,
-      "output_tokens": 9784
-     }
-    },
-    "cost_usd": 0.4994
-   }
-  },
   {
    "at": "2027-01-01T06:50:13Z",
    "usage": {
@@ -230,6 +175,26 @@
      }
     },
     "cost_usd": 0.3859
+   }
+  },
+  {
+   "at": "2027-01-01T23:34:55Z",
+   "usage": {
+    "classify_calls": 1,
+    "detail_items": 5,
+    "api_requests": 6,
+    "web_fetches": 0,
+    "by_model": {
+     "claude-opus-5-5": {
+      "input_tokens": 14512,
+      "output_tokens": 3437
+     },
+     "claude-sonnet-5-5": {
+      "input_tokens": 48576,
+      "output_tokens": 5040
+     }
+    },
+    "cost_usd": 0.3463
    }
   }
  ]
