@@ -1,11 +1,11 @@
 {
- "last_run": "2027-01-01T23:34:55Z",
+ "last_run": "2027-01-02T06:06:30Z",
  "sources": {
   "feeds": {
-   "fetched": 7,
+   "fetched": 3,
    "outlets": {
     "WWD": {
-     "fetched": 2
+     "fetched": 1
     },
     "Glossy": {
      "fetched": 0
@@ -15,24 +15,24 @@
     },
     "Vogue Business": {
      "fetched": 0,
-     "before_filter": 25
+     "before_filter": 24
     },
     "Pambianco (IT)": {
      "fetched": 0
     },
     "FashionUnited (IT)": {
-     "fetched": 4,
-     "before_filter": 5
+     "fetched": 0,
+     "before_filter": 1
     },
     "Il Sole 24 Ore (IT)": {
      "fetched": 0
     },
     "Hypebeast": {
      "fetched": 1,
-     "before_filter": 18
+     "before_filter": 19
     },
     "한국섬유신문": {
-     "fetched": 0
+     "fetched": 1
     },
     "보그코리아": {
      "fetched": 0,
@@ -40,14 +40,14 @@
     },
     "W코리아": {
      "fetched": 0,
-     "before_filter": 9
+     "before_filter": 10
     },
     "바자코리아": {
      "fetched": 0,
-     "before_filter": 2
+     "before_filter": 1
     }
    },
-   "kept": 4
+   "kept": 0
   },
   "krsite": {
    "fetched": 0,
@@ -63,7 +63,7 @@
     },
     "아이즈매거진": {
      "fetched": 0,
-     "before_filter": 6
+     "before_filter": 5
     }
    },
    "kept": 0
@@ -84,34 +84,30 @@
      "fetched": 1
     }
    },
-   "kept": 1
+   "kept": 0
   }
  },
  "run": {
-  "candidates": 17,
-  "ad_filtered": 17,
-  "new": 17,
-  "labeled": 5,
+  "candidates": 13,
+  "ad_filtered": 13,
+  "new": 13,
+  "labeled": 0,
   "deferred": 0,
-  "added": 5,
-  "total": 187,
+  "added": 0,
+  "total": 179,
   "skip_memory": 344,
   "usage": {
    "classify_calls": 1,
-   "detail_items": 5,
-   "api_requests": 6,
+   "detail_items": 0,
+   "api_requests": 1,
    "web_fetches": 0,
    "by_model": {
     "claude-opus-5-5": {
-     "input_tokens": 14512,
-     "output_tokens": 3437
-    },
-    "claude-sonnet-5-5": {
-     "input_tokens": 48576,
-     "output_tokens": 5040
+     "input_tokens": 13331,
+     "output_tokens": 1207
     }
    },
-   "cost_usd": 0.3463
+   "cost_usd": 0.1308
   }
  },
  "detail_calls": [
@@ -195,6 +191,22 @@
      }
     },
     "cost_usd": 0.3463
+   }
+  },
+  {
+   "at": "2027-01-02T06:06:30Z",
+   "usage": {
+    "classify_calls": 1,
+    "detail_items": 0,
+    "api_requests": 1,
+    "web_fetches": 0,
+    "by_model": {
+     "claude-opus-5-5": {
+      "input_tokens": 13331,
+      "output_tokens": 1207
+     }
+    },
+    "cost_usd": 0.1308
    }
   }
  ]
