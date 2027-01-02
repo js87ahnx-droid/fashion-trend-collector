@@ -2,78 +2,6 @@
  "schema": 2,
  "items": [
   {
-   "id": "hypebeast-0059b07e23",
-   "title": "What Actually Sold at Five Japanese Sneaker Shops in 2026",
-   "url": "https://hypebeast.com/2026/12/japan-best-selling-sneakers-2026-atmos-mita-billys-air-max-95",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Hypebeast",
-   "cat": "market",
-   "headline": "日 스니커즈숍 5곳 2026 판매 1위…에어맥스95·조던1 강세",
-   "tag": "판매동향",
-   "detail": {
-    "points": [
-     "atmos 남성 1위는 에어맥스95 빅버블 프리미엄 'Comet', atmos pink 1위는 조던1 트리플 스택이에요.",
-     "mita sneakers는 자체 MAGIC STICK x 미즈노 협업 모델이, ABC-MART GRAND STAGE 여성은 뉴발란스 U880R이 1위예요.",
-     "BILLY'S ENT는 스탠스미스 Lo Pro가 잘 팔렸고, 두 매장은 2027년 스탠스미스를 주목해요."
-    ],
-    "so_what": [
-     "매장마다 고객층이 달라 1위 상품도 갈렸어요. 일본 전체 판매량 순위가 아니라 채널별 성향으로 읽는 편이 좋을 수 있어요.",
-     "두꺼운 플랫폼과 얇은 드레스슈즈형 스니커즈가 함께 팔려, 두 방향의 상품 구성을 같이 볼 필요가 있을 수 있어요.",
-     "90년대 오리지널 컬러가 수집가와 젊은 층을 함께 끌었어요. 복각·재출시 기획에 참고할 수 있어요."
-    ],
-    "extra": "이 내용은 일본 매체 FASHIONSNAP이 5개 매장에 물어본 2026년 판매 결과를 Hypebeast가 정리한 거예요. 각 매장이 자기 고객 기준으로 답했어요. atmos pink는 2027년에도 플랫폼이 이어질 거라고 봤어요.",
-    "figure": {
-     "type": "compare",
-     "title": "같은 해, 다른 두 스타일",
-     "before": "atmos pink: 굽이 높은 조던1 트리플 스택. 찾기 힘든 높이가 매력이에요.",
-     "after": "BILLY'S ENT: 슬림한 스웨이드 스탠스미스 Lo Pro. 가죽 구두 자리를 대신해요.",
-     "before_label": "두꺼운 플랫폼",
-     "after_label": "얇은 로우"
-    },
-    "terms": [
-     {
-      "term": "트리플 스택",
-      "meaning": "밑창을 세 겹으로 쌓아 굽을 높인 플랫폼 디자인이에요."
-     },
-     {
-      "term": "컬러웨이",
-      "meaning": "한 모델의 색 조합을 말해요."
-     }
-    ]
-   },
-   "collected_at": "2026-12-26T12:58:39Z",
-   "why": "일본 주요 매장의 실제 판매 순위와 2027년 주목 모델을 보면 스니커즈 기획·바잉 방향을 잡는 데 참고가 돼요.",
-   "pick": 4
-  },
-  {
-   "id": "hypebeast-425037f4a3",
-   "title": "Our Pick of the 10 Best Pokémon 30th Anniversary Collaborations of 2026",
-   "url": "https://hypebeast.com/2026/12/our-pick-10-best-pokemon-30th-anniversary-2026-collaborations-round-up",
-   "source": "feed",
-   "region": "global",
-   "outlet": "Hypebeast",
-   "cat": "market",
-   "headline": "포켓몬 30주년, 2026년 주목받은 협업 10선",
-   "tag": "협업",
-   "detail": {
-    "points": [
-     "포켓몬 30주년을 맞아 2026년에 나온 협업 가운데 하입비스트가 독자 반응과 완성도로 10개를 골랐어요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "1996년 2월 첫 게임 출시 30주년을 맞아, 포켓몬 컴퍼니가 2026년 한 해 내내 패션·디자인·건축 등 여러 분야와 협업을 이어갔어요.",
-     "body": "다카라토미의 1997년판 피카츄 인형 복각이 80만 건 넘는 반응으로 가장 큰 화제였어요. 유니클로 UT는 의류 중 최고인 4만 6천 건 이상을 얻었고, 아디다스 오리지널스 스니커즈(12종)와 가죽 재킷, 지샥, 맥도날드 해피밀, 리모와 일본 한정 캡슐도 뽑혔어요."
-    }
-   },
-   "collected_at": "2026-12-26T12:58:39Z",
-   "why": "올해 가장 큰 IP 협업 사례를 모아 보여 줘서 캐릭터 라이선스 협업을 기획할 때 참고하기 좋아요.",
-   "brief": true
-  },
-  {
    "id": "kr-fashionbiz-232140",
    "title": "창립 5주년 HR그룹, 택배서 스포츠·유통·콘텐츠까지 종합기업 도약",
    "url": "https://fashionbiz.co.kr/article/232140",
@@ -1997,35 +1925,6 @@
    "pick": 5
   },
   {
-   "id": "wwd-272c66c69e",
-   "title": "Louis Vuitton Goes Deep With Epi Collection",
-   "url": "https://wwd.com/accessories-news/leather-goods/louis-vuitton-epi-collection-leather-2027-1239503240/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "WWD",
-   "cat": "market",
-   "headline": "루이비통, 더 부드러워진 에피 가죽으로 전 세계 쇼윈도·팝업 전개",
-   "tag": "캠페인",
-   "detail": {
-    "points": [
-     "루이비통이 에피 컬렉션을 앞세워 대대적인 전시와 홍보를 펼쳐요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "루이비통이 결이 살아 있는 에피 가죽의 새롭고 더 부드러운 버전을 전 세계 쇼윈도에서 선보여요. 팝업 연출도 여러 차례 이어져요."
-    }
-   },
-   "collected_at": "2026-12-29T12:29:56Z",
-   "why": "아카이브 소재를 다시 꺼내 전 세계 쇼윈도를 채우는 방식은 헤리티지 마케팅에 참고가 돼요",
-   "buzz": true,
-   "brief": true,
-   "superseded_by": "kr-fashionn-63659",
-   "superseded_at": "2026-12-30T11:51:16Z"
-  },
-  {
    "id": "glossy-cdc668bfdf",
    "title": "How mini beauty became big business",
    "url": "https://www.glossy.co/beauty/how-mini-beauty-became-big-business/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
@@ -2503,34 +2402,6 @@
    "collected_at": "2026-12-29T21:11:48Z",
    "why": "미국 DTC 의류 소비 데이터라 북미에 진출하거나 리세일을 검토하는 회사가 참고할 만해요.",
    "pick": 5
-  },
-  {
-   "id": "wwd-5aa447a3b2",
-   "title": "Pharrell Williams’ Billionaire Boys Club to Close Its Two U.S. Standalone Flagships in January",
-   "url": "https://wwd.com/footwear-news/shoe-industry-news/pharrell-williams-billionaire-boys-club-store-closures-1239514726/",
-   "source": "feed",
-   "region": "global",
-   "outlet": "WWD",
-   "cat": "retail",
-   "headline": "퍼렐의 빌리어네어 보이즈 클럽, 1월 美 플래그십 2곳 폐점",
-   "tag": "매장 철수",
-   "detail": {
-    "points": [
-     "빌리어네어 보이즈 클럽이 미국 단독 매장 2곳을 1월에 닫아요."
-    ],
-    "so_what": [],
-    "extra": "",
-    "figure": null,
-    "terms": [],
-    "seen": {
-     "summary": "스트리트웨어 브랜드 빌리어네어 보이즈 클럽이 마이애미 매장은 1월 3일, 뉴욕 매장은 1월 10일에 문을 닫아요."
-    }
-   },
-   "collected_at": "2026-12-29T21:11:48Z",
-   "why": "스트리트 브랜드가 단독 매장을 줄이는 흐름이라, 오프라인 출점 전략을 다시 점검할 때 참고가 돼요.",
-   "brief": true,
-   "superseded_by": "hypebeast-373bba1e62",
-   "superseded_at": "2026-12-30T11:51:16Z"
   },
   {
    "id": "kr-apparel-229935",
@@ -3150,8 +3021,7 @@
    "collected_at": "2026-12-30T11:51:16Z",
    "why": "명품 브랜드가 아카이브 라인을 다시 살리는 사례예요. 헤리티지 상품 기획에 참고할 만합니다",
    "pick": 4,
-   "buzz": true,
-   "replaces": "wwd-272c66c69e"
+   "buzz": true
   },
   {
    "id": "hypebeast-373bba1e62",
@@ -3185,8 +3055,7 @@
    "collected_at": "2026-12-30T11:51:16Z",
    "why": "스트리트 브랜드가 핵심 매장을 닫고 새 매장 전략을 예고했어요. 플래그십 운영 전략에 참고할 만합니다",
    "pick": 4,
-   "buzz": true,
-   "replaces": "wwd-5aa447a3b2"
+   "buzz": true
   },
   {
    "id": "kr-fashionbiz-232209",
@@ -6436,6 +6305,62 @@
    },
    "collected_at": "2027-01-01T23:34:55Z",
    "why": "주얼리 원료 조달에서 윤리적 소싱이 어떻게 시도되는지 참고할 만해요",
+   "brief": true
+  },
+  {
+   "id": "kr-fashionn-63676",
+   "title": "푸마, 세븐틴 정한 아시아태평양 앰버서더 발탁! 서울 배경으로 ‘스웨이드’ 캠페인 공개",
+   "url": "https://www.fashionn.com/board/read_new.php?table=1006&number=63676",
+   "source": "krsite",
+   "region": "kr",
+   "outlet": "패션엔",
+   "cat": "market",
+   "headline": "푸마, 세븐틴 정한 아태 앰버서더 발탁…서울서 '스웨이드' 캠페인",
+   "tag": "모델 발탁",
+   "detail": {
+    "points": [
+     "푸마가 세븐틴 정한을 아시아·태평양 지역 앰버서더로 발탁했어요.",
+     "첫 활동은 서울 도심에서 찍은 '스웨이드 클래식' 캠페인이에요.",
+     "정한은 로제, 에이셉 라키, 스켑타와 함께 푸마 스포츠스타일 앰버서더에 합류해요."
+    ],
+    "so_what": [
+     "푸마가 글로벌 팬덤이 있는 아티스트로 스포츠스타일 라인을 키우려 해요. 국내 경쟁 브랜드의 스니커즈 모델 기용 전략에도 참고가 될 수 있어요.",
+     "오래된 아카이브 모델을 새 세대에 다시 알리는 방식이에요. 복각 제품을 기획할 때 참고할 만한 사례가 될 수 있어요."
+    ],
+    "extra": "스웨이드는 1968년 푸마의 'Crack'에서 출발한 모델이에요. 이후 힙합, 스케이트보드 문화에서 세대마다 새롭게 해석됐어요. 이번에 '스웨이드 헤리티지' 에디션도 29일부터 출시돼요.",
+    "figure": null,
+    "terms": [
+     {
+      "term": "앰버서더",
+      "meaning": "브랜드를 대표해 제품과 캠페인을 알리는 홍보 모델이에요."
+     }
+    ]
+   },
+   "collected_at": "2027-01-02T13:39:57Z",
+   "why": "글로벌 스포츠 브랜드가 K팝 스타를 아시아 마케팅에 어떻게 쓰는지 볼 수 있는 사례예요",
+   "pick": 5
+  },
+  {
+   "id": "gnews-bc51b88921",
+   "title": "Dans la tête des consommateurs : ces trois grands défis qui attendent les entreprises",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZzBvVW5pNzJvUnRrbUtOUUlGUG9yV2hUakFtbThwTERKNDZHZDY4U0lkcUNzWklRZU1ibUJSNy1MbDMtNUg3bkUyVTUtRmZoRlFzaEF1TzhtUFlSSkx3SFZ0dnY5VDcwVjFqZDYxd2MwUWlCY2dGSWpnLTVTVXAtTm55c3kxNWhFRmxsLVpuM1hqSGFqcGcyT3FNUDdRSEtDZE9uWFA0QlJIb1dndkZlaGZkclNWbUZRaGtTbVRqMjNDbGtzOG56ZDR3VDV1N2pEQVlBYmdkejNvbXE0T3V3WDBwTC1SRWxy?oc=5",
+   "source": "gnews",
+   "region": "global",
+   "outlet": "Les Echos (FR)",
+   "cat": "market",
+   "headline": "소비자 심리로 본 기업들의 3대 과제",
+   "tag": "소비 동향",
+   "detail": {
+    "points": [
+     "프랑스 매체 Les Echos는 소비자 심리를 들여다볼 때 기업 앞에 놓인 세 가지 큰 과제가 있다고 전했어요."
+    ],
+    "so_what": [],
+    "extra": "",
+    "figure": null,
+    "terms": []
+   },
+   "collected_at": "2027-01-02T13:39:57Z",
+   "why": "달라진 소비자 심리가 기업에 어떤 과제를 주는지 참고할 수 있어요",
    "brief": true
   }
  ]
